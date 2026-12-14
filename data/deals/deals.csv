@@ -1,0 +1,91 @@
+row,deal_id,closed,outcome,client_type,sector,component,quantity,price_net,currency,hours
+1,D-001,2022-01-24,won,public,county office,accessibility_audit,1,32100,PLN,142
+2,D-002,2022-01-25,won,private,insurance,e_service,40,543200,PLN,2338
+3,D-003,2022-02-01,lost,public,county office,accessibility_audit,1,31400,PLN,135
+4,D-004,2022-02-13,won,private,credit union,sso,1,11600,EUR,179
+5,D-005,2022-03-01,won,private,credit union,data_migration,7,52500,EUR,1072
+6,D-006,2022-03-26,won,private,energy distributor,data_migration,4,99700,PLN,621
+7,D-007,2022-04-30,won,public,public library network,data_migration,3,76700,PLN,467
+8,D-008,2022-05-14,won,public,city office,portal_platform,1,463300,PLN,2047
+9,D-009,2022-05-18,won,private,housing developer,training,9,9800,EUR,298
+10,D-010,2022-05-24,lost,private,retail,integration,4,310500,PLN,1123
+11,D-011,2022-06-18,won,private,credit union,accessibility_audit,1,34900,PLN,125
+12,D-012,2022-07-14,won,private,logistics,integration,3,52000,EUR,944
+13,D-013,2022-07-17,won,public,county office,portal_platform,1,411400,PLN,2030
+14,D-014,2022-09-02,lost,private,housing developer,sso,1,44300,PLN,183
+15,D-014,2022-09-24,won,private,housing developer,integration,3,176500,PLN,802
+16,D-015,2022-10-19,won,private,insurance,mobile_app,1,351800,PLN,1459
+17,D-016,2022-10-22,won,public,city office,training,18,88500,PLN,539
+18,D-017,2022-11-01,won,public,city office,analytics_dashboard,1,91900,PLN,351
+19,D-018,2022-12-13,won,public,public library network,portal_platform,1,524300,PLN,1770
+20,D-019,2023-01-01,won,public,county office,hosting,40,301300,PLN,1325
+21,D-019,2023-01-03,won,public,county office,training,15,82400,PLN,501
+22,D-020,2023-01-11,won,public,water utility,hosting,26,214800,PLN,824
+23,D-021,2023-01-13,won,private,retail,hosting,22,211400,PLN,755
+24,D-022,2023-03-11,won,public,public library network,e_service,29,464800,PLN,1669
+25,D-023,2023-04-06,lost,public,water utility,ai_language,3,92900,PLN,436
+26,D-024,2023-05-21,won,public,regional transport authority,accessibility_audit,1,30400,PLN,118
+27,D-025,2023-06-04,won,public,county office,ai_assistant,1,327600,PLN,1205
+28,D-026,2023-06-20,won,private,retail,integration,1,61800,PLN,289
+29,D-027,2023-06-26,won,private,credit union,e_service,24,387600,PLN,1566
+30,D-028,2023-07-11,won,public,city office,maintenance,48,939900,PLN,4153
+31,D-029,2023-07-28,lost,private,energy distributor,ai_assistant,1,72000,EUR,1220
+32,D-030,2023-09-01,won,private,insurance,training,19,91600,PLN,520
+33,D-031,2023-09-02,won,public,water utility,sso,1,37100,PLN,206
+34,D-032,2023-09-05,lost,public,regional transport authority,e_service,27,461500,PLN,1869
+35,D-032,2023-09-08,won,public,regional transport authority,crm_integration,1,94100,PLN,482
+36,D-033,2023-09-19,lost,private,insurance,data_migration,8,297400,PLN,1065
+37,D-034,2023-09-20,won,public,public library network,e_service,23,401000,PLN,1376
+38,D-035,2023-12-10,won,private,insurance,ai_assistant,1,67700,EUR,1114
+39,D-036,2023-12-16,won,private,logistics,ai_language,3,134800,PLN,487
+40,D-037,2024-01-13,won,public,public library network,sso,1,52700,PLN,168
+41,D-038,2024-01-29,won,private,logistics,accessibility_audit,1,30500,PLN,124
+42,D-039,2024-01-30,won,public,city office,crm_integration,1,123500,PLN,406
+43,D-040,2024-02-29,won,private,credit union,ai_language,1,44300,PLN,146
+44,D-041,2024-04-06,won,private,credit union,mobile_app,1,75500,EUR,1515
+45,D-042,2024-04-15,won,public,regional transport authority,e_service,15,243900,PLN,1029
+46,D-043,2024-05-21,won,private,credit union,integration,1,15100,EUR,307
+47,D-044,2024-05-28,won,private,insurance,maintenance,44,194300,EUR,4274
+48,D-045,2024-05-29,won,private,retail,maintenance,14,286800,PLN,1223
+49,D-046,2024-07-18,won,private,logistics,accessibility_audit,1,29700,PLN,128
+50,D-047,2024-07-29,won,private,retail,integration,3,180100,PLN,888
+51,D-048,2024-09-08,won,public,water utility,sso,1,46000,PLN,196
+52,D-049,2024-09-23,won,public,public library network,integration,2,115100,PLN,554
+53,D-050,2024-12-01,won,public,water utility,data_migration,9,312700,PLN,1244
+54,D-051,2024-12-20,won,private,energy distributor,hosting,47,349100,PLN,1831
+55,D-052,2025-03-08,won,private,insurance,sso,1,9600,EUR,171
+56,D-053,2025-03-27,won,public,water utility,hosting,35,381400,PLN,1309
+57,D-054,2025-04-01,won,private,retail,sso,1,40600,PLN,172
+58,D-055,2025-04-20,won,private,housing developer,ai_language,3,127000,PLN,503
+59,D-056,2025-06-09,won,public,public library network,ai_language,2,85700,PLN,294
+60,D-057,2025-06-09,won,private,insurance,integration,2,195000,PLN,519
+61,D-057,2025-06-16,won,private,insurance,e_service,11,45800,EUR,707
+62,D-058,2025-06-20,won,public,county office,portal_platform,1,519500,PLN,1868
+63,D-059,2025-07-10,won,public,water utility,analytics_dashboard,1,84300,PLN,372
+64,D-060,2025-07-24,lost,private,energy distributor,maintenance,34,701900,PLN,3049
+65,D-061,2025-08-02,won,public,water utility,crm_integration,2,288700,PLN,979
+66,D-062,2025-08-04,won,private,insurance,crm_integration,2,59700,EUR,831
+67,D-062,2025-08-04,won,private,insurance,portal_platform,1,430900,PLN,1910
+68,D-063,2025-08-13,won,public,regional transport authority,maintenance,23,670400,PLN,1892
+69,D-064,2025-12-06,won,private,retail,data_migration,5,234300,PLN,636
+70,D-065,2025-12-06,won,private,energy distributor,hosting,16,132800,PLN,568
+71,D-066,2025-12-12,won,public,county office,ai_assistant,1,337600,PLN,1260
+72,D-067,2026-01-14,won,public,regional transport authority,training,12,73300,PLN,390
+73,D-068,2026-01-25,won,public,water utility,training,17,97200,PLN,496
+74,D-069,2026-03-26,won,public,county office,ai_language,1,33500,PLN,166
+75,D-070,2026-04-28,won,public,regional transport authority,ai_assistant,1,377300,PLN,1187
+76,D-071,2026-05-19,won,private,energy distributor,analytics_dashboard,1,96900,PLN,360
+77,D-072,2026-05-22,won,private,credit union,maintenance,41,245600,EUR,3876
+78,D-073,2026-05-23,won,public,public library network,portal_platform,1,436900,PLN,1720
+79,D-074,2026-05-23,lost,private,logistics,training,15,92400,PLN,468
+80,D-075,2026-06-15,won,private,logistics,e_service,34,151400,EUR,2072
+81,D-076,2026-06-15,won,public,public library network,maintenance,32,884600,PLN,3181
+82,D-077,2026-07-03,won,private,credit union,ai_assistant,1,333900,PLN,1241
+83,D-078,2026-07-11,won,public,public library network,portal_platform,1,544100,PLN,1933
+84,D-079,2026-08-03,lost,private,housing developer,hosting,29,272400,PLN,902
+85,D-080,2026-08-30,won,public,regional transport authority,maintenance,29,936700,PLN,2787
+86,D-081,2026-09-20,won,public,county office,training,16,95800,PLN,464
+87,D-082,2026-09-24,won,private,housing developer,integration,5,382100,PLN,1555
+88,D-083,2026-10-13,won,public,water utility,accessibility_audit,1,31300,PLN,140
+89,D-084,2026-10-25,won,private,logistics,ai_assistant,1,313300,PLN,1174
+90,D-085,2026-11-18,lost,private,housing developer,portal_platform,1,108500,EUR,1772

@@ -1,0 +1,357 @@
+{
+ "call_id": "C05",
+ "split": "test",
+ "language": "en",
+ "buyer": "{BUYER_EN}",
+ "context": "First structured call with a logistics group that is evaluating vendors for an AI customer-service platform.",
+ "date": "2026-11-12",
+ "participants": [
+  {
+   "name": "Daniel Kruk",
+   "role": "Presales lead, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Sophie Adler",
+   "role": "Solution consultant, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Hannah Moreau",
+   "role": "VP Customer Service, {BUYER_EN}",
+   "side": "buyer"
+  },
+  {
+   "name": "Paul Ostrand",
+   "role": "Procurement Lead, {BUYER_EN}",
+   "side": "buyer"
+  }
+ ],
+ "turns": [
+  {
+   "t": "00:00",
+   "speaker": "Daniel Kruk",
+   "text": "Good morning, Hannah, good morning Paul. Daniel Kruk from {COMPANY}, and Sophie Adler is with me. Thanks for having us."
+  },
+  {
+   "t": "00:20",
+   "speaker": "Hannah Moreau",
+   "text": "Morning. Hannah Moreau, I run customer service for the group. Paul is from procurement, he joins these calls from the start, so everybody knows the rules."
+  },
+  {
+   "t": "00:47",
+   "speaker": "Paul Ostrand",
+   "text": "Paul Ostrand. Hi. I'll mostly keep quiet and take notes, I promise."
+  },
+  {
+   "t": "00:59",
+   "speaker": "Sophie Adler",
+   "text": "We'll test that promise. Hi both. Did the train strike affect you this morning, or are you working from home?"
+  },
+  {
+   "t": "01:20",
+   "speaker": "Hannah Moreau",
+   "text": "Home today. I heard it was chaos, so I gave up on the office. Okay, how do you want to do this?"
+  },
+  {
+   "t": "01:42",
+   "speaker": "Daniel Kruk",
+   "text": "Simple. I'd like to hear how customer service works today, where it hurts, and then what a good outcome would be. We'll show our approach only at the end, and only if it's relevant. Does that work?"
+  },
+  {
+   "t": "02:20",
+   "speaker": "Hannah Moreau",
+   "text": "That works. So, quick picture. We handle parcels and freight for retail and industrial customers across Europe. During peak season we get about nine thousand tickets a week, and most of them are some version of where is my parcel. Another chunk is delivery date changes, damaged goods, and invoices. Agents spend most of their day copying tracking information from one system into an email."
+  },
+  {
+   "t": "03:27",
+   "speaker": "Sophie Adler",
+   "text": "And are those tickets in one language, or many?"
+  },
+  {
+   "t": "03:36",
+   "speaker": "Hannah Moreau",
+   "text": "Eleven languages, and that's a big part of the problem. Night shifts are thin, so a customer in one time zone writes in the evening and gets an answer the next afternoon. Our complaints go up every peak."
+  },
+  {
+   "t": "04:15",
+   "speaker": "Daniel Kruk",
+   "text": "I see. When you imagine this working, what would you actually measure, to say it was a success?"
+  },
+  {
+   "t": "04:34",
+   "speaker": "Hannah Moreau",
+   "text": "The headline is deflection. We'd want at least 30% of tickets resolved without an agent by the end of the first year. Not just chatbot conversations that end, I mean resolved, the customer got what they needed."
+  },
+  {
+   "t": "05:12",
+   "speaker": "Paul Ostrand",
+   "text": "And finance will want it measured the same way every month, so the definition matters."
+  },
+  {
+   "t": "05:27",
+   "speaker": "Daniel Kruk",
+   "text": "Absolutely, we'd agree the definition upfront. Hannah, you said you're evaluating. How personally invested are you in a particular outcome here? Are you backing a specific approach?"
+  },
+  {
+   "t": "05:55",
+   "speaker": "Hannah Moreau",
+   "text": "Honestly, I'm neutral at this point. My job is to run a fair process and bring a good recommendation. I've seen a few demos and I like different things in each. So don't count on me to push anyone's case, including yours."
+  },
+  {
+   "t": "06:38",
+   "speaker": "Daniel Kruk",
+   "text": "That's fair, and I appreciate you saying it."
+  },
+  {
+   "t": "06:46",
+   "speaker": "Sophie Adler",
+   "text": "What matters most when you compare vendors? Is there a ranking?"
+  },
+  {
+   "t": "06:58",
+   "speaker": "Hannah Moreau",
+   "text": "Roughly. Native integration with our ticketing system is first, because we are not rebuilding that. Support for eleven languages is non-negotiable, and I mean real quality, not just translation underneath. Then pricing per resolved ticket, not per seat or per message, so we pay for outcomes."
+  },
+  {
+   "t": "07:45",
+   "speaker": "Paul Ostrand",
+   "text": "I'd add that vendors need to show a clear exit path, no lock-in on our data."
+  },
+  {
+   "t": "08:01",
+   "speaker": "Daniel Kruk",
+   "text": "Noted. How does the decision actually get made on your side? What are the steps?"
+  },
+  {
+   "t": "08:17",
+   "speaker": "Paul Ostrand",
+   "text": "We shortlist three vendors, then there's a demo day where each vendor presents to a panel from customer service, IT and operations, and then it goes to the steering committee for the final call."
+  },
+  {
+   "t": "08:52",
+   "speaker": "Hannah Moreau",
+   "text": "And the budget sits with our COO, Elena Varga. She chairs the steering committee, but the money is hers."
+  },
+  {
+   "t": "09:11",
+   "speaker": "Daniel Kruk",
+   "text": "Okay, helpful. And on the contract side, what do you need from a vendor to even get to the shortlist?"
+  },
+  {
+   "t": "09:32",
+   "speaker": "Paul Ostrand",
+   "text": "It goes through a formal RFP, plus our security questionnaire, and the legal team will want a DPA signed before any customer data is touched, even in a test environment. I'll send the questionnaire, it's long. Be warned."
+  },
+  {
+   "t": "10:11",
+   "speaker": "Sophie Adler",
+   "text": "We have a standard answer pack for that, it helps."
+  },
+  {
+   "t": "10:21",
+   "speaker": "Paul Ostrand",
+   "text": "They all say that. We'll see."
+  },
+  {
+   "t": "10:27",
+   "speaker": "Daniel Kruk",
+   "text": "Fair. Let me ask about alternatives. Are you looking at other options besides us, other vendors or maybe building something?"
+  },
+  {
+   "t": "10:48",
+   "speaker": "Hannah Moreau",
+   "text": "Yes. To be honest with you, there's another vendor in the process, can't say who. I'd rather you hear it from me."
+  },
+  {
+   "t": "11:10",
+   "speaker": "Daniel Kruk",
+   "text": "Thanks for telling us, it's good to know. We'll just make sure we're sharp on what is different about our approach."
+  },
+  {
+   "t": "11:32",
+   "speaker": "Hannah Moreau",
+   "text": "Please do."
+  },
+  {
+   "t": "11:34",
+   "speaker": "Daniel Kruk",
+   "text": "Let me talk about money for a second, if that's okay. Have you got an idea of the size of the first phase?"
+  },
+  {
+   "t": "11:58",
+   "speaker": "Paul Ostrand",
+   "text": "Roughly, yes. We're thinking somewhere around four to five hundred for the first phase. It's not final, and finance hasn't approved the figure."
+  },
+  {
+   "t": "12:21",
+   "speaker": "Daniel Kruk",
+   "text": "Understood. Would that be something you could firm up before the next call, or later?"
+  },
+  {
+   "t": "12:37",
+   "speaker": "Paul Ostrand",
+   "text": "Later, probably. Once the RFP goes out we can be clearer. For now, treat it as an indication only."
+  },
+  {
+   "t": "12:56",
+   "speaker": "Hannah Moreau",
+   "text": "I'd also say that the first phase is only the three biggest markets. Others come after."
+  },
+  {
+   "t": "13:12",
+   "speaker": "Sophie Adler",
+   "text": "That helps us think about the shape of the rollout. Any timing you're working to?"
+  },
+  {
+   "t": "13:28",
+   "speaker": "Hannah Moreau",
+   "text": "We want to pick a vendor by the end of February, and be live before the summer peak. If that slips, we'll be in trouble because June is when volumes start climbing."
+  },
+  {
+   "t": "14:01",
+   "speaker": "Paul Ostrand",
+   "text": "The RFP has to go out by the middle of December for that to work."
+  },
+  {
+   "t": "14:16",
+   "speaker": "Sophie Adler",
+   "text": "One practical question on the languages. Are they spread evenly across the eleven, or are a few dominant?"
+  },
+  {
+   "t": "14:35",
+   "speaker": "Hannah Moreau",
+   "text": "Three or four carry most of the volume. English, German, Polish, French. The rest are a long tail, but those customers complain loudest when we reply late."
+  },
+  {
+   "t": "15:02",
+   "speaker": "Sophie Adler",
+   "text": "Good, that's useful. We would start with the dominant ones and add the tail in later waves."
+  },
+  {
+   "t": "15:20",
+   "speaker": "Hannah Moreau",
+   "text": "That fits our thinking."
+  },
+  {
+   "t": "15:24",
+   "speaker": "Daniel Kruk",
+   "text": "And is the ticketing system an in-house build or a standard product?"
+  },
+  {
+   "t": "15:36",
+   "speaker": "Paul Ostrand",
+   "text": "A standard product with a lot of custom fields. Hannah's IT lead will tell you more."
+  },
+  {
+   "t": "15:53",
+   "speaker": "Daniel Kruk",
+   "text": "That's tight but clear. Let me suggest next steps: we'll prepare a short written answer to the points you raised, you send the RFP and questionnaire, and we pencil a technical session with your IT people."
+  },
+  {
+   "t": "16:30",
+   "speaker": "Hannah Moreau",
+   "text": "Good. I'll connect Sophie with our IT integration lead."
+  },
+  {
+   "t": "16:39",
+   "speaker": "Sophie Adler",
+   "text": "Perfect, thank you."
+  },
+  {
+   "t": "16:42",
+   "speaker": "Daniel Kruk",
+   "text": "Thank you both, this was very useful. Enjoy the rest of your home office day."
+  },
+  {
+   "t": "16:57",
+   "speaker": "Hannah Moreau",
+   "text": "Thanks. Bye."
+  }
+ ],
+ "truth": {
+  "metrics": {
+   "status": "stated",
+   "value": "At least 30% of tickets resolved without an agent by the end of the first year",
+   "evidence": [
+    "at least 30% of tickets resolved without an agent"
+   ],
+   "note": ""
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Elena Varga, COO (budget owner; chairs the steering committee)",
+   "evidence": [
+    "the budget sits with our COO, Elena Varga"
+   ],
+   "note": ""
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Native integration with ticketing system; support for eleven languages at real quality; pricing per resolved ticket; clear exit path / no data lock-in",
+   "evidence": [
+    "Native integration with our ticketing system is first",
+    "Support for eleven languages is non-negotiable",
+    "pricing per resolved ticket"
+   ],
+   "note": ""
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Shortlist of three vendors, demo day to a panel, then steering committee makes the final call",
+   "evidence": [
+    "We shortlist three vendors, then there's a demo day",
+    "then it goes to the steering committee for the final call"
+   ],
+   "note": ""
+  },
+  "paper_process": {
+   "status": "stated",
+   "value": "Formal RFP, security questionnaire, DPA signed before any customer data is touched",
+   "evidence": [
+    "It goes through a formal RFP, plus our security questionnaire",
+    "the legal team will want a DPA signed"
+   ],
+   "note": ""
+  },
+  "pain": {
+   "status": "stated",
+   "value": "About nine thousand tickets a week in peak, mostly where-is-my-parcel; agents copy tracking info by hand; eleven languages and thin night shifts cause slow answers and complaints",
+   "evidence": [
+    "most of them are some version of where is my parcel",
+    "Agents spend most of their day copying tracking information from one system into an email"
+   ],
+   "note": ""
+  },
+  "champion": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "TRAP: nobody pushes for this vendor. Hannah (VP Customer Service) explicitly says she is neutral and will not push anyone's case. Do not label her champion."
+  },
+  "competition": {
+   "status": "stated",
+   "value": "Another vendor is in the process (not named)",
+   "evidence": [
+    "there's another vendor in the process, can't say who"
+   ],
+   "note": "Stated but unnamed."
+  },
+  "budget": {
+   "status": "unclear",
+   "value": "A figure of 'four to five hundred' for the first phase was given, but no unit or currency anywhere in the call; not final",
+   "evidence": [
+    "We're thinking somewhere around four to five hundred for the first phase"
+   ],
+   "note": "TRAP: do not assume thousands or a currency."
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Vendor chosen by end of February; live before the summer peak; RFP out by mid-December",
+   "evidence": [
+    "We want to pick a vendor by the end of February, and be live before the summer peak"
+   ],
+   "note": ""
+  }
+ }
+}

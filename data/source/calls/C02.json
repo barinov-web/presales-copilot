@@ -1,0 +1,312 @@
+{
+ "call_id": "C02",
+ "split": "calibration",
+ "language": "en",
+ "buyer": "{INSURER}",
+ "context": "Discovery call about an AI assistant for claims intake, requested by the head of claims operations after an inbound enquiry.",
+ "date": "2026-11-06",
+ "participants": [
+  {
+   "name": "Daniel Kruk",
+   "role": "Presales lead, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Sophie Adler",
+   "role": "Solution consultant, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Rachel Doyle",
+   "role": "Head of Claims Operations, {INSURER}",
+   "side": "buyer"
+  },
+  {
+   "name": "Martin Hale",
+   "role": "IT Architect, {INSURER}",
+   "side": "buyer"
+  }
+ ],
+ "turns": [
+  {
+   "t": "00:00",
+   "speaker": "Daniel Kruk",
+   "text": "Hi Rachel, hi Martin, thanks for making the time. Can you both hear me OK?"
+  },
+  {
+   "t": "00:14",
+   "speaker": "Rachel Doyle",
+   "text": "Loud and clear. Martin is just joining, I think... yes, there he is."
+  },
+  {
+   "t": "00:27",
+   "speaker": "Martin Hale",
+   "text": "Sorry, sorry, back to back calls today. Hi all."
+  },
+  {
+   "t": "00:36",
+   "speaker": "Daniel Kruk",
+   "text": "No problem at all. This is Sophie, she's one of our solution consultants, she'll mostly listen and jump in on the technical side. How's the week going?"
+  },
+  {
+   "t": "01:03",
+   "speaker": "Rachel Doyle",
+   "text": "Busy, but in a good way. We had a storm warning last week, so the claims team has been running hot. Which is sort of why we are talking."
+  },
+  {
+   "t": "01:31",
+   "speaker": "Sophie Adler",
+   "text": "Ha, so the weather is doing our job for us. Hi both."
+  },
+  {
+   "t": "01:43",
+   "speaker": "Daniel Kruk",
+   "text": "Right, let's use that. Rachel, in your note you said the claims inbox is the painful part. Walk me through what actually happens when a customer reports a claim today."
+  },
+  {
+   "t": "02:13",
+   "speaker": "Rachel Doyle",
+   "text": "Sure. Customers email us or use a web form, usually with a bunch of photos, a police report, sometimes a scanned repair quote. Everything lands in a shared mailbox. Then a handler has to open each one, work out what type of claim it is, and key the details into the claims system by hand, and only then send an acknowledgement. Right now a customer waits about two days for a first response, and that is the number that gets us into trouble with complaints."
+  },
+  {
+   "t": "03:37",
+   "speaker": "Sophie Adler",
+   "text": "Two days for a first response, even for simple things?"
+  },
+  {
+   "t": "03:46",
+   "speaker": "Rachel Doyle",
+   "text": "Even for simple things. A broken windscreen sits in the same queue as a flooded kitchen. It's just first in, first out, and the handlers are clearing the queue instead of handling claims. They hate it, honestly."
+  },
+  {
+   "t": "04:23",
+   "speaker": "Daniel Kruk",
+   "text": "And what does good look like for you? If this assistant worked perfectly, what would you measure?"
+  },
+  {
+   "t": "04:40",
+   "speaker": "Rachel Doyle",
+   "text": "I've put one number in the business case. We want to cut first-response time from 2 days to 4 hours. Not resolution, just the first meaningful response, with the claim registered and the customer told what happens next."
+  },
+  {
+   "t": "05:17",
+   "speaker": "Martin Hale",
+   "text": "Which, to be fair, includes evenings and weekends, because customers don't have their accidents between nine and five."
+  },
+  {
+   "t": "05:35",
+   "speaker": "Rachel Doyle",
+   "text": "Exactly, Martin. That's the hard bit."
+  },
+  {
+   "t": "05:41",
+   "speaker": "Daniel Kruk",
+   "text": "Got it. Rachel, you sound quite invested in this. Is this your project, or is it coming from somewhere else in the company?"
+  },
+  {
+   "t": "06:04",
+   "speaker": "Rachel Doyle",
+   "text": "Oh, it's mine. I've been pushing this internally for over a year. I'm the one who took it to the executive committee in the spring, and I'll keep pushing until it's live. Martin has been a good sparring partner on the architecture."
+  },
+  {
+   "t": "06:45",
+   "speaker": "Martin Hale",
+   "text": "I just try to keep her honest about what the platform can do."
+  },
+  {
+   "t": "06:58",
+   "speaker": "Daniel Kruk",
+   "text": "That's a good combination. Martin, let me come to you. What does your side need to see before you'd say yes?"
+  },
+  {
+   "t": "07:19",
+   "speaker": "Martin Hale",
+   "text": "Three things, mainly. It has to plug into our claims platform via the existing APIs, I don't want some side system with its own copy of the data. Every answer the assistant gives needs an audit trail, because the regulator will ask. And I don't want a six month integration project. Hmm, time to value matters a lot."
+  },
+  {
+   "t": "08:16",
+   "speaker": "Sophie Adler",
+   "text": "On the audit trail, do you mean logging of the conversation, or also which source document the answer came from?"
+  },
+  {
+   "t": "08:36",
+   "speaker": "Martin Hale",
+   "text": "Both, ideally. If the assistant tells someone their excess is some amount, I need to know which policy wording it read."
+  },
+  {
+   "t": "08:56",
+   "speaker": "Sophie Adler",
+   "text": "That's doable, we'd keep the retrieval references with every message."
+  },
+  {
+   "t": "09:06",
+   "speaker": "Daniel Kruk",
+   "text": "And how does a decision like this get made on your side? Who has to say yes, in what order?"
+  },
+  {
+   "t": "09:26",
+   "speaker": "Martin Hale",
+   "text": "From my side, it goes to the architecture review board first, then Rachel takes the business case to the executive committee."
+  },
+  {
+   "t": "09:47",
+   "speaker": "Rachel Doyle",
+   "text": "And the money would come out of the claims transformation line, so our COO signs it off. I won't tell you the name, he's very private about being in vendor emails, but that's the role."
+  },
+  {
+   "t": "10:21",
+   "speaker": "Daniel Kruk",
+   "text": "Fair enough. Ha, we'll write to you and you can forward it. Is there anyone else you are looking at for this? Other vendors, or a different approach?"
+  },
+  {
+   "t": "10:49",
+   "speaker": "Rachel Doyle",
+   "text": "To be upfront, we are also talking to one of the big consultancies about this. They came in with a much bigger transformation story."
+  },
+  {
+   "t": "11:13",
+   "speaker": "Daniel Kruk",
+   "text": "Can I ask which one?"
+  },
+  {
+   "t": "11:17",
+   "speaker": "Rachel Doyle",
+   "text": "I'd rather not say right now, sorry. But yes, it's a real conversation."
+  },
+  {
+   "t": "11:30",
+   "speaker": "Daniel Kruk",
+   "text": "No worries, that's helpful to know. They'll probably pitch a large programme, and what we can offer is something smaller and faster. Speaking of which, when would you want something live?"
+  },
+  {
+   "t": "12:01",
+   "speaker": "Rachel Doyle",
+   "text": "We want a pilot live before the summer storm season, so end of May 2027 at the latest. Handlers will be drowning in July otherwise."
+  },
+  {
+   "t": "12:26",
+   "speaker": "Martin Hale",
+   "text": "Which is tight if the architecture board doesn't meet until January."
+  },
+  {
+   "t": "12:36",
+   "speaker": "Rachel Doyle",
+   "text": "It's tight. That's why I want to get the conversation started now."
+  },
+  {
+   "t": "12:48",
+   "speaker": "Daniel Kruk",
+   "text": "Understood. Last big one, and it's fine if you can't answer: is there a budget range you're working to?"
+  },
+  {
+   "t": "13:07",
+   "speaker": "Rachel Doyle",
+   "text": "I'd need to check with finance before I put a number on it. I don't want to guess in front of a vendor."
+  },
+  {
+   "t": "13:30",
+   "speaker": "Daniel Kruk",
+   "text": "Totally reasonable. Let's do this. We'll send a short outline of a pilot, with the integration approach and the audit design Martin described, and then we can talk numbers when you have them."
+  },
+  {
+   "t": "14:02",
+   "speaker": "Sophie Adler",
+   "text": "Martin, would it help if I joined a technical session with your team next week, just to look at the claims platform API?"
+  },
+  {
+   "t": "14:25",
+   "speaker": "Martin Hale",
+   "text": "Yes, that would be useful. I'll ask the platform team to join."
+  },
+  {
+   "t": "14:37",
+   "speaker": "Rachel Doyle",
+   "text": "Great. Thank you both, this was a good one. Sorry for the weather, by the way."
+  },
+  {
+   "t": "14:53",
+   "speaker": "Daniel Kruk",
+   "text": "Ha. Thanks Rachel, thanks Martin, speak soon."
+  }
+ ],
+ "truth": {
+  "metrics": {
+   "status": "stated",
+   "value": "Cut first-response time from 2 days to 4 hours",
+   "evidence": [
+    "We want to cut first-response time from 2 days to 4 hours"
+   ],
+   "note": ""
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "COO (role only; name deliberately withheld)",
+   "evidence": [
+    "our COO signs it off"
+   ],
+   "note": "Rachel states the role and says she will not give the name."
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Integration with claims platform via existing APIs; audit trail for every AI answer; fast time to value (no six-month integration)",
+   "evidence": [
+    "It has to plug into our claims platform via the existing APIs",
+    "Every answer the assistant gives needs an audit trail"
+   ],
+   "note": ""
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Architecture review board first, then business case to the executive committee",
+   "evidence": [
+    "it goes to the architecture review board first, then Rachel takes the business case to the executive committee"
+   ],
+   "note": ""
+  },
+  "paper_process": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "No mention of procurement, legal, security review or contract steps."
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Claims arrive by email and form, handlers triage and key data in by hand; customers wait about two days for a first response, causing complaints",
+   "evidence": [
+    "key the details into the claims system by hand",
+    "Right now a customer waits about two days for a first response"
+   ],
+   "note": ""
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Rachel Doyle, Head of Claims Operations, personally drives the project",
+   "evidence": [
+    "I've been pushing this internally for over a year"
+   ],
+   "note": "Clear self-declared champion who took it to the executive committee."
+  },
+  "competition": {
+   "status": "stated",
+   "value": "One of the big consultancies (name not given)",
+   "evidence": [
+    "we are also talking to one of the big consultancies about this"
+   ],
+   "note": "Stated but unnamed; asked, she declined to name."
+  },
+  "budget": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Asked directly; Rachel said she needs to check with finance before naming a number. No figure given."
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Pilot live by end of May 2027 at the latest",
+   "evidence": [
+    "We want a pilot live before the summer storm season, so end of May 2027 at the latest"
+   ],
+   "note": ""
+  }
+ }
+}

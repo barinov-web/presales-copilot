@@ -1,0 +1,177 @@
+[
+ {
+  "ref_id": "REF-01",
+  "kb_id": "KB-106",
+  "client": "Gmina Chmielnowo Górne",
+  "client_type": "public",
+  "sector": "municipality",
+  "scope_tags": [
+   "portal",
+   "sso_integration",
+   "accessibility_audit",
+   "training",
+   "maintenance"
+  ],
+  "value_pln_gross": 1380000,
+  "start": "2023-09-04",
+  "completed": "2025-03-28",
+  "nda": "anonymised_only",
+  "can_be_named": false,
+  "summary_en": "E-services portal for a Polish municipality with login.gov.pl, ePUAP and EZD integration, accessibility audit and training",
+  "summary_pl": "Portal e-usług dla polskiej gminy z integracją login.gov.pl, ePUAP i EZD, audytem dostępności i szkoleniami"
+ },
+ {
+  "ref_id": "REF-02",
+  "kb_id": "KB-107",
+  "client": "Wrzosowski Zarząd Transportu Regionalnego",
+  "client_type": "public",
+  "sector": "regional transport",
+  "scope_tags": [
+   "portal",
+   "mobile_app",
+   "sso_integration",
+   "maintenance"
+  ],
+  "value_pln_gross": 2150000,
+  "start": "2022-05-02",
+  "completed": "2023-06-16",
+  "nda": "none",
+  "can_be_named": true,
+  "summary_en": "Passenger e-services portal and mobile app for a regional transport authority, completed June 2023",
+  "summary_pl": "Portal e-usług dla pasażerów i aplikacja mobilna dla regionalnego organizatora transportu"
+ },
+ {
+  "ref_id": "REF-03",
+  "kb_id": "KB-108",
+  "client": "Spółdzielnia Mieszkaniowa Czeremchowe Wzgórze",
+  "client_type": "private",
+  "sector": "housing cooperative",
+  "scope_tags": [
+   "portal",
+   "ai_assistant",
+   "data_migration",
+   "training"
+  ],
+  "value_pln_gross": 1720000,
+  "start": "2024-03-04",
+  "completed": "2025-10-31",
+  "nda": "none",
+  "can_be_named": true,
+  "summary_en": "Resident e-services portal with an AI assistant answering questions from cooperative rules and resolutions",
+  "summary_pl": "Portal e-usług dla mieszkańców z asystentem AI odpowiadającym na pytania z regulaminów i uchwał spółdzielni"
+ },
+ {
+  "ref_id": "REF-04",
+  "kb_id": "KB-109",
+  "client": "Wodociągi Zielnik Sp. z o.o.",
+  "client_type": "public",
+  "sector": "water utility",
+  "scope_tags": [
+   "portal",
+   "mobile_app",
+   "erp_integration",
+   "training"
+  ],
+  "value_pln_gross": 1950000,
+  "start": "2024-06-03",
+  "completed": "2026-02-27",
+  "nda": "none",
+  "can_be_named": true,
+  "summary_en": "Customer portal and mobile app for a water utility, integrated with the SAP billing system",
+  "summary_pl": "Portal klienta i aplikacja mobilna dla przedsiębiorstwa wodociągowego, zintegrowane z systemem rozliczeń SAP"
+ },
+ {
+  "ref_id": "REF-05",
+  "kb_id": "KB-110",
+  "client": "Kasa Oszczędnościowo-Kredytowa Lipowa Rzeka",
+  "client_type": "private",
+  "sector": "credit union",
+  "scope_tags": [
+   "portal",
+   "sso_integration",
+   "maintenance"
+  ],
+  "value_pln_gross": 950000,
+  "start": "2024-09-02",
+  "completed": "2025-06-13",
+  "nda": "none",
+  "can_be_named": true,
+  "summary_en": "Member e-services portal for a credit union, value just under PLN 1 million gross",
+  "summary_pl": "Portal e-usług dla członków kasy spółdzielczej"
+ },
+ {
+  "ref_id": "REF-06",
+  "kb_id": "KB-111",
+  "client": "Marko-Mart S.A.",
+  "client_type": "private",
+  "sector": "retail",
+  "scope_tags": [
+   "portal",
+   "crm_integration",
+   "mobile_app"
+  ],
+  "value_pln_gross": 2100000,
+  "start": "2026-03-02",
+  "completed": null,
+  "nda": "none",
+  "can_be_named": true,
+  "summary_en": "In progress: franchise and customer portal with Salesforce integration and mobile app, final acceptance planned for 2026-12-20",
+  "summary_pl": "W toku: portal franczyzowy i klienta z integracją Salesforce i aplikacją mobilną"
+ },
+ {
+  "ref_id": "REF-07",
+  "kb_id": "KB-112",
+  "client": "Selmara Insurance S.A.",
+  "client_type": "private",
+  "sector": "insurance",
+  "scope_tags": [
+   "ai_assistant",
+   "crm_integration"
+  ],
+  "value_pln_gross": 2380000,
+  "start": "2025-02-03",
+  "completed": "2026-05-29",
+  "nda": "confidential",
+  "can_be_named": false,
+  "summary_en": "Claims automation with an AI assistant for a Polish insurer, integrated with Dynamics 365 CRM; confidential, not for use in proposals",
+  "summary_pl": "Poufne: automatyzacja obsługi szkód z asystentem AI (nie do użycia w ofertach)"
+ },
+ {
+  "ref_id": "REF-08",
+  "kb_id": "KB-113",
+  "client": "Baltoria Logistics Sp. z o.o.",
+  "client_type": "private",
+  "sector": "logistics",
+  "scope_tags": [
+   "erp_integration",
+   "data_migration",
+   "maintenance"
+  ],
+  "value_pln_gross": 1260000,
+  "start": "2023-10-02",
+  "completed": "2024-11-29",
+  "nda": "none",
+  "can_be_named": true,
+  "summary_en": "SAP S/4HANA integration and migration of about 1.8 million records for a logistics company",
+  "summary_pl": "Integracja z SAP S/4HANA i migracja ok. 1,8 mln rekordów dla firmy logistycznej"
+ },
+ {
+  "ref_id": "REF-09",
+  "kb_id": "KB-114",
+  "client": "Wschodnia Spółka Ciepłownicza Sp. z o.o.",
+  "client_type": "public",
+  "sector": "regional heat utility",
+  "scope_tags": [
+   "accessibility_audit",
+   "training",
+   "maintenance"
+  ],
+  "value_pln_gross": 640000,
+  "start": "2025-04-01",
+  "completed": "2025-09-30",
+  "nda": "none",
+  "can_be_named": true,
+  "summary_en": "WCAG 2.1 AA audit, remediation support and editor training for a regional heat utility",
+  "summary_pl": "Audyt WCAG 2.1 AA, wsparcie poprawek i szkolenie redaktorów dla regionalnego przedsiębiorstwa ciepłowniczego"
+ }
+]

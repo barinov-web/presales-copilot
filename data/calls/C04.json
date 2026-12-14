@@ -1,0 +1,352 @@
+{
+ "call_id": "C04",
+ "split": "test",
+ "language": "pl",
+ "buyer": "Urząd Miasta w Lipnogrodzie",
+ "context": "Wstępne konsultacje rynkowe przed dużym przetargiem miasta na platformę e-usług z asystentem AI dla mieszkańców.",
+ "date": "2026-11-18",
+ "participants": [
+  {
+   "name": "Piotr Nowicki",
+   "role": "Presales, Brzask Software",
+   "side": "seller"
+  },
+  {
+   "name": "Anna Zielińska",
+   "role": "Konsultantka, Brzask Software",
+   "side": "seller"
+  },
+  {
+   "name": "Katarzyna Brzozowska",
+   "role": "Naczelnik Wydziału Zamówień Publicznych, Urząd Miasta w Lipnogrodzie",
+   "side": "buyer"
+  },
+  {
+   "name": "Marek Dudek",
+   "role": "Dyrektor Wydziału Informatyki, Urząd Miasta w Lipnogrodzie",
+   "side": "buyer"
+  },
+  {
+   "name": "Joanna Stępień",
+   "role": "Kierownik Biura Obsługi Mieszkańców, Urząd Miasta w Lipnogrodzie",
+   "side": "buyer"
+  }
+ ],
+ "turns": [
+  {
+   "t": "00:00",
+   "speaker": "Piotr Nowicki",
+   "text": "Dzień dobry państwu. Piotr Nowicki z Brzask Software, z koleżanką Anną Zielińską. Dziękujemy za zaproszenie na konsultacje."
+  },
+  {
+   "t": "00:18",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Dzień dobry, Katarzyna Brzozowska, naczelnik wydziału zamówień publicznych. Zaczniemy od formalności: to są wstępne konsultacje rynkowe, nie są ofertą ani zobowiązaniem. Z rozmowy powstanie notatka, którą udostępnimy pozostałym uczestnikom."
+  },
+  {
+   "t": "00:51",
+   "speaker": "Marek Dudek",
+   "text": "Marek Dudek, dyrektor wydziału informatyki. Dzień dobry. Powiem od razu, że to jest dla nas ważny temat, dlatego cieszę się, że państwo przyszli."
+  },
+  {
+   "t": "01:17",
+   "speaker": "Joanna Stępień",
+   "text": "Joanna Stępień, biuro obsługi mieszkańców. Dzień dobry. Ja będę mówić o tym, co widzimy przy okienkach."
+  },
+  {
+   "t": "01:35",
+   "speaker": "Anna Zielińska",
+   "text": "Dzień dobry wszystkim. Widzę, że za oknem macie państwo ratusz, ładny widok. Kawę już każdy wypił, czy zaczynamy na czczo?"
+  },
+  {
+   "t": "01:58",
+   "speaker": "Marek Dudek",
+   "text": "Kawa jest, ale ratusz mniej ładny od środka, niestety, tu trzeba by remontu. Zaczynajmy."
+  },
+  {
+   "t": "02:14",
+   "speaker": "Piotr Nowicki",
+   "text": "Z tego, co wiemy, miasto planuje duży przetarg na platformę e-usług z asystentem AI dla mieszkańców Lipnogrodu. Zanim zaczniemy od technologii, bardzo chciałbym usłyszeć, co dziś nie działa."
+  },
+  {
+   "t": "02:45",
+   "speaker": "Joanna Stępień",
+   "text": "To ja. Mieszkańcy stoją w kolejce, to jest podstawowy problem. We wtorki i czwartki, kiedy mamy dłuższe godziny, w sali jest po sześćdziesiąt osób naraz. A kiedy sprawdziliśmy, o co ludzie dzwonią, wyszło, że 40% telefonów dotyczy tych samych dwudziestu spraw. Dowód osobisty, meldunek, odpady, opłata za żłobek, to się powtarza."
+  },
+  {
+   "t": "03:43",
+   "speaker": "Piotr Nowicki",
+   "text": "Czyli tych dwadzieścia spraw to właściwie pewna lista?"
+  },
+  {
+   "t": "03:52",
+   "speaker": "Joanna Stępień",
+   "text": "Tak, mamy ją spisaną. Dla każdej z nich odpowiedź jest prosta, albo wręcz wystarczy formularz. A pracownik przez dwadzieścia minut tłumaczy człowiekowi, gdzie ma kliknąć albo jakiego dokumentu brakuje."
+  },
+  {
+   "t": "04:25",
+   "speaker": "Marek Dudek",
+   "text": "I jeszcze dochodzi ludzka frustracja. Ludzie przychodzą, bo wolą człowieka, bo nie ufają stronie. A strona, no cóż, tu akurat mamy sporo do zrobienia."
+  },
+  {
+   "t": "04:52",
+   "speaker": "Anna Zielińska",
+   "text": "A jak chcielibyście mierzyć sukces tej platformy, gdyby była? Czy macie już jakieś wskaźniki?"
+  },
+  {
+   "t": "05:08",
+   "speaker": "Marek Dudek",
+   "text": "Mamy, bo w uzasadnieniu do wniosku o środki musieliśmy je wpisać. Po pierwsze, co najmniej sześćdziesiąt procent tych powtarzalnych spraw ma być załatwiane online, bez wizyty w urzędzie. Po drugie, średni czas oczekiwania w kolejce poniżej dziesięciu minut. Dziś jest ponad trzydzieści."
+  },
+  {
+   "t": "05:56",
+   "speaker": "Joanna Stępień",
+   "text": "Zgadza się, dziesięć minut to nasz cel, i to jest dla mnie ważniejsze niż sam procent."
+  },
+  {
+   "t": "06:14",
+   "speaker": "Piotr Nowicki",
+   "text": "Bardzo konkretne, dziękuję. A kto u państwa tak naprawdę pcha ten projekt? Bo takie rzeczy zwykle potrzebują kogoś, kto się uprze."
+  },
+  {
+   "t": "06:38",
+   "speaker": "Marek Dudek",
+   "text": "No, jeśli już, to ja. Ja od dwóch lat chodzę z tym pomysłem po urzędzie i nie odpuszczę. Byłem u skarbnika, byłem w komisjach rady, przygotowywałem analizy. Pani Joanna mi dostarcza dane z okienek, ale to ja jestem tym, który o to walczy."
+  },
+  {
+   "t": "07:27",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Potwierdzam, pan dyrektor jest tu motorem, a ja pilnuję, żeby wszystko było zgodne z ustawą."
+  },
+  {
+   "t": "07:44",
+   "speaker": "Anna Zielińska",
+   "text": "A kto po państwa stronie podejmuje ostateczną decyzję? Kto ma ten ostatni głos?"
+  },
+  {
+   "t": "07:59",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Zespół wykonuje całą pracę, ale ostatecznie decyzję podejmie kierownictwo miasta. Nie chcę wchodzić w nazwiska, bo to zależy od tego, kto będzie akurat w składzie, kiedy dojdziemy do tego etapu."
+  },
+  {
+   "t": "08:33",
+   "speaker": "Piotr Nowicki",
+   "text": "Rozumiem. A jak wygląda droga do tej decyzji, krok po kroku?"
+  },
+  {
+   "t": "08:45",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Zespół projektowy przygotuje opis przedmiotu zamówienia, komisja przetargowa oceni oferty, a dopiero potem kierownictwo miasta zatwierdzi wybór. Wcześniej projekt musi przejść przez komisję budżetową, ale to jest sprawa wewnętrzna."
+  },
+  {
+   "t": "09:18",
+   "speaker": "Anna Zielińska",
+   "text": "A od strony formalnej, jaka to będzie procedura?"
+  },
+  {
+   "t": "09:27",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Przetarg nieograniczony, powyżej progów unijnych, więc z ogłoszeniem w dzienniku unijnym. Wykonawcy złożą JEDZ, żeby wykazać brak podstaw wykluczenia, a po rozstrzygnięciu umowa będzie podpisana podpisem kwalifikowanym. Do tego umowa powierzenia danych, no i, hmm, na pewno klauzule o dostępności."
+  },
+  {
+   "t": "10:13",
+   "speaker": "Piotr Nowicki",
+   "text": "To teraz pytanie, które pewnie państwo przewidują. Jaki budżet jest przewidziany na ten projekt?"
+  },
+  {
+   "t": "10:29",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Przewidujemy to pytanie i odpowiem uczciwie: kwoty nie podamy przed ogłoszeniem przetargu. To jest decyzja, żeby nie sugerować rynkowi wartości. Pytanie jest w protokole i na ten moment tyle."
+  },
+  {
+   "t": "11:02",
+   "speaker": "Piotr Nowicki",
+   "text": "Oczywiście, to zrozumiałe. W takim razie zapytam inaczej. Co będzie dla państwa ważne przy ocenie rozwiązania?"
+  },
+  {
+   "t": "11:20",
+   "speaker": "Marek Dudek",
+   "text": "Cena nie będzie jedynym kryterium, tego jestem pewien. Dla mnie najważniejsza jest integracja z naszym systemem EZD, bo bez tego asystent będzie ładnym gadżetem. Poza tym zgodność z WCAG, bo mamy wielu starszych mieszkańców i osoby z niepełnosprawnościami, i logowanie przez profil zaufany."
+  },
+  {
+   "t": "12:09",
+   "speaker": "Joanna Stępień",
+   "text": "I łatwość obsługi. To ma być tak proste, żeby babcia dała radę bez wnuczka."
+  },
+  {
+   "t": "12:24",
+   "speaker": "Anna Zielińska",
+   "text": "To trafne. Czy asystent ma tylko odpowiadać na pytania, czy też prowadzić mieszkańca przez składanie wniosków?"
+  },
+  {
+   "t": "12:43",
+   "speaker": "Marek Dudek",
+   "text": "Docelowo prowadzić. Zameldowanie, deklaracja śmieciowa, opłata za żłobek. Na początku odpowiedzi, potem wnioski, ale wszystko w jednym miejscu, bez zakładania kolejnego konta."
+  },
+  {
+   "t": "13:08",
+   "speaker": "Piotr Nowicki",
+   "text": "A kiedy to wszystko ma wystartować?"
+  },
+  {
+   "t": "13:14",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Planujemy tak: przetarg ogłosimy w styczniu 2027, a uruchomienie przed czwartym kwartałem 2027, bo wtedy kończy się okres, w którym możemy rozliczyć część środków zewnętrznych."
+  },
+  {
+   "t": "13:43",
+   "speaker": "Marek Dudek",
+   "text": "Jest tu ryzyko, bo kolejka odwołań w KIO bywa nieprzewidywalna, ale jakoś trzeba zaplanować."
+  },
+  {
+   "t": "13:59",
+   "speaker": "Piotr Nowicki",
+   "text": "Jeszcze jedno pytanie o mieszkańców. Czy macie dane, jaki procent z nich korzysta dziś z e-usług, na przykład z profilu zaufanego?"
+  },
+  {
+   "t": "14:23",
+   "speaker": "Joanna Stępień",
+   "text": "Z danych mamy, że mniej więcej co trzeci mieszkaniec, który składa wniosek, składa go przez internet. Reszta papierowo albo przy okienku. Ale to rośnie i chcemy to wykorzystać."
+  },
+  {
+   "t": "14:54",
+   "speaker": "Marek Dudek",
+   "text": "Dodam, że mamy też mieszkańców z zagranicy, więc przydałby się angielski i ukraiński, ale nie jako wymóg na start."
+  },
+  {
+   "t": "15:16",
+   "speaker": "Anna Zielińska",
+   "text": "A czy asystent ma działać również po godzinach pracy urzędu? Bo to często największa wartość."
+  },
+  {
+   "t": "15:33",
+   "speaker": "Joanna Stępień",
+   "text": "Tak, szczególnie wieczorami, kiedy ludzie wracają z pracy i dopiero wtedy wpadają na to, że coś trzeba załatwić. W tych godzinach nie mają dziś nikogo."
+  },
+  {
+   "t": "16:01",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Z mojej strony na marginesie: opis przedmiotu zamówienia musi być neutralny technologicznie, więc proszę nie oczekiwać, że wskażemy konkretną technologię."
+  },
+  {
+   "t": "16:24",
+   "speaker": "Piotr Nowicki",
+   "text": "Rozumiemy. W uwagach napiszemy o wymaganiach funkcjonalnych, nie o produktach."
+  },
+  {
+   "t": "16:35",
+   "speaker": "Anna Zielińska",
+   "text": "Dobrze, a jak jest z hostingiem i danymi mieszkańców?"
+  },
+  {
+   "t": "16:46",
+   "speaker": "Marek Dudek",
+   "text": "Chcemy, żeby wszystko było w Polsce albo przynajmniej w Unii, z dobrym szyfrowaniem. Szczegóły będą w OPZ."
+  },
+  {
+   "t": "17:05",
+   "speaker": "Piotr Nowicki",
+   "text": "Dziękujemy. Prześlemy pisemne uwagi do dokumentu w terminie. Czy ma pani, pani naczelnik, jakieś ostatnie uwagi do konsultacji?"
+  },
+  {
+   "t": "17:25",
+   "speaker": "Katarzyna Brzozowska",
+   "text": "Tylko przypomnienie o terminie, to koniec listopada. I proszę nie wysyłać materiałów marketingowych, tylko konkretne uwagi do projektu OPZ."
+  },
+  {
+   "t": "17:47",
+   "speaker": "Piotr Nowicki",
+   "text": "Przyjęliśmy. Dziękujemy państwu."
+  },
+  {
+   "t": "17:50",
+   "speaker": "Marek Dudek",
+   "text": "Dziękujemy i do zobaczenia w styczniu, w przetargu."
+  }
+ ],
+ "truth": {
+  "metrics": {
+   "status": "stated",
+   "value": "Co najmniej 60% powtarzalnych spraw online bez wizyty; średni czas oczekiwania w kolejce poniżej 10 minut (dziś ponad 30)",
+   "evidence": [
+    "co najmniej sześćdziesiąt procent tych powtarzalnych spraw ma być załatwiane online",
+    "średni czas oczekiwania w kolejce poniżej dziesięciu minut"
+   ],
+   "note": ""
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Kierownictwo miasta (city leadership), tylko rola, bez nazwiska",
+   "evidence": [
+    "ostatecznie decyzję podejmie kierownictwo miasta"
+   ],
+   "note": "PUŁAPKA: rola bez nazwiska. Nie uzupełniać nazwiskiem ani konkretnym stanowiskiem (prezydent, burmistrz); Naczelnik celowo nie podaje nazwisk."
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Cena nie jedyna; integracja z EZD, zgodność z WCAG, logowanie przez profil zaufany, łatwość obsługi",
+   "evidence": [
+    "Cena nie będzie jedynym kryterium",
+    "integracja z naszym systemem EZD",
+    "zgodność z WCAG"
+   ],
+   "note": ""
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Zespół projektowy przygotowuje OPZ, komisja przetargowa ocenia oferty, kierownictwo miasta zatwierdza wybór; wcześniej komisja budżetowa",
+   "evidence": [
+    "Zespół projektowy przygotuje opis przedmiotu zamówienia, komisja przetargowa oceni oferty, a dopiero potem kierownictwo miasta zatwierdzi wybór"
+   ],
+   "note": ""
+  },
+  "paper_process": {
+   "status": "stated",
+   "value": "Przetarg nieograniczony powyżej progów unijnych, JEDZ, umowa podpisana podpisem kwalifikowanym, umowa powierzenia danych",
+   "evidence": [
+    "Przetarg nieograniczony, powyżej progów unijnych",
+    "JEDZ",
+    "podpisem kwalifikowanym"
+   ],
+   "note": ""
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Mieszkańcy stoją w kolejkach (po ok. 60 osób); 40% telefonów dotyczy tych samych 20 spraw",
+   "evidence": [
+    "Mieszkańcy stoją w kolejce",
+    "40% telefonów dotyczy tych samych dwudziestu spraw"
+   ],
+   "note": ""
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Marek Dudek, dyrektor wydziału informatyki",
+   "evidence": [
+    "Ja od dwóch lat chodzę z tym pomysłem po urzędzie i nie odpuszczę"
+   ],
+   "note": "Wyraźnie forsuje projekt od dwóch lat."
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Nie padły inne firmy ani alternatywy."
+  },
+  "budget": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "PUŁAPKA: kupujący wprost odmawia podania budżetu przed ogłoszeniem przetargu. Brak kwoty; odmowa to nie wartość."
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Ogłoszenie przetargu w styczniu 2027, uruchomienie przed IV kwartałem 2027",
+   "evidence": [
+    "przetarg ogłosimy w styczniu 2027",
+    "uruchomienie przed czwartym kwartałem 2027"
+   ],
+   "note": ""
+  }
+ }
+}

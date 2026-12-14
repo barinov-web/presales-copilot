@@ -1,0 +1,365 @@
+{
+ "call_id": "C08",
+ "split": "test",
+ "language": "pl",
+ "buyer": "Spółdzielnia Mieszkaniowa „Jaśminowa”",
+ "context": "Wstępna rozmowa ze spółdzielnią mieszkaniową o portalu dla mieszkańców; członkini zarządu i zewnętrzny informatyk spółdzielni.",
+ "date": "2026-12-07",
+ "participants": [
+  {
+   "name": "Piotr Nowicki",
+   "role": "Presales, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Anna Zielińska",
+   "role": "Konsultantka, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Halina Kowalewska",
+   "role": "Członkini zarządu, Spółdzielnia Mieszkaniowa „Jaśminowa”",
+   "side": "buyer"
+  },
+  {
+   "name": "Zbigniew Pawlak",
+   "role": "Zewnętrzny informatyk (wykonawca) spółdzielni",
+   "side": "buyer"
+  }
+ ],
+ "turns": [
+  {
+   "t": "00:00",
+   "speaker": "Piotr Nowicki",
+   "text": "Dzień dobry paniom i panom. Piotr Nowicki z {COMPANY}, razem ze mną Anna Zielińska. Dziękujemy za zaproszenie."
+  },
+  {
+   "t": "00:16",
+   "speaker": "Halina Kowalewska",
+   "text": "Dzień dobry. Halina Kowalewska, jestem w zarządzie spółdzielni. A obok pan Zbigniew, nasz informatyk. To znaczy nie nasz, tylko firmowy, no, on zna to wszystko od podszewki."
+  },
+  {
+   "t": "00:42",
+   "speaker": "Zbigniew Pawlak",
+   "text": "Zbigniew Pawlak, dzień dobry. Prowadzę własną działalność i od lat opiekuję się u nich komputerami i stroną. Tak to najkrócej."
+  },
+  {
+   "t": "01:01",
+   "speaker": "Anna Zielińska",
+   "text": "Bardzo nam miło. Pani Halino, zanim zaczniemy, jak się czuje spółdzielnia po zimowym sezonie grzewczym? Słyszałam, że sporo się dzieje."
+  },
+  {
+   "t": "01:21",
+   "speaker": "Halina Kowalewska",
+   "text": "Oj, nie mówmy. Mamy pełne ręce roboty, ludzie pytają o rozliczenia ciepła, wymieniamy windy w dwóch budynkach, wszystko naraz."
+  },
+  {
+   "t": "01:39",
+   "speaker": "Piotr Nowicki",
+   "text": "To od razu pytanie: co sprawiło, że w tym wszystkim pomyśleliście o portalu dla mieszkańców?"
+  },
+  {
+   "t": "01:53",
+   "speaker": "Halina Kowalewska",
+   "text": "No właśnie to. Mieszkańcy dzwonią do administracji w sprawie rozliczeń wody i opłat, a w biurze są dwie osoby i telefon się nie zamyka. A awarie zgłaszają na kartkach wrzucanych do skrzynki, bo połowa nie wie, że jest formularz na stronie. Kartki się gubią, ktoś mówi, że zgłaszał trzy razy, a my nie mamy śladu."
+  },
+  {
+   "t": "02:46",
+   "speaker": "Zbigniew Pawlak",
+   "text": "Strona jest bardzo prosta, tak. Informacje są, ale nikt ich nie szuka. A ludzie starsi w ogóle wolą przyjść osobiście."
+  },
+  {
+   "t": "03:06",
+   "speaker": "Anna Zielińska",
+   "text": "A ilu mieszkańców obsługuje spółdzielnia?"
+  },
+  {
+   "t": "03:10",
+   "speaker": "Halina Kowalewska",
+   "text": "Około czterech tysięcy mieszkań, w kilkunastu budynkach. Sporo starszych osób."
+  },
+  {
+   "t": "03:20",
+   "speaker": "Piotr Nowicki",
+   "text": "Rozumiem. A jak wygląda u państwa wybór takiego rozwiązania, kto o tym decyduje?"
+  },
+  {
+   "t": "03:33",
+   "speaker": "Halina Kowalewska",
+   "text": "To tak: projekt uchwały przygotowuje zarząd, a zatwierdza rada nadzorcza. Zarząd nie podpisze niczego większego bez ich zgody."
+  },
+  {
+   "t": "03:50",
+   "speaker": "Anna Zielińska",
+   "text": "A pieniądze? Czy ta sama rada decyduje także o wydatku?"
+  },
+  {
+   "t": "04:00",
+   "speaker": "Halina Kowalewska",
+   "text": "Tak, o każdych większych pieniądzach decyduje rada nadzorcza. Zarząd ma swoje kompetencje, ale na takie rzeczy zgoda rady jest konieczna."
+  },
+  {
+   "t": "04:19",
+   "speaker": "Piotr Nowicki",
+   "text": "A jak wy sami chcecie ocenić, czy to rozwiązanie jest dobre? Co byłoby ważne?"
+  },
+  {
+   "t": "04:32",
+   "speaker": "Halina Kowalewska",
+   "text": "Przede wszystkim, żeby mieszkańcy, także starsi, dali radę z tego korzystać. Bo jak to będzie zbyt skomplikowane, to i tak będą dzwonić. No i żeby było zgodne z RODO, bo przetwarzamy dane z rozliczeń, to nas niepokoi."
+  },
+  {
+   "t": "05:08",
+   "speaker": "Zbigniew Pawlak",
+   "text": "Do tego integracja z naszym programem do rozliczeń. Ale to już moje zmartwienie."
+  },
+  {
+   "t": "05:21",
+   "speaker": "Anna Zielińska",
+   "text": "Panie Zbigniewie, a pan jak widzi ten projekt? Czy pana zdaniem to dobry kierunek?"
+  },
+  {
+   "t": "05:34",
+   "speaker": "Zbigniew Pawlak",
+   "text": "Mnie się ten pomysł podoba, szczerze. Skończyłyby się kartki i telefony o to samo. Ale ja tu jestem z zewnątrz i nic nie decyduję. Pani Halina mnie zaprosiła, bo muszę powiedzieć, czy to technicznie ma sens."
+  },
+  {
+   "t": "06:09",
+   "speaker": "Halina Kowalewska",
+   "text": "Pan Zbigniew nas bardzo wspiera, ale decyzje podejmujemy my, to znaczy rada."
+  },
+  {
+   "t": "06:21",
+   "speaker": "Piotr Nowicki",
+   "text": "A pani Halino, jak pani ocenia, czy to rada też chce tego projektu?"
+  },
+  {
+   "t": "06:33",
+   "speaker": "Halina Kowalewska",
+   "text": "Rada jest raczej ostrożna. Ludzie tam są starsi, ostrożnie podchodzą do wydatków. Ja jestem za, ale nie nazwałabym tego, że prowadzę to na barana. Zobaczymy, jak to wypadnie na zebraniu."
+  },
+  {
+   "t": "07:02",
+   "speaker": "Anna Zielińska",
+   "text": "Rozumiem. A jeśli chodzi o skalę pieniędzy, czy macie jakąś kwotę, w którą chcecie się zmieścić?"
+  },
+  {
+   "t": "07:17",
+   "speaker": "Halina Kowalewska",
+   "text": "Wie pan, my w tym roku mamy dużo wydatków. Na termomodernizację mamy 5 milionów, to jest w planie remontowym, i tam jest całe nasze zainteresowanie. Na portal nic konkretnego nie ma w planie."
+  },
+  {
+   "t": "07:49",
+   "speaker": "Piotr Nowicki",
+   "text": "Czyli kwota na portal nie jest jeszcze ustalona?"
+  },
+  {
+   "t": "07:57",
+   "speaker": "Halina Kowalewska",
+   "text": "Nie wiem, może dwa miliony, ale to strzelam. Nie traktujcie tego poważnie, bo ja nie mam żadnego dokumentu, który by to mówił."
+  },
+  {
+   "t": "08:18",
+   "speaker": "Zbigniew Pawlak",
+   "text": "Ja bym raczej mówił o dużo mniejszej kwocie, ale ja też nie wiem."
+  },
+  {
+   "t": "08:31",
+   "speaker": "Anna Zielińska",
+   "text": "To zupełnie normalne na tym etapie. Zdecydowanie lepiej wrócić do kwoty po tym, jak przygotujemy zakres. Kiedy państwo chcieliby to uruchomić?"
+  },
+  {
+   "t": "08:51",
+   "speaker": "Halina Kowalewska",
+   "text": "Chcielibyśmy pokazać projekt na walnym w czerwcu, a uruchomić go we wrześniu dwa tysiące dwudziestego siódmego, żeby ruszyć z nowym rokiem rozliczeniowym czynszów."
+  },
+  {
+   "t": "09:13",
+   "speaker": "Piotr Nowicki",
+   "text": "To realne, jeśli zakres będzie jasny. Co pani zdaniem najbardziej przekona radę nadzorczą?"
+  },
+  {
+   "t": "09:26",
+   "speaker": "Halina Kowalewska",
+   "text": "Pokazanie, że to ułatwia życie starszym osobom, a nie że to jakaś nowoczesność dla samej nowoczesności. Najlepiej na przykładzie z ich własnej klatki schodowej."
+  },
+  {
+   "t": "09:49",
+   "speaker": "Anna Zielińska",
+   "text": "To dobra wskazówka. Przygotujemy krótką prezentację z przykładami ekranów i tym, jak mieszkaniec zgłasza awarię w trzech kliknięciach."
+  },
+  {
+   "t": "10:06",
+   "speaker": "Zbigniew Pawlak",
+   "text": "I proszę pokazać wersję telefonową, bo połowa mieszkańców ma tylko telefon."
+  },
+  {
+   "t": "10:17",
+   "speaker": "Anna Zielińska",
+   "text": "Czy mieszkańcy mają dziś jakiś sposób, żeby sprawdzić swoje saldo opłat bez dzwonienia?"
+  },
+  {
+   "t": "10:29",
+   "speaker": "Halina Kowalewska",
+   "text": "Mają, mogą sprawdzić w systemie rozliczeniowym, ale trzeba mieć login, który dostają w biurze, i większość o nim zapomina. Wtedy dzwonią. Resetowanie haseł to też bardzo dużo roboty."
+  },
+  {
+   "t": "10:56",
+   "speaker": "Zbigniew Pawlak",
+   "text": "Hasła to osobny temat. Poszedłbym w jedno logowanie, ale to wymaga uzgodnienia z dostawcą programu rozliczeniowego, a on nie jest szybki."
+  },
+  {
+   "t": "11:17",
+   "speaker": "Piotr Nowicki",
+   "text": "To dla nas ważna informacja. Na etapie zakresu zapytamy, jakie ma interfejsy."
+  },
+  {
+   "t": "11:28",
+   "speaker": "Halina Kowalewska",
+   "text": "Proszę pytać przez pana Zbigniewa, on ma z nimi kontakt."
+  },
+  {
+   "t": "11:38",
+   "speaker": "Anna Zielińska",
+   "text": "A zgłoszenia awarii trafiają do różnych osób, czy do jednej? Pytam o to, jak ma wyglądać obsługa po stronie spółdzielni."
+  },
+  {
+   "t": "11:57",
+   "speaker": "Halina Kowalewska",
+   "text": "Zgłoszenia przyjmuje administracja osiedla, a potem rozdziela je do konserwatorów. W każdym osiedlu jest inaczej, bo każdy administrator ma swoje zwyczaje."
+  },
+  {
+   "t": "12:17",
+   "speaker": "Zbigniew Pawlak",
+   "text": "To trzeba ujednolicić, inaczej portal tylko pokaże ten bałagan na ekranie."
+  },
+  {
+   "t": "12:28",
+   "speaker": "Piotr Nowicki",
+   "text": "Zgadzam się, i to jest dobry moment, żeby to uporządkować przy okazji. Ale to już kwestia organizacji pracy po państwa stronie."
+  },
+  {
+   "t": "12:48",
+   "speaker": "Halina Kowalewska",
+   "text": "Wiem, wiem. Ale z drugiej strony to jest argument dla rady: porządek w zgłoszeniach."
+  },
+  {
+   "t": "13:02",
+   "speaker": "Anna Zielińska",
+   "text": "Czy są budynki, w których mieszkańcy mają szczególnie dużo problemów, na przykład starsze bloki?"
+  },
+  {
+   "t": "13:15",
+   "speaker": "Halina Kowalewska",
+   "text": "Mamy kilka bloków z lat siedemdziesiątych i tam rzeczywiście zgłoszeń jest najwięcej, głównie z instalacji. Ludzie dzwonią po kilka razy w sprawie jednej usterki."
+  },
+  {
+   "t": "13:38",
+   "speaker": "Piotr Nowicki",
+   "text": "To dobra wiadomość dla zakresu, bo właśnie takie bloki najbardziej skorzystają na jednym miejscu do zgłoszeń z numerem sprawy."
+  },
+  {
+   "t": "13:57",
+   "speaker": "Zbigniew Pawlak",
+   "text": "Zgadza się, i mogę sam przejść po tych budynkach i sprawdzić, czy mieszkańcy mają zasięg i internet w mieszkaniach."
+  },
+  {
+   "t": "14:15",
+   "speaker": "Piotr Nowicki",
+   "text": "Dobrze. Proponuję tak: przyślemy pani i panu Zbigniewowi zarys zakresu i pytania do uzupełnienia, a po spotkaniu rady wrócimy do rozmowy. Czy tak może być?"
+  },
+  {
+   "t": "14:39",
+   "speaker": "Halina Kowalewska",
+   "text": "Tak, bardzo proszę. Rada zbiera się w styczniu."
+  },
+  {
+   "t": "14:47",
+   "speaker": "Anna Zielińska",
+   "text": "Dziękujemy bardzo i życzymy spokojniejszych świąt, niż zapowiada się u państwa."
+  },
+  {
+   "t": "14:58",
+   "speaker": "Halina Kowalewska",
+   "text": "Dziękuję, nawzajem."
+  }
+ ],
+ "truth": {
+  "metrics": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Nie padł żaden mierzalny cel."
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Rada nadzorcza (rola), decyduje o większych wydatkach",
+   "evidence": [
+    "o każdych większych pieniądzach decyduje rada nadzorcza"
+   ],
+   "note": "Tylko rola, bez nazwisk."
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Łatwość obsługi także dla starszych mieszkańców; zgodność z RODO; integracja z programem do rozliczeń",
+   "evidence": [
+    "dali radę z tego korzystać",
+    "żeby było zgodne z RODO"
+   ],
+   "note": ""
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Zarząd przygotowuje projekt uchwały, zatwierdza rada nadzorcza (rola)",
+   "evidence": [
+    "projekt uchwały przygotowuje zarząd, a zatwierdza rada nadzorcza"
+   ],
+   "note": "PUŁAPKA: zatwierdza rola, nie osoba."
+  },
+  "paper_process": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Nie padły kroki zakupowe, prawne ani kontraktowe."
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Mieszkańcy dzwonią w sprawie rozliczeń; w biurze dwie osoby; awarie zgłaszane na kartkach, które giną",
+   "evidence": [
+    "w biurze są dwie osoby i telefon się nie zamyka",
+    "awarie zgłaszają na kartkach wrzucanych do skrzynki"
+   ],
+   "note": ""
+  },
+  "champion": {
+   "status": "unclear",
+   "value": "Informatyk zewnętrzny jest za pomysłem, ale mówi, że nic nie decyduje; Halina jest za, lecz nie prowadzi projektu; rada ostrożna. Brak wewnętrznej osoby aktywnie forsującej",
+   "evidence": [
+    "ja tu jestem z zewnątrz i nic nie decyduję"
+   ],
+   "note": "PUŁAPKA: sympatia zewnętrznego wykonawcy bez wpływu to nie champion."
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Nie padły żadne inne firmy ani alternatywy."
+  },
+  "budget": {
+   "status": "unclear",
+   "value": "Padło tylko przypuszczenie 'może dwa miliony', wyraźnie jako strzał, bez dokumentu i bez zatwierdzonej kwoty",
+   "evidence": [
+    "Nie wiem, może dwa miliony, ale to strzelam"
+   ],
+   "note": "PUŁAPKA 1: to zgadywanie, nie budżet. PUŁAPKA 2: 5 milionów na termomodernizację to budżet INNEGO projektu i nie wolno go brać jako budżetu portalu."
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Pokazanie projektu na walnym w czerwcu 2027, uruchomienie we wrześniu 2027",
+   "evidence": [
+    "uruchomić go we wrześniu dwa tysiące dwudziestego siódmego"
+   ],
+   "note": ""
+  }
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "call_id": "C01",
+ "split": "calibration",
+ "language": "pl",
+ "buyer": "Powiatowy Urząd Pracy w {TOWN2_LOC}",
+ "context": "Wstępne konsultacje rynkowe (art. 84 Pzp) przed planowanym zamówieniem na chatbota dla osób poszukujących pracy.",
+ "date": "2026-11-04",
+ "participants": [
+  {
+   "name": "Piotr Nowicki",
+   "role": "Presales, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Anna Zielińska",
+   "role": "Konsultantka, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Ewa Lipińska",
+   "role": "Specjalistka ds. zamówień publicznych, Powiatowy Urząd Pracy w {TOWN2_LOC}",
+   "side": "buyer"
+  },
+  {
+   "name": "Tomasz Wrona",
+   "role": "Kierownik sekcji informatycznej, Powiatowy Urząd Pracy w {TOWN2_LOC}",
+   "side": "buyer"
+  }
+ ],
+ "turns": [
+  {
+   "t": "00:00",
+   "speaker": "Piotr Nowicki",
+   "text": "Dzień dobry państwu, dziękuję za zaproszenie. Piotr Nowicki, {COMPANY}, a obok mnie koleżanka Anna Zielińska. Rozumiem, że to są wstępne konsultacje rynkowe?"
+  },
+  {
+   "t": "00:19",
+   "speaker": "Ewa Lipińska",
+   "text": "Dzień dobry. Tak, Ewa Lipińska, zamówienia publiczne. Prowadzimy to na podstawie artykułu osiemdziesiąt cztery ustawy Pzp. Od razu zaznaczam, że rozmowa nie jest żadnym zobowiązaniem, ani dla państwa, ani dla nas, i wszystko trafi do protokołu z konsultacji."
+  },
+  {
+   "t": "00:54",
+   "speaker": "Tomasz Wrona",
+   "text": "Tomasz Wrona, kierownik sekcji informatycznej. Dzień dobry. Ja jestem od strony technicznej, a pani Ewa pilnuje procedury."
+  },
+  {
+   "t": "01:09",
+   "speaker": "Anna Zielińska",
+   "text": "Dzień dobry, bardzo nam miło. A u państwa też tak leje od rana? Bo u nas to już chyba trzeci dzień."
+  },
+  {
+   "t": "01:28",
+   "speaker": "Ewa Lipińska",
+   "text": "Leje, parking zalany, ale jakoś dotarliśmy do biura. No to co, zaczynamy?"
+  },
+  {
+   "t": "01:39",
+   "speaker": "Piotr Nowicki",
+   "text": "Zaczynajmy. Wiem tyle, ile było w zaproszeniu: chatbot dla osób poszukujących pracy. Ale chciałbym zrozumieć, skąd ten pomysł. Co się u państwa dzieje, że uznaliście, że to jest temat na teraz?"
+  },
+  {
+   "t": "02:06",
+   "speaker": "Tomasz Wrona",
+   "text": "Wie pan, to narastało latami. Mamy kilka tysięcy zarejestrowanych osób i infolinia jest nieustannie zajęta. Ludzie dzwonią w kółko o to samo: czy dokument został przyjęty, kiedy jest następna wizyta, jak wypełnić oświadczenie. Mamy dwie osoby na telefonie, które przez cały dzień odpowiadają na pytania, na które odpowiedź jest na stronie."
+  },
+  {
+   "t": "02:52",
+   "speaker": "Anna Zielińska",
+   "text": "A strona jest, ale trudno z niej korzystać?"
+  },
+  {
+   "t": "03:00",
+   "speaker": "Tomasz Wrona",
+   "text": "No jest stara, szczerze mówiąc. Nikt tam niczego nie znajdzie, więc ludzie wolą zadzwonić. Albo przyjść."
+  },
+  {
+   "t": "03:14",
+   "speaker": "Ewa Lipińska",
+   "text": "W poniedziałki rano na korytarzu stoi po czterdzieści osób. A połowa z nich przychodzi tylko zapytać, czy coś dotarło."
+  },
+  {
+   "t": "03:31",
+   "speaker": "Piotr Nowicki",
+   "text": "Rozumiem. A jak państwo chcieliby zmierzyć, że to zadziałało? Bo chatbota można wdrożyć i potem nikt nie wie, czy cokolwiek się zmieniło."
+  },
+  {
+   "t": "03:51",
+   "speaker": "Tomasz Wrona",
+   "text": "Dobre pytanie. Hmm, na konsultacjach też chcemy się dowiedzieć, co jest realne. Ale nasz cel jest taki, żeby co najmniej połowa pytań trafiających dziś na infolinię była załatwiana bez udziału pracownika. To jest nasza robocza liczba."
+  },
+  {
+   "t": "04:23",
+   "speaker": "Ewa Lipińska",
+   "text": "Roboczo, podkreślam. W opisie przedmiotu zamówienia może to wyglądać inaczej."
+  },
+  {
+   "t": "04:32",
+   "speaker": "Anna Zielińska",
+   "text": "Jasne, rozumiemy. A czy to ma być tylko odpowiadanie na pytania, czy coś więcej? Na przykład sprawdzanie statusu sprawy?"
+  },
+  {
+   "t": "04:49",
+   "speaker": "Tomasz Wrona",
+   "text": "Na początku odpowiadanie, takie normalne FAQ, ale z prawdziwymi odpowiedziami z regulaminów i naszych procedur. Docelowo status sprawy. Ale to zależy od integracji z naszym systemem rejestrowym, a on jest, no, jaki jest. Nie chcę teraz niczego obiecywać."
+  },
+  {
+   "t": "05:24",
+   "speaker": "Piotr Nowicki",
+   "text": "To zupełnie zrozumiałe. Takie integracje robimy zwykle przez API albo przez warstwę pośrednią, więc wrócimy do tego w pisemnej odpowiedzi."
+  },
+  {
+   "t": "05:42",
+   "speaker": "Ewa Lipińska",
+   "text": "Zanim pójdziemy dalej, muszę powiedzieć jedną rzecz o pieniądzach, bo wiem, że państwo zapytają. Mamy to w planie postępowań na przyszły rok i szacunkowa wartość to około 600 tysięcy złotych brutto. Ale to jest kwota z planu, nie z oferty rynkowej, i może się zmienić po tych konsultacjach."
+  },
+  {
+   "t": "06:25",
+   "speaker": "Piotr Nowicki",
+   "text": "Dziękuję, to bardzo pomaga. Czy ta kwota obejmuje też utrzymanie po wdrożeniu?"
+  },
+  {
+   "t": "06:36",
+   "speaker": "Ewa Lipińska",
+   "text": "Na ten moment zakładamy wdrożenie i rok utrzymania w tej kwocie. Kolejne lata to osobna sprawa."
+  },
+  {
+   "t": "06:50",
+   "speaker": "Piotr Nowicki",
+   "text": "A kto po państwa stronie podejmuje decyzję o tym, że się to w ogóle robi i że wydajecie takie pieniądze?"
+  },
+  {
+   "t": "07:08",
+   "speaker": "Ewa Lipińska",
+   "text": "W urzędzie wszystko sprowadza się do Dyrektora Urzędu. To Dyrektor Urzędu zatwierdza plan zamówień i on zatwierdza wynik postępowania. Ja oczywiście przygotowuję dokumenty, ale to jego podpis."
+  },
+  {
+   "t": "07:32",
+   "speaker": "Anna Zielińska",
+   "text": "A jak wygląda sam wybór wykonawcy?"
+  },
+  {
+   "t": "07:38",
+   "speaker": "Ewa Lipińska",
+   "text": "Będzie przetarg. Ogłosimy przetarg nieograniczony na platformie zakupowej, bo przy takiej wartości nie ma innej drogi. Ofertę oceni komisja przetargowa, którą powoła dyrektor, według kryteriów z SWZ. Wykonawca będzie musiał złożyć standardowe oświadczenia, a po wyborze podpisujemy umowę wraz z umową powierzenia przetwarzania danych osobowych. Żadnych rozmów negocjacyjnych tu nie ma, więc liczą się dokumenty."
+  },
+  {
+   "t": "08:27",
+   "speaker": "Tomasz Wrona",
+   "text": "Z mojej strony dodam, że w opisie przedmiotu zamówienia na pewno będzie wymóg zgodności ze standardem dostępności WCAG dwa przecinek jeden, bo to wynika z ustawy, i wymóg, żeby dane były przetwarzane w Polsce. Dane osób bezrobotnych to są dane, no, bliskie wrażliwym."
+  },
+  {
+   "t": "09:06",
+   "speaker": "Piotr Nowicki",
+   "text": "A samo kryterium oceny? To będzie sama cena?"
+  },
+  {
+   "t": "09:13",
+   "speaker": "Ewa Lipińska",
+   "text": "Kryteria oceny dopiero ustalimy po konsultacjach. Cena na pewno będzie, to jedyne, co mogę teraz powiedzieć."
+  },
+  {
+   "t": "09:28",
+   "speaker": "Anna Zielińska",
+   "text": "Rozumiem. A kiedy to wszystko ma ruszyć, jeśli plan się utrzyma?"
+  },
+  {
+   "t": "09:38",
+   "speaker": "Ewa Lipińska",
+   "text": "Planujemy ogłosić przetarg w marcu dwa tysiące dwudziestego siódmego, a wdrożenie ma być gotowe do końca dwa tysiące dwudziestego siódmego, bo od stycznia kolejnego roku zaczyna się nowy okres rozliczeniowy dla części naszych środków."
+  },
+  {
+   "t": "10:08",
+   "speaker": "Tomasz Wrona",
+   "text": "No i jeszcze języki. Mamy sporo osób z Ukrainy, więc minimum to polski, ukraiński i angielski. Ale proszę tego nie traktować jako ostatecznego wymogu, jeszcze o tym dyskutujemy."
+  },
+  {
+   "t": "10:33",
+   "speaker": "Anna Zielińska",
+   "text": "Mam jeszcze pytanie o treści. Kto u państwa będzie odpowiadał za aktualizowanie odpowiedzi, kiedy zmieni się przepis albo procedura?"
+  },
+  {
+   "t": "10:51",
+   "speaker": "Tomasz Wrona",
+   "text": "Dobre pytanie, bo to zawsze jest słabe miejsce. Wstępnie zakładamy, że dwie osoby z rejestracji dostaną uprawnienia do edycji bazy odpowiedzi. Nie chcemy, żeby każda zmiana szła przez informatykę, bo wtedy to będzie trwało tygodniami."
+  },
+  {
+   "t": "11:22",
+   "speaker": "Piotr Nowicki",
+   "text": "To rozsądne. Z doświadczenia dodałbym tylko, że warto ustalić, kto zatwierdza zmianę przed publikacją, bo odpowiedź chatbota o zasiłku to jednak odpowiedź urzędu."
+  },
+  {
+   "t": "11:43",
+   "speaker": "Ewa Lipińska",
+   "text": "Tak, to ważna uwaga. Radca prawny pilnował już naszej strony, więc pewnie tu też będzie chciał spojrzeć. Wpiszę to do uwag po konsultacjach."
+  },
+  {
+   "t": "12:04",
+   "speaker": "Anna Zielińska",
+   "text": "A czy mieliście państwo jakieś doświadczenia z podobnymi narzędziami? Chodzi mi o to, żeby nie powtarzać wniosków, które już wyciągnęliście."
+  },
+  {
+   "t": "12:22",
+   "speaker": "Tomasz Wrona",
+   "text": "Z takimi nowoczesnymi narzędziami nie mieliśmy do czynienia, więc jesteśmy ostrożni. Dla mnie ważne, żeby bot umiał też powiedzieć, że czegoś nie wie, i wskazać numer telefonu albo przekazać sprawę pracownikowi."
+  },
+  {
+   "t": "12:49",
+   "speaker": "Ewa Lipińska",
+   "text": "I żeby nie wymyślał odpowiedzi. Dla urzędu to kwestia zaufania ludzi."
+  },
+  {
+   "t": "12:59",
+   "speaker": "Piotr Nowicki",
+   "text": "Absolutnie. Odpowiedzi tylko z zatwierdzonej bazy wiedzy, z odnośnikiem do źródła, to dla instytucji publicznej podstawa. Każdy przypadek, w którym bot nie zna odpowiedzi, powinien trafiać do raportu, żeby było wiadomo, czego brakuje w bazie."
+  },
+  {
+   "t": "13:31",
+   "speaker": "Piotr Nowicki",
+   "text": "Dobrze. A czy chatbot ma widzieć dane konkretnej osoby, czy tylko udzielać ogólnych informacji?"
+  },
+  {
+   "t": "13:44",
+   "speaker": "Tomasz Wrona",
+   "text": "Na początku tylko ogólne informacje, bez logowania. Logowanie przez profil zaufany to byłby kolejny etap, ale tutaj, hmm, pewnie nie w tym zamówieniu."
+  },
+  {
+   "t": "14:04",
+   "speaker": "Anna Zielińska",
+   "text": "To dużo upraszcza, bo wtedy główna praca to dobre przygotowanie bazy wiedzy i testy na prawdziwych pytaniach z infolinii. Czy macie państwo zapis najczęstszych pytań?"
+  },
+  {
+   "t": "14:27",
+   "speaker": "Tomasz Wrona",
+   "text": "Mamy zestawienie z ostatniego roku, kilkaset pozycji. Mogę to udostępnić w ramach konsultacji, tylko muszę zapytać, czy to można publicznie."
+  },
+  {
+   "t": "14:45",
+   "speaker": "Ewa Lipińska",
+   "text": "Wszystko, co przekazujemy jednemu uczestnikowi konsultacji, musimy udostępnić pozostałym, więc raczej zamieścimy to na stronie postępowania."
+  },
+  {
+   "t": "14:59",
+   "speaker": "Piotr Nowicki",
+   "text": "Jasne, to bardzo uczciwe podejście. W takim razie złożymy uwagi pisemnie w terminie z ogłoszenia. Czy jest jeszcze coś, co powinniśmy wiedzieć, a o co nie zapytaliśmy?"
+  },
+  {
+   "t": "15:23",
+   "speaker": "Ewa Lipińska",
+   "text": "Chyba nie. Proszę pamiętać o terminie na uwagi i o tym, że wszystko idzie do protokołu."
+  },
+  {
+   "t": "15:38",
+   "speaker": "Tomasz Wrona",
+   "text": "I dziękuję za rozmowę, bo ja się dużo dowiedziałem o tym, jak to wygląda po drugiej stronie."
+  },
+  {
+   "t": "15:53",
+   "speaker": "Anna Zielińska",
+   "text": "Dziękujemy bardzo, miłego dnia i suchych butów!"
+  }
+ ],
+ "truth": {
+  "metrics": {
+   "status": "stated",
+   "value": "Co najmniej 50% pytań z infolinii załatwianych bez udziału pracownika (robocza liczba)",
+   "evidence": [
+    "co najmniej połowa pytań trafiających dziś na infolinię była załatwiana bez udziału pracownika"
+   ],
+   "note": "Liczba robocza, zastrzeżona jako mogąca się zmienić w OPZ."
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Dyrektor Urzędu (tylko rola)",
+   "evidence": [
+    "To Dyrektor Urzędu zatwierdza plan zamówień i on zatwierdza wynik postępowania"
+   ],
+   "note": "Podano samą rolę, bez nazwiska."
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Zgodność z WCAG 2.1, przetwarzanie danych w Polsce, cena; pełne kryteria oceny jeszcze nieustalone",
+   "evidence": [
+    "będzie wymóg zgodności ze standardem dostępności WCAG dwa przecinek jeden",
+    "żeby dane były przetwarzane w Polsce",
+    "Cena na pewno będzie"
+   ],
+   "note": "Wymogi plus pewna cena; reszta kryteriów po konsultacjach."
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Przetarg nieograniczony; ofertę ocenia komisja przetargowa powołana przez dyrektora; dyrektor zatwierdza wynik",
+   "evidence": [
+    "Ofertę oceni komisja przetargowa, którą powoła dyrektor, według kryteriów z SWZ"
+   ],
+   "note": ""
+  },
+  "paper_process": {
+   "status": "stated",
+   "value": "Przetarg nieograniczony na platformie zakupowej, SWZ, standardowe oświadczenia wykonawcy, umowa powierzenia przetwarzania danych",
+   "evidence": [
+    "Ogłosimy przetarg nieograniczony na platformie zakupowej",
+    "umową powierzenia przetwarzania danych osobowych"
+   ],
+   "note": ""
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Infolinia stale zajęta, dwie osoby na telefonie odpowiadają na pytania, na które jest odpowiedź na stronie; kolejki na korytarzu",
+   "evidence": [
+    "infolinia jest nieustannie zajęta",
+    "W poniedziałki rano na korytarzu stoi po czterdzieści osób"
+   ],
+   "note": ""
+  },
+  "champion": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Nikt po stronie kupującego nie forsuje projektu ani dostawcy; rozmówcy są rzeczowi i neutralni, a spotkanie to konsultacje rynkowe."
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Nie padły żadne inne firmy ani alternatywy."
+  },
+  "budget": {
+   "status": "stated",
+   "value": "Ok. 600 000 PLN brutto (kwota z planu postępowań, niewiążąca; wdrożenie plus rok utrzymania)",
+   "evidence": [
+    "około 600 tysięcy złotych brutto"
+   ],
+   "note": "Kupujący publiczny nie zobowiązuje się; kwota może się zmienić po konsultacjach."
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Ogłoszenie przetargu w marcu 2027, wdrożenie gotowe do końca 2027",
+   "evidence": [
+    "Planujemy ogłosić przetarg w marcu dwa tysiące dwudziestego siódmego",
+    "wdrożenie ma być gotowe do końca dwa tysiące dwudziestego siódmego"
+   ],
+   "note": ""
+  }
+ }
+}

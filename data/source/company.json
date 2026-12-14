@@ -1,0 +1,43 @@
+{
+  "_note": "Fictional bidder. All text uses the placeholder {COMPANY}; the generator fills in the name from config/scenario.json. Facts here are the single source of truth for the knowledge base, the references and the tests.",
+  "as_of": "2026-12-14",
+  "legal_form": "sp. z o.o.",
+  "hq": "Wrocław, Poland",
+  "offices": ["Wrocław", "Poznań"],
+  "founded": 2011,
+  "employees": 220,
+  "revenue_pln": {"2023": 61400000, "2024": 68900000, "2025": 74200000},
+  "business": "Software house and systems integrator: citizen and customer e-service portals, AI assistants (chat and voice-to-text) built on large language models, CRM/ERP integrations, data migration, accessibility audits, maintenance with SLA.",
+  "certificates": [
+    {"name": "ISO/IEC 27001:2022", "scope": "design, development, hosting operations and maintenance of software", "issued": "2024-10-01", "valid_until": "2027-09-30", "status": "valid"},
+    {"name": "ISO 9001:2015", "scope": "software development and maintenance", "issued": "2022-12-01", "valid_until": "2025-11-30", "status": "expired", "note": "recertification audit planned for Q1 2027; no valid certificate today"}
+  ],
+  "not_held": ["ISO 22301", "ISO/IEC 20000-1", "ISO 14001", "SOC 2", "national security clearance for staff (poświadczenie bezpieczeństwa)"],
+  "insurance": {"type": "professional and general liability (OC)", "sum_pln": 10000000, "valid_until": "2027-06-30"},
+  "hosting": {
+    "platform_core": "Microsoft Azure, regions Poland Central and West Europe (EU); data at rest and backups stay in the EU",
+    "analytics_module": "the optional conversation-analytics module (third-party SaaS) processes data in a US region; no EU-only option confirmed",
+    "llm": "LLM calls go through an EU-hosted endpoint for the platform core; prompts and answers are not used to train models (contract terms)"
+  },
+  "languages_supported_ui": ["pl", "en", "uk", "de"],
+  "helpdesk": {"hours": "Mon-Fri 8:00-18:00 CET by phone and e-mail, 24/7 ticketing and on-call for critical incidents", "languages": ["pl", "en"]},
+  "sla_current": {"availability": "99.9% monthly (contracts since 2025)", "critical_response": "1 hour", "critical_fix": "8 hours", "high_response": "4 hours"},
+  "team": {
+    "project_managers": 9, "pm_certified": "6 with PRINCE2 Practitioner, 3 with PMP",
+    "solution_architects": 7, "developers": 118, "qa_engineers": 24, "ux_ui": 11,
+    "accessibility_auditors": 2, "ml_engineers": 14, "devops": 16, "security": 6, "other": 13
+  },
+  "methodology": "Scrum with two-week sprints; fixed-scope public contracts run as staged delivery with acceptance per stage",
+  "cannot_do": ["on-premise hosting of the large language model inside the client's own data centre", "telephony / IVR integration (never delivered)", "24/7 phone helpdesk in Ukrainian"],
+  "owners": {
+    "security": "Chief Information Security Officer",
+    "hosting": "Head of Cloud Operations",
+    "ai": "Head of AI",
+    "delivery": "Head of Delivery",
+    "accessibility": "Accessibility Lead",
+    "legal": "Legal Counsel",
+    "commercial": "Bid Manager",
+    "support": "Head of Support",
+    "company": "Bid Manager"
+  }
+}

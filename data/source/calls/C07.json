@@ -1,0 +1,343 @@
+{
+ "call_id": "C07",
+ "split": "test",
+ "language": "pl",
+ "buyer": "Jesionowe Tarasy sp. z o.o.",
+ "context": "Rozmowa z dyrektorem operacyjnym dewelopera o portalu klienta dla kupujących mieszkania, po zapytaniu przysłanym przez firmę.",
+ "date": "2026-12-02",
+ "participants": [
+  {
+   "name": "Piotr Nowicki",
+   "role": "Presales, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Anna Zielińska",
+   "role": "Konsultantka, {COMPANY}",
+   "side": "seller"
+  },
+  {
+   "name": "Robert Michalak",
+   "role": "Dyrektor operacyjny (COO), Jesionowe Tarasy sp. z o.o.",
+   "side": "buyer"
+  }
+ ],
+ "turns": [
+  {
+   "t": "00:00",
+   "speaker": "Piotr Nowicki",
+   "text": "Dzień dobry, panie Robercie. Piotr Nowicki z {COMPANY}, jest ze mną Anna Zielińska. Dziękujemy, że znalazł pan czas."
+  },
+  {
+   "t": "00:16",
+   "speaker": "Robert Michalak",
+   "text": "Dzień dobry państwu. Robert Michalak, jestem dyrektorem operacyjnym w Jesionowych Tarasach. Mam dla państwa pół godziny, bo potem jadę na budowę, mamy dziś odbiór stanu surowego."
+  },
+  {
+   "t": "00:39",
+   "speaker": "Anna Zielińska",
+   "text": "To dobrze trafiliśmy. Jak idzie sezon, deweloperzy chyba nie narzekają na brak pracy?"
+  },
+  {
+   "t": "00:51",
+   "speaker": "Robert Michalak",
+   "text": "Pracy dużo, ludzi mało, jak wszędzie. Ale o tym można by długo. Mówmy o portalu."
+  },
+  {
+   "t": "01:05",
+   "speaker": "Piotr Nowicki",
+   "text": "Chętnie. W zapytaniu napisał pan, że chodzi o portal dla kupujących mieszkania. Skąd ten pomysł, co dziś nie działa?"
+  },
+  {
+   "t": "01:22",
+   "speaker": "Robert Michalak",
+   "text": "No więc tak. Mamy w tej chwili trzy inwestycje w realizacji i około czterystu kupujących. Kupujący dzwonią do biura sprzedaży po pięćdziesiąt razy dziennie z pytaniami, na jakim etapie jest budowa, kiedy odbiór, gdzie jest harmonogram płatności. A usterki zgłaszają mailem, SMS-em i na kartkach, które ktoś na odbiorze wypełnia długopisem. Potem to ktoś przepisuje do Excela. Kiedyś zginęła kartka z dwunastoma usterkami i mieliśmy karną awanturę."
+  },
+  {
+   "t": "02:23",
+   "speaker": "Anna Zielińska",
+   "text": "Czyli informacja jest, ale rozproszona."
+  },
+  {
+   "t": "02:27",
+   "speaker": "Robert Michalak",
+   "text": "Rozproszona i ręczna. Dziewczyny z biura sprzedaży zamiast sprzedawać, odbierają telefony."
+  },
+  {
+   "t": "02:37",
+   "speaker": "Piotr Nowicki",
+   "text": "A jak państwo chcieliby to zmierzyć po wdrożeniu? Co powiedziałby pan zarządowi, że się udało?"
+  },
+  {
+   "t": "02:51",
+   "speaker": "Robert Michalak",
+   "text": "Prosto. Teraz mamy około trzystu telefonów tygodniowo do biura. Chcemy zejść z trzystu telefonów tygodniowo do jakichś stu pięćdziesięciu, czyli o połowę. Reszta to jakość: żeby usterka miała numer i status."
+  },
+  {
+   "t": "03:19",
+   "speaker": "Anna Zielińska",
+   "text": "To bardzo konkretne. A co byłoby dla państwa najważniejsze przy wyborze wykonawcy?"
+  },
+  {
+   "t": "03:30",
+   "speaker": "Robert Michalak",
+   "text": "Dla mnie kluczowa jest integracja z naszym CRM i to, żeby wdrożenie nie trwało dłużej niż cztery miesiące. Mamy system sprzedażowy, którego nie wyrzucimy, więc portal musi z niego brać dane o lokalach i umowach."
+  },
+  {
+   "t": "04:02",
+   "speaker": "Piotr Nowicki",
+   "text": "Rozumiem. I kto u państwa decyduje o takim wydatku? Pan sam?"
+  },
+  {
+   "t": "04:12",
+   "speaker": "Robert Michalak",
+   "text": "Nie, nie sam. Wydatki zatwierdza zarząd, czyli prezes Kamil Rosiak. Pan Kamil ma ostatnie słowo, jeśli chodzi o wydatki powyżej pewnej kwoty, a to będzie powyżej."
+  },
+  {
+   "t": "04:35",
+   "speaker": "Anna Zielińska",
+   "text": "A jak to wygląda w praktyce? Jak będzie wyglądała ścieżka do tej decyzji?"
+  },
+  {
+   "t": "04:47",
+   "speaker": "Robert Michalak",
+   "text": "Ja robię shortlistę, na posiedzeniu zarządu pokazuję dwie, trzy oferty i zarząd wybiera. Zarząd spotyka się co dwa tygodnie, więc to nie trwa długo, jeśli oferta jest jasna."
+  },
+  {
+   "t": "05:12",
+   "speaker": "Piotr Nowicki",
+   "text": "A pan jest w tej historii tylko wykonawcą decyzji, czy raczej osobą, która ją popiera?"
+  },
+  {
+   "t": "05:26",
+   "speaker": "Robert Michalak",
+   "text": "Ja to przepcham u zarządu. Mówię otwarcie, to jest mój projekt. Od dawna widzę, ile czasu tracimy, i prezes też to wie, bo sam dostaje telefony od kupujących, jak ktoś jest zdenerwowany."
+  },
+  {
+   "t": "05:55",
+   "speaker": "Anna Zielińska",
+   "text": "Dobrze mieć kogoś takiego po drugiej stronie. A czy rozważali państwo inne drogi? Gotowe systemy, kogoś innego, własne rozwiązanie?"
+  },
+  {
+   "t": "06:12",
+   "speaker": "Robert Michalak",
+   "text": "Powiem szczerze, rozważamy też, żeby zrobić to u siebie, mamy dwóch programistów, którzy robią nam wewnętrzne narzędzia. Jeden z nich mówi, że to na dwa miesiące roboty. Ja trochę w to nie wierzę, ale muszę to uczciwie sprawdzić."
+  },
+  {
+   "t": "06:47",
+   "speaker": "Piotr Nowicki",
+   "text": "To zupełnie rozsądne. Z naszego doświadczenia tej części, która jest widoczna, czyli samego portalu, zrobi się szybko, a trudniej jest z utrzymaniem, aktualizacjami i bezpieczeństwem. Ale nie chcę przekonywać na siłę, zróbmy porównanie uczciwie."
+  },
+  {
+   "t": "07:18",
+   "speaker": "Robert Michalak",
+   "text": "O to mi chodzi. Jak będzie widać różnicę w koszcie utrzymania, to łatwiej będzie mi mówić zarządowi."
+  },
+  {
+   "t": "07:33",
+   "speaker": "Anna Zielińska",
+   "text": "Czy może pan powiedzieć, ile mniej więcej jest przewidziane na ten projekt?"
+  },
+  {
+   "t": "07:44",
+   "speaker": "Robert Michalak",
+   "text": "Tak, mamy 350 tysięcy netto na pierwszy etap. To jest już w budżecie na przyszły rok, zatwierdzone. Drugi etap to osobna rozmowa."
+  },
+  {
+   "t": "08:04",
+   "speaker": "Piotr Nowicki",
+   "text": "Dziękuję, to bardzo pomaga w doborze zakresu. Co by wchodziło w pierwszy etap, według pana?"
+  },
+  {
+   "t": "08:18",
+   "speaker": "Robert Michalak",
+   "text": "Logowanie kupującego, podgląd jego lokalu i harmonogramu płatności, zdjęcia z budowy, dokumenty do pobrania i zgłaszanie usterek ze zdjęciem. Asystent czatowy na pytania, o które dzwonią najczęściej, to by było na końcu, jeśli się zmieści."
+  },
+  {
+   "t": "08:49",
+   "speaker": "Anna Zielińska",
+   "text": "Zmieści się, jeśli mamy dobrze spisane najczęstsze pytania. Macie państwo coś takiego?"
+  },
+  {
+   "t": "09:00",
+   "speaker": "Robert Michalak",
+   "text": "Dziewczyny z biura mają listę, zrobiłem im ćwiczenie w zeszłym miesiącu. Mogę wysłać."
+  },
+  {
+   "t": "09:12",
+   "speaker": "Piotr Nowicki",
+   "text": "Świetnie. A jeśli chodzi o terminy, kiedy to ma zacząć działać?"
+  },
+  {
+   "t": "09:22",
+   "speaker": "Robert Michalak",
+   "text": "Chcemy pilotaż w marcu na osiedlu Wierzbowy Szlak, a pełny portal ma działać przed odbiorami w czerwcu. Odbiory są sztywne, bo to sprawa umów z kupującymi."
+  },
+  {
+   "t": "09:46",
+   "speaker": "Anna Zielińska",
+   "text": "To jest dosyć ambitne przy czterech miesiącach wdrożenia."
+  },
+  {
+   "t": "09:53",
+   "speaker": "Robert Michalak",
+   "text": "Wiem. Dlatego chcę w grudniu wybrać wykonawcę, a styczeń zostawić na start."
+  },
+  {
+   "t": "10:04",
+   "speaker": "Anna Zielińska",
+   "text": "Pan wspomniał o trzystu telefonach. Czy dzwonią głównie przed odbiorami, czy równomiernie przez cały rok?"
+  },
+  {
+   "t": "10:17",
+   "speaker": "Robert Michalak",
+   "text": "Piki są przed odbiorami i przy zmianie harmonogramu. Wtedy dzwoni cała lista. W normalnym tygodniu jest spokojniej, ale ta średnia i tak jest wysoka."
+  },
+  {
+   "t": "10:39",
+   "speaker": "Piotr Nowicki",
+   "text": "A kto po państwa stronie będzie utrzymywał treści w portalu, na przykład zdjęcia z budowy i dokumenty?"
+  },
+  {
+   "t": "10:54",
+   "speaker": "Robert Michalak",
+   "text": "Kierownicy budowy robią zdjęcia raz w miesiącu, a dokumenty wrzuca dział prawny. Chcę, żeby to było tak proste jak wrzucenie plików na dysk, bez szkolenia."
+  },
+  {
+   "t": "11:17",
+   "speaker": "Anna Zielińska",
+   "text": "To dobry kierunek, panel dla pracowników powinien być prostszy niż sam portal. Czy kupujący logują się dziś gdziekolwiek?"
+  },
+  {
+   "t": "11:33",
+   "speaker": "Robert Michalak",
+   "text": "Nie, płatności idą przelewem i każdy ma tylko harmonogram w PDF-ie w mailu. Dlatego chcę, żeby było jedno logowanie i wszystko w telefonie."
+  },
+  {
+   "t": "11:54",
+   "speaker": "Piotr Nowicki",
+   "text": "Rozumiem. A czy mówimy też o kupujących z zagranicy? Na przykład po angielsku albo po ukraińsku?"
+  },
+  {
+   "t": "12:09",
+   "speaker": "Robert Michalak",
+   "text": "Mamy kilkunastu kupujących z Ukrainy i paru z Niemiec. Na początek wystarczy polski, angielski może być później."
+  },
+  {
+   "t": "12:24",
+   "speaker": "Anna Zielińska",
+   "text": "Dobrze. Jeszcze jedno: czy dostęp do portalu ma być też dla pośredników i banków, które finansują zakup?"
+  },
+  {
+   "t": "12:40",
+   "speaker": "Robert Michalak",
+   "text": "Na razie nie. To ciekawy temat na drugi etap, ale proszę o to teraz nie pytać, bo mi się rozjedzie zakres."
+  },
+  {
+   "t": "12:59",
+   "speaker": "Piotr Nowicki",
+   "text": "Dobrze, trzymamy się zakresu pierwszego etapu."
+  },
+  {
+   "t": "13:04",
+   "speaker": "Piotr Nowicki",
+   "text": "Rozumiem. Proponuję tak: wyślemy panu w tym tygodniu zarys pierwszego etapu z harmonogramem i widełkami, a pan prześle listę pytań z biura. Potem możemy się spotkać, dobrze?"
+  },
+  {
+   "t": "13:29",
+   "speaker": "Robert Michalak",
+   "text": "Dobrze. I proszę napisać wprost, co robicie wy, a co by zostało po mojej stronie, żebym mógł porównać z tym, co powie mój programista."
+  },
+  {
+   "t": "13:50",
+   "speaker": "Anna Zielińska",
+   "text": "Oczywiście. Dziękujemy bardzo i powodzenia na odbiorze."
+  },
+  {
+   "t": "13:57",
+   "speaker": "Robert Michalak",
+   "text": "Dziękuję, do usłyszenia."
+  }
+ ],
+ "truth": {
+  "metrics": {
+   "status": "stated",
+   "value": "Spadek telefonów do biura sprzedaży z ok. 300 do ok. 150 tygodniowo (o połowę)",
+   "evidence": [
+    "Chcemy zejść z trzystu telefonów tygodniowo do jakichś stu pięćdziesięciu"
+   ],
+   "note": ""
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Zarząd, czyli prezes Kamil Rosiak",
+   "evidence": [
+    "zarząd, czyli prezes Kamil Rosiak"
+   ],
+   "note": "Podane z nazwiskiem."
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Integracja z CRM; wdrożenie nie dłuższe niż cztery miesiące; porównanie kosztu utrzymania",
+   "evidence": [
+    "integracja z naszym CRM i to, żeby wdrożenie nie trwało dłużej niż cztery miesiące"
+   ],
+   "note": ""
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "COO robi shortlistę, pokazuje 2-3 oferty na posiedzeniu zarządu, zarząd wybiera",
+   "evidence": [
+    "Ja robię shortlistę, na posiedzeniu zarządu pokazuję dwie, trzy oferty i zarząd wybiera"
+   ],
+   "note": ""
+  },
+  "paper_process": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Nie padły żadne kroki prawne, zakupowe ani kontraktowe."
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Kupujący dzwonią do biura po pięćdziesiąt razy dziennie; usterki zgłaszane mailem, SMS-em i na kartkach, przepisywane ręcznie do Excela",
+   "evidence": [
+    "usterki zgłaszają mailem, SMS-em i na kartkach"
+   ],
+   "note": ""
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Robert Michalak, COO",
+   "evidence": [
+    "Ja to przepcham u zarządu"
+   ],
+   "note": "Sam o sobie mówi, że to jego projekt."
+  },
+  "competition": {
+   "status": "stated",
+   "value": "Alternatywa: zrobić portal wewnętrznie, własnymi dwoma programistami (build in-house)",
+   "evidence": [
+    "żeby zrobić to u siebie, mamy dwóch programistów"
+   ],
+   "note": "Alternatywa wewnętrzna, nie inny dostawca."
+  },
+  "budget": {
+   "status": "stated",
+   "value": "350 000 PLN netto na pierwszy etap (zatwierdzone w budżecie na przyszły rok)",
+   "evidence": [
+    "mamy 350 tysięcy netto na pierwszy etap"
+   ],
+   "note": ""
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Pilotaż w marcu (osiedle Wierzbowy Szlak), pełny portal przed odbiorami w czerwcu; wybór wykonawcy w grudniu",
+   "evidence": [
+    "pilotaż w marcu na osiedlu Wierzbowy Szlak",
+    "pełny portal ma działać przed odbiorami w czerwcu"
+   ],
+   "note": ""
+  }
+ }
+}

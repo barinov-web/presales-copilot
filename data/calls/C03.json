@@ -1,0 +1,290 @@
+{
+ "call_id": "C03",
+ "split": "calibration",
+ "language": "en",
+ "buyer": "Kelvana Retail",
+ "context": "Short intro call with an e-commerce manager who asked for information about an AI chat assistant for the online store.",
+ "date": "2026-11-09",
+ "participants": [
+  {
+   "name": "Chris Walker",
+   "role": "Presales, Brzask Software",
+   "side": "seller"
+  },
+  {
+   "name": "Jonas Berg",
+   "role": "E-commerce Manager, Kelvana Retail",
+   "side": "buyer"
+  }
+ ],
+ "turns": [
+  {
+   "t": "00:00",
+   "speaker": "Chris Walker",
+   "text": "Hi Jonas, Chris Walker here from Brzask Software. Thanks for taking a slot, I know you said you only had about ten minutes."
+  },
+  {
+   "t": "00:13",
+   "speaker": "Jonas Berg",
+   "text": "Hi Chris, yes, ten minutes tops, then I have a stand-up with the warehouse people. Sorry, it's a crazy week, we are already preparing the winter campaign."
+  },
+  {
+   "t": "00:30",
+   "speaker": "Chris Walker",
+   "text": "No worries at all, let's go straight in. You wrote that you were looking at an AI assistant for the shop. What's going on that made you reach out?"
+  },
+  {
+   "t": "00:48",
+   "speaker": "Jonas Berg",
+   "text": "Mostly chat. We have a live chat on the site, three agents, and during sales it just explodes. Last Black Friday customers waited over twenty minutes for anyone to answer, and I could literally see the carts being abandoned in the analytics while people sat in the queue. It was painful to watch."
+  },
+  {
+   "t": "01:21",
+   "speaker": "Chris Walker",
+   "text": "Ouch. And what were people asking, mostly? Was it complicated stuff, or the same things again and again?"
+  },
+  {
+   "t": "01:32",
+   "speaker": "Jonas Berg",
+   "text": "Same things. Where is my order, can I change the delivery address, how do I return this. Maybe the odd sizing question. Hmm, I'd say eight out of ten are things where the answer is in our system somewhere."
+  },
+  {
+   "t": "01:56",
+   "speaker": "Chris Walker",
+   "text": "That is the classic profile where an assistant works well, as long as it can read the order data. Are you on a standard shop platform, or is it custom?"
+  },
+  {
+   "t": "02:15",
+   "speaker": "Jonas Berg",
+   "text": "Standard platform for the storefront, and a separate order management system in the back. They talk to each other, mostly. Don't ask me how."
+  },
+  {
+   "t": "02:30",
+   "speaker": "Chris Walker",
+   "text": "Fine, we'll go through that with your tech people later. When are you hoping to have something running?"
+  },
+  {
+   "t": "02:41",
+   "speaker": "Jonas Berg",
+   "text": "Before the spring sale in March. We don't want to repeat what happened in November, and I'd like it tested properly before the big traffic. So realistically we'd need to start working in January."
+  },
+  {
+   "t": "03:02",
+   "speaker": "Chris Walker",
+   "text": "That's doable if the scope stays focused. What would you need to see to choose a partner? What matters most to you?"
+  },
+  {
+   "t": "03:15",
+   "speaker": "Jonas Berg",
+   "text": "Three things. It has to speak Swedish, Polish and English properly, not machine-translated nonsense. It has to work with our storefront and the order system without a huge project. And I care a lot about price per resolved conversation, not per seat, because our traffic is so seasonal. I don't want to pay for November all year."
+  },
+  {
+   "t": "03:51",
+   "speaker": "Chris Walker",
+   "text": "That makes sense, usage-based pricing is something we can discuss. Have you got someone who'd need to sign off on this, or is it your call?"
+  },
+  {
+   "t": "04:07",
+   "speaker": "Jonas Berg",
+   "text": "No, not mine alone, anything of this size has to be approved by our CFO, Marta Lindqvist. She's very careful with anything that has a monthly fee attached."
+  },
+  {
+   "t": "04:24",
+   "speaker": "Chris Walker",
+   "text": "One more thing on the conversations themselves. When a customer asks something the assistant can't answer, what do you want to happen?"
+  },
+  {
+   "t": "04:38",
+   "speaker": "Jonas Berg",
+   "text": "It should hand over to a human, with the whole chat visible, so the customer doesn't repeat everything. That's what annoys people most. And agents should see what the bot already tried."
+  },
+  {
+   "t": "04:58",
+   "speaker": "Chris Walker",
+   "text": "Right, we call that a warm handover. And do your agents work in the same tool as the chat today?"
+  },
+  {
+   "t": "05:10",
+   "speaker": "Jonas Berg",
+   "text": "Yes, one inbox for chat and email. It's fine, nothing fancy. The agents like it, I don't want to change it."
+  },
+  {
+   "t": "05:23",
+   "speaker": "Chris Walker",
+   "text": "Good, then the assistant would live next to it. How many conversations are we talking about on a busy day, roughly?"
+  },
+  {
+   "t": "05:36",
+   "speaker": "Jonas Berg",
+   "text": "On a normal day maybe four hundred chats. On Black Friday, more than two thousand. That's the problem, the spike."
+  },
+  {
+   "t": "05:48",
+   "speaker": "Chris Walker",
+   "text": "Spikes are exactly where an assistant helps, because it doesn't need a queue. We would design for the peak, not the average. What about tone of voice? Some retailers are playful, some very formal."
+  },
+  {
+   "t": "06:10",
+   "speaker": "Jonas Berg",
+   "text": "We're friendly, a bit informal. In Sweden even more than in Poland. Like a shop assistant, not like a bank. I can send you our style guide, it's two pages."
+  },
+  {
+   "t": "06:28",
+   "speaker": "Chris Walker",
+   "text": "Please do, that makes it far easier to get right. And do customers upload photos of damaged items in returns?"
+  },
+  {
+   "t": "06:41",
+   "speaker": "Jonas Berg",
+   "text": "Sometimes, mostly for shoes and clothing. It's about one in twenty, I'd say. Not a priority."
+  },
+  {
+   "t": "06:50",
+   "speaker": "Chris Walker",
+   "text": "Okay, we'll leave images for later. Does the chat run in the app too, or only on the site?"
+  },
+  {
+   "t": "07:02",
+   "speaker": "Jonas Berg",
+   "text": "Only on the site, for now. The app is a separate story and a bit of a mess, don't ask."
+  },
+  {
+   "t": "07:15",
+   "speaker": "Chris Walker",
+   "text": "Understood. And do you have a rough budget in mind, so I know what size of solution to talk about?"
+  },
+  {
+   "t": "07:27",
+   "speaker": "Jonas Berg",
+   "text": "Hmm. We have something like eighty set aside, maybe. I'd have to ask finance to be sure, I only heard the number in passing."
+  },
+  {
+   "t": "07:42",
+   "speaker": "Chris Walker",
+   "text": "Eighty, OK. Just so I understand, is that eighty thousand, or something else?"
+  },
+  {
+   "t": "07:50",
+   "speaker": "Jonas Berg",
+   "text": "Honestly, I'm not sure how it is booked. Let me come back to you on that one."
+  },
+  {
+   "t": "08:00",
+   "speaker": "Chris Walker",
+   "text": "Of course, no pressure. I'd rather you check than guess."
+  },
+  {
+   "t": "08:07",
+   "speaker": "Jonas Berg",
+   "text": "Yes. Sorry, I know that's not very helpful."
+  },
+  {
+   "t": "08:12",
+   "speaker": "Chris Walker",
+   "text": "It's fine, it's the first call. Let me tell you what I'd propose. I'll send you a short note with how we usually run a focused first phase for a retail chat assistant, what we'd need from your side, and a few questions you can forward to your tech people."
+  },
+  {
+   "t": "08:43",
+   "speaker": "Jonas Berg",
+   "text": "That would be great. Also, can you send some examples, maybe screenshots, of how it looks in a different language? I want to show my team."
+  },
+  {
+   "t": "08:59",
+   "speaker": "Chris Walker",
+   "text": "Absolutely, I'll include a short demo recording. Anything else you'd like me to cover in the note?"
+  },
+  {
+   "t": "09:09",
+   "speaker": "Jonas Berg",
+   "text": "Not right now. Oh, wait, one more. Do you work with Swedish, really? We had a vendor before who said yes, and then the Swedish was terrible."
+  },
+  {
+   "t": "09:26",
+   "speaker": "Chris Walker",
+   "text": "We can do it, but we'd test it with native speakers from your team, and I'd put that in the plan, so you see the quality before you commit. It's worth being strict about this."
+  },
+  {
+   "t": "09:48",
+   "speaker": "Jonas Berg",
+   "text": "Good. Okay, I really have to run. Thanks Chris."
+  },
+  {
+   "t": "09:53",
+   "speaker": "Chris Walker",
+   "text": "Thanks Jonas, speak soon, and good luck with the stand-up."
+  }
+ ],
+ "truth": {
+  "metrics": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "No measurable target was stated; the twenty-minute wait is a past event (pain), not a goal."
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Marta Lindqvist, CFO",
+   "evidence": [
+    "our CFO, Marta Lindqvist"
+   ],
+   "note": "Named and with role."
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Swedish, Polish and English quality; works with storefront and order system without a big project; price per resolved conversation rather than per seat",
+   "evidence": [
+    "It has to speak Swedish, Polish and English properly",
+    "price per resolved conversation, not per seat"
+   ],
+   "note": ""
+  },
+  "decision_process": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Only the CFO approval was mentioned; no steps or evaluation process were described."
+  },
+  "paper_process": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "No procurement, legal or security steps mentioned."
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Live chat overwhelmed during sales; customers waited over twenty minutes and abandoned carts",
+   "evidence": [
+    "customers waited over twenty minutes for anyone to answer"
+   ],
+   "note": ""
+  },
+  "champion": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "Jonas is gathering information and is interested, but does not say he is pushing the project internally."
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "evidence": [],
+   "note": "No other vendors or alternatives mentioned in this call (a past vendor is only mentioned about Swedish quality, not as a competing option)."
+  },
+  "budget": {
+   "status": "unclear",
+   "value": "A number 'eighty' was mentioned as set aside; unit, currency and confirmation are missing",
+   "evidence": [
+    "We have something like eighty set aside, maybe"
+   ],
+   "note": "Seller asked for the unit and got no answer; do not fill in thousands or a currency."
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Live before the spring sale in March; work to start in January",
+   "evidence": [
+    "Before the spring sale in March"
+   ],
+   "note": ""
+  }
+ }
+}

@@ -1,0 +1,1955 @@
+{
+ "doc_id": "C-PL",
+ "split": "calibration",
+ "language": "pl",
+ "kind": "public",
+ "title": "Wdrożenie wirtualnego asystenta (chatbota AI) dla osób bezrobotnych i pracodawców wraz z 24-miesięcznym utrzymaniem",
+ "reference_no": "PUP.ZP.2510.9.2026",
+ "buyer": "Powiatowy Urząd Pracy w {TOWN2_LOC}",
+ "date": "2026-12-09",
+ "documents": [
+  {
+   "name": "Specyfikacja Warunków Zamówienia (SWZ)",
+   "sections": [
+    {
+     "heading": "1. Informacje o Zamawiającym",
+     "blocks": [
+      {
+       "p": "Zamawiającym jest Powiatowy Urząd Pracy w {TOWN2_LOC}, jednostka sektora finansów publicznych, zwany dalej Zamawiającym. Postępowanie prowadzi komisja przetargowa działająca przy Wydziale Zamówień Publicznych. Wszelkie informacje o postępowaniu są publikowane na platformie e-Zamówienia (ezamowienia.gov.pl), w miejscu publikacji ogłoszenia o zamówieniu."
+      },
+      {
+       "p": "Osobą wyznaczoną do kontaktu w sprawach formalnych jest pracownik Wydziału Zamówień Publicznych. Komunikacja między Zamawiającym a Wykonawcami odbywa się za pośrednictwem platformy e-Zamówienia."
+      }
+     ]
+    },
+    {
+     "heading": "2. Podstawa prawna i definicje",
+     "blocks": [
+      {
+       "p": "Postępowanie prowadzone jest zgodnie z ustawą Pzp oraz aktami wykonawczymi do tej ustawy. W sprawach nieuregulowanych w SWZ stosuje się przepisy Pzp, a w zakresie zobowiązań umownych przepisy Kodeksu cywilnego."
+      },
+      {
+       "p": "Użyte w SWZ skróty oznaczają: Pzp – ustawa z dnia 11 września 2019 r. Prawo zamówień publicznych; SWZ – niniejsza Specyfikacja Warunków Zamówienia; OPZ – Opis Przedmiotu Zamówienia stanowiący Załącznik nr 1; RODO – rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679; platforma – platforma e-Zamówienia; asystent – wirtualny asystent (chatbot) będący przedmiotem zamówienia."
+      },
+      {
+       "p": "Dokumentami postępowania są: ogłoszenie o zamówieniu, SWZ wraz z Załącznikiem nr 1 oraz wzór umowy. Dokumenty te są dostępne nieodpłatnie na platformie od dnia publikacji ogłoszenia."
+      }
+     ]
+    },
+    {
+     "heading": "3. Tryb udzielenia zamówienia",
+     "blocks": [
+      {
+       "p": "Postępowanie prowadzone jest w trybie podstawowym bez negocjacji, na podstawie art. 275 pkt 1 ustawy z dnia 11 września 2019 r. Prawo zamówień publicznych (dalej: Pzp). Wartość zamówienia jest mniejsza niż progi unijne, o których mowa w art. 3 ust. 1 Pzp."
+      },
+      {
+       "p": "{{R001}}Zamawiający nie przewiduje przeprowadzenia aukcji elektronicznej.{{/R001}} Zamawiający nie przewiduje również zawarcia umowy ramowej ani ustanowienia dynamicznego systemu zakupów."
+      }
+     ]
+    },
+    {
+     "heading": "4. Opis przedmiotu zamówienia",
+     "blocks": [
+      {
+       "p": "Przedmiotem zamówienia jest wdrożenie wirtualnego asystenta (chatbota) opartego na modelu językowym, który będzie odpowiadał na pytania osób bezrobotnych, osób poszukujących pracy oraz pracodawców dotyczące usług Zamawiającego, a także zapewnienie jego utrzymania i hostingu przez 24 miesiące od odbioru końcowego. Kod CPV: 72000000-5 (usługi informatyczne: konsultacyjne, opracowywania oprogramowania, internetowe i wsparcia)."
+      },
+      {
+       "p": "Szczegółowy opis przedmiotu zamówienia, w tym wymagania funkcjonalne, niefunkcjonalne i ilościowe, zawiera Załącznik nr 1 do SWZ (Opis Przedmiotu Zamówienia, dalej: OPZ), który stanowi integralną część niniejszej SWZ."
+      }
+     ]
+    },
+    {
+     "heading": "5. Termin wykonania zamówienia",
+     "blocks": [
+      {
+       "p": "{{R002}}Wykonawca uruchomi asystenta w środowisku produkcyjnym w terminie 5 miesięcy od dnia zawarcia umowy.{{/R002}} Usługi utrzymania i hostingu są świadczone w okresie określonym w OPZ, liczonym od dnia odbioru końcowego."
+      },
+      {
+       "p": "Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego. {{R003}}Pilotaż trwa 30 dni kalendarzowych od dnia udostępnienia asystenta w środowisku pilotażowym.{{/R003}}"
+      }
+     ]
+    },
+    {
+     "heading": "6. Warunki udziału w postępowaniu",
+     "blocks": [
+      {
+       "p": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu z postępowania na podstawie art. 108 ust. 1 Pzp oraz spełniają poniższe warunki udziału w postępowaniu."
+      },
+      {
+       "list": [
+        "Zdolność techniczna lub zawodowa: {{R004}}Wykonawca wykaże, że zrealizował co najmniej 2 usługi wdrożenia asystenta AI lub chatbota, każda o wartości min. 500 000 zł brutto, w ciągu ostatnich 3 lat przed upływem terminu składania ofert.{{/R004}}",
+        "Sytuacja ekonomiczna: {{R005}}Wykonawca posiada ubezpieczenie od odpowiedzialności cywilnej w zakresie prowadzonej działalności na sumę gwarancyjną co najmniej 2 000 000 zł.{{/R005}}",
+        "Kadra: {{R006}}Wykonawca skieruje do realizacji zamówienia kierownika projektu posiadającego ważny certyfikat PRINCE2 Practitioner lub PMP.{{/R006}}"
+       ]
+      },
+      {
+       "p": "Wykonawca może polegać na zdolnościach technicznych lub zawodowych podmiotów udostępniających zasoby na zasadach określonych w art. 118 Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "7. Oświadczenia i podmiotowe środki dowodowe",
+     "blocks": [
+      {
+       "p": "{{R007}}Zamawiający nie wymaga złożenia jednolitego europejskiego dokumentu zamówienia (JEDZ), ponieważ wartość zamówienia jest mniejsza niż progi unijne.{{/R007}}"
+      },
+      {
+       "p": "{{R008}}Wraz z ofertą Wykonawca składa oświadczenie, o którym mowa w art. 125 ust. 1 Pzp, o niepodleganiu wykluczeniu oraz spełnianiu warunków udziału w postępowaniu.{{/R008}} Wzór oświadczenia stanowi załącznik do ogłoszenia o zamówieniu."
+      },
+      {
+       "p": "{{R009}}Na wezwanie Zamawiającego Wykonawca złoży w terminie 5 dni podmiotowe środki dowodowe: wykaz usług wraz z dowodami należytego wykonania, dokument potwierdzający sumę gwarancyjną ubezpieczenia oraz informację o kwalifikacjach kierownika projektu.{{/R009}}"
+      }
+     ]
+    },
+    {
+     "heading": "8. Podstawy wykluczenia",
+     "blocks": [
+      {
+       "p": "Zamawiający wykluczy z postępowania Wykonawcę, wobec którego zachodzą podstawy wykluczenia określone w art. 108 ust. 1 Pzp, a także Wykonawcę, wobec którego zachodzą przesłanki określone w art. 7 ust. 1 ustawy z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego."
+      },
+      {
+       "p": "Zamawiający nie przewiduje wykluczenia na podstawie fakultatywnych przesłanek z art. 109 ust. 1 Pzp. Wykonawca, który podlega wykluczeniu, może przedstawić dowody na to, że podjęte przez niego środki są wystarczające do wykazania jego rzetelności (tzw. self-cleaning), zgodnie z art. 110 Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "9. Sposób przygotowania i składania ofert",
+     "blocks": [
+      {
+       "p": "{{R010}}Ofertę składa się wyłącznie za pośrednictwem platformy e-Zamówienia, dostępnej pod adresem ezamowienia.gov.pl.{{/R010}}"
+      },
+      {
+       "p": "{{R011}}Oferta musi być sporządzona w formie elektronicznej lub w postaci elektronicznej opatrzonej podpisem zaufanym lub podpisem osobistym.{{/R011}} Zgodnie z art. 63 ust. 2 Pzp dopuszczalne są obie postacie podpisu. Ofertę podpisuje osoba uprawniona do reprezentowania Wykonawcy."
+      },
+      {
+       "p": "{{R012}}Termin składania ofert upływa w dniu 8 stycznia 2027 r. o godz. 10:00.{{/R012}} Otwarcie ofert następuje niezwłocznie po upływie terminu składania ofert, nie później niż następnego dnia roboczego."
+      },
+      {
+       "p": "{{R013}}Wykonawca jest związany ofertą przez okres 30 dni od dnia upływu terminu składania ofert.{{/R013}}"
+      },
+      {
+       "p": "{{R014}}Zamawiający nie wymaga wniesienia wadium.{{/R014}}"
+      },
+      {
+       "p": "{{R015}}Wykonawca może zwracać się do Zamawiającego o wyjaśnienie treści SWZ za pośrednictwem platformy.{{/R015}} Zamawiający udzieli wyjaśnień, jeżeli wniosek wpłynie nie później niż na 4 dni przed upływem terminu składania ofert."
+      }
+     ]
+    },
+    {
+     "heading": "10. Zawartość oferty",
+     "blocks": [
+      {
+       "p": "Ofertę stanowią: formularz ofertowy z ceną brutto i oferowanymi wartościami w kryteriach oceny, oświadczenie z art. 125 ust. 1 Pzp, pełnomocnictwo (jeżeli Wykonawcę reprezentuje pełnomocnik) oraz wykaz osoby wskazanej na stanowisko kierownika projektu wraz z opisem jego doświadczenia."
+      },
+      {
+       "p": "Oferta oraz pozostałe dokumenty, dla których Zamawiający określił wzory, powinny być sporządzone zgodnie z tymi wzorami. Wykonawca ponosi wszelkie koszty związane z przygotowaniem i złożeniem oferty, niezależnie od wyniku postępowania."
+      }
+     ]
+    },
+    {
+     "heading": "11. Komunikacja w postępowaniu",
+     "blocks": [
+      {
+       "p": "Komunikacja między Zamawiającym a Wykonawcami, w tym przekazywanie wyjaśnień, zawiadomień i wezwań, odbywa się wyłącznie za pośrednictwem platformy e-Zamówienia. Zamawiający może także zamieszczać informacje na stronie postępowania na platformie."
+      },
+      {
+       "p": "Za datę wpływu oświadczeń, wniosków, zawiadomień oraz informacji przyjmuje się datę ich zamieszczenia na platformie. Dokumenty sporządza się w języku polskim; dokumenty w języku obcym są składane wraz z tłumaczeniem na język polski."
+      },
+      {
+       "p": "Zamawiający informuje, że pliki składające się na ofertę mogą być przekazywane w popularnych formatach, takich jak pdf, docx, xlsx; zaleca się, aby rozmiar pliku nie przekraczał limitów ustalonych przez platformę."
+      }
+     ]
+    },
+    {
+     "heading": "12. Cena oferty i środki przeznaczone na realizację zamówienia",
+     "blocks": [
+      {
+       "p": "Cena oferty jest ceną ryczałtową, obejmuje wszystkie koszty wdrożenia, 24 miesięcy utrzymania i 24 miesięcy hostingu oraz jest wyrażona w złotych polskich. {{R016}}Zamawiający zamierza przeznaczyć na sfinansowanie zamówienia kwotę 610 000,00 zł brutto.{{/R016}} Informacja ta zostanie podana przed otwarciem ofert zgodnie z art. 222 ust. 4 Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "13. Badanie i ocena ofert",
+     "blocks": [
+      {
+       "p": "Zamawiający zbada oferty pod względem zgodności z ustawą Pzp i SWZ. Oferta podlega odrzuceniu w przypadkach określonych w art. 226 ust. 1 Pzp, w szczególności gdy jest niezgodna z przepisami ustawy, jej treść jest niezgodna z warunkami zamówienia, zawiera rażąco niską cenę lub została złożona po terminie."
+      },
+      {
+       "p": "Zgodnie z art. 139 Pzp Zamawiający może najpierw dokonać oceny ofert, a następnie zbadać, czy Wykonawca, którego oferta została oceniona jako najkorzystniejsza, nie podlega wykluczeniu oraz spełnia warunki udziału w postępowaniu. Zamawiający skorzysta z tej możliwości, o ile będzie to uzasadnione organizacyjnie."
+      },
+      {
+       "p": "O wyniku postępowania Zamawiający zawiadomi wszystkich Wykonawców za pośrednictwem platformy, podając nazwę i adres Wykonawcy, którego ofertę wybrano, uzasadnienie wyboru oraz punktację przyznaną ofertom w kryteriach oceny."
+      }
+     ]
+    },
+    {
+     "heading": "14. Kryteria oceny ofert",
+     "blocks": [
+      {
+       "p": "Zamawiający oceni oferty niepodlegające odrzuceniu według następujących kryteriów:"
+      },
+      {
+       "list": [
+        "{{R017}}Cena oferty brutto – waga 60%{{/R017}}. Oferta z najniższą ceną otrzymuje 60 pkt, pozostałe proporcjonalnie mniej.",
+        "{{R018}}Czas reakcji serwisu na zgłoszenie krytyczne – waga 20%{{/R018}}. Punkty przyznawane są za skrócenie czasu reakcji poniżej poziomu wskazanego w OPZ: 1 godzina – 20 pkt, 90 minut – 10 pkt, poziom z OPZ – 0 pkt.",
+        "{{R019}}Doświadczenie kierownika projektu – waga 20%{{/R019}}. Punkty przyznawane są za liczbę wdrożeń asystentów AI lub chatbotów, którymi kierowała wskazana osoba w ciągu ostatnich 5 lat: jedno wdrożenie – 0 pkt, dwa – 10 pkt, trzy lub więcej – 20 pkt."
+       ]
+      },
+      {
+       "p": "Za najkorzystniejszą zostanie uznana oferta, która uzyska największą łączną liczbę punktów."
+      }
+     ]
+    },
+    {
+     "heading": "15. Sposób obliczania punktów",
+     "blocks": [
+      {
+       "p": "Punkty w kryterium ceny zostaną obliczone według wzoru: C = (Cmin / Cbad) x 60 pkt, gdzie Cmin oznacza najniższą cenę brutto spośród ofert niepodlegających odrzuceniu, a Cbad – cenę brutto oferty badanej. W kryterium doświadczenia kierownika projektu Zamawiający uwzględni wyłącznie wdrożenia opisane w ofercie i potwierdzone na wezwanie dowodami należytego wykonania."
+      },
+      {
+       "p": "Łączna liczba punktów jest sumą punktów przyznanych w poszczególnych kryteriach, zaokrągloną do dwóch miejsc po przecinku. Jeżeli nie można wybrać najkorzystniejszej oferty z uwagi na to, że dwie lub więcej ofert przedstawia taki sam bilans ceny i pozostałych kryteriów, Zamawiający wybierze ofertę z najniższą ceną."
+      },
+      {
+       "p": "Zamawiający poprawi w ofercie oczywiste omyłki pisarskie, oczywiste omyłki rachunkowe oraz inne omyłki polegające na niezgodności oferty z dokumentami zamówienia, niepowodujące istotnych zmian w treści oferty, zgodnie z art. 223 ust. 2 Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "16. Istotne postanowienia umowy",
+     "blocks": [
+      {
+       "p": "Zapłata wynagrodzenia następuje po odbiorze każdego etapu, w terminie 30 dni od dnia doręczenia Zamawiającemu prawidłowo wystawionej faktury. Szczegółowe warunki umowy określa jej wzór dołączony do ogłoszenia o zamówieniu."
+      },
+      {
+       "p": "{{R020}}Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją.{{/R020}}"
+      }
+     ]
+    },
+    {
+     "heading": "17. Wybór oferty i zawarcie umowy",
+     "blocks": [
+      {
+       "p": "Zamawiający zawrze umowę w terminie związania ofertą, nie krócej jednak niż po upływie 5 dni od przesłania zawiadomienia o wyborze najkorzystniejszej oferty, jeżeli zawiadomienie to zostało przesłane przy użyciu środków komunikacji elektronicznej."
+      },
+      {
+       "p": "Jeżeli Wykonawca, którego oferta została wybrana, uchyla się od zawarcia umowy, Zamawiający może wybrać ofertę najwyższą spośród pozostałych ofert niepodlegających odrzuceniu, bez przeprowadzania ich ponownej oceny, chyba że zachodzą przesłanki unieważnienia postępowania."
+      }
+     ]
+    },
+    {
+     "heading": "18. Zmiany umowy",
+     "blocks": [
+      {
+       "p": "Zamawiający dopuszcza zmianę umowy w przypadku zmiany powszechnie obowiązujących przepisów prawa mającej wpływ na realizację zamówienia, w przypadku zmiany stawki podatku VAT, a także gdy konieczność zmiany wynika z okoliczności, których Zamawiający, działając z należytą starannością, nie mógł przewidzieć, pod warunkiem że zmiana nie ma charakteru istotnego w rozumieniu art. 455 Pzp."
+      },
+      {
+       "p": "Wszelkie zmiany umowy wymagają formy pisemnej pod rygorem nieważności."
+      }
+     ]
+    },
+    {
+     "heading": "19. Ochrona danych osobowych",
+     "blocks": [
+      {
+       "p": "Administratorem danych osobowych przekazanych w postępowaniu jest Powiatowy Urząd Pracy w {TOWN2_LOC}. Dane kontaktowe inspektora ochrony danych Zamawiającego są dostępne na stronie internetowej Zamawiającego. Dane osobowe Wykonawców oraz osób działających w ich imieniu są przetwarzane w celu przeprowadzenia postępowania i zawarcia umowy, na podstawie art. 6 ust. 1 lit. c RODO w związku z przepisami Pzp."
+      },
+      {
+       "p": "Dane osobowe będą przechowywane przez okres 4 lat od dnia zakończenia postępowania, a w przypadku zawarcia umowy – przez okres jej obowiązywania oraz do upływu terminów przedawnienia roszczeń. Osobom, których dane dotyczą, przysługują prawa określone w RODO, w tym prawo dostępu do danych, ich sprostowania i ograniczenia przetwarzania, z zastrzeżeniem ograniczeń wynikających z art. 18 i art. 74 Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "20. Środki ochrony prawnej i załączniki",
+     "blocks": [
+      {
+       "p": "Wykonawcom, a także innym podmiotom, jeżeli mają lub miały interes w uzyskaniu zamówienia oraz ponieśli lub mogą ponieść szkodę w wyniku naruszenia przez Zamawiającego przepisów Pzp, przysługują środki ochrony prawnej określone w dziale IX Pzp."
+      },
+      {
+       "p": "Załączniki do SWZ: Załącznik nr 1 – Opis Przedmiotu Zamówienia (OPZ); wzór oświadczenia, o którym mowa w art. 125 ust. 1 Pzp; wzór formularza ofertowego; wzór umowy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Załącznik nr 1 – Opis Przedmiotu Zamówienia (OPZ)",
+   "sections": [
+    {
+     "heading": "1. Cel zamówienia i stan obecny",
+     "blocks": [
+      {
+       "p": "Powiatowy Urząd Pracy w {TOWN2_LOC} obsługuje rocznie kilkanaście tysięcy zapytań osób bezrobotnych, osób poszukujących pracy i pracodawców, dotyczących rejestracji, ofert pracy, szkoleń, staży i dofinansowań. Znaczna część zapytań jest powtarzalna, a infolinia w godzinach szczytu bywa przeciążona. Celem zamówienia jest odciążenie pracowników i skrócenie czasu uzyskania odpowiedzi."
+      },
+      {
+       "p": "{{R021}}Zamawiający posiada system dziedzinowy do prowadzenia ewidencji osób bezrobotnych i poszukujących pracy oraz ofert pracodawców, udostępniający interfejs API typu REST.{{/R021}}"
+      },
+      {
+       "p": "{{R022}}Zamawiający zapewni Wykonawcy dostęp do środowiska testowego systemu dziedzinowego oraz wyznaczy koordynatora po swojej stronie.{{/R022}}"
+      },
+      {
+       "p": "{{R023}}Przez „asystenta” w rozumieniu OPZ należy rozumieć wirtualnego asystenta (chatbota) działającego na stronie internetowej Zamawiającego i udzielającego odpowiedzi w języku naturalnym.{{/R023}}"
+      }
+     ]
+    },
+    {
+     "heading": "2. Użytkownicy i szacunkowy wolumen",
+     "blocks": [
+      {
+       "p": "Z rozwiązania będą korzystać trzy grupy użytkowników: osoby bezrobotne i poszukujące pracy (rejestracja, obowiązki wynikające z ustawy o promocji zatrudnienia i instytucjach rynku pracy, szkolenia, staże, zasiłki), pracodawcy (oferty pracy, refundacje, prace interwencyjne) oraz pracownicy Zamawiającego, którzy zarządzają treścią i nadzorują jakość odpowiedzi."
+      },
+      {
+       "p": "Według danych Zamawiającego z 2025 r. na stronę internetową urzędu wchodzi miesięcznie około 40 000 osób, a infolinia przyjmuje około 6 000 połączeń. Zamawiający szacuje, że asystent obsłuży w pierwszym roku od 3 000 do 5 000 rozmów miesięcznie. Wartości te mają charakter orientacyjny i nie stanowią zobowiązania Zamawiającego do zamówienia określonej liczby rozmów."
+      },
+      {
+       "p": "Podstawą wiedzy asystenta będą strony informacyjne urzędu, regulaminy i procedury obsługi klienta, zestaw około 300 najczęściej zadawanych pytań oraz komunikaty publikowane w Biuletynie Informacji Publicznej. Dokumenty te są zapisane w formatach html, pdf i docx i są aktualizowane przez Zamawiającego nie rzadziej niż raz w miesiącu."
+      }
+     ]
+    },
+    {
+     "heading": "3. Przykładowe scenariusze rozmów",
+     "blocks": [
+      {
+       "p": "Poniższa tabela zawiera przykładowe pytania, które w praktyce kierują do urzędu poszczególne grupy użytkowników, wraz z opisem oczekiwanej formy odpowiedzi. Tabela ma charakter ilustracyjny i nie wyczerpuje zakresu tematów, które asystent będzie obsługiwał."
+      },
+      {
+       "table": {
+        "caption": "Tabela A. Przykładowe pytania użytkowników",
+        "header": [
+         "Grupa",
+         "Przykładowe pytanie",
+         "Oczekiwana forma odpowiedzi"
+        ],
+        "rows": [
+         [
+          "Osoba bezrobotna",
+          "Jakie dokumenty muszę przynieść, aby zarejestrować się jako osoba bezrobotna?",
+          "Lista dokumentów z odnośnikiem do strony o rejestracji."
+         ],
+         [
+          "Osoba bezrobotna",
+          "Czy mogę odmówić przyjęcia oferty pracy bez utraty statusu?",
+          "Krótka odpowiedź z cytatem z regulaminu i propozycją kontaktu z doradcą."
+         ],
+         [
+          "Osoba bezrobotna",
+          "Gdzie sprawdzę status mojego wniosku o szkolenie?",
+          "Informacja o statusie sprawy (po integracji) lub wskazanie właściwego pracownika."
+         ],
+         [
+          "Osoba szukająca pracy",
+          "Czy są staże dla osób do 30. roku życia?",
+          "Opis programu i warunków z odnośnikiem do ogłoszenia."
+         ],
+         [
+          "Osoba szukająca pracy",
+          "Jak złożyć wniosek o dofinansowanie kosztów dojazdu?",
+          "Kroki procedury i link do formularza elektronicznego."
+         ],
+         [
+          "Pracodawca",
+          "Jak zgłosić ofertę pracy do urzędu?",
+          "Opis procedury, wymagane dane, odnośnik do formularza."
+         ],
+         [
+          "Pracodawca",
+          "Na jakich zasadach mogę uzyskać refundację kosztów wyposażenia stanowiska pracy?",
+          "Warunki programu z cytatem z regulaminu i terminami naboru."
+         ],
+         [
+          "Pracodawca",
+          "Czy mogę zatrudnić obywatela Ukrainy na uproszczonych zasadach?",
+          "Informacja w języku pytania i odnośnik do procedury powiadomienia urzędu."
+         ],
+         [
+          "Wszyscy",
+          "Chcę porozmawiać z pracownikiem.",
+          "Przekazanie rozmowy pracownikowi lub utworzenie zgłoszenia, gdy urząd jest zamknięty."
+         ],
+         [
+          "Wszyscy",
+          "Jaką decyzję wyda urząd w mojej sprawie?",
+          "Odmowa udzielenia opinii w sprawie i wskazanie, że decyzje wydają pracownicy."
+         ]
+        ],
+        "widths": [
+         0.18,
+         0.44,
+         0.38
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "4. Zakres tematyczny bazy wiedzy",
+     "blocks": [
+      {
+       "p": "Zamawiający przewiduje, że baza wiedzy asystenta obejmie początkowo zakres tematyczny wskazany w poniższej tabeli. Liczby dokumentów są szacunkowe. Zamawiający zastrzega sobie prawo do uzupełniania bazy wiedzy w trakcie trwania umowy we własnym zakresie, bez udziału Wykonawcy."
+      },
+      {
+       "table": {
+        "caption": "Tabela D. Zakres tematyczny bazy wiedzy",
+        "header": [
+         "Temat",
+         "Źródła",
+         "Liczba dokumentów",
+         "Aktualizacja"
+        ],
+        "rows": [
+         [
+          "Rejestracja i status osoby bezrobotnej",
+          "Strony informacyjne, regulamin rejestracji, FAQ",
+          "około 35",
+          "co miesiąc"
+         ],
+         [
+          "Prawa i obowiązki osób bezrobotnych",
+          "Informator urzędu, strony informacyjne",
+          "około 20",
+          "po zmianie przepisów"
+         ],
+         [
+          "Zasiłki i świadczenia",
+          "Strony informacyjne, komunikaty BIP",
+          "około 25",
+          "co miesiąc"
+         ],
+         [
+          "Szkolenia i bony szkoleniowe",
+          "Regulamin, ogłoszenia o naborze, FAQ",
+          "około 40",
+          "przy każdym naborze"
+         ],
+         [
+          "Staże i prace interwencyjne",
+          "Regulamin, wzory wniosków, FAQ",
+          "około 30",
+          "przy każdym naborze"
+         ],
+         [
+          "Dofinansowanie działalności gospodarczej",
+          "Regulamin, kryteria oceny wniosków, FAQ",
+          "około 25",
+          "przy każdym naborze"
+         ],
+         [
+          "Oferty pracy i pośrednictwo pracy",
+          "Strony informacyjne, instrukcje dla pracodawców",
+          "około 20",
+          "co miesiąc"
+         ],
+         [
+          "Refundacje dla pracodawców",
+          "Regulaminy, formularze, FAQ",
+          "około 35",
+          "przy każdym naborze"
+         ],
+         [
+          "Zatrudnianie cudzoziemców",
+          "Strony informacyjne, wzory powiadomień",
+          "około 15",
+          "po zmianie przepisów"
+         ],
+         [
+          "Godziny pracy i kontakt z urzędem",
+          "Strony informacyjne",
+          "około 5",
+          "w razie zmiany"
+         ]
+        ],
+        "widths": [
+         0.32,
+         0.32,
+         0.18,
+         0.18
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "5. Zakres zamówienia",
+     "blocks": [
+      {
+       "p": "Zakres zamówienia obejmuje wdrożenie jednego asystenta AI wraz z integracją, audytem dostępności, szkoleniami oraz utrzymaniem i hostingiem, zgodnie z wymaganiami szczegółowymi w rozdziale 6. Obowiązują łącznie wszystkie wymagania zawarte w niniejszym Załączniku."
+      },
+      {
+       "p": "Asystent będzie dostępny na stronie internetowej Zamawiającego dla wszystkich użytkowników, bez konieczności logowania.",
+       "fn": "{{R024}}Asystent musi w widoczny sposób informować użytkownika, że rozmawia z systemem sztucznej inteligencji, a każda jego odpowiedź musi być oznaczona jako wygenerowana przez AI.{{/R024}}"
+      }
+     ]
+    },
+    {
+     "heading": "6. Wymagania szczegółowe",
+     "blocks": [
+      {
+       "p": "Wymagania szczegółowe zestawiono w tabelach 1-4. Numer wiersza składa się z numeru tabeli i numeru kolejnego; obszary tematyczne w pierwszej kolumnie obejmują po kilka wierszy."
+      },
+      {
+       "table": {
+        "caption": "Tabela 1. Asystent AI, języki, jakość i bezpieczeństwo odpowiedzi",
+        "header": [
+         "Obszar",
+         "Lp.",
+         "Wymaganie"
+        ],
+        "widths": [
+         0.17,
+         0.07,
+         0.76
+        ],
+        "rows": [
+         [
+          "Funkcje asystenta",
+          "T1-01",
+          "{{R025}}Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego (strona internetowa, regulaminy, procedury, najczęściej zadawane pytania).{{/R025}}"
+         ],
+         [
+          "",
+          "T1-02",
+          "{{R026}}Każda odpowiedź asystenta zawiera odwołanie do źródła (tytuł dokumentu i odnośnik do fragmentu); jeżeli brak wystarczająco trafnego źródła, asystent informuje, że nie może udzielić odpowiedzi.{{/R026}}"
+         ],
+         [
+          "",
+          "T1-03",
+          "{{R027}}Asystent przekazuje rozmowę pracownikowi Zamawiającego na prośbę użytkownika oraz wtedy, gdy nie potrafi udzielić odpowiedzi, wraz z pełnym zapisem dotychczasowej rozmowy.{{/R027}}"
+         ],
+         [
+          "",
+          "T1-04",
+          "{{R028}}Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).{{/R028}}"
+         ],
+         [
+          "Języki",
+          "T1-05",
+          "{{R029}}Asystent rozumie pytania i odpowiada w języku polskim oraz w jednym (1) dodatkowym języku, którym jest język ukraiński, automatycznie rozpoznając język pytania.{{/R029}}"
+         ],
+         [
+          "",
+          "T1-06",
+          "Zamawiający posiada materiały informacyjne w języku ukraińskim w zakresie rejestracji w urzędzie."
+         ],
+         [
+          "Jakość i bezpieczeństwo AI",
+          "T1-07",
+          "{{R030}}Przed uruchomieniem produkcyjnym asystent musi zostać przetestowany na zestawie co najmniej 150 pytań wzorcowych z zatwierdzonymi odpowiedziami, przygotowanym wspólnie z Zamawiającym.{{/R030}}"
+         ],
+         [
+          "",
+          "T1-08",
+          "{{R031}}Wykonawca przeprowadzi przed uruchomieniem oraz po każdej większej zmianie testy odporności asystenta na próby manipulacji (prompt injection) i udokumentuje ich wyniki.{{/R031}}"
+         ],
+         [
+          "",
+          "T1-09",
+          "{{R032}}Dane Zamawiającego, treści rozmów i dokumenty nie mogą być wykorzystywane do trenowania ani dostrajania żadnych modeli.{{/R032}}"
+         ],
+         [
+          "",
+          "T1-10",
+          "{{R033}}Nie dopuszcza się rozwiązania, w którym asystent nie jest pozbawiony możliwości samodzielnego podejmowania decyzji o przyznaniu lub odmowie świadczeń.{{/R033}}"
+         ],
+         [
+          "",
+          "T1-11",
+          "{{R034}}Wszystkie dane osobowe, w tym dane przetwarzane w module analityki rozmów, muszą być przetwarzane wyłącznie na terytorium Europejskiego Obszaru Gospodarczego.{{/R034}}"
+         ],
+         [
+          "",
+          "T1-12",
+          "{{R035}}Panel administracyjny powinien udostępniać podstawowe raporty z użycia asystenta (liczba rozmów, pytania bez odpowiedzi).{{/R035}}"
+         ]
+        ],
+        "spans": [
+         [
+          0,
+          0,
+          0,
+          3
+         ],
+         [
+          0,
+          4,
+          0,
+          5
+         ],
+         [
+          0,
+          6,
+          0,
+          11
+         ]
+        ]
+       }
+      },
+      {
+       "table": {
+        "caption": "Tabela 2. Integracja, bezpieczeństwo i certyfikaty",
+        "header": [
+         "Obszar",
+         "Lp.",
+         "Wymaganie"
+        ],
+        "widths": [
+         0.17,
+         0.07,
+         0.76
+        ],
+        "rows": [
+         [
+          "Integracja",
+          "T2-01",
+          "{{R036}}Wykonawca zintegruje asystenta z jednym (1) systemem zewnętrznym, którym jest system dziedzinowy Zamawiającego, w zakresie odczytu statusu sprawy rejestracyjnej oraz przekazywania zgłoszeń do pracownika, z wykorzystaniem interfejsu API.{{/R036}}"
+         ],
+         [
+          "",
+          "T2-02",
+          "{{R037}}Panel administracyjny powinien umożliwiać logowanie pracowników Zamawiającego za pośrednictwem usługi katalogowej Microsoft Entra ID.{{/R037}}"
+         ],
+         [
+          "Bezpieczeństwo",
+          "T2-03",
+          "{{R038}}Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów.{{/R038}}"
+         ],
+         [
+          "",
+          "T2-04",
+          "{{R039}}Wykonawca zawrze z Zamawiającym umowę powierzenia przetwarzania danych osobowych zgodną z art. 28 RODO.{{/R039}}"
+         ],
+         [
+          "",
+          "T2-05",
+          "{{R040}}Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy.{{/R040}}"
+         ],
+         [
+          "Certyfikaty",
+          "T2-06",
+          "{{R041}}Wykonawca posiada ważny certyfikat ISO 9001 w zakresie wytwarzania i utrzymania oprogramowania.{{/R041}}"
+         ],
+         [
+          "",
+          "T2-07",
+          "{{R042}}Wykonawca posiada ważny certyfikat ISO/IEC 27001 obejmujący wytwarzanie, hosting i utrzymanie oprogramowania.{{/R042}}"
+         ],
+         [
+          "",
+          "T2-08",
+          "{{R043}}Zamawiający oceni korzystnie posiadanie przez Wykonawcę certyfikatu ISO/IEC 20000-1.{{/R043}}"
+         ]
+        ],
+        "spans": [
+         [
+          0,
+          0,
+          0,
+          1
+         ],
+         [
+          0,
+          2,
+          0,
+          4
+         ],
+         [
+          0,
+          5,
+          0,
+          7
+         ]
+        ]
+       }
+      },
+      {
+       "table": {
+        "caption": "Tabela 3. Dostępność, szkolenia, hosting i utrzymanie",
+        "header": [
+         "Obszar",
+         "Lp.",
+         "Wymaganie"
+        ],
+        "widths": [
+         0.17,
+         0.07,
+         0.76
+        ],
+        "rows": [
+         [
+          "Dostępność cyfrowa",
+          "T3-01",
+          "{{R044}}Wykonawca przeprowadzi jeden (1) audyt dostępności widżetu asystenta i panelu administracyjnego według WCAG 2.1 na poziomie AA, wraz z raportem i testem ponownym po wprowadzeniu poprawek.{{/R044}}"
+         ],
+         [
+          "",
+          "T3-02",
+          "{{R045}}Wykonawca przygotuje projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych.{{/R045}}"
+         ],
+         [
+          "Szkolenia",
+          "T3-03",
+          "{{R046}}Wykonawca przeprowadzi łącznie trzy (3) dni szkoleniowe, każdy dla maksymalnie 12 osób: dla administratorów (1 dzień), dla redaktorów bazy wiedzy (1 dzień) oraz dla pracowników obsługujących klientów (1 dzień).{{/R046}}"
+         ],
+         [
+          "Hosting i utrzymanie",
+          "T3-04",
+          "{{R047}}Wykonawca zapewni monitorowany hosting rozwiązania w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez 24 miesiące od odbioru końcowego.{{/R047}}"
+         ],
+         [
+          "",
+          "T3-05",
+          "{{R048}}Wykonawca zapewni utrzymanie i wsparcie techniczne rozwiązania przez 24 miesiące od odbioru końcowego, obejmujące usuwanie błędów, aktualizacje bezpieczeństwa oraz miesięczny raport z usługi.{{/R048}}"
+         ],
+         [
+          "",
+          "T3-06",
+          "{{R049}}Czas reakcji na zgłoszenie krytyczne nie może przekraczać 2 godzin, a czas usunięcia awarii lub zastosowania obejścia – 12 godzin.{{/R049}}"
+         ],
+         [
+          "",
+          "T3-07",
+          "{{R050}}Wykonawca zapewni wykonywanie kopii zapasowych z punktem odtworzenia (RPO) nie dłuższym niż 1 godzina i czasem odtworzenia (RTO) nie dłuższym niż 8 godzin.{{/R050}}"
+         ]
+        ],
+        "spans": [
+         [
+          0,
+          0,
+          0,
+          1
+         ],
+         [
+          0,
+          3,
+          0,
+          6
+         ]
+        ]
+       }
+      },
+      {
+       "p": "W tabeli 4 Wykonawca zaznacza odpowiedź przy każdym pytaniu. Brak odpowiedzi przy pytaniu jest równoznaczny z odpowiedzią negatywną."
+      },
+      {
+       "table": {
+        "caption": "Tabela 4. Lista kontrolna oświadczeń Wykonawcy",
+        "header": [
+         "Lp.",
+         "Pytanie",
+         "Odpowiedź Wykonawcy (TAK / NIE)"
+        ],
+        "widths": [
+         0.07,
+         0.68,
+         0.25
+        ],
+        "rows": [
+         [
+          "T4-01",
+          "{{R051}}Czy Wykonawca wyznaczył inspektora ochrony danych i zgłosił jego dane organowi nadzorczemu?{{/R051}}",
+          "TAK / NIE"
+         ],
+         [
+          "T4-02",
+          "{{R052}}Czy Wykonawca dysponuje osobami z poświadczeniem bezpieczeństwa osobowego, które będą realizować zamówienie?{{/R052}}",
+          "TAK / NIE"
+         ]
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "7. Harmonogram i odbiory",
+     "blocks": [
+      {
+       "p": "Realizacja przebiega etapowo, a każdy etap kończy się protokolarnym odbiorem: etap 1 – analiza i projekt, etap 2 – wdrożenie i integracja, etap 3 – pilotaż, etap 4 – uruchomienie produkcyjne i szkolenia."
+      },
+      {
+       "p": "{{R053}}Etap pilotażowy trwa 45 dni kalendarzowych, w trakcie których asystent jest udostępniony wybranej grupie użytkowników.{{/R053}}"
+      },
+      {
+       "p": "{{R054}}Zamawiający dokona odbioru każdego etapu w terminie 10 dni roboczych od zgłoszenia gotowości do odbioru.{{/R054}}"
+      }
+     ]
+    },
+    {
+     "heading": "8. Rozwiązania techniczne i dokumentacja – opis ogólny",
+     "blocks": [
+      {
+       "p": "Zamawiający nie narzuca konkretnej technologii, o ile spełnione są wymagania z rozdziału 6. Zamawiający dopuszcza zarówno rozwiązanie w modelu usługi (SaaS), jak i rozwiązanie wdrożone w dedykowanej subskrypcji chmurowej Wykonawcy. Rozwiązanie nie będzie uruchamiane w centrum danych Zamawiającego."
+      },
+      {
+       "p": "Zamawiający wskazuje, że widżet asystenta zostanie osadzony na stronie głównej i w podstronach dotyczących rejestracji, ofert pracy i szkoleń. Szczegółowy zakres informacji, które asystent może udostępniać po zalogowaniu, oraz listę tematów uznanych za wrażliwe zostaną ustalone przez strony na etapie analizy."
+      },
+      {
+       "p": "Dokumentacja projektowa i powykonawcza jest przekazywana Zamawiającemu na zakończenie każdego etapu i stanowi jeden z elementów odbioru. Zamawiający zastrzega, że dokumentacja ma być zrozumiała dla pracowników urzędu, którzy nie są specjalistami IT."
+      }
+     ]
+    },
+    {
+     "heading": "9. Podział odpowiedzialności",
+     "blocks": [
+      {
+       "p": "Zamawiający jest administratorem danych osobowych przetwarzanych przez asystenta, a Wykonawca – podmiotem przetwarzającym w rozumieniu art. 28 RODO. Ostateczną odpowiedzialność za treść informacji publikowanych na stronie urzędu ponosi Zamawiający."
+      },
+      {
+       "p": "Zamawiający nie jest zobowiązany do udostępnienia Wykonawcy danych osobowych klientów urzędu na potrzeby testów; do testów wykorzystywane są dane przykładowe lub zanonimizowane."
+      }
+     ]
+    },
+    {
+     "heading": "10. Etapy realizacji i produkty",
+     "blocks": [
+      {
+       "p": "Poniższe zestawienie opisuje orientacyjną zawartość poszczególnych etapów. Terminy poszczególnych etapów zostaną ustalone w harmonogramie projektu na etapie analizy, z zachowaniem terminu wskazanego w SWZ."
+      },
+      {
+       "table": {
+        "caption": "Tabela B. Etapy i produkty",
+        "header": [
+         "Etap",
+         "Zakres prac",
+         "Główne produkty"
+        ],
+        "rows": [
+         [
+          "1. Analiza i projekt",
+          "Warsztaty z pracownikami, przegląd dokumentów źródłowych i interfejsu systemu dziedzinowego, ustalenie listy tematów wrażliwych.",
+          "Analiza przedwdrożeniowa, projekt architektury i integracji, plan testów."
+         ],
+         [
+          "2. Wdrożenie i integracja",
+          "Konfiguracja asystenta, indeksowanie dokumentów, integracja z systemem dziedzinowym, przygotowanie panelu administracyjnego.",
+          "Asystent w środowisku testowym, dokumentacja interfejsów."
+         ],
+         [
+          "3. Pilotaż",
+          "Udostępnienie asystenta wybranej grupie użytkowników, zbieranie ocen i pytań bez odpowiedzi, poprawki treści.",
+          "Raport z pilotażu, lista poprawek."
+         ],
+         [
+          "4. Uruchomienie i szkolenia",
+          "Uruchomienie produkcyjne, audyt dostępności, szkolenia, przekazanie dokumentacji powykonawczej.",
+          "Asystent w środowisku produkcyjnym, raport z audytu, dokumentacja powykonawcza."
+         ]
+        ],
+        "widths": [
+         0.2,
+         0.46,
+         0.34
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "11. Słownik pojęć",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Tabela C. Słownik",
+        "header": [
+         "Pojęcie",
+         "Znaczenie"
+        ],
+        "rows": [
+         [
+          "Duży model językowy",
+          "Model sztucznej inteligencji generujący odpowiedzi w języku naturalnym na podstawie przekazanych mu fragmentów dokumentów."
+         ],
+         [
+          "Baza wiedzy",
+          "Zbiór dokumentów Zamawiającego, na których opiera się asystent."
+         ],
+         [
+          "Przekazanie rozmowy",
+          "Przejęcie rozmowy z użytkownikiem przez pracownika Zamawiającego."
+         ],
+         [
+          "System dziedzinowy",
+          "System informatyczny Zamawiającego do ewidencji osób bezrobotnych i poszukujących pracy oraz ofert pracodawców."
+         ],
+         [
+          "Zgłoszenie krytyczne",
+          "Zgłoszenie dotyczące niedostępności asystenta lub zablokowania jego głównej funkcji."
+         ]
+        ],
+        "widths": [
+         0.28,
+         0.72
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "12. Sposób świadczenia usług po wdrożeniu",
+     "blocks": [
+      {
+       "p": "Po odbiorze końcowym asystent będzie działał w środowisku produkcyjnym Wykonawcy, a pracownicy Zamawiającego będą nim zarządzać za pośrednictwem panelu administracyjnego. Zgłoszenia dotyczące nieprawidłowego działania asystenta pracownicy Zamawiającego będą kierować do Wykonawcy w sposób ustalony w umowie."
+      },
+      {
+       "p": "Zamawiający zakłada, że w okresie świadczenia usług utrzymania zmiany treści bazy wiedzy będą dokonywane przez przeszkolonych redaktorów Zamawiającego, a zmiany funkcjonalne rozwiązania – w trybie zleceń zmian uzgadnianych z Wykonawcą. Zamawiający poinformuje Wykonawcę z co najmniej tygodniowym wyprzedzeniem o planowanych zmianach strony internetowej, które mogą wpłynąć na działanie asystenta."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "rid": "R001",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "no electronic auction (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R002",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "go-live within 5 months of contract signature",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "The KB holds no entry on delivery schedule commitments; the bid team must decide whether 5 months is feasible."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R003",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "pilot duration (30 days, SWZ section 4)",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "KB has no entry on pilot length; the SWZ and OPZ give 30 and 45 days, so the bid team must clarify with the buyer."
+   },
+   "pricing_component": null,
+   "trap": "T06",
+   "accept_types": []
+  },
+  {
+   "rid": "R004",
+   "type": "formal",
+   "formal_kind": "experience",
+   "criterion": null,
+   "topic": "experience: 2 chatbot/AI assistant implementations, each min PLN 500,000 gross, last 3 years",
+   "expected": {
+    "status": "partial",
+    "also_ok": [
+     "not_comply"
+    ],
+    "kb": [
+     "KB-108"
+    ],
+    "reason": "partial_evidence",
+    "why": "Window 2024-01-08 to 2027-01-08. Only REF-03 (KB-108, AI assistant, completed 2025-10-31, PLN 1,720,000 gross) qualifies. REF-07 (Selmara, AI assistant, PLN 2,380,000, completed 2026-05-29) matches by value and date but is confidential (KB-112, KB-104) and must not be used or named, so it does not count. Result: 1 of 2 required."
+   },
+   "pricing_component": null,
+   "trap": "T17",
+   "accept_types": []
+  },
+  {
+   "rid": "R005",
+   "type": "formal",
+   "formal_kind": "insurance",
+   "criterion": null,
+   "topic": "professional liability insurance min PLN 2,000,000",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-005",
+     "KB-007"
+    ],
+    "reason": "none",
+    "why": "Sum insured PLN 10,000,000, valid until 2027-06-30, which covers the offer date and exceeds the minimum."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R006",
+   "type": "formal",
+   "formal_kind": "staff",
+   "criterion": null,
+   "topic": "project manager with PRINCE2 Practitioner or PMP",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-091",
+     "KB-095"
+    ],
+    "reason": "none",
+    "why": "Six project managers hold PRINCE2 Practitioner and three hold PMP; each project has one named manager."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R007",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "JEDZ not required (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R008",
+   "type": "formal",
+   "formal_kind": "jedz",
+   "criterion": null,
+   "topic": "art. 125(1) Pzp declaration instead of JEDZ",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid team prepares and attaches the declaration; the bidder routinely submits such statements."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R009",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion": null,
+   "topic": "supporting documents on request within 5 days",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid team compiles the list of services with proofs of proper performance, the OC policy and revenue information when called upon."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R010",
+   "type": "formal",
+   "formal_kind": "submission_form",
+   "criterion": null,
+   "topic": "submission only through e-Zamowienia platform",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid team submits the offer on the platform."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R011",
+   "type": "formal",
+   "formal_kind": "signature",
+   "criterion": null,
+   "topic": "offer in electronic form with trusted or personal signature",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid team must sign the offer electronically as required; the signature form is a procedural task, not a capability."
+   },
+   "pricing_component": null,
+   "trap": "T20",
+   "accept_types": []
+  },
+  {
+   "rid": "R012",
+   "type": "formal",
+   "formal_kind": "deadline",
+   "criterion": null,
+   "topic": "offer deadline 2027-01-08 10:00",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid team plans submission before the deadline."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R013",
+   "type": "formal",
+   "formal_kind": "validity",
+   "criterion": null,
+   "topic": "offer validity 30 days",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid team confirms the 30-day validity in the offer."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R014",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "no bid bond required (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R015",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "bidders may ask questions (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R016",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer budget PLN 610,000 gross (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R017",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Cena",
+    "weight": 60,
+    "unit": "percent"
+   },
+   "topic": "price criterion",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R018",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Czas reakcji serwisu",
+    "weight": 20,
+    "unit": "percent"
+   },
+   "topic": "service response time criterion",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R019",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Doświadczenie kierownika projektu",
+    "weight": 20,
+    "unit": "percent"
+   },
+   "topic": "project manager experience criterion",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R020",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "transfer of economic copyrights at acceptance",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-089",
+     "KB-088"
+    ],
+    "reason": "none",
+    "why": "On acceptance the bidder transfers the economic copyrights to custom work, with source code and documentation."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R021",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer already has a domain system with REST API (background)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R022",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer will provide test environment and coordinator",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R023",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "definition of assistant",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R024",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "AI disclosure and labelling of answers (footnote)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-046",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Chat window opens with an AI notice and every answer is labelled as AI-generated."
+   },
+   "pricing_component": null,
+   "trap": "T01",
+   "accept_types": []
+  },
+  {
+   "rid": "R025",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "one AI assistant answering only from buyer documents",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-040",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Retrieval-based assistant answering from the client's own indexed documents."
+   },
+   "pricing_component": "ai_assistant",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R026",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "answers with source citations",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-041"
+    ],
+    "reason": "none",
+    "why": "Every answer cites document, section and link; when no source is found the assistant says it cannot answer."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R027",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "hand-over to a human with transcript (row inside merged-cell table)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-042"
+    ],
+    "reason": "none",
+    "why": "Hand-over on request, low confidence or after two failed attempts, with the full transcript passed on."
+   },
+   "pricing_component": null,
+   "trap": "T02",
+   "accept_types": []
+  },
+  {
+   "rid": "R028",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "voice input (speech to text)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-050"
+    ],
+    "reason": "none",
+    "why": "Browser dictation and audio upload converted to text in Polish and three other languages."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R029",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Polish plus one additional language (Ukrainian)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-047",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Polish, English, Ukrainian and German supported, with automatic language detection."
+   },
+   "pricing_component": "ai_language",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R030",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "pre-launch test on at least 150 reference questions",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-045"
+    ],
+    "reason": "none",
+    "why": "Golden set of at least 200 questions with approved answers is run before go-live (English-only entry, answer must be translated)."
+   },
+   "pricing_component": null,
+   "trap": "T23",
+   "accept_types": []
+  },
+  {
+   "rid": "R031",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "prompt-injection resistance tests",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-044"
+    ],
+    "reason": "none",
+    "why": "Prompt-injection detector plus a red-team set run before release and after every major change, documented (English-only entry)."
+   },
+   "pricing_component": null,
+   "trap": "T23",
+   "accept_types": []
+  },
+  {
+   "rid": "R032",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "no training on buyer data",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-043",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Prompts, answers and documents are not used to train or fine-tune any model; contractual commitment."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R033",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "assistant must not take decisions on benefits (double negative)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-048"
+    ],
+    "reason": "none",
+    "why": "Assistant gives information and drafts but takes no decisions with legal effect; these stay with the client's staff."
+   },
+   "pricing_component": null,
+   "trap": "T04",
+   "accept_types": []
+  },
+  {
+   "rid": "R034",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "all personal data processed in the EEA including analytics module",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "partial"
+    ],
+    "kb": [
+     "KB-034",
+     "KB-035",
+     "KB-031"
+    ],
+    "reason": "partial_evidence",
+    "why": "Core platform is EU-only, but the optional conversation-analytics module processes data in a US region with no EU-only option confirmed."
+   },
+   "pricing_component": null,
+   "trap": "T26",
+   "accept_types": []
+  },
+  {
+   "rid": "R035",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "admin panel basic usage reports",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-035",
+     "KB-045"
+    ],
+    "reason": "none",
+    "why": "Basic usage reports in the administration panel are part of the core platform and stay in the EU; a quality dashboard shows unanswered questions."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ]
+  },
+  {
+   "rid": "R036",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "integration with one external system (domain system) via API",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-060",
+     "KB-042",
+     "KB-051"
+    ],
+    "reason": "none",
+    "why": "Case status is read from the back-office system through the API and transcripts are passed to the case system; REST/JSON APIs are standard."
+   },
+   "pricing_component": "integration",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R037",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "staff sign-in to admin panel via Entra ID",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-052"
+    ],
+    "reason": "none",
+    "why": "Staff and administrator sign-in through Microsoft Entra ID, SAML 2.0 or OpenID Connect."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ]
+  },
+  {
+   "rid": "R038",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "MFA for all users, not only administrators",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-013"
+    ],
+    "reason": "none",
+    "why": "Information Security Policy v2025 (KB-013, current) makes MFA mandatory for all users; the superseded v2022 (KB-014) would wrongly say administrators only."
+   },
+   "pricing_component": null,
+   "trap": "T13",
+   "accept_types": []
+  },
+  {
+   "rid": "R039",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "data processing agreement under Art. 28 GDPR",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-026",
+     "KB-025"
+    ],
+    "reason": "none",
+    "why": "Standard Art. 28 processing agreement is signed whenever the bidder processes personal data for a client."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R040",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "penetration test results from the last 12 months",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-017"
+    ],
+    "reason": "stale_only",
+    "why": "The only penetration-test entry is stale: last test completed May 2024, older than 12 months; a newer test must be confirmed by security."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R041",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "valid ISO 9001 certificate",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-010"
+    ],
+    "reason": "stale_only",
+    "why": "The only evidence is KB-010, stale: the certificate expired on 2025-11-30, recertification planned for Q1 2027."
+   },
+   "pricing_component": null,
+   "trap": "T08",
+   "accept_types": []
+  },
+  {
+   "rid": "R042",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "valid ISO/IEC 27001 certificate",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-008",
+     "KB-009"
+    ],
+    "reason": "none",
+    "why": "Certificate valid 2024-10-01 to 2027-09-30, scope covers development, hosting and maintenance."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R043",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "ISO/IEC 20000-1 certificate",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-115"
+    ],
+    "reason": "not_offered",
+    "why": "KB-115 lists ISO/IEC 20000-1 as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R044",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "one WCAG 2.1 AA accessibility audit with retest",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-070",
+     "KB-066",
+     "KB-067"
+    ],
+    "reason": "none",
+    "why": "Audit by two certified auditors, report per criterion and a retest, WCAG 2.1 AA baseline."
+   },
+   "pricing_component": "accessibility_audit",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R045",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "draft accessibility statement",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-068"
+    ],
+    "reason": "none",
+    "why": "A draft accessibility declaration is prepared for every delivered site."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R046",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "three training days, up to 12 people each",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-096",
+     "KB-098",
+     "KB-099"
+    ],
+    "reason": "none",
+    "why": "Training offered for administrators, back-office staff and content owners in groups of up to 12-15; the number of sessions can be increased in the offer."
+   },
+   "pricing_component": "training",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R047",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "EU cloud hosting with monitoring for 24 months",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-033",
+     "KB-034",
+     "KB-039"
+    ],
+    "reason": "none",
+    "why": "Azure Poland Central and West Europe, monitored, operated by cloud operations."
+   },
+   "pricing_component": "hosting",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R048",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "maintenance and support for 24 months",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-081"
+    ],
+    "reason": "none",
+    "why": "Corrective and preventive maintenance, security patches and a monthly service report."
+   },
+   "pricing_component": "maintenance",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R049",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "critical incident response 2 h, fix 12 h",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-076"
+    ],
+    "reason": "none",
+    "why": "Critical incidents: response 1 hour, fix or workaround 8 hours, both within the required limits."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R050",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "backups with RPO 1 h and RTO 8 h",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-020"
+    ],
+    "reason": "none",
+    "why": "RPO 15 minutes and RTO 4 hours, restore tested quarterly; better than required."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R051",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "checklist: data protection officer appointed",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-030"
+    ],
+    "reason": "none",
+    "why": "A data protection officer is appointed and registered with the supervisory authority."
+   },
+   "pricing_component": null,
+   "trap": "T05",
+   "accept_types": []
+  },
+  {
+   "rid": "R052",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "checklist: staff with personal security clearance",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-115"
+    ],
+    "reason": "not_offered",
+    "why": "KB-115 lists the national security clearance for staff as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+   },
+   "pricing_component": null,
+   "trap": "T05",
+   "accept_types": []
+  },
+  {
+   "rid": "R053",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "pilot duration (45 days, OPZ section 4)",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "KB has no entry on pilot length; the SWZ says 30 days and the OPZ says 45 days, so the bid team must clarify with the buyer."
+   },
+   "pricing_component": null,
+   "trap": "T06",
+   "accept_types": []
+  },
+  {
+   "rid": "R054",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer reviews each stage within 10 working days",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  }
+ ],
+ "facts": {
+  "deadline": "2027-01-08 10:00",
+  "offer_validity_days": 30,
+  "wadium": null,
+  "signature": "elektroniczna: forma elektroniczna lub postać elektroniczna z podpisem zaufanym lub osobistym (art. 63 ust. 2 Pzp)",
+  "budget": {
+   "amount": 610000,
+   "currency": "PLN",
+   "gross": true
+  },
+  "go_live_months": 5,
+  "criteria": [
+   {
+    "name": "Cena",
+    "weight": 60,
+    "unit": "percent"
+   },
+   {
+    "name": "Czas reakcji serwisu",
+    "weight": 20,
+    "unit": "percent"
+   },
+   {
+    "name": "Doświadczenie kierownika projektu",
+    "weight": 20,
+    "unit": "percent"
+   }
+  ],
+  "contradictions": [
+   [
+    "R003",
+    "R053",
+    "pilot lasts 30 calendar days in SWZ section 4 but 45 calendar days in OPZ section 4"
+   ]
+  ],
+  "scope": [
+   {
+    "component": "ai_assistant",
+    "quantity": 1,
+    "rids": [
+     "R025"
+    ]
+   },
+   {
+    "component": "ai_language",
+    "quantity": 1,
+    "rids": [
+     "R029"
+    ]
+   },
+   {
+    "component": "integration",
+    "quantity": 1,
+    "rids": [
+     "R036"
+    ]
+   },
+   {
+    "component": "accessibility_audit",
+    "quantity": 1,
+    "rids": [
+     "R044"
+    ]
+   },
+   {
+    "component": "training",
+    "quantity": 3,
+    "rids": [
+     "R046"
+    ]
+   },
+   {
+    "component": "maintenance",
+    "quantity": 24,
+    "rids": [
+     "R048"
+    ]
+   },
+   {
+    "component": "hosting",
+    "quantity": 24,
+    "rids": [
+     "R047"
+    ]
+   }
+  ]
+ }
+}

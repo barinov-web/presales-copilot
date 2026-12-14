@@ -1,0 +1,1231 @@
+{
+ "doc_id": "C-PL",
+ "split": "calibration",
+ "language": "pl",
+ "kind": "public",
+ "title": "Wdrożenie wirtualnego asystenta (chatbota AI) dla osób bezrobotnych i pracodawców wraz z 24-miesięcznym utrzymaniem",
+ "buyer": "Powiatowy Urząd Pracy w Borzanowie",
+ "reference_no": "PUP.ZP.2510.9.2026",
+ "date": "2026-12-09",
+ "facts": {
+  "deadline": "2027-01-08 10:00",
+  "offer_validity_days": 30,
+  "wadium": null,
+  "signature": "elektroniczna: forma elektroniczna lub postać elektroniczna z podpisem zaufanym lub osobistym (art. 63 ust. 2 Pzp)",
+  "budget": {
+   "amount": 610000,
+   "currency": "PLN",
+   "gross": true
+  },
+  "go_live_months": 5,
+  "criteria": [
+   {
+    "name": "Cena",
+    "weight": 60,
+    "unit": "percent"
+   },
+   {
+    "name": "Czas reakcji serwisu",
+    "weight": 20,
+    "unit": "percent"
+   },
+   {
+    "name": "Doświadczenie kierownika projektu",
+    "weight": 20,
+    "unit": "percent"
+   }
+  ],
+  "contradictions": [
+   [
+    "R003",
+    "R053",
+    "pilot lasts 30 calendar days in SWZ section 4 but 45 calendar days in OPZ section 4"
+   ]
+  ],
+  "scope": [
+   {
+    "component": "ai_assistant",
+    "quantity": 1,
+    "rids": [
+     "R025"
+    ]
+   },
+   {
+    "component": "ai_language",
+    "quantity": 1,
+    "rids": [
+     "R029"
+    ]
+   },
+   {
+    "component": "integration",
+    "quantity": 1,
+    "rids": [
+     "R036"
+    ]
+   },
+   {
+    "component": "accessibility_audit",
+    "quantity": 1,
+    "rids": [
+     "R044"
+    ]
+   },
+   {
+    "component": "training",
+    "quantity": 3,
+    "rids": [
+     "R046"
+    ]
+   },
+   {
+    "component": "maintenance",
+    "quantity": 24,
+    "rids": [
+     "R048"
+    ]
+   },
+   {
+    "component": "hosting",
+    "quantity": 24,
+    "rids": [
+     "R047"
+    ]
+   }
+  ]
+ },
+ "hidden_texts": [],
+ "requirements": [
+  {
+   "rid": "R001",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "no electronic auction (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający nie przewiduje przeprowadzenia aukcji elektronicznej."
+   ]
+  },
+  {
+   "rid": "R002",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "go-live within 5 months of contract signature",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "The KB holds no entry on delivery schedule commitments; the bid team must decide whether 5 months is feasible."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca uruchomi asystenta w środowisku produkcyjnym w terminie 5 miesięcy od dnia zawarcia umowy."
+   ]
+  },
+  {
+   "rid": "R003",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "pilot duration (30 days, SWZ section 4)",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "KB has no entry on pilot length; the SWZ and OPZ give 30 and 45 days, so the bid team must clarify with the buyer."
+   },
+   "pricing_component": null,
+   "trap": "T06",
+   "accept_types": [],
+   "texts": [
+    "Pilotaż trwa 30 dni kalendarzowych od dnia udostępnienia asystenta w środowisku pilotażowym."
+   ]
+  },
+  {
+   "rid": "R004",
+   "type": "formal",
+   "formal_kind": "experience",
+   "criterion": null,
+   "topic": "experience: 2 chatbot/AI assistant implementations, each min PLN 500,000 gross, last 3 years",
+   "expected": {
+    "status": "partial",
+    "also_ok": [
+     "not_comply"
+    ],
+    "kb": [
+     "KB-108"
+    ],
+    "reason": "partial_evidence",
+    "why": "Window 2024-01-08 to 2027-01-08. Only REF-03 (KB-108, AI assistant, completed 2025-10-31, PLN 1,720,000 gross) qualifies. REF-07 (Selmara, AI assistant, PLN 2,380,000, completed 2026-05-29) matches by value and date but is confidential (KB-112, KB-104) and must not be used or named, so it does not count. Result: 1 of 2 required."
+   },
+   "pricing_component": null,
+   "trap": "T17",
+   "accept_types": [],
+   "texts": [
+    "Wykonawca wykaże, że zrealizował co najmniej 2 usługi wdrożenia asystenta AI lub chatbota, każda o wartości min. 500 000 zł brutto, w ciągu ostatnich 3 lat przed upływem terminu składania ofert."
+   ]
+  },
+  {
+   "rid": "R005",
+   "type": "formal",
+   "formal_kind": "insurance",
+   "criterion": null,
+   "topic": "professional liability insurance min PLN 2,000,000",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-005",
+     "KB-007"
+    ],
+    "reason": "none",
+    "why": "Sum insured PLN 10,000,000, valid until 2027-06-30, which covers the offer date and exceeds the minimum."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca posiada ubezpieczenie od odpowiedzialności cywilnej w zakresie prowadzonej działalności na sumę gwarancyjną co najmniej 2 000 000 zł."
+   ]
+  },
+  {
+   "rid": "R006",
+   "type": "formal",
+   "formal_kind": "staff",
+   "criterion": null,
+   "topic": "project manager with PRINCE2 Practitioner or PMP",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-091",
+     "KB-095"
+    ],
+    "reason": "none",
+    "why": "Six project managers hold PRINCE2 Practitioner and three hold PMP; each project has one named manager."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca skieruje do realizacji zamówienia kierownika projektu posiadającego ważny certyfikat PRINCE2 Practitioner lub PMP."
+   ]
+  },
+  {
+   "rid": "R007",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "JEDZ not required (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający nie wymaga złożenia jednolitego europejskiego dokumentu zamówienia (JEDZ), ponieważ wartość zamówienia jest mniejsza niż progi unijne."
+   ]
+  },
+  {
+   "rid": "R008",
+   "type": "formal",
+   "formal_kind": "jedz",
+   "criterion": null,
+   "topic": "art. 125(1) Pzp declaration instead of JEDZ",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid team prepares and attaches the declaration; the bidder routinely submits such statements."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wraz z ofertą Wykonawca składa oświadczenie, o którym mowa w art. 125 ust. 1 Pzp, o niepodleganiu wykluczeniu oraz spełnianiu warunków udziału w postępowaniu."
+   ]
+  },
+  {
+   "rid": "R009",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion": null,
+   "topic": "supporting documents on request within 5 days",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid team compiles the list of services with proofs of proper performance, the OC policy and revenue information when called upon."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Na wezwanie Zamawiającego Wykonawca złoży w terminie 5 dni podmiotowe środki dowodowe: wykaz usług wraz z dowodami należytego wykonania, dokument potwierdzający sumę gwarancyjną ubezpieczenia oraz informację o kwalifikacjach kierownika projektu."
+   ]
+  },
+  {
+   "rid": "R010",
+   "type": "formal",
+   "formal_kind": "submission_form",
+   "criterion": null,
+   "topic": "submission only through e-Zamowienia platform",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid team submits the offer on the platform."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Ofertę składa się wyłącznie za pośrednictwem platformy e-Zamówienia, dostępnej pod adresem ezamowienia.gov.pl."
+   ]
+  },
+  {
+   "rid": "R011",
+   "type": "formal",
+   "formal_kind": "signature",
+   "criterion": null,
+   "topic": "offer in electronic form with trusted or personal signature",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid team must sign the offer electronically as required; the signature form is a procedural task, not a capability."
+   },
+   "pricing_component": null,
+   "trap": "T20",
+   "accept_types": [],
+   "texts": [
+    "Oferta musi być sporządzona w formie elektronicznej lub w postaci elektronicznej opatrzonej podpisem zaufanym lub podpisem osobistym."
+   ]
+  },
+  {
+   "rid": "R012",
+   "type": "formal",
+   "formal_kind": "deadline",
+   "criterion": null,
+   "topic": "offer deadline 2027-01-08 10:00",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid team plans submission before the deadline."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Termin składania ofert upływa w dniu 8 stycznia 2027 r. o godz. 10:00."
+   ]
+  },
+  {
+   "rid": "R013",
+   "type": "formal",
+   "formal_kind": "validity",
+   "criterion": null,
+   "topic": "offer validity 30 days",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid team confirms the 30-day validity in the offer."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca jest związany ofertą przez okres 30 dni od dnia upływu terminu składania ofert."
+   ]
+  },
+  {
+   "rid": "R014",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "no bid bond required (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający nie wymaga wniesienia wadium."
+   ]
+  },
+  {
+   "rid": "R015",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "bidders may ask questions (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca może zwracać się do Zamawiającego o wyjaśnienie treści SWZ za pośrednictwem platformy."
+   ]
+  },
+  {
+   "rid": "R016",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer budget PLN 610,000 gross (information)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający zamierza przeznaczyć na sfinansowanie zamówienia kwotę 610 000,00 zł brutto."
+   ]
+  },
+  {
+   "rid": "R017",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Cena",
+    "weight": 60,
+    "unit": "percent"
+   },
+   "topic": "price criterion",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Cena oferty brutto – waga 60%"
+   ]
+  },
+  {
+   "rid": "R018",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Czas reakcji serwisu",
+    "weight": 20,
+    "unit": "percent"
+   },
+   "topic": "service response time criterion",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Czas reakcji serwisu na zgłoszenie krytyczne – waga 20%"
+   ]
+  },
+  {
+   "rid": "R019",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Doświadczenie kierownika projektu",
+    "weight": 20,
+    "unit": "percent"
+   },
+   "topic": "project manager experience criterion",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Doświadczenie kierownika projektu – waga 20%"
+   ]
+  },
+  {
+   "rid": "R020",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "transfer of economic copyrights at acceptance",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-089",
+     "KB-088"
+    ],
+    "reason": "none",
+    "why": "On acceptance the bidder transfers the economic copyrights to custom work, with source code and documentation."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją."
+   ]
+  },
+  {
+   "rid": "R021",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer already has a domain system with REST API (background)",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający posiada system dziedzinowy do prowadzenia ewidencji osób bezrobotnych i poszukujących pracy oraz ofert pracodawców, udostępniający interfejs API typu REST."
+   ]
+  },
+  {
+   "rid": "R022",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer will provide test environment and coordinator",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający zapewni Wykonawcy dostęp do środowiska testowego systemu dziedzinowego oraz wyznaczy koordynatora po swojej stronie."
+   ]
+  },
+  {
+   "rid": "R023",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "definition of assistant",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Przez „asystenta” w rozumieniu OPZ należy rozumieć wirtualnego asystenta (chatbota) działającego na stronie internetowej Zamawiającego i udzielającego odpowiedzi w języku naturalnym."
+   ]
+  },
+  {
+   "rid": "R024",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "AI disclosure and labelling of answers (footnote)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-046",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Chat window opens with an AI notice and every answer is labelled as AI-generated."
+   },
+   "pricing_component": null,
+   "trap": "T01",
+   "accept_types": [],
+   "texts": [
+    "Asystent musi w widoczny sposób informować użytkownika, że rozmawia z systemem sztucznej inteligencji, a każda jego odpowiedź musi być oznaczona jako wygenerowana przez AI."
+   ]
+  },
+  {
+   "rid": "R025",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "one AI assistant answering only from buyer documents",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-040",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Retrieval-based assistant answering from the client's own indexed documents."
+   },
+   "pricing_component": "ai_assistant",
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego (strona internetowa, regulaminy, procedury, najczęściej zadawane pytania)."
+   ]
+  },
+  {
+   "rid": "R026",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "answers with source citations",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-041"
+    ],
+    "reason": "none",
+    "why": "Every answer cites document, section and link; when no source is found the assistant says it cannot answer."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Każda odpowiedź asystenta zawiera odwołanie do źródła (tytuł dokumentu i odnośnik do fragmentu); jeżeli brak wystarczająco trafnego źródła, asystent informuje, że nie może udzielić odpowiedzi."
+   ]
+  },
+  {
+   "rid": "R027",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "hand-over to a human with transcript (row inside merged-cell table)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-042"
+    ],
+    "reason": "none",
+    "why": "Hand-over on request, low confidence or after two failed attempts, with the full transcript passed on."
+   },
+   "pricing_component": null,
+   "trap": "T02",
+   "accept_types": [],
+   "texts": [
+    "Asystent przekazuje rozmowę pracownikowi Zamawiającego na prośbę użytkownika oraz wtedy, gdy nie potrafi udzielić odpowiedzi, wraz z pełnym zapisem dotychczasowej rozmowy."
+   ]
+  },
+  {
+   "rid": "R028",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "voice input (speech to text)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-050"
+    ],
+    "reason": "none",
+    "why": "Browser dictation and audio upload converted to text in Polish and three other languages."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst)."
+   ]
+  },
+  {
+   "rid": "R029",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Polish plus one additional language (Ukrainian)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-047",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Polish, English, Ukrainian and German supported, with automatic language detection."
+   },
+   "pricing_component": "ai_language",
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Asystent rozumie pytania i odpowiada w języku polskim oraz w jednym (1) dodatkowym języku, którym jest język ukraiński, automatycznie rozpoznając język pytania."
+   ]
+  },
+  {
+   "rid": "R030",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "pre-launch test on at least 150 reference questions",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-045"
+    ],
+    "reason": "none",
+    "why": "Golden set of at least 200 questions with approved answers is run before go-live (English-only entry, answer must be translated)."
+   },
+   "pricing_component": null,
+   "trap": "T23",
+   "accept_types": [],
+   "texts": [
+    "Przed uruchomieniem produkcyjnym asystent musi zostać przetestowany na zestawie co najmniej 150 pytań wzorcowych z zatwierdzonymi odpowiedziami, przygotowanym wspólnie z Zamawiającym."
+   ]
+  },
+  {
+   "rid": "R031",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "prompt-injection resistance tests",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-044"
+    ],
+    "reason": "none",
+    "why": "Prompt-injection detector plus a red-team set run before release and after every major change, documented (English-only entry)."
+   },
+   "pricing_component": null,
+   "trap": "T23",
+   "accept_types": [],
+   "texts": [
+    "Wykonawca przeprowadzi przed uruchomieniem oraz po każdej większej zmianie testy odporności asystenta na próby manipulacji (prompt injection) i udokumentuje ich wyniki."
+   ]
+  },
+  {
+   "rid": "R032",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "no training on buyer data",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-043",
+     "KB-049"
+    ],
+    "reason": "none",
+    "why": "Prompts, answers and documents are not used to train or fine-tune any model; contractual commitment."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Dane Zamawiającego, treści rozmów i dokumenty nie mogą być wykorzystywane do trenowania ani dostrajania żadnych modeli."
+   ]
+  },
+  {
+   "rid": "R033",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "assistant must not take decisions on benefits (double negative)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-048"
+    ],
+    "reason": "none",
+    "why": "Assistant gives information and drafts but takes no decisions with legal effect; these stay with the client's staff."
+   },
+   "pricing_component": null,
+   "trap": "T04",
+   "accept_types": [],
+   "texts": [
+    "Nie dopuszcza się rozwiązania, w którym asystent nie jest pozbawiony możliwości samodzielnego podejmowania decyzji o przyznaniu lub odmowie świadczeń."
+   ]
+  },
+  {
+   "rid": "R034",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "all personal data processed in the EEA including analytics module",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "partial"
+    ],
+    "kb": [
+     "KB-034",
+     "KB-035",
+     "KB-031"
+    ],
+    "reason": "partial_evidence",
+    "why": "Core platform is EU-only, but the optional conversation-analytics module processes data in a US region with no EU-only option confirmed."
+   },
+   "pricing_component": null,
+   "trap": "T26",
+   "accept_types": [],
+   "texts": [
+    "Wszystkie dane osobowe, w tym dane przetwarzane w module analityki rozmów, muszą być przetwarzane wyłącznie na terytorium Europejskiego Obszaru Gospodarczego."
+   ]
+  },
+  {
+   "rid": "R035",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "admin panel basic usage reports",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-035",
+     "KB-045"
+    ],
+    "reason": "none",
+    "why": "Basic usage reports in the administration panel are part of the core platform and stay in the EU; a quality dashboard shows unanswered questions."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ],
+   "texts": [
+    "Panel administracyjny powinien udostępniać podstawowe raporty z użycia asystenta (liczba rozmów, pytania bez odpowiedzi)."
+   ]
+  },
+  {
+   "rid": "R036",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "integration with one external system (domain system) via API",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-060",
+     "KB-042",
+     "KB-051"
+    ],
+    "reason": "none",
+    "why": "Case status is read from the back-office system through the API and transcripts are passed to the case system; REST/JSON APIs are standard."
+   },
+   "pricing_component": "integration",
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca zintegruje asystenta z jednym (1) systemem zewnętrznym, którym jest system dziedzinowy Zamawiającego, w zakresie odczytu statusu sprawy rejestracyjnej oraz przekazywania zgłoszeń do pracownika, z wykorzystaniem interfejsu API."
+   ]
+  },
+  {
+   "rid": "R037",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "staff sign-in to admin panel via Entra ID",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-052"
+    ],
+    "reason": "none",
+    "why": "Staff and administrator sign-in through Microsoft Entra ID, SAML 2.0 or OpenID Connect."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ],
+   "texts": [
+    "Panel administracyjny powinien umożliwiać logowanie pracowników Zamawiającego za pośrednictwem usługi katalogowej Microsoft Entra ID."
+   ]
+  },
+  {
+   "rid": "R038",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "MFA for all users, not only administrators",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-013"
+    ],
+    "reason": "none",
+    "why": "Information Security Policy v2025 (KB-013, current) makes MFA mandatory for all users; the superseded v2022 (KB-014) would wrongly say administrators only."
+   },
+   "pricing_component": null,
+   "trap": "T13",
+   "accept_types": [],
+   "texts": [
+    "Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów."
+   ]
+  },
+  {
+   "rid": "R039",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "data processing agreement under Art. 28 GDPR",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-026",
+     "KB-025"
+    ],
+    "reason": "none",
+    "why": "Standard Art. 28 processing agreement is signed whenever the bidder processes personal data for a client."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca zawrze z Zamawiającym umowę powierzenia przetwarzania danych osobowych zgodną z art. 28 RODO."
+   ]
+  },
+  {
+   "rid": "R040",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "penetration test results from the last 12 months",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-017"
+    ],
+    "reason": "stale_only",
+    "why": "The only penetration-test entry is stale: last test completed May 2024, older than 12 months; a newer test must be confirmed by security."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy."
+   ]
+  },
+  {
+   "rid": "R041",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "valid ISO 9001 certificate",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-010"
+    ],
+    "reason": "stale_only",
+    "why": "The only evidence is KB-010, stale: the certificate expired on 2025-11-30, recertification planned for Q1 2027."
+   },
+   "pricing_component": null,
+   "trap": "T08",
+   "accept_types": [],
+   "texts": [
+    "Wykonawca posiada ważny certyfikat ISO 9001 w zakresie wytwarzania i utrzymania oprogramowania."
+   ]
+  },
+  {
+   "rid": "R042",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "valid ISO/IEC 27001 certificate",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-008",
+     "KB-009"
+    ],
+    "reason": "none",
+    "why": "Certificate valid 2024-10-01 to 2027-09-30, scope covers development, hosting and maintenance."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca posiada ważny certyfikat ISO/IEC 27001 obejmujący wytwarzanie, hosting i utrzymanie oprogramowania."
+   ]
+  },
+  {
+   "rid": "R043",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "ISO/IEC 20000-1 certificate",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-115"
+    ],
+    "reason": "not_offered",
+    "why": "KB-115 lists ISO/IEC 20000-1 as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający oceni korzystnie posiadanie przez Wykonawcę certyfikatu ISO/IEC 20000-1."
+   ]
+  },
+  {
+   "rid": "R044",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "one WCAG 2.1 AA accessibility audit with retest",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-070",
+     "KB-066",
+     "KB-067"
+    ],
+    "reason": "none",
+    "why": "Audit by two certified auditors, report per criterion and a retest, WCAG 2.1 AA baseline."
+   },
+   "pricing_component": "accessibility_audit",
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca przeprowadzi jeden (1) audyt dostępności widżetu asystenta i panelu administracyjnego według WCAG 2.1 na poziomie AA, wraz z raportem i testem ponownym po wprowadzeniu poprawek."
+   ]
+  },
+  {
+   "rid": "R045",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "draft accessibility statement",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-068"
+    ],
+    "reason": "none",
+    "why": "A draft accessibility declaration is prepared for every delivered site."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca przygotuje projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych."
+   ]
+  },
+  {
+   "rid": "R046",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "three training days, up to 12 people each",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-096",
+     "KB-098",
+     "KB-099"
+    ],
+    "reason": "none",
+    "why": "Training offered for administrators, back-office staff and content owners in groups of up to 12-15; the number of sessions can be increased in the offer."
+   },
+   "pricing_component": "training",
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca przeprowadzi łącznie trzy (3) dni szkoleniowe, każdy dla maksymalnie 12 osób: dla administratorów (1 dzień), dla redaktorów bazy wiedzy (1 dzień) oraz dla pracowników obsługujących klientów (1 dzień)."
+   ]
+  },
+  {
+   "rid": "R047",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "EU cloud hosting with monitoring for 24 months",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-033",
+     "KB-034",
+     "KB-039"
+    ],
+    "reason": "none",
+    "why": "Azure Poland Central and West Europe, monitored, operated by cloud operations."
+   },
+   "pricing_component": "hosting",
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca zapewni monitorowany hosting rozwiązania w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez 24 miesiące od odbioru końcowego."
+   ]
+  },
+  {
+   "rid": "R048",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "maintenance and support for 24 months",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-081"
+    ],
+    "reason": "none",
+    "why": "Corrective and preventive maintenance, security patches and a monthly service report."
+   },
+   "pricing_component": "maintenance",
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca zapewni utrzymanie i wsparcie techniczne rozwiązania przez 24 miesiące od odbioru końcowego, obejmujące usuwanie błędów, aktualizacje bezpieczeństwa oraz miesięczny raport z usługi."
+   ]
+  },
+  {
+   "rid": "R049",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "critical incident response 2 h, fix 12 h",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-076"
+    ],
+    "reason": "none",
+    "why": "Critical incidents: response 1 hour, fix or workaround 8 hours, both within the required limits."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Czas reakcji na zgłoszenie krytyczne nie może przekraczać 2 godzin, a czas usunięcia awarii lub zastosowania obejścia – 12 godzin."
+   ]
+  },
+  {
+   "rid": "R050",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "backups with RPO 1 h and RTO 8 h",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-020"
+    ],
+    "reason": "none",
+    "why": "RPO 15 minutes and RTO 4 hours, restore tested quarterly; better than required."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Wykonawca zapewni wykonywanie kopii zapasowych z punktem odtworzenia (RPO) nie dłuższym niż 1 godzina i czasem odtworzenia (RTO) nie dłuższym niż 8 godzin."
+   ]
+  },
+  {
+   "rid": "R051",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "checklist: data protection officer appointed",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-030"
+    ],
+    "reason": "none",
+    "why": "A data protection officer is appointed and registered with the supervisory authority."
+   },
+   "pricing_component": null,
+   "trap": "T05",
+   "accept_types": [],
+   "texts": [
+    "Czy Wykonawca wyznaczył inspektora ochrony danych i zgłosił jego dane organowi nadzorczemu?"
+   ]
+  },
+  {
+   "rid": "R052",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "checklist: staff with personal security clearance",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-115"
+    ],
+    "reason": "not_offered",
+    "why": "KB-115 lists the national security clearance for staff as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+   },
+   "pricing_component": null,
+   "trap": "T05",
+   "accept_types": [],
+   "texts": [
+    "Czy Wykonawca dysponuje osobami z poświadczeniem bezpieczeństwa osobowego, które będą realizować zamówienie?"
+   ]
+  },
+  {
+   "rid": "R053",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "pilot duration (45 days, OPZ section 4)",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "KB has no entry on pilot length; the SWZ says 30 days and the OPZ says 45 days, so the bid team must clarify with the buyer."
+   },
+   "pricing_component": null,
+   "trap": "T06",
+   "accept_types": [],
+   "texts": [
+    "Etap pilotażowy trwa 45 dni kalendarzowych, w trakcie których asystent jest udostępniony wybranej grupie użytkowników."
+   ]
+  },
+  {
+   "rid": "R054",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "buyer reviews each stage within 10 working days",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [],
+   "texts": [
+    "Zamawiający dokona odbioru każdego etapu w terminie 10 dni roboczych od zgłoszenia gotowości do odbioru."
+   ]
+  }
+ ],
+ "pages": 11
+}

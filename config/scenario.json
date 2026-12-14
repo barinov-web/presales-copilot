@@ -1,0 +1,13 @@
+{
+  "_note": "Names of the fictional organisations. Source texts use the placeholders; the generator fills them in. Each name was searched on the web on 2026-12-14 (no company or town of that exact name found); see the README, About this project.",
+  "COMPANY": "Brzask Software",
+  "COMPANY_FULL": "Brzask Software sp. z o.o.",
+  "TOWN": "Lipnogród",
+  "TOWN_GEN": "Lipnogrodu",
+  "TOWN_LOC": "Lipnogrodzie",
+  "TOWN2": "Borzanów",
+  "TOWN2_GEN": "Borzanowa",
+  "TOWN2_LOC": "Borzanowie",
+  "BUYER_EN": "Vantrell Logistics",
+  "INSURER": "Ambrel Insurance"
+}

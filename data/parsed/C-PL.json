@@ -1,0 +1,4376 @@
+{
+ "doc_id": "C-PL",
+ "pages": 11,
+ "page_size": [
+  595.2756,
+  841.8898
+ ],
+ "blocks": [
+  {
+   "id": "p01-01",
+   "page": 1,
+   "kind": "heading",
+   "text": "Wdrożenie wirtualnego asystenta (chatbota AI) dla osób bezrobotnych i pracodawców wraz z 24-miesięcznym utrzymaniem",
+   "bbox": [
+    62.7,
+    66.3,
+    495.3,
+    119.3
+   ]
+  },
+  {
+   "id": "p01-02",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Powiatowy Urząd Pracy w Borzanowie · PUP.ZP.2510.9.2026 · 2026-12-09",
+   "bbox": [
+    62.7,
+    128.1,
+    431.3,
+    138.1
+   ]
+  },
+  {
+   "id": "p01-03",
+   "page": 1,
+   "kind": "heading",
+   "text": "Specyfikacja Warunków Zamówienia (SWZ)",
+   "bbox": [
+    62.7,
+    156.7,
+    367.3,
+    169.2
+   ]
+  },
+  {
+   "id": "p01-04",
+   "page": 1,
+   "kind": "heading",
+   "text": "1. Informacje o Zamawiającym",
+   "bbox": [
+    62.7,
+    182.2,
+    245.0,
+    192.8
+   ]
+  },
+  {
+   "id": "p01-05",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Zamawiającym jest Powiatowy Urząd Pracy w Borzanowie, jednostka sektora finansów publicznych, zwany dalej Zamawiającym. Postępowanie prowadzi komisja przetargowa działająca przy Wydziale Zamówień Publicznych. Wszelkie informacje o postępowaniu są publikowane na platformie e-Zamówienia (ezamowienia.gov.pl), w miejscu publikacji ogłoszenia o zamówieniu.",
+   "bbox": [
+    62.7,
+    201.0,
+    532.6,
+    263.4
+   ]
+  },
+  {
+   "id": "p01-06",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Osobą wyznaczoną do kontaktu w sprawach formalnych jest pracownik Wydziału Zamówień Publicznych. Komunikacja między Zamawiającym a Wykonawcami odbywa się za pośrednictwem platformy e-Zamówienia.",
+   "bbox": [
+    62.7,
+    272.0,
+    532.6,
+    308.0
+   ]
+  },
+  {
+   "id": "p01-07",
+   "page": 1,
+   "kind": "heading",
+   "text": "2. Podstawa prawna i definicje",
+   "bbox": [
+    62.7,
+    320.8,
+    246.4,
+    331.4
+   ]
+  },
+  {
+   "id": "p01-08",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Postępowanie prowadzone jest zgodnie z ustawą Pzp oraz aktami wykonawczymi do tej ustawy. W sprawach nieuregulowanych w SWZ stosuje się przepisy Pzp, a w zakresie zobowiązań umownych przepisy Kodeksu cywilnego.",
+   "bbox": [
+    62.7,
+    339.6,
+    532.6,
+    375.6
+   ]
+  },
+  {
+   "id": "p01-09",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Użyte w SWZ skróty oznaczają: Pzp – ustawa z dnia 11 września 2019 r. Prawo zamówień publicznych; SWZ – niniejsza Specyfikacja Warunków Zamówienia; OPZ – Opis Przedmiotu Zamówienia stanowiący Załącznik nr 1; RODO – rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679; platforma – platforma e-Zamówienia; asystent – wirtualny asystent (chatbot) będący przedmiotem zamówienia.",
+   "bbox": [
+    62.7,
+    384.2,
+    532.6,
+    446.6
+   ]
+  },
+  {
+   "id": "p01-10",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Dokumentami postępowania są: ogłoszenie o zamówieniu, SWZ wraz z Załącznikiem nr 1 oraz wzór umowy. Dokumenty te są dostępne nieodpłatnie na platformie od dnia publikacji ogłoszenia.",
+   "bbox": [
+    62.7,
+    455.2,
+    532.6,
+    491.2
+   ]
+  },
+  {
+   "id": "p01-11",
+   "page": 1,
+   "kind": "heading",
+   "text": "3. Tryb udzielenia zamówienia",
+   "bbox": [
+    62.7,
+    504.0,
+    244.0,
+    514.6
+   ]
+  },
+  {
+   "id": "p01-12",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Postępowanie prowadzone jest w trybie podstawowym bez negocjacji, na podstawie art. 275 pkt 1 ustawy z dnia 11 września 2019 r. Prawo zamówień publicznych (dalej: Pzp). Wartość zamówienia jest mniejsza niż progi unijne, o których mowa w art. 3 ust. 1 Pzp.",
+   "bbox": [
+    62.7,
+    522.8,
+    532.6,
+    558.8
+   ]
+  },
+  {
+   "id": "p01-13",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Zamawiający nie przewiduje przeprowadzenia aukcji elektronicznej. Zamawiający nie przewiduje również zawarcia umowy ramowej ani ustanowienia dynamicznego systemu zakupów.",
+   "bbox": [
+    62.7,
+    567.4,
+    532.6,
+    603.4
+   ]
+  },
+  {
+   "id": "p01-14",
+   "page": 1,
+   "kind": "heading",
+   "text": "4. Opis przedmiotu zamówienia",
+   "bbox": [
+    62.7,
+    616.2,
+    250.6,
+    626.8
+   ]
+  },
+  {
+   "id": "p01-15",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Przedmiotem zamówienia jest wdrożenie wirtualnego asystenta (chatbota) opartego na modelu językowym, który będzie odpowiadał na pytania osób bezrobotnych, osób poszukujących pracy oraz pracodawców dotyczące usług Zamawiającego, a także zapewnienie jego utrzymania i hostingu przez 24 miesiące od odbioru końcowego. Kod CPV: 72000000-5 (usługi informatyczne: konsultacyjne, opracowywania oprogramowania, internetowe i wsparcia).",
+   "bbox": [
+    62.7,
+    635.0,
+    532.6,
+    697.4
+   ]
+  },
+  {
+   "id": "p01-16",
+   "page": 1,
+   "kind": "paragraph",
+   "text": "Szczegółowy opis przedmiotu zamówienia, w tym wymagania funkcjonalne, niefunkcjonalne i ilościowe, zawiera Załącznik nr 1 do SWZ (Opis Przedmiotu Zamówienia, dalej: OPZ), który stanowi integralną część niniejszej SWZ.",
+   "bbox": [
+    62.7,
+    706.0,
+    532.6,
+    742.0
+   ]
+  },
+  {
+   "id": "p01-17",
+   "page": 1,
+   "kind": "heading",
+   "text": "5. Termin wykonania zamówienia",
+   "bbox": [
+    62.7,
+    754.8,
+    261.7,
+    765.4
+   ]
+  },
+  {
+   "id": "p02-01",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Wykonawca uruchomi asystenta w środowisku produkcyjnym w terminie 5 miesięcy od dnia zawarcia umowy. Usługi utrzymania i hostingu są świadczone w okresie określonym w OPZ, liczonym od dnia odbioru końcowego.",
+   "bbox": [
+    62.7,
+    65.0,
+    532.6,
+    101.0
+   ]
+  },
+  {
+   "id": "p02-02",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego. Pilotaż trwa 30 dni kalendarzowych od dnia udostępnienia asystenta w środowisku pilotażowym.",
+   "bbox": [
+    62.7,
+    109.6,
+    532.6,
+    145.6
+   ]
+  },
+  {
+   "id": "p02-03",
+   "page": 2,
+   "kind": "heading",
+   "text": "6. Warunki udziału w postępowaniu",
+   "bbox": [
+    62.7,
+    158.4,
+    276.0,
+    169.0
+   ]
+  },
+  {
+   "id": "p02-04",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu z postępowania na podstawie art. 108 ust. 1 Pzp oraz spełniają poniższe warunki udziału w postępowaniu.",
+   "bbox": [
+    62.7,
+    177.2,
+    532.6,
+    213.2
+   ]
+  },
+  {
+   "id": "p02-05",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "1) Zdolność techniczna lub zawodowa: Wykonawca wykaże, że zrealizował co najmniej 2 usługi wdrożenia asystenta AI lub chatbota, każda o wartości min. 500 000 zł brutto, w ciągu ostatnich 3 lat przed upływem terminu składania ofert.",
+   "bbox": [
+    66.7,
+    221.2,
+    532.6,
+    257.8
+   ]
+  },
+  {
+   "id": "p02-06",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "2) Sytuacja ekonomiczna: Wykonawca posiada ubezpieczenie od odpowiedzialności cywilnej w zakresie prowadzonej działalności na sumę gwarancyjną co najmniej 2 000 000 zł.",
+   "bbox": [
+    66.7,
+    263.8,
+    532.6,
+    287.2
+   ]
+  },
+  {
+   "id": "p02-07",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "3) Kadra: Wykonawca skieruje do realizacji zamówienia kierownika projektu posiadającego ważny certyfikat PRINCE2 Practitioner lub PMP.",
+   "bbox": [
+    66.7,
+    293.2,
+    532.6,
+    316.6
+   ]
+  },
+  {
+   "id": "p02-08",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Wykonawca może polegać na zdolnościach technicznych lub zawodowych podmiotów udostępniających zasoby na zasadach określonych w art. 118 Pzp.",
+   "bbox": [
+    62.7,
+    323.2,
+    532.6,
+    346.0
+   ]
+  },
+  {
+   "id": "p02-09",
+   "page": 2,
+   "kind": "heading",
+   "text": "7. Oświadczenia i podmiotowe środki dowodowe",
+   "bbox": [
+    62.7,
+    358.8,
+    352.3,
+    369.4
+   ]
+  },
+  {
+   "id": "p02-10",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Zamawiający nie wymaga złożenia jednolitego europejskiego dokumentu zamówienia (JEDZ), ponieważ wartość zamówienia jest mniejsza niż progi unijne.",
+   "bbox": [
+    62.7,
+    377.6,
+    532.6,
+    400.4
+   ]
+  },
+  {
+   "id": "p02-11",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Wraz z ofertą Wykonawca składa oświadczenie, o którym mowa w art. 125 ust. 1 Pzp, o niepodleganiu wykluczeniu oraz spełnianiu warunków udziału w postępowaniu. Wzór oświadczenia stanowi załącznik do ogłoszenia o zamówieniu.",
+   "bbox": [
+    62.7,
+    409.0,
+    532.6,
+    445.0
+   ]
+  },
+  {
+   "id": "p02-12",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Na wezwanie Zamawiającego Wykonawca złoży w terminie 5 dni podmiotowe środki dowodowe: wykaz usług wraz z dowodami należytego wykonania, dokument potwierdzający sumę gwarancyjną ubezpieczenia oraz informację o kwalifikacjach kierownika projektu.",
+   "bbox": [
+    62.7,
+    453.6,
+    532.6,
+    489.6
+   ]
+  },
+  {
+   "id": "p02-13",
+   "page": 2,
+   "kind": "heading",
+   "text": "8. Podstawy wykluczenia",
+   "bbox": [
+    62.7,
+    502.4,
+    212.3,
+    513.0
+   ]
+  },
+  {
+   "id": "p02-14",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Zamawiający wykluczy z postępowania Wykonawcę, wobec którego zachodzą podstawy wykluczenia określone w art. 108 ust. 1 Pzp, a także Wykonawcę, wobec którego zachodzą przesłanki określone w art. 7 ust. 1 ustawy z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego.",
+   "bbox": [
+    62.7,
+    521.2,
+    532.6,
+    583.6
+   ]
+  },
+  {
+   "id": "p02-15",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Zamawiający nie przewiduje wykluczenia na podstawie fakultatywnych przesłanek z art. 109 ust. 1 Pzp. Wykonawca, który podlega wykluczeniu, może przedstawić dowody na to, że podjęte przez niego środki są wystarczające do wykazania jego rzetelności (tzw. self-cleaning), zgodnie z art. 110 Pzp.",
+   "bbox": [
+    62.7,
+    592.2,
+    532.6,
+    641.4
+   ]
+  },
+  {
+   "id": "p02-16",
+   "page": 2,
+   "kind": "heading",
+   "text": "9. Sposób przygotowania i składania ofert",
+   "bbox": [
+    62.7,
+    654.2,
+    315.2,
+    664.8
+   ]
+  },
+  {
+   "id": "p02-17",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Ofertę składa się wyłącznie za pośrednictwem platformy e-Zamówienia, dostępnej pod adresem ezamowienia.gov.pl.",
+   "bbox": [
+    62.7,
+    673.0,
+    532.6,
+    695.8
+   ]
+  },
+  {
+   "id": "p02-18",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Oferta musi być sporządzona w formie elektronicznej lub w postaci elektronicznej opatrzonej podpisem zaufanym lub podpisem osobistym. Zgodnie z art. 63 ust. 2 Pzp dopuszczalne są obie postacie podpisu. Ofertę podpisuje osoba uprawniona do reprezentowania Wykonawcy.",
+   "bbox": [
+    62.7,
+    704.4,
+    532.6,
+    740.4
+   ]
+  },
+  {
+   "id": "p02-19",
+   "page": 2,
+   "kind": "paragraph",
+   "text": "Termin składania ofert upływa w dniu 8 stycznia 2027 r. o godz. 10:00. Otwarcie ofert następuje niezwłocznie po upływie terminu składania ofert, nie później niż następnego dnia roboczego.",
+   "bbox": [
+    62.7,
+    749.0,
+    532.6,
+    771.8
+   ]
+  },
+  {
+   "id": "p03-01",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Wykonawca jest związany ofertą przez okres 30 dni od dnia upływu terminu składania ofert.",
+   "bbox": [
+    62.7,
+    65.0,
+    512.4,
+    74.6
+   ]
+  },
+  {
+   "id": "p03-02",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Zamawiający nie wymaga wniesienia wadium.",
+   "bbox": [
+    62.7,
+    83.2,
+    287.2,
+    92.8
+   ]
+  },
+  {
+   "id": "p03-03",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Wykonawca może zwracać się do Zamawiającego o wyjaśnienie treści SWZ za pośrednictwem platformy. Zamawiający udzieli wyjaśnień, jeżeli wniosek wpłynie nie później niż na 4 dni przed upływem terminu składania ofert.",
+   "bbox": [
+    62.7,
+    101.4,
+    532.6,
+    137.4
+   ]
+  },
+  {
+   "id": "p03-04",
+   "page": 3,
+   "kind": "heading",
+   "text": "10. Zawartość oferty",
+   "bbox": [
+    62.7,
+    150.2,
+    187.1,
+    160.8
+   ]
+  },
+  {
+   "id": "p03-05",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Ofertę stanowią: formularz ofertowy z ceną brutto i oferowanymi wartościami w kryteriach oceny, oświadczenie z art. 125 ust. 1 Pzp, pełnomocnictwo (jeżeli Wykonawcę reprezentuje pełnomocnik) oraz wykaz osoby wskazanej na stanowisko kierownika projektu wraz z opisem jego doświadczenia.",
+   "bbox": [
+    62.7,
+    169.0,
+    532.6,
+    218.2
+   ]
+  },
+  {
+   "id": "p03-06",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Oferta oraz pozostałe dokumenty, dla których Zamawiający określił wzory, powinny być sporządzone zgodnie z tymi wzorami. Wykonawca ponosi wszelkie koszty związane z przygotowaniem i złożeniem oferty, niezależnie od wyniku postępowania.",
+   "bbox": [
+    62.7,
+    226.8,
+    532.6,
+    262.8
+   ]
+  },
+  {
+   "id": "p03-07",
+   "page": 3,
+   "kind": "heading",
+   "text": "11. Komunikacja w postępowaniu",
+   "bbox": [
+    62.7,
+    275.6,
+    262.9,
+    286.2
+   ]
+  },
+  {
+   "id": "p03-08",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Komunikacja między Zamawiającym a Wykonawcami, w tym przekazywanie wyjaśnień, zawiadomień i wezwań, odbywa się wyłącznie za pośrednictwem platformy e-Zamówienia. Zamawiający może także zamieszczać informacje na stronie postępowania na platformie.",
+   "bbox": [
+    62.7,
+    294.4,
+    532.6,
+    330.4
+   ]
+  },
+  {
+   "id": "p03-09",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Za datę wpływu oświadczeń, wniosków, zawiadomień oraz informacji przyjmuje się datę ich zamieszczenia na platformie. Dokumenty sporządza się w języku polskim; dokumenty w języku obcym są składane wraz z tłumaczeniem na język polski.",
+   "bbox": [
+    62.7,
+    339.0,
+    532.6,
+    375.0
+   ]
+  },
+  {
+   "id": "p03-10",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Zamawiający informuje, że pliki składające się na ofertę mogą być przekazywane w popularnych formatach, takich jak pdf, docx, xlsx; zaleca się, aby rozmiar pliku nie przekraczał limitów ustalonych przez platformę.",
+   "bbox": [
+    62.7,
+    383.6,
+    532.6,
+    419.6
+   ]
+  },
+  {
+   "id": "p03-11",
+   "page": 3,
+   "kind": "heading",
+   "text": "12. Cena oferty i środki przeznaczone na realizację zamówienia",
+   "bbox": [
+    62.7,
+    432.4,
+    441.7,
+    443.0
+   ]
+  },
+  {
+   "id": "p03-12",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Cena oferty jest ceną ryczałtową, obejmuje wszystkie koszty wdrożenia, 24 miesięcy utrzymania i 24 miesięcy hostingu oraz jest wyrażona w złotych polskich. Zamawiający zamierza przeznaczyć na sfinansowanie zamówienia kwotę 610 000,00 zł brutto. Informacja ta zostanie podana przed otwarciem ofert zgodnie z art. 222 ust. 4 Pzp.",
+   "bbox": [
+    62.7,
+    451.2,
+    532.6,
+    500.4
+   ]
+  },
+  {
+   "id": "p03-13",
+   "page": 3,
+   "kind": "heading",
+   "text": "13. Badanie i ocena ofert",
+   "bbox": [
+    62.7,
+    513.2,
+    213.0,
+    523.8
+   ]
+  },
+  {
+   "id": "p03-14",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Zamawiający zbada oferty pod względem zgodności z ustawą Pzp i SWZ. Oferta podlega odrzuceniu w przypadkach określonych w art. 226 ust. 1 Pzp, w szczególności gdy jest niezgodna z przepisami ustawy, jej treść jest niezgodna z warunkami zamówienia, zawiera rażąco niską cenę lub została złożona po terminie.",
+   "bbox": [
+    62.7,
+    532.0,
+    532.6,
+    581.2
+   ]
+  },
+  {
+   "id": "p03-15",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Zgodnie z art. 139 Pzp Zamawiający może najpierw dokonać oceny ofert, a następnie zbadać, czy Wykonawca, którego oferta została oceniona jako najkorzystniejsza, nie podlega wykluczeniu oraz spełnia warunki udziału w postępowaniu. Zamawiający skorzysta z tej możliwości, o ile będzie to uzasadnione organizacyjnie.",
+   "bbox": [
+    62.7,
+    589.8,
+    532.6,
+    639.0
+   ]
+  },
+  {
+   "id": "p03-16",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "O wyniku postępowania Zamawiający zawiadomi wszystkich Wykonawców za pośrednictwem platformy, podając nazwę i adres Wykonawcy, którego ofertę wybrano, uzasadnienie wyboru oraz punktację przyznaną ofertom w kryteriach oceny.",
+   "bbox": [
+    62.7,
+    647.6,
+    532.6,
+    683.6
+   ]
+  },
+  {
+   "id": "p03-17",
+   "page": 3,
+   "kind": "heading",
+   "text": "14. Kryteria oceny ofert",
+   "bbox": [
+    62.7,
+    696.4,
+    205.8,
+    707.0
+   ]
+  },
+  {
+   "id": "p03-18",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "Zamawiający oceni oferty niepodlegające odrzuceniu według następujących kryteriów:",
+   "bbox": [
+    62.7,
+    715.2,
+    485.9,
+    724.8
+   ]
+  },
+  {
+   "id": "p03-19",
+   "page": 3,
+   "kind": "paragraph",
+   "text": "1) Cena oferty brutto – waga 60%. Oferta z najniższą ceną otrzymuje 60 pkt, pozostałe proporcjonalnie mniej.",
+   "bbox": [
+    66.7,
+    732.8,
+    532.6,
+    756.2
+   ]
+  },
+  {
+   "id": "p04-01",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "2) Czas reakcji serwisu na zgłoszenie krytyczne – waga 20%. Punkty przyznawane są za skrócenie czasu reakcji poniżej poziomu wskazanego w OPZ: 1 godzina – 20 pkt, 90 minut – 10 pkt, poziom z OPZ – 0 pkt.",
+   "bbox": [
+    66.7,
+    64.4,
+    532.6,
+    101.0
+   ]
+  },
+  {
+   "id": "p04-02",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "3) Doświadczenie kierownika projektu – waga 20%. Punkty przyznawane są za liczbę wdrożeń asystentów AI lub chatbotów, którymi kierowała wskazana osoba w ciągu ostatnich 5 lat: jedno wdrożenie – 0 pkt, dwa – 10 pkt, trzy lub więcej – 20 pkt.",
+   "bbox": [
+    66.7,
+    107.0,
+    532.6,
+    143.6
+   ]
+  },
+  {
+   "id": "p04-03",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Za najkorzystniejszą zostanie uznana oferta, która uzyska największą łączną liczbę punktów.",
+   "bbox": [
+    62.7,
+    150.2,
+    514.2,
+    159.8
+   ]
+  },
+  {
+   "id": "p04-04",
+   "page": 4,
+   "kind": "heading",
+   "text": "15. Sposób obliczania punktów",
+   "bbox": [
+    62.7,
+    172.6,
+    248.2,
+    183.2
+   ]
+  },
+  {
+   "id": "p04-05",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Punkty w kryterium ceny zostaną obliczone według wzoru: C = (Cmin / Cbad) x 60 pkt, gdzie Cmin oznacza najniższą cenę brutto spośród ofert niepodlegających odrzuceniu, a Cbad – cenę brutto oferty badanej. W kryterium doświadczenia kierownika projektu Zamawiający uwzględni wyłącznie wdrożenia opisane w ofercie i potwierdzone na wezwanie dowodami należytego wykonania.",
+   "bbox": [
+    62.7,
+    191.4,
+    532.6,
+    253.8
+   ]
+  },
+  {
+   "id": "p04-06",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Łączna liczba punktów jest sumą punktów przyznanych w poszczególnych kryteriach, zaokrągloną do dwóch miejsc po przecinku. Jeżeli nie można wybrać najkorzystniejszej oferty z uwagi na to, że dwie lub więcej ofert przedstawia taki sam bilans ceny i pozostałych kryteriów, Zamawiający wybierze ofertę z najniższą ceną.",
+   "bbox": [
+    62.7,
+    262.4,
+    532.6,
+    311.6
+   ]
+  },
+  {
+   "id": "p04-07",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Zamawiający poprawi w ofercie oczywiste omyłki pisarskie, oczywiste omyłki rachunkowe oraz inne omyłki polegające na niezgodności oferty z dokumentami zamówienia, niepowodujące istotnych zmian w treści oferty, zgodnie z art. 223 ust. 2 Pzp.",
+   "bbox": [
+    62.7,
+    320.2,
+    532.6,
+    356.2
+   ]
+  },
+  {
+   "id": "p04-08",
+   "page": 4,
+   "kind": "heading",
+   "text": "16. Istotne postanowienia umowy",
+   "bbox": [
+    62.7,
+    369.0,
+    264.7,
+    379.6
+   ]
+  },
+  {
+   "id": "p04-09",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Zapłata wynagrodzenia następuje po odbiorze każdego etapu, w terminie 30 dni od dnia doręczenia Zamawiającemu prawidłowo wystawionej faktury. Szczegółowe warunki umowy określa jej wzór dołączony do ogłoszenia o zamówieniu.",
+   "bbox": [
+    62.7,
+    387.8,
+    532.6,
+    423.8
+   ]
+  },
+  {
+   "id": "p04-10",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją.",
+   "bbox": [
+    62.7,
+    432.4,
+    532.6,
+    468.4
+   ]
+  },
+  {
+   "id": "p04-11",
+   "page": 4,
+   "kind": "heading",
+   "text": "17. Wybór oferty i zawarcie umowy",
+   "bbox": [
+    62.7,
+    481.2,
+    273.7,
+    491.8
+   ]
+  },
+  {
+   "id": "p04-12",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Zamawiający zawrze umowę w terminie związania ofertą, nie krócej jednak niż po upływie 5 dni od przesłania zawiadomienia o wyborze najkorzystniejszej oferty, jeżeli zawiadomienie to zostało przesłane przy użyciu środków komunikacji elektronicznej.",
+   "bbox": [
+    62.7,
+    500.0,
+    532.6,
+    536.0
+   ]
+  },
+  {
+   "id": "p04-13",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Jeżeli Wykonawca, którego oferta została wybrana, uchyla się od zawarcia umowy, Zamawiający może wybrać ofertę najwyższą spośród pozostałych ofert niepodlegających odrzuceniu, bez przeprowadzania ich ponownej oceny, chyba że zachodzą przesłanki unieważnienia postępowania.",
+   "bbox": [
+    62.7,
+    544.6,
+    532.6,
+    593.8
+   ]
+  },
+  {
+   "id": "p04-14",
+   "page": 4,
+   "kind": "heading",
+   "text": "18. Zmiany umowy",
+   "bbox": [
+    62.7,
+    606.6,
+    175.4,
+    617.2
+   ]
+  },
+  {
+   "id": "p04-15",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Zamawiający dopuszcza zmianę umowy w przypadku zmiany powszechnie obowiązujących przepisów prawa mającej wpływ na realizację zamówienia, w przypadku zmiany stawki podatku VAT, a także gdy konieczność zmiany wynika z okoliczności, których Zamawiający, działając z należytą starannością, nie mógł przewidzieć, pod warunkiem że zmiana nie ma charakteru istotnego w rozumieniu art. 455 Pzp.",
+   "bbox": [
+    62.7,
+    625.4,
+    532.6,
+    687.8
+   ]
+  },
+  {
+   "id": "p04-16",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Wszelkie zmiany umowy wymagają formy pisemnej pod rygorem nieważności.",
+   "bbox": [
+    62.7,
+    696.4,
+    442.5,
+    706.0
+   ]
+  },
+  {
+   "id": "p04-17",
+   "page": 4,
+   "kind": "heading",
+   "text": "19. Ochrona danych osobowych",
+   "bbox": [
+    62.7,
+    718.8,
+    251.9,
+    729.4
+   ]
+  },
+  {
+   "id": "p04-18",
+   "page": 4,
+   "kind": "paragraph",
+   "text": "Administratorem danych osobowych przekazanych w postępowaniu jest Powiatowy Urząd Pracy w Borzanowie. Dane kontaktowe inspektora ochrony danych Zamawiającego są dostępne na stronie internetowej Zamawiającego. Dane osobowe Wykonawców oraz osób działających w ich",
+   "bbox": [
+    62.7,
+    737.6,
+    532.6,
+    773.6
+   ]
+  },
+  {
+   "id": "p05-01",
+   "page": 5,
+   "kind": "paragraph",
+   "text": "imieniu są przetwarzane w celu przeprowadzenia postępowania i zawarcia umowy, na podstawie art. 6 ust. 1 lit. c RODO w związku z przepisami Pzp.",
+   "bbox": [
+    62.7,
+    65.0,
+    532.6,
+    87.8
+   ]
+  },
+  {
+   "id": "p05-02",
+   "page": 5,
+   "kind": "paragraph",
+   "text": "Dane osobowe będą przechowywane przez okres 4 lat od dnia zakończenia postępowania, a w przypadku zawarcia umowy – przez okres jej obowiązywania oraz do upływu terminów przedawnienia roszczeń. Osobom, których dane dotyczą, przysługują prawa określone w RODO, w tym prawo dostępu do danych, ich sprostowania i ograniczenia przetwarzania, z zastrzeżeniem ograniczeń wynikających z art. 18 i art. 74 Pzp.",
+   "bbox": [
+    62.7,
+    96.4,
+    532.6,
+    158.8
+   ]
+  },
+  {
+   "id": "p05-03",
+   "page": 5,
+   "kind": "heading",
+   "text": "20. Środki ochrony prawnej i załączniki",
+   "bbox": [
+    62.7,
+    171.6,
+    296.9,
+    182.2
+   ]
+  },
+  {
+   "id": "p05-04",
+   "page": 5,
+   "kind": "paragraph",
+   "text": "Wykonawcom, a także innym podmiotom, jeżeli mają lub miały interes w uzyskaniu zamówienia oraz ponieśli lub mogą ponieść szkodę w wyniku naruszenia przez Zamawiającego przepisów Pzp, przysługują środki ochrony prawnej określone w dziale IX Pzp.",
+   "bbox": [
+    62.7,
+    190.4,
+    532.6,
+    226.4
+   ]
+  },
+  {
+   "id": "p05-05",
+   "page": 5,
+   "kind": "paragraph",
+   "text": "Załączniki do SWZ: Załącznik nr 1 – Opis Przedmiotu Zamówienia (OPZ); wzór oświadczenia, o którym mowa w art. 125 ust. 1 Pzp; wzór formularza ofertowego; wzór umowy.",
+   "bbox": [
+    62.7,
+    235.0,
+    532.6,
+    257.8
+   ]
+  },
+  {
+   "id": "p06-01",
+   "page": 6,
+   "kind": "heading",
+   "text": "Załącznik nr 1 – Opis Przedmiotu Zamówienia (OPZ)",
+   "bbox": [
+    62.7,
+    65.7,
+    427.3,
+    78.2
+   ]
+  },
+  {
+   "id": "p06-02",
+   "page": 6,
+   "kind": "heading",
+   "text": "1. Cel zamówienia i stan obecny",
+   "bbox": [
+    62.7,
+    91.2,
+    254.3,
+    101.8
+   ]
+  },
+  {
+   "id": "p06-03",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Powiatowy Urząd Pracy w Borzanowie obsługuje rocznie kilkanaście tysięcy zapytań osób bezrobotnych, osób poszukujących pracy i pracodawców, dotyczących rejestracji, ofert pracy, szkoleń, staży i dofinansowań. Znaczna część zapytań jest powtarzalna, a infolinia w godzinach szczytu bywa przeciążona. Celem zamówienia jest odciążenie pracowników i skrócenie czasu uzyskania odpowiedzi.",
+   "bbox": [
+    62.7,
+    110.0,
+    532.6,
+    172.4
+   ]
+  },
+  {
+   "id": "p06-04",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Zamawiający posiada system dziedzinowy do prowadzenia ewidencji osób bezrobotnych i poszukujących pracy oraz ofert pracodawców, udostępniający interfejs API typu REST.",
+   "bbox": [
+    62.7,
+    181.0,
+    532.6,
+    203.8
+   ]
+  },
+  {
+   "id": "p06-05",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Zamawiający zapewni Wykonawcy dostęp do środowiska testowego systemu dziedzinowego oraz wyznaczy koordynatora po swojej stronie.",
+   "bbox": [
+    62.7,
+    212.4,
+    532.6,
+    235.2
+   ]
+  },
+  {
+   "id": "p06-06",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Przez „asystenta” w rozumieniu OPZ należy rozumieć wirtualnego asystenta (chatbota) działającego na stronie internetowej Zamawiającego i udzielającego odpowiedzi w języku naturalnym.",
+   "bbox": [
+    62.7,
+    243.8,
+    532.6,
+    279.8
+   ]
+  },
+  {
+   "id": "p06-07",
+   "page": 6,
+   "kind": "heading",
+   "text": "2. Użytkownicy i szacunkowy wolumen",
+   "bbox": [
+    62.7,
+    292.6,
+    293.8,
+    303.2
+   ]
+  },
+  {
+   "id": "p06-08",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Z rozwiązania będą korzystać trzy grupy użytkowników: osoby bezrobotne i poszukujące pracy (rejestracja, obowiązki wynikające z ustawy o promocji zatrudnienia i instytucjach rynku pracy, szkolenia, staże, zasiłki), pracodawcy (oferty pracy, refundacje, prace interwencyjne) oraz pracownicy Zamawiającego, którzy zarządzają treścią i nadzorują jakość odpowiedzi.",
+   "bbox": [
+    62.7,
+    311.4,
+    532.6,
+    360.6
+   ]
+  },
+  {
+   "id": "p06-09",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Według danych Zamawiającego z 2025 r. na stronę internetową urzędu wchodzi miesięcznie około 40 000 osób, a infolinia przyjmuje około 6 000 połączeń. Zamawiający szacuje, że asystent obsłuży w pierwszym roku od 3 000 do 5 000 rozmów miesięcznie. Wartości te mają charakter orientacyjny i nie stanowią zobowiązania Zamawiającego do zamówienia określonej liczby rozmów.",
+   "bbox": [
+    62.7,
+    369.2,
+    532.6,
+    431.6
+   ]
+  },
+  {
+   "id": "p06-10",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Podstawą wiedzy asystenta będą strony informacyjne urzędu, regulaminy i procedury obsługi klienta, zestaw około 300 najczęściej zadawanych pytań oraz komunikaty publikowane w Biuletynie Informacji Publicznej. Dokumenty te są zapisane w formatach html, pdf i docx i są aktualizowane przez Zamawiającego nie rzadziej niż raz w miesiącu.",
+   "bbox": [
+    62.7,
+    440.2,
+    532.6,
+    489.4
+   ]
+  },
+  {
+   "id": "p06-11",
+   "page": 6,
+   "kind": "heading",
+   "text": "3. Przykładowe scenariusze rozmów",
+   "bbox": [
+    62.7,
+    502.2,
+    278.6,
+    512.8
+   ]
+  },
+  {
+   "id": "p06-12",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Poniższa tabela zawiera przykładowe pytania, które w praktyce kierują do urzędu poszczególne grupy użytkowników, wraz z opisem oczekiwanej formy odpowiedzi. Tabela ma charakter ilustracyjny i nie wyczerpuje zakresu tematów, które asystent będzie obsługiwał.",
+   "bbox": [
+    62.7,
+    521.0,
+    532.6,
+    557.0
+   ]
+  },
+  {
+   "id": "p06-13",
+   "page": 6,
+   "kind": "paragraph",
+   "text": "Tabela A. Przykładowe pytania użytkowników",
+   "bbox": [
+    62.7,
+    565.5,
+    294.6,
+    574.5
+   ]
+  },
+  {
+   "id": "p06-t1-r0c0",
+   "page": 6,
+   "kind": "table_header",
+   "text": "Grupa",
+   "bbox": [
+    56.7,
+    579.3,
+    143.4,
+    595.7
+   ],
+   "table": "p06-t1",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p06-t1-r0c1",
+   "page": 6,
+   "kind": "table_header",
+   "text": "Przykładowe pytanie",
+   "bbox": [
+    143.4,
+    579.3,
+    355.5,
+    595.7
+   ],
+   "table": "p06-t1",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p06-t1-r0c2",
+   "page": 6,
+   "kind": "table_header",
+   "text": "Oczekiwana forma odpowiedzi",
+   "bbox": [
+    355.5,
+    579.3,
+    538.6,
+    595.7
+   ],
+   "table": "p06-t1",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p06-t1-r1c0",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Osoba bezrobotna",
+   "bbox": [
+    56.7,
+    595.7,
+    143.4,
+    622.9
+   ],
+   "table": "p06-t1",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p06-t1-r1c1",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Jakie dokumenty muszę przynieść, aby zarejestrować się jako osoba bezrobotna?",
+   "bbox": [
+    143.4,
+    595.7,
+    355.5,
+    622.9
+   ],
+   "table": "p06-t1",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p06-t1-r1c2",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Lista dokumentów z odnośnikiem do strony o rejestracji.",
+   "bbox": [
+    355.5,
+    595.7,
+    538.6,
+    622.9
+   ],
+   "table": "p06-t1",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p06-t1-r2c0",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Osoba bezrobotna",
+   "bbox": [
+    56.7,
+    622.9,
+    143.4,
+    660.7
+   ],
+   "table": "p06-t1",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "p06-t1-r2c1",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Czy mogę odmówić przyjęcia oferty pracy bez utraty statusu?",
+   "bbox": [
+    143.4,
+    622.9,
+    355.5,
+    660.7
+   ],
+   "table": "p06-t1",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p06-t1-r2c2",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Krótka odpowiedź z cytatem z regulaminu i propozycją kontaktu z doradcą.",
+   "bbox": [
+    355.5,
+    622.9,
+    538.6,
+    660.7
+   ],
+   "table": "p06-t1",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p06-t1-r3c0",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Osoba bezrobotna",
+   "bbox": [
+    56.7,
+    660.7,
+    143.4,
+    698.5
+   ],
+   "table": "p06-t1",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "p06-t1-r3c1",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Gdzie sprawdzę status mojego wniosku o szkolenie?",
+   "bbox": [
+    143.4,
+    660.7,
+    355.5,
+    698.5
+   ],
+   "table": "p06-t1",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p06-t1-r3c2",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Informacja o statusie sprawy (po integracji) lub wskazanie właściwego pracownika.",
+   "bbox": [
+    355.5,
+    660.7,
+    538.6,
+    698.5
+   ],
+   "table": "p06-t1",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p06-t1-r4c0",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Osoba szukająca pracy",
+   "bbox": [
+    56.7,
+    698.5,
+    143.4,
+    725.7
+   ],
+   "table": "p06-t1",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "p06-t1-r4c1",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Czy są staże dla osób do 30. roku życia?",
+   "bbox": [
+    143.4,
+    698.5,
+    355.5,
+    725.7
+   ],
+   "table": "p06-t1",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p06-t1-r4c2",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Opis programu i warunków z odnośnikiem do ogłoszenia.",
+   "bbox": [
+    355.5,
+    698.5,
+    538.6,
+    725.7
+   ],
+   "table": "p06-t1",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "p06-t1-r5c0",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Osoba szukająca pracy",
+   "bbox": [
+    56.7,
+    725.7,
+    143.4,
+    752.9
+   ],
+   "table": "p06-t1",
+   "row": 5,
+   "col": 0
+  },
+  {
+   "id": "p06-t1-r5c1",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Jak złożyć wniosek o dofinansowanie kosztów dojazdu?",
+   "bbox": [
+    143.4,
+    725.7,
+    355.5,
+    752.9
+   ],
+   "table": "p06-t1",
+   "row": 5,
+   "col": 1
+  },
+  {
+   "id": "p06-t1-r5c2",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Kroki procedury i link do formularza elektronicznego.",
+   "bbox": [
+    355.5,
+    725.7,
+    538.6,
+    752.9
+   ],
+   "table": "p06-t1",
+   "row": 5,
+   "col": 2
+  },
+  {
+   "id": "p06-t1-r6c0",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Pracodawca",
+   "bbox": [
+    56.7,
+    752.9,
+    143.4,
+    780.1
+   ],
+   "table": "p06-t1",
+   "row": 6,
+   "col": 0
+  },
+  {
+   "id": "p06-t1-r6c1",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Jak zgłosić ofertę pracy do urzędu?",
+   "bbox": [
+    143.4,
+    752.9,
+    355.5,
+    780.1
+   ],
+   "table": "p06-t1",
+   "row": 6,
+   "col": 1
+  },
+  {
+   "id": "p06-t1-r6c2",
+   "page": 6,
+   "kind": "table_cell",
+   "text": "Opis procedury, wymagane dane, odnośnik do formularza.",
+   "bbox": [
+    355.5,
+    752.9,
+    538.6,
+    780.1
+   ],
+   "table": "p06-t1",
+   "row": 6,
+   "col": 2
+  },
+  {
+   "id": "p07-t1-r0c0",
+   "page": 7,
+   "kind": "table_header",
+   "text": "Grupa",
+   "bbox": [
+    56.7,
+    62.7,
+    143.4,
+    79.1
+   ],
+   "table": "p07-t1",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p07-t1-r0c1",
+   "page": 7,
+   "kind": "table_header",
+   "text": "Przykładowe pytanie",
+   "bbox": [
+    143.4,
+    62.7,
+    355.5,
+    79.1
+   ],
+   "table": "p07-t1",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p07-t1-r0c2",
+   "page": 7,
+   "kind": "table_header",
+   "text": "Oczekiwana forma odpowiedzi",
+   "bbox": [
+    355.5,
+    62.7,
+    538.6,
+    79.1
+   ],
+   "table": "p07-t1",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p07-t1-r1c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Pracodawca",
+   "bbox": [
+    56.7,
+    79.1,
+    143.4,
+    106.3
+   ],
+   "table": "p07-t1",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p07-t1-r1c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Na jakich zasadach mogę uzyskać refundację kosztów wyposażenia stanowiska pracy?",
+   "bbox": [
+    143.4,
+    79.1,
+    355.5,
+    106.3
+   ],
+   "table": "p07-t1",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p07-t1-r1c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Warunki programu z cytatem z regulaminu i terminami naboru.",
+   "bbox": [
+    355.5,
+    79.1,
+    538.6,
+    106.3
+   ],
+   "table": "p07-t1",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p07-t1-r2c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Pracodawca",
+   "bbox": [
+    56.7,
+    106.3,
+    143.4,
+    133.5
+   ],
+   "table": "p07-t1",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "p07-t1-r2c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Czy mogę zatrudnić obywatela Ukrainy na uproszczonych zasadach?",
+   "bbox": [
+    143.4,
+    106.3,
+    355.5,
+    133.5
+   ],
+   "table": "p07-t1",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p07-t1-r2c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Informacja w języku pytania i odnośnik do procedury powiadomienia urzędu.",
+   "bbox": [
+    355.5,
+    106.3,
+    538.6,
+    133.5
+   ],
+   "table": "p07-t1",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p07-t1-r3c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Wszyscy",
+   "bbox": [
+    56.7,
+    133.5,
+    143.4,
+    171.3
+   ],
+   "table": "p07-t1",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "p07-t1-r3c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Chcę porozmawiać z pracownikiem.",
+   "bbox": [
+    143.4,
+    133.5,
+    355.5,
+    171.3
+   ],
+   "table": "p07-t1",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p07-t1-r3c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Przekazanie rozmowy pracownikowi lub utworzenie zgłoszenia, gdy urząd jest zamknięty.",
+   "bbox": [
+    355.5,
+    133.5,
+    538.6,
+    171.3
+   ],
+   "table": "p07-t1",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p07-t1-r4c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Wszyscy",
+   "bbox": [
+    56.7,
+    171.3,
+    143.4,
+    209.1
+   ],
+   "table": "p07-t1",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "p07-t1-r4c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Jaką decyzję wyda urząd w mojej sprawie?",
+   "bbox": [
+    143.4,
+    171.3,
+    355.5,
+    209.1
+   ],
+   "table": "p07-t1",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p07-t1-r4c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Odmowa udzielenia opinii w sprawie i wskazanie, że decyzje wydają pracownicy.",
+   "bbox": [
+    355.5,
+    171.3,
+    538.6,
+    209.1
+   ],
+   "table": "p07-t1",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "p07-01",
+   "page": 7,
+   "kind": "heading",
+   "text": "4. Zakres tematyczny bazy wiedzy",
+   "bbox": [
+    62.7,
+    226.6,
+    267.9,
+    237.2
+   ]
+  },
+  {
+   "id": "p07-02",
+   "page": 7,
+   "kind": "paragraph",
+   "text": "Zamawiający przewiduje, że baza wiedzy asystenta obejmie początkowo zakres tematyczny wskazany w poniższej tabeli. Liczby dokumentów są szacunkowe. Zamawiający zastrzega sobie prawo do uzupełniania bazy wiedzy w trakcie trwania umowy we własnym zakresie, bez udziału Wykonawcy.",
+   "bbox": [
+    62.7,
+    245.4,
+    532.6,
+    294.6
+   ]
+  },
+  {
+   "id": "p07-03",
+   "page": 7,
+   "kind": "paragraph",
+   "text": "Tabela D. Zakres tematyczny bazy wiedzy",
+   "bbox": [
+    62.7,
+    303.1,
+    275.2,
+    312.1
+   ]
+  },
+  {
+   "id": "p07-t2-r0c0",
+   "page": 7,
+   "kind": "table_header",
+   "text": "Temat",
+   "bbox": [
+    56.7,
+    316.9,
+    210.9,
+    343.7
+   ],
+   "table": "p07-t2",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r0c1",
+   "page": 7,
+   "kind": "table_header",
+   "text": "Źródła",
+   "bbox": [
+    210.9,
+    316.9,
+    365.1,
+    343.7
+   ],
+   "table": "p07-t2",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r0c2",
+   "page": 7,
+   "kind": "table_header",
+   "text": "Liczba dokumentów",
+   "bbox": [
+    365.1,
+    316.9,
+    451.8,
+    343.7
+   ],
+   "table": "p07-t2",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r0c3",
+   "page": 7,
+   "kind": "table_header",
+   "text": "Aktualizacja",
+   "bbox": [
+    451.8,
+    316.9,
+    538.6,
+    343.7
+   ],
+   "table": "p07-t2",
+   "row": 0,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r1c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Rejestracja i status osoby bezrobotnej",
+   "bbox": [
+    56.7,
+    343.7,
+    210.9,
+    370.9
+   ],
+   "table": "p07-t2",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r1c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Strony informacyjne, regulamin rejestracji, FAQ",
+   "bbox": [
+    210.9,
+    343.7,
+    365.1,
+    370.9
+   ],
+   "table": "p07-t2",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r1c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 35",
+   "bbox": [
+    365.1,
+    343.7,
+    451.8,
+    370.9
+   ],
+   "table": "p07-t2",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r1c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "co miesiąc",
+   "bbox": [
+    451.8,
+    343.7,
+    538.6,
+    370.9
+   ],
+   "table": "p07-t2",
+   "row": 1,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r2c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Prawa i obowiązki osób bezrobotnych",
+   "bbox": [
+    56.7,
+    370.9,
+    210.9,
+    398.1
+   ],
+   "table": "p07-t2",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r2c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Informator urzędu, strony informacyjne",
+   "bbox": [
+    210.9,
+    370.9,
+    365.1,
+    398.1
+   ],
+   "table": "p07-t2",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r2c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 20",
+   "bbox": [
+    365.1,
+    370.9,
+    451.8,
+    398.1
+   ],
+   "table": "p07-t2",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r2c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "po zmianie przepisów",
+   "bbox": [
+    451.8,
+    370.9,
+    538.6,
+    398.1
+   ],
+   "table": "p07-t2",
+   "row": 2,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r3c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Zasiłki i świadczenia",
+   "bbox": [
+    56.7,
+    398.1,
+    210.9,
+    425.3
+   ],
+   "table": "p07-t2",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r3c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Strony informacyjne, komunikaty BIP",
+   "bbox": [
+    210.9,
+    398.1,
+    365.1,
+    425.3
+   ],
+   "table": "p07-t2",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r3c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 25",
+   "bbox": [
+    365.1,
+    398.1,
+    451.8,
+    425.3
+   ],
+   "table": "p07-t2",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r3c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "co miesiąc",
+   "bbox": [
+    451.8,
+    398.1,
+    538.6,
+    425.3
+   ],
+   "table": "p07-t2",
+   "row": 3,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r4c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Szkolenia i bony szkoleniowe",
+   "bbox": [
+    56.7,
+    425.3,
+    210.9,
+    452.5
+   ],
+   "table": "p07-t2",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r4c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Regulamin, ogłoszenia o naborze, FAQ",
+   "bbox": [
+    210.9,
+    425.3,
+    365.1,
+    452.5
+   ],
+   "table": "p07-t2",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r4c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 40",
+   "bbox": [
+    365.1,
+    425.3,
+    451.8,
+    452.5
+   ],
+   "table": "p07-t2",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r4c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "przy każdym naborze",
+   "bbox": [
+    451.8,
+    425.3,
+    538.6,
+    452.5
+   ],
+   "table": "p07-t2",
+   "row": 4,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r5c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Staże i prace interwencyjne",
+   "bbox": [
+    56.7,
+    452.5,
+    210.9,
+    479.7
+   ],
+   "table": "p07-t2",
+   "row": 5,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r5c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Regulamin, wzory wniosków, FAQ",
+   "bbox": [
+    210.9,
+    452.5,
+    365.1,
+    479.7
+   ],
+   "table": "p07-t2",
+   "row": 5,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r5c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 30",
+   "bbox": [
+    365.1,
+    452.5,
+    451.8,
+    479.7
+   ],
+   "table": "p07-t2",
+   "row": 5,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r5c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "przy każdym naborze",
+   "bbox": [
+    451.8,
+    452.5,
+    538.6,
+    479.7
+   ],
+   "table": "p07-t2",
+   "row": 5,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r6c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Dofinansowanie działalności gospodarczej",
+   "bbox": [
+    56.7,
+    479.7,
+    210.9,
+    506.9
+   ],
+   "table": "p07-t2",
+   "row": 6,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r6c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Regulamin, kryteria oceny wniosków, FAQ",
+   "bbox": [
+    210.9,
+    479.7,
+    365.1,
+    506.9
+   ],
+   "table": "p07-t2",
+   "row": 6,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r6c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 25",
+   "bbox": [
+    365.1,
+    479.7,
+    451.8,
+    506.9
+   ],
+   "table": "p07-t2",
+   "row": 6,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r6c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "przy każdym naborze",
+   "bbox": [
+    451.8,
+    479.7,
+    538.6,
+    506.9
+   ],
+   "table": "p07-t2",
+   "row": 6,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r7c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Oferty pracy i pośrednictwo pracy",
+   "bbox": [
+    56.7,
+    506.9,
+    210.9,
+    534.1
+   ],
+   "table": "p07-t2",
+   "row": 7,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r7c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Strony informacyjne, instrukcje dla pracodawców",
+   "bbox": [
+    210.9,
+    506.9,
+    365.1,
+    534.1
+   ],
+   "table": "p07-t2",
+   "row": 7,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r7c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 20",
+   "bbox": [
+    365.1,
+    506.9,
+    451.8,
+    534.1
+   ],
+   "table": "p07-t2",
+   "row": 7,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r7c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "co miesiąc",
+   "bbox": [
+    451.8,
+    506.9,
+    538.6,
+    534.1
+   ],
+   "table": "p07-t2",
+   "row": 7,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r8c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Refundacje dla pracodawców",
+   "bbox": [
+    56.7,
+    534.1,
+    210.9,
+    561.3
+   ],
+   "table": "p07-t2",
+   "row": 8,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r8c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Regulaminy, formularze, FAQ",
+   "bbox": [
+    210.9,
+    534.1,
+    365.1,
+    561.3
+   ],
+   "table": "p07-t2",
+   "row": 8,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r8c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 35",
+   "bbox": [
+    365.1,
+    534.1,
+    451.8,
+    561.3
+   ],
+   "table": "p07-t2",
+   "row": 8,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r8c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "przy każdym naborze",
+   "bbox": [
+    451.8,
+    534.1,
+    538.6,
+    561.3
+   ],
+   "table": "p07-t2",
+   "row": 8,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r9c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Zatrudnianie cudzoziemców",
+   "bbox": [
+    56.7,
+    561.3,
+    210.9,
+    588.5
+   ],
+   "table": "p07-t2",
+   "row": 9,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r9c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Strony informacyjne, wzory powiadomień",
+   "bbox": [
+    210.9,
+    561.3,
+    365.1,
+    588.5
+   ],
+   "table": "p07-t2",
+   "row": 9,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r9c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 15",
+   "bbox": [
+    365.1,
+    561.3,
+    451.8,
+    588.5
+   ],
+   "table": "p07-t2",
+   "row": 9,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r9c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "po zmianie przepisów",
+   "bbox": [
+    451.8,
+    561.3,
+    538.6,
+    588.5
+   ],
+   "table": "p07-t2",
+   "row": 9,
+   "col": 3
+  },
+  {
+   "id": "p07-t2-r10c0",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Godziny pracy i kontakt z urzędem",
+   "bbox": [
+    56.7,
+    588.5,
+    210.9,
+    615.7
+   ],
+   "table": "p07-t2",
+   "row": 10,
+   "col": 0
+  },
+  {
+   "id": "p07-t2-r10c1",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "Strony informacyjne",
+   "bbox": [
+    210.9,
+    588.5,
+    365.1,
+    615.7
+   ],
+   "table": "p07-t2",
+   "row": 10,
+   "col": 1
+  },
+  {
+   "id": "p07-t2-r10c2",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "około 5",
+   "bbox": [
+    365.1,
+    588.5,
+    451.8,
+    615.7
+   ],
+   "table": "p07-t2",
+   "row": 10,
+   "col": 2
+  },
+  {
+   "id": "p07-t2-r10c3",
+   "page": 7,
+   "kind": "table_cell",
+   "text": "w razie zmiany",
+   "bbox": [
+    451.8,
+    588.5,
+    538.6,
+    615.7
+   ],
+   "table": "p07-t2",
+   "row": 10,
+   "col": 3
+  },
+  {
+   "id": "p07-04",
+   "page": 7,
+   "kind": "heading",
+   "text": "5. Zakres zamówienia",
+   "bbox": [
+    62.7,
+    633.2,
+    192.7,
+    643.8
+   ]
+  },
+  {
+   "id": "p07-05",
+   "page": 7,
+   "kind": "paragraph",
+   "text": "Zakres zamówienia obejmuje wdrożenie jednego asystenta AI wraz z integracją, audytem dostępności, szkoleniami oraz utrzymaniem i hostingiem, zgodnie z wymaganiami szczegółowymi w rozdziale 6. Obowiązują łącznie wszystkie wymagania zawarte w niniejszym Załączniku.",
+   "bbox": [
+    62.7,
+    652.0,
+    532.6,
+    701.2
+   ]
+  },
+  {
+   "id": "p07-06",
+   "page": 7,
+   "kind": "paragraph",
+   "text": "Asystent będzie dostępny na stronie internetowej Zamawiającego dla wszystkich użytkowników, bez konieczności logowania.",
+   "bbox": [
+    62.7,
+    709.8,
+    532.6,
+    732.6
+   ]
+  },
+  {
+   "id": "p07-07",
+   "page": 7,
+   "kind": "footnote",
+   "text": "1 Asystent musi w widoczny sposób informować użytkownika, że rozmawia z systemem sztucznej inteligencji, a każda jego odpowiedź musi być oznaczona jako wygenerowana przez AI.",
+   "bbox": [
+    62.7,
+    742.1,
+    510.3,
+    761.0
+   ]
+  },
+  {
+   "id": "p07-08",
+   "page": 7,
+   "kind": "heading",
+   "text": "6. Wymagania szczegółowe",
+   "bbox": [
+    62.7,
+    772.8,
+    226.5,
+    783.4
+   ]
+  },
+  {
+   "id": "p08-01",
+   "page": 8,
+   "kind": "paragraph",
+   "text": "Wymagania szczegółowe zestawiono w tabelach 1-4. Numer wiersza składa się z numeru tabeli i numeru kolejnego; obszary tematyczne w pierwszej kolumnie obejmują po kilka wierszy.",
+   "bbox": [
+    62.7,
+    65.0,
+    532.6,
+    87.8
+   ]
+  },
+  {
+   "id": "p08-02",
+   "page": 8,
+   "kind": "paragraph",
+   "text": "Tabela 1. Asystent AI, języki, jakość i bezpieczeństwo odpowiedzi",
+   "bbox": [
+    62.7,
+    96.3,
+    395.8,
+    105.3
+   ]
+  },
+  {
+   "id": "p08-t1-r0c0",
+   "page": 8,
+   "kind": "table_header",
+   "text": "Obszar",
+   "bbox": [
+    56.7,
+    110.1,
+    138.6,
+    126.5
+   ],
+   "table": "p08-t1",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p08-t1-r0c1",
+   "page": 8,
+   "kind": "table_header",
+   "text": "Lp.",
+   "bbox": [
+    138.6,
+    110.1,
+    172.3,
+    126.5
+   ],
+   "table": "p08-t1",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r0c2",
+   "page": 8,
+   "kind": "table_header",
+   "text": "Wymaganie",
+   "bbox": [
+    172.3,
+    110.1,
+    538.6,
+    126.5
+   ],
+   "table": "p08-t1",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r1c0",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Funkcje asystenta",
+   "bbox": [
+    56.7,
+    126.5,
+    138.6,
+    267.1
+   ],
+   "table": "p08-t1",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p08-t1-r1c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-01",
+   "bbox": [
+    138.6,
+    126.5,
+    172.3,
+    164.3
+   ],
+   "table": "p08-t1",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r1c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego (strona internetowa, regulaminy, procedury, najczęściej zadawane pytania).",
+   "bbox": [
+    172.3,
+    126.5,
+    538.6,
+    164.3
+   ],
+   "table": "p08-t1",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r2c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-02",
+   "bbox": [
+    138.6,
+    164.3,
+    172.3,
+    202.1
+   ],
+   "table": "p08-t1",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r2c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Każda odpowiedź asystenta zawiera odwołanie do źródła (tytuł dokumentu i odnośnik do fragmentu); jeżeli brak wystarczająco trafnego źródła, asystent informuje, że nie może udzielić odpowiedzi.",
+   "bbox": [
+    172.3,
+    164.3,
+    538.6,
+    202.1
+   ],
+   "table": "p08-t1",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r3c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-03",
+   "bbox": [
+    138.6,
+    202.1,
+    172.3,
+    239.9
+   ],
+   "table": "p08-t1",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r3c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Asystent przekazuje rozmowę pracownikowi Zamawiającego na prośbę użytkownika oraz wtedy, gdy nie potrafi udzielić odpowiedzi, wraz z pełnym zapisem dotychczasowej rozmowy.",
+   "bbox": [
+    172.3,
+    202.1,
+    538.6,
+    239.9
+   ],
+   "table": "p08-t1",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r4c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-04",
+   "bbox": [
+    138.6,
+    239.9,
+    172.3,
+    267.1
+   ],
+   "table": "p08-t1",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r4c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).",
+   "bbox": [
+    172.3,
+    239.9,
+    538.6,
+    267.1
+   ],
+   "table": "p08-t1",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r5c0",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Języki",
+   "bbox": [
+    56.7,
+    267.1,
+    138.6,
+    332.1
+   ],
+   "table": "p08-t1",
+   "row": 5,
+   "col": 0
+  },
+  {
+   "id": "p08-t1-r5c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-05",
+   "bbox": [
+    138.6,
+    267.1,
+    172.3,
+    304.9
+   ],
+   "table": "p08-t1",
+   "row": 5,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r5c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Asystent rozumie pytania i odpowiada w języku polskim oraz w jednym (1) dodatkowym języku, którym jest język ukraiński, automatycznie rozpoznając język pytania.",
+   "bbox": [
+    172.3,
+    267.1,
+    538.6,
+    304.9
+   ],
+   "table": "p08-t1",
+   "row": 5,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r6c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-06",
+   "bbox": [
+    138.6,
+    304.9,
+    172.3,
+    332.1
+   ],
+   "table": "p08-t1",
+   "row": 6,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r6c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Zamawiający posiada materiały informacyjne w języku ukraińskim w zakresie rejestracji w urzędzie.",
+   "bbox": [
+    172.3,
+    304.9,
+    538.6,
+    332.1
+   ],
+   "table": "p08-t1",
+   "row": 6,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r7c0",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Jakość i bezpieczeństwo AI",
+   "bbox": [
+    56.7,
+    332.1,
+    138.6,
+    527.1
+   ],
+   "table": "p08-t1",
+   "row": 7,
+   "col": 0
+  },
+  {
+   "id": "p08-t1-r7c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-07",
+   "bbox": [
+    138.6,
+    332.1,
+    172.3,
+    369.9
+   ],
+   "table": "p08-t1",
+   "row": 7,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r7c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Przed uruchomieniem produkcyjnym asystent musi zostać przetestowany na zestawie co najmniej 150 pytań wzorcowych z zatwierdzonymi odpowiedziami, przygotowanym wspólnie z Zamawiającym.",
+   "bbox": [
+    172.3,
+    332.1,
+    538.6,
+    369.9
+   ],
+   "table": "p08-t1",
+   "row": 7,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r8c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-08",
+   "bbox": [
+    138.6,
+    369.9,
+    172.3,
+    407.7
+   ],
+   "table": "p08-t1",
+   "row": 8,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r8c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Wykonawca przeprowadzi przed uruchomieniem oraz po każdej większej zmianie testy odporności asystenta na próby manipulacji (prompt injection) i udokumentuje ich wyniki.",
+   "bbox": [
+    172.3,
+    369.9,
+    538.6,
+    407.7
+   ],
+   "table": "p08-t1",
+   "row": 8,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r9c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-09",
+   "bbox": [
+    138.6,
+    407.7,
+    172.3,
+    434.9
+   ],
+   "table": "p08-t1",
+   "row": 9,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r9c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Dane Zamawiającego, treści rozmów i dokumenty nie mogą być wykorzystywane do trenowania ani dostrajania żadnych modeli.",
+   "bbox": [
+    172.3,
+    407.7,
+    538.6,
+    434.9
+   ],
+   "table": "p08-t1",
+   "row": 9,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r10c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-10",
+   "bbox": [
+    138.6,
+    434.9,
+    172.3,
+    462.1
+   ],
+   "table": "p08-t1",
+   "row": 10,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r10c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Nie dopuszcza się rozwiązania, w którym asystent nie jest pozbawiony możliwości samodzielnego podejmowania decyzji o przyznaniu lub odmowie świadczeń.",
+   "bbox": [
+    172.3,
+    434.9,
+    538.6,
+    462.1
+   ],
+   "table": "p08-t1",
+   "row": 10,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r11c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-11",
+   "bbox": [
+    138.6,
+    462.1,
+    172.3,
+    499.9
+   ],
+   "table": "p08-t1",
+   "row": 11,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r11c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Wszystkie dane osobowe, w tym dane przetwarzane w module analityki rozmów, muszą być przetwarzane wyłącznie na terytorium Europejskiego Obszaru Gospodarczego.",
+   "bbox": [
+    172.3,
+    462.1,
+    538.6,
+    499.9
+   ],
+   "table": "p08-t1",
+   "row": 11,
+   "col": 2
+  },
+  {
+   "id": "p08-t1-r12c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T1-12",
+   "bbox": [
+    138.6,
+    499.9,
+    172.3,
+    527.1
+   ],
+   "table": "p08-t1",
+   "row": 12,
+   "col": 1
+  },
+  {
+   "id": "p08-t1-r12c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Panel administracyjny powinien udostępniać podstawowe raporty z użycia asystenta (liczba rozmów, pytania bez odpowiedzi).",
+   "bbox": [
+    172.3,
+    499.9,
+    538.6,
+    527.1
+   ],
+   "table": "p08-t1",
+   "row": 12,
+   "col": 2
+  },
+  {
+   "id": "p08-03",
+   "page": 8,
+   "kind": "paragraph",
+   "text": "Tabela 2. Integracja, bezpieczeństwo i certyfikaty",
+   "bbox": [
+    62.7,
+    539.3,
+    316.0,
+    548.3
+   ]
+  },
+  {
+   "id": "p08-t2-r0c0",
+   "page": 8,
+   "kind": "table_header",
+   "text": "Obszar",
+   "bbox": [
+    56.7,
+    553.1,
+    138.6,
+    569.5
+   ],
+   "table": "p08-t2",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p08-t2-r0c1",
+   "page": 8,
+   "kind": "table_header",
+   "text": "Lp.",
+   "bbox": [
+    138.6,
+    553.1,
+    172.3,
+    569.5
+   ],
+   "table": "p08-t2",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p08-t2-r0c2",
+   "page": 8,
+   "kind": "table_header",
+   "text": "Wymaganie",
+   "bbox": [
+    172.3,
+    553.1,
+    538.6,
+    569.5
+   ],
+   "table": "p08-t2",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p08-t2-r1c0",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Integracja",
+   "bbox": [
+    56.7,
+    569.5,
+    138.6,
+    645.1
+   ],
+   "table": "p08-t2",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p08-t2-r1c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T2-01",
+   "bbox": [
+    138.6,
+    569.5,
+    172.3,
+    617.9
+   ],
+   "table": "p08-t2",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p08-t2-r1c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Wykonawca zintegruje asystenta z jednym (1) systemem zewnętrznym, którym jest system dziedzinowy Zamawiającego, w zakresie odczytu statusu sprawy rejestracyjnej oraz przekazywania zgłoszeń do pracownika, z wykorzystaniem interfejsu API.",
+   "bbox": [
+    172.3,
+    569.5,
+    538.6,
+    617.9
+   ],
+   "table": "p08-t2",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p08-t2-r2c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T2-02",
+   "bbox": [
+    138.6,
+    617.9,
+    172.3,
+    645.1
+   ],
+   "table": "p08-t2",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p08-t2-r2c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Panel administracyjny powinien umożliwiać logowanie pracowników Zamawiającego za pośrednictwem usługi katalogowej Microsoft Entra ID.",
+   "bbox": [
+    172.3,
+    617.9,
+    538.6,
+    645.1
+   ],
+   "table": "p08-t2",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p08-t2-r3c0",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Bezpieczeństwo",
+   "bbox": [
+    56.7,
+    645.1,
+    138.6,
+    737.3
+   ],
+   "table": "p08-t2",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "p08-t2-r3c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T2-03",
+   "bbox": [
+    138.6,
+    645.1,
+    172.3,
+    682.9
+   ],
+   "table": "p08-t2",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p08-t2-r3c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów.",
+   "bbox": [
+    172.3,
+    645.1,
+    538.6,
+    682.9
+   ],
+   "table": "p08-t2",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p08-t2-r4c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T2-04",
+   "bbox": [
+    138.6,
+    682.9,
+    172.3,
+    710.1
+   ],
+   "table": "p08-t2",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p08-t2-r4c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Wykonawca zawrze z Zamawiającym umowę powierzenia przetwarzania danych osobowych zgodną z art. 28 RODO.",
+   "bbox": [
+    172.3,
+    682.9,
+    538.6,
+    710.1
+   ],
+   "table": "p08-t2",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "p08-t2-r5c1",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "T2-05",
+   "bbox": [
+    138.6,
+    710.1,
+    172.3,
+    737.3
+   ],
+   "table": "p08-t2",
+   "row": 5,
+   "col": 1
+  },
+  {
+   "id": "p08-t2-r5c2",
+   "page": 8,
+   "kind": "table_cell",
+   "text": "Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy.",
+   "bbox": [
+    172.3,
+    710.1,
+    538.6,
+    737.3
+   ],
+   "table": "p08-t2",
+   "row": 5,
+   "col": 2
+  },
+  {
+   "id": "p09-t1-r0c0",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Obszar",
+   "bbox": [
+    56.7,
+    62.7,
+    138.6,
+    79.1
+   ],
+   "table": "p09-t1",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p09-t1-r0c1",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Lp.",
+   "bbox": [
+    138.6,
+    62.7,
+    172.3,
+    79.1
+   ],
+   "table": "p09-t1",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p09-t1-r0c2",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Wymaganie",
+   "bbox": [
+    172.3,
+    62.7,
+    538.6,
+    79.1
+   ],
+   "table": "p09-t1",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p09-t1-r1c0",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Certyfikaty",
+   "bbox": [
+    56.7,
+    79.1,
+    138.6,
+    160.7
+   ],
+   "table": "p09-t1",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p09-t1-r1c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T2-06",
+   "bbox": [
+    138.6,
+    79.1,
+    172.3,
+    106.3
+   ],
+   "table": "p09-t1",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p09-t1-r1c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca posiada ważny certyfikat ISO 9001 w zakresie wytwarzania i utrzymania oprogramowania.",
+   "bbox": [
+    172.3,
+    79.1,
+    538.6,
+    106.3
+   ],
+   "table": "p09-t1",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p09-t1-r2c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T2-07",
+   "bbox": [
+    138.6,
+    106.3,
+    172.3,
+    133.5
+   ],
+   "table": "p09-t1",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p09-t1-r2c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca posiada ważny certyfikat ISO/IEC 27001 obejmujący wytwarzanie, hosting i utrzymanie oprogramowania.",
+   "bbox": [
+    172.3,
+    106.3,
+    538.6,
+    133.5
+   ],
+   "table": "p09-t1",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p09-t1-r3c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T2-08",
+   "bbox": [
+    138.6,
+    133.5,
+    172.3,
+    160.7
+   ],
+   "table": "p09-t1",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p09-t1-r3c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Zamawiający oceni korzystnie posiadanie przez Wykonawcę certyfikatu ISO/IEC 20000-1.",
+   "bbox": [
+    172.3,
+    133.5,
+    538.6,
+    160.7
+   ],
+   "table": "p09-t1",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p09-01",
+   "page": 9,
+   "kind": "paragraph",
+   "text": "Tabela 3. Dostępność, szkolenia, hosting i utrzymanie",
+   "bbox": [
+    62.7,
+    172.9,
+    337.2,
+    181.9
+   ]
+  },
+  {
+   "id": "p09-t2-r0c0",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Obszar",
+   "bbox": [
+    56.7,
+    186.7,
+    138.6,
+    203.1
+   ],
+   "table": "p09-t2",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p09-t2-r0c1",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Lp.",
+   "bbox": [
+    138.6,
+    186.7,
+    172.3,
+    203.1
+   ],
+   "table": "p09-t2",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r0c2",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Wymaganie",
+   "bbox": [
+    172.3,
+    186.7,
+    538.6,
+    203.1
+   ],
+   "table": "p09-t2",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p09-t2-r1c0",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Dostępność cyfrowa",
+   "bbox": [
+    56.7,
+    203.1,
+    138.6,
+    278.7
+   ],
+   "table": "p09-t2",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p09-t2-r1c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T3-01",
+   "bbox": [
+    138.6,
+    203.1,
+    172.3,
+    240.9
+   ],
+   "table": "p09-t2",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r1c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca przeprowadzi jeden (1) audyt dostępności widżetu asystenta i panelu administracyjnego według WCAG 2.1 na poziomie AA, wraz z raportem i testem ponownym po wprowadzeniu poprawek.",
+   "bbox": [
+    172.3,
+    203.1,
+    538.6,
+    240.9
+   ],
+   "table": "p09-t2",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p09-t2-r2c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T3-02",
+   "bbox": [
+    138.6,
+    240.9,
+    172.3,
+    278.7
+   ],
+   "table": "p09-t2",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r2c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca przygotuje projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych.",
+   "bbox": [
+    172.3,
+    240.9,
+    538.6,
+    278.7
+   ],
+   "table": "p09-t2",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p09-t2-r3c0",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Szkolenia",
+   "bbox": [
+    56.7,
+    278.7,
+    138.6,
+    316.5
+   ],
+   "table": "p09-t2",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "p09-t2-r3c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T3-03",
+   "bbox": [
+    138.6,
+    278.7,
+    172.3,
+    316.5
+   ],
+   "table": "p09-t2",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r3c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca przeprowadzi łącznie trzy (3) dni szkoleniowe, każdy dla maksymalnie 12 osób: dla administratorów (1 dzień), dla redaktorów bazy wiedzy (1 dzień) oraz dla pracowników obsługujących klientów (1 dzień).",
+   "bbox": [
+    172.3,
+    278.7,
+    538.6,
+    316.5
+   ],
+   "table": "p09-t2",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p09-t2-r4c0",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Hosting i utrzymanie",
+   "bbox": [
+    56.7,
+    316.5,
+    138.6,
+    446.5
+   ],
+   "table": "p09-t2",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "p09-t2-r4c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T3-04",
+   "bbox": [
+    138.6,
+    316.5,
+    172.3,
+    354.3
+   ],
+   "table": "p09-t2",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r4c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca zapewni monitorowany hosting rozwiązania w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez 24 miesiące od odbioru końcowego.",
+   "bbox": [
+    172.3,
+    316.5,
+    538.6,
+    354.3
+   ],
+   "table": "p09-t2",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "p09-t2-r5c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T3-05",
+   "bbox": [
+    138.6,
+    354.3,
+    172.3,
+    392.1
+   ],
+   "table": "p09-t2",
+   "row": 5,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r5c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca zapewni utrzymanie i wsparcie techniczne rozwiązania przez 24 miesiące od odbioru końcowego, obejmujące usuwanie błędów, aktualizacje bezpieczeństwa oraz miesięczny raport z usługi.",
+   "bbox": [
+    172.3,
+    354.3,
+    538.6,
+    392.1
+   ],
+   "table": "p09-t2",
+   "row": 5,
+   "col": 2
+  },
+  {
+   "id": "p09-t2-r6c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T3-06",
+   "bbox": [
+    138.6,
+    392.1,
+    172.3,
+    419.3
+   ],
+   "table": "p09-t2",
+   "row": 6,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r6c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Czas reakcji na zgłoszenie krytyczne nie może przekraczać 2 godzin, a czas usunięcia awarii lub zastosowania obejścia – 12 godzin.",
+   "bbox": [
+    172.3,
+    392.1,
+    538.6,
+    419.3
+   ],
+   "table": "p09-t2",
+   "row": 6,
+   "col": 2
+  },
+  {
+   "id": "p09-t2-r7c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T3-07",
+   "bbox": [
+    138.6,
+    419.3,
+    172.3,
+    446.5
+   ],
+   "table": "p09-t2",
+   "row": 7,
+   "col": 1
+  },
+  {
+   "id": "p09-t2-r7c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Wykonawca zapewni wykonywanie kopii zapasowych z punktem odtworzenia (RPO) nie dłuższym niż 1 godzina i czasem odtworzenia (RTO) nie dłuższym niż 8 godzin.",
+   "bbox": [
+    172.3,
+    419.3,
+    538.6,
+    446.5
+   ],
+   "table": "p09-t2",
+   "row": 7,
+   "col": 2
+  },
+  {
+   "id": "p09-02",
+   "page": 9,
+   "kind": "paragraph",
+   "text": "W tabeli 4 Wykonawca zaznacza odpowiedź przy każdym pytaniu. Brak odpowiedzi przy pytaniu jest równoznaczny z odpowiedzią negatywną.",
+   "bbox": [
+    62.7,
+    454.8,
+    532.6,
+    477.6
+   ]
+  },
+  {
+   "id": "p09-03",
+   "page": 9,
+   "kind": "paragraph",
+   "text": "Tabela 4. Lista kontrolna oświadczeń Wykonawcy",
+   "bbox": [
+    62.7,
+    486.1,
+    314.1,
+    495.1
+   ]
+  },
+  {
+   "id": "p09-t3-r0c0",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Lp.",
+   "bbox": [
+    56.7,
+    499.9,
+    90.4,
+    526.7
+   ],
+   "table": "p09-t3",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p09-t3-r0c1",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Pytanie",
+   "bbox": [
+    90.4,
+    499.9,
+    418.1,
+    526.7
+   ],
+   "table": "p09-t3",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p09-t3-r0c2",
+   "page": 9,
+   "kind": "table_header",
+   "text": "Odpowiedź Wykonawcy (TAK / NIE)",
+   "bbox": [
+    418.1,
+    499.9,
+    538.6,
+    526.7
+   ],
+   "table": "p09-t3",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p09-t3-r1c0",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T4-01",
+   "bbox": [
+    56.7,
+    526.7,
+    90.4,
+    553.9
+   ],
+   "table": "p09-t3",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p09-t3-r1c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Czy Wykonawca wyznaczył inspektora ochrony danych i zgłosił jego dane organowi nadzorczemu?",
+   "bbox": [
+    90.4,
+    526.7,
+    418.1,
+    553.9
+   ],
+   "table": "p09-t3",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p09-t3-r1c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "TAK / NIE",
+   "bbox": [
+    418.1,
+    526.7,
+    538.6,
+    553.9
+   ],
+   "table": "p09-t3",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p09-t3-r2c0",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "T4-02",
+   "bbox": [
+    56.7,
+    553.9,
+    90.4,
+    581.1
+   ],
+   "table": "p09-t3",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "p09-t3-r2c1",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "Czy Wykonawca dysponuje osobami z poświadczeniem bezpieczeństwa osobowego, które będą realizować zamówienie?",
+   "bbox": [
+    90.4,
+    553.9,
+    418.1,
+    581.1
+   ],
+   "table": "p09-t3",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p09-t3-r2c2",
+   "page": 9,
+   "kind": "table_cell",
+   "text": "TAK / NIE",
+   "bbox": [
+    418.1,
+    553.9,
+    538.6,
+    581.1
+   ],
+   "table": "p09-t3",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p09-04",
+   "page": 9,
+   "kind": "heading",
+   "text": "7. Harmonogram i odbiory",
+   "bbox": [
+    62.7,
+    598.6,
+    219.7,
+    609.2
+   ]
+  },
+  {
+   "id": "p09-05",
+   "page": 9,
+   "kind": "paragraph",
+   "text": "Realizacja przebiega etapowo, a każdy etap kończy się protokolarnym odbiorem: etap 1 – analiza i projekt, etap 2 – wdrożenie i integracja, etap 3 – pilotaż, etap 4 – uruchomienie produkcyjne i szkolenia.",
+   "bbox": [
+    62.7,
+    617.4,
+    532.6,
+    653.4
+   ]
+  },
+  {
+   "id": "p09-06",
+   "page": 9,
+   "kind": "paragraph",
+   "text": "Etap pilotażowy trwa 45 dni kalendarzowych, w trakcie których asystent jest udostępniony wybranej grupie użytkowników.",
+   "bbox": [
+    62.7,
+    662.0,
+    532.6,
+    684.8
+   ]
+  },
+  {
+   "id": "p09-07",
+   "page": 9,
+   "kind": "paragraph",
+   "text": "Zamawiający dokona odbioru każdego etapu w terminie 10 dni roboczych od zgłoszenia gotowości do odbioru.",
+   "bbox": [
+    62.7,
+    693.4,
+    532.6,
+    716.2
+   ]
+  },
+  {
+   "id": "p09-08",
+   "page": 9,
+   "kind": "heading",
+   "text": "8. Rozwiązania techniczne i dokumentacja – opis ogólny",
+   "bbox": [
+    62.7,
+    729.0,
+    396.8,
+    739.6
+   ]
+  },
+  {
+   "id": "p09-09",
+   "page": 9,
+   "kind": "paragraph",
+   "text": "Zamawiający nie narzuca konkretnej technologii, o ile spełnione są wymagania z rozdziału 6. Zamawiający dopuszcza zarówno rozwiązanie w modelu usługi (SaaS), jak i rozwiązanie",
+   "bbox": [
+    62.7,
+    747.8,
+    532.6,
+    770.6
+   ]
+  },
+  {
+   "id": "p10-01",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "wdrożone w dedykowanej subskrypcji chmurowej Wykonawcy. Rozwiązanie nie będzie uruchamiane w centrum danych Zamawiającego.",
+   "bbox": [
+    62.7,
+    65.0,
+    532.6,
+    87.8
+   ]
+  },
+  {
+   "id": "p10-02",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "Zamawiający wskazuje, że widżet asystenta zostanie osadzony na stronie głównej i w podstronach dotyczących rejestracji, ofert pracy i szkoleń. Szczegółowy zakres informacji, które asystent może udostępniać po zalogowaniu, oraz listę tematów uznanych za wrażliwe zostaną ustalone przez strony na etapie analizy.",
+   "bbox": [
+    62.7,
+    96.4,
+    532.6,
+    145.6
+   ]
+  },
+  {
+   "id": "p10-03",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "Dokumentacja projektowa i powykonawcza jest przekazywana Zamawiającemu na zakończenie każdego etapu i stanowi jeden z elementów odbioru. Zamawiający zastrzega, że dokumentacja ma być zrozumiała dla pracowników urzędu, którzy nie są specjalistami IT.",
+   "bbox": [
+    62.7,
+    154.2,
+    532.6,
+    190.2
+   ]
+  },
+  {
+   "id": "p10-04",
+   "page": 10,
+   "kind": "heading",
+   "text": "9. Podział odpowiedzialności",
+   "bbox": [
+    62.7,
+    203.0,
+    234.6,
+    213.6
+   ]
+  },
+  {
+   "id": "p10-05",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "Zamawiający jest administratorem danych osobowych przetwarzanych przez asystenta, a Wykonawca – podmiotem przetwarzającym w rozumieniu art. 28 RODO. Ostateczną odpowiedzialność za treść informacji publikowanych na stronie urzędu ponosi Zamawiający.",
+   "bbox": [
+    62.7,
+    221.8,
+    532.6,
+    257.8
+   ]
+  },
+  {
+   "id": "p10-06",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "Zamawiający nie jest zobowiązany do udostępnienia Wykonawcy danych osobowych klientów urzędu na potrzeby testów; do testów wykorzystywane są dane przykładowe lub zanonimizowane.",
+   "bbox": [
+    62.7,
+    266.4,
+    532.6,
+    302.4
+   ]
+  },
+  {
+   "id": "p10-07",
+   "page": 10,
+   "kind": "heading",
+   "text": "10. Etapy realizacji i produkty",
+   "bbox": [
+    62.7,
+    315.2,
+    241.8,
+    325.8
+   ]
+  },
+  {
+   "id": "p10-08",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "Poniższe zestawienie opisuje orientacyjną zawartość poszczególnych etapów. Terminy poszczególnych etapów zostaną ustalone w harmonogramie projektu na etapie analizy, z zachowaniem terminu wskazanego w SWZ.",
+   "bbox": [
+    62.7,
+    334.0,
+    532.6,
+    370.0
+   ]
+  },
+  {
+   "id": "p10-09",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "Tabela B. Etapy i produkty",
+   "bbox": [
+    62.7,
+    378.5,
+    197.4,
+    387.5
+   ]
+  },
+  {
+   "id": "p10-t1-r0c0",
+   "page": 10,
+   "kind": "table_header",
+   "text": "Etap",
+   "bbox": [
+    56.7,
+    392.3,
+    153.1,
+    408.7
+   ],
+   "table": "p10-t1",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p10-t1-r0c1",
+   "page": 10,
+   "kind": "table_header",
+   "text": "Zakres prac",
+   "bbox": [
+    153.1,
+    392.3,
+    374.7,
+    408.7
+   ],
+   "table": "p10-t1",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p10-t1-r0c2",
+   "page": 10,
+   "kind": "table_header",
+   "text": "Główne produkty",
+   "bbox": [
+    374.7,
+    392.3,
+    538.6,
+    408.7
+   ],
+   "table": "p10-t1",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "p10-t1-r1c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "1. Analiza i projekt",
+   "bbox": [
+    56.7,
+    408.7,
+    153.1,
+    446.5
+   ],
+   "table": "p10-t1",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p10-t1-r1c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Warsztaty z pracownikami, przegląd dokumentów źródłowych i interfejsu systemu dziedzinowego, ustalenie listy tematów wrażliwych.",
+   "bbox": [
+    153.1,
+    408.7,
+    374.7,
+    446.5
+   ],
+   "table": "p10-t1",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p10-t1-r1c2",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Analiza przedwdrożeniowa, projekt architektury i integracji, plan testów.",
+   "bbox": [
+    374.7,
+    408.7,
+    538.6,
+    446.5
+   ],
+   "table": "p10-t1",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "p10-t1-r2c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "2. Wdrożenie i integracja",
+   "bbox": [
+    56.7,
+    446.5,
+    153.1,
+    494.9
+   ],
+   "table": "p10-t1",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "p10-t1-r2c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Konfiguracja asystenta, indeksowanie dokumentów, integracja z systemem dziedzinowym, przygotowanie panelu administracyjnego.",
+   "bbox": [
+    153.1,
+    446.5,
+    374.7,
+    494.9
+   ],
+   "table": "p10-t1",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p10-t1-r2c2",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Asystent w środowisku testowym, dokumentacja interfejsów.",
+   "bbox": [
+    374.7,
+    446.5,
+    538.6,
+    494.9
+   ],
+   "table": "p10-t1",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "p10-t1-r3c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "3. Pilotaż",
+   "bbox": [
+    56.7,
+    494.9,
+    153.1,
+    532.7
+   ],
+   "table": "p10-t1",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "p10-t1-r3c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Udostępnienie asystenta wybranej grupie użytkowników, zbieranie ocen i pytań bez odpowiedzi, poprawki treści.",
+   "bbox": [
+    153.1,
+    494.9,
+    374.7,
+    532.7
+   ],
+   "table": "p10-t1",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p10-t1-r3c2",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Raport z pilotażu, lista poprawek.",
+   "bbox": [
+    374.7,
+    494.9,
+    538.6,
+    532.7
+   ],
+   "table": "p10-t1",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "p10-t1-r4c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "4. Uruchomienie i szkolenia",
+   "bbox": [
+    56.7,
+    532.7,
+    153.1,
+    570.5
+   ],
+   "table": "p10-t1",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "p10-t1-r4c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Uruchomienie produkcyjne, audyt dostępności, szkolenia, przekazanie dokumentacji powykonawczej.",
+   "bbox": [
+    153.1,
+    532.7,
+    374.7,
+    570.5
+   ],
+   "table": "p10-t1",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p10-t1-r4c2",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Asystent w środowisku produkcyjnym, raport z audytu, dokumentacja powykonawcza.",
+   "bbox": [
+    374.7,
+    532.7,
+    538.6,
+    570.5
+   ],
+   "table": "p10-t1",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "p10-10",
+   "page": 10,
+   "kind": "heading",
+   "text": "11. Słownik pojęć",
+   "bbox": [
+    62.7,
+    588.0,
+    167.7,
+    598.6
+   ]
+  },
+  {
+   "id": "p10-11",
+   "page": 10,
+   "kind": "paragraph",
+   "text": "Tabela C. Słownik",
+   "bbox": [
+    62.7,
+    606.7,
+    152.7,
+    615.7
+   ]
+  },
+  {
+   "id": "p10-t2-r0c0",
+   "page": 10,
+   "kind": "table_header",
+   "text": "Pojęcie",
+   "bbox": [
+    56.7,
+    620.5,
+    191.6,
+    636.9
+   ],
+   "table": "p10-t2",
+   "row": 0,
+   "col": 0
+  },
+  {
+   "id": "p10-t2-r0c1",
+   "page": 10,
+   "kind": "table_header",
+   "text": "Znaczenie",
+   "bbox": [
+    191.6,
+    620.5,
+    538.6,
+    636.9
+   ],
+   "table": "p10-t2",
+   "row": 0,
+   "col": 1
+  },
+  {
+   "id": "p10-t2-r1c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Duży model językowy",
+   "bbox": [
+    56.7,
+    636.9,
+    191.6,
+    664.1
+   ],
+   "table": "p10-t2",
+   "row": 1,
+   "col": 0
+  },
+  {
+   "id": "p10-t2-r1c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Model sztucznej inteligencji generujący odpowiedzi w języku naturalnym na podstawie przekazanych mu fragmentów dokumentów.",
+   "bbox": [
+    191.6,
+    636.9,
+    538.6,
+    664.1
+   ],
+   "table": "p10-t2",
+   "row": 1,
+   "col": 1
+  },
+  {
+   "id": "p10-t2-r2c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Baza wiedzy",
+   "bbox": [
+    56.7,
+    664.1,
+    191.6,
+    680.7
+   ],
+   "table": "p10-t2",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "p10-t2-r2c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Zbiór dokumentów Zamawiającego, na których opiera się asystent.",
+   "bbox": [
+    191.6,
+    664.1,
+    538.6,
+    680.7
+   ],
+   "table": "p10-t2",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "p10-t2-r3c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Przekazanie rozmowy",
+   "bbox": [
+    56.7,
+    680.7,
+    191.6,
+    697.3
+   ],
+   "table": "p10-t2",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "p10-t2-r3c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Przejęcie rozmowy z użytkownikiem przez pracownika Zamawiającego.",
+   "bbox": [
+    191.6,
+    680.7,
+    538.6,
+    697.3
+   ],
+   "table": "p10-t2",
+   "row": 3,
+   "col": 1
+  },
+  {
+   "id": "p10-t2-r4c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "System dziedzinowy",
+   "bbox": [
+    56.7,
+    697.3,
+    191.6,
+    724.5
+   ],
+   "table": "p10-t2",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "p10-t2-r4c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "System informatyczny Zamawiającego do ewidencji osób bezrobotnych i poszukujących pracy oraz ofert pracodawców.",
+   "bbox": [
+    191.6,
+    697.3,
+    538.6,
+    724.5
+   ],
+   "table": "p10-t2",
+   "row": 4,
+   "col": 1
+  },
+  {
+   "id": "p10-t2-r5c0",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Zgłoszenie krytyczne",
+   "bbox": [
+    56.7,
+    724.5,
+    191.6,
+    751.7
+   ],
+   "table": "p10-t2",
+   "row": 5,
+   "col": 0
+  },
+  {
+   "id": "p10-t2-r5c1",
+   "page": 10,
+   "kind": "table_cell",
+   "text": "Zgłoszenie dotyczące niedostępności asystenta lub zablokowania jego głównej funkcji.",
+   "bbox": [
+    191.6,
+    724.5,
+    538.6,
+    751.7
+   ],
+   "table": "p10-t2",
+   "row": 5,
+   "col": 1
+  },
+  {
+   "id": "p10-12",
+   "page": 10,
+   "kind": "heading",
+   "text": "12. Sposób świadczenia usług po wdrożeniu",
+   "bbox": [
+    62.7,
+    769.2,
+    325.8,
+    779.8
+   ]
+  },
+  {
+   "id": "p11-01",
+   "page": 11,
+   "kind": "paragraph",
+   "text": "Po odbiorze końcowym asystent będzie działał w środowisku produkcyjnym Wykonawcy, a pracownicy Zamawiającego będą nim zarządzać za pośrednictwem panelu administracyjnego. Zgłoszenia dotyczące nieprawidłowego działania asystenta pracownicy Zamawiającego będą kierować do Wykonawcy w sposób ustalony w umowie.",
+   "bbox": [
+    62.7,
+    65.0,
+    532.6,
+    114.2
+   ]
+  },
+  {
+   "id": "p11-02",
+   "page": 11,
+   "kind": "paragraph",
+   "text": "Zamawiający zakłada, że w okresie świadczenia usług utrzymania zmiany treści bazy wiedzy będą dokonywane przez przeszkolonych redaktorów Zamawiającego, a zmiany funkcjonalne rozwiązania – w trybie zleceń zmian uzgadnianych z Wykonawcą. Zamawiający poinformuje Wykonawcę z co najmniej tygodniowym wyprzedzeniem o planowanych zmianach strony internetowej, które mogą wpłynąć na działanie asystenta.",
+   "bbox": [
+    62.7,
+    122.8,
+    532.6,
+    185.2
+   ]
+  }
+ ],
+ "hidden": []
+}

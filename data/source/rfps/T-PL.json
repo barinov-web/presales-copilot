@@ -1,0 +1,4824 @@
+{
+ "doc_id": "T-PL",
+ "split": "test",
+ "language": "pl",
+ "kind": "public",
+ "title": "Przetarg nieograniczony: Budowa i wdrożenie Platformy e-Usług Mieszkańca z asystentem AI wraz z utrzymaniem przez 36 miesięcy",
+ "reference_no": "ZP.271.27.2026",
+ "buyer": "Gmina Miejska {TOWN} (Urząd Miasta {TOWN_GEN})",
+ "date": "2026-12-18",
+ "documents": [
+  {
+   "name": "Specyfikacja Warunków Zamówienia (SWZ)",
+   "sections": [
+    {
+     "heading": "I. Nazwa i adres Zamawiającego",
+     "blocks": [
+      {
+       "p": "Zamawiającym jest Gmina Miejska {TOWN}, reprezentowana przez Burmistrza Miasta, z siedzibą w Urzędzie Miasta {TOWN_GEN} (dalej: „Zamawiający”). Zamawiający jest jednostką sektora finansów publicznych w rozumieniu art. 4 pkt 1 ustawy z dnia 11 września 2019 r. Prawo zamówień publicznych (dalej: „ustawa Pzp” lub „Pzp”)."
+      },
+      {
+       "p": "Postępowanie prowadzi Wydział Zamówień Publicznych Urzędu Miasta {TOWN_GEN}. Numer referencyjny postępowania: ZP.271.27.2026. Zamawiający oznacza tym numerem wszystkie pisma w sprawie postępowania."
+      },
+      {
+       "p": "Adres strony internetowej prowadzonego postępowania, na której udostępniane są zmiany i wyjaśnienia treści SWZ oraz inne dokumenty zamówienia bezpośrednio związane z postępowaniem: adres wskazany w ogłoszeniu o zamówieniu opublikowanym w Dzienniku Urzędowym Unii Europejskiej i w Biuletynie Zamówień Publicznych."
+      }
+     ]
+    },
+    {
+     "heading": "II. Tryb udzielenia zamówienia",
+     "blocks": [
+      {
+       "p": "Postępowanie prowadzone jest w trybie przetargu nieograniczonego na podstawie art. 132 ustawy Pzp. Wartość zamówienia przekracza progi unijne określone w obwieszczeniu Prezesa Urzędu Zamówień Publicznych, dlatego do postępowania stosuje się przepisy ustawy Pzp właściwe dla zamówień o wartości równej lub przekraczającej progi unijne."
+      },
+      {
+       "p": "Zamawiający nie przewiduje zawarcia umowy ramowej, ustanowienia dynamicznego systemu zakupów ani przeprowadzenia aukcji elektronicznej. Zamawiający nie dopuszcza składania ofert częściowych, ponieważ przedmiot zamówienia stanowi funkcjonalną całość, a podział na części groziłby niespójnością platformy i utrudniłby odpowiedzialność za całość rozwiązania."
+      },
+      {
+       "p": "Zamawiający nie przewiduje udzielania zaliczek na poczet wykonania zamówienia. Zamawiający nie dopuszcza składania ofert wariantowych. Zamawiający nie przewiduje zwrotu kosztów udziału w postępowaniu."
+      }
+     ]
+    },
+    {
+     "heading": "III. Komunikacja w postępowaniu",
+     "blocks": [
+      {
+       "p": "Postępowanie prowadzone jest w języku polskim z użyciem środków komunikacji elektronicznej, za pośrednictwem platformy e-Zamówienia dostępnej pod adresem ezamowienia.gov.pl (dalej: „Platforma”). Komunikacja między Zamawiającym a Wykonawcami, w tym składanie ofert, wniosków, oświadczeń i zawiadomień, odbywa się przez Platformę, w szczególności za pomocą formularzy „Wyślij wiadomość do Zamawiającego” oraz „Wyślij wniosek”."
+      },
+      {
+       "p": "Operatorem Platformy jest podmiot wskazany w regulaminie Platformy. Zamawiający nie ponosi odpowiedzialności za przerwy w działaniu Platformy ani za niewłaściwe skonfigurowanie sprzętu lub oprogramowania po stronie Wykonawcy."
+      },
+      {
+       "p": "Wymagania techniczne i organizacyjne dotyczące korzystania z Platformy, w tym minimalne wymagania sprzętowe i dopuszczalne formaty plików, zostały opisane w regulaminie Platformy oraz w instrukcjach użytkownika."
+      },
+      {
+       "p": "{{R001}}Wykonawca może zwrócić się do Zamawiającego z wnioskiem o wyjaśnienie treści SWZ.{{/R001}} Zamawiający rozpatruje wnioski, które wpłynęły przez Platformę nie później niż na 14 dni przed upływem terminu składania ofert. Zamawiający udzieli wyjaśnień niezwłocznie, nie później niż na 6 dni przed upływem tego terminu, o ile wniosek wpłynął w wymaganym czasie."
+      },
+      {
+       "p": "{{R002}}Osobą uprawnioną do kontaktu z Wykonawcami jest pracownik Wydziału Zamówień Publicznych Urzędu Miasta {TOWN_GEN}, wyznaczony przez Zamawiającego jako koordynator postępowania.{{/R002}} W sprawach merytorycznych dotyczących przedmiotu zamówienia kontakt odbywa się wyłącznie przez Platformę."
+      }
+     ]
+    },
+    {
+     "heading": "IV. Wyjaśnienia treści SWZ i zmiany SWZ",
+     "blocks": [
+      {
+       "p": "Zamawiający udziela wyjaśnień treści SWZ w trybie art. 135 ustawy Pzp. Treść zapytań wraz z wyjaśnieniami Zamawiający udostępnia na stronie prowadzonego postępowania, bez ujawniania źródła zapytania. Jeżeli wniosek o wyjaśnienie treści SWZ wpłynął po upływie terminu, o którym mowa w rozdziale III, lub dotyczy udzielonych już wyjaśnień, Zamawiający może udzielić wyjaśnień albo pozostawić wniosek bez rozpoznania."
+      },
+      {
+       "p": "Zamawiający może w każdym czasie, przed upływem terminu składania ofert, zmienić treść SWZ. Dokonaną zmianę Zamawiający udostępnia na stronie prowadzonego postępowania. Jeżeli zmiana treści SWZ prowadzi do zmiany treści ogłoszenia o zamówieniu, Zamawiający zamieszcza ogłoszenie o zmianie ogłoszenia w Dzienniku Urzędowym Unii Europejskiej. Jeżeli czas niezbędny do wprowadzenia zmian w ofertach jest dłuższy niż dotychczas przewidziany, Zamawiający przedłuża termin składania ofert o czas niezbędny do wprowadzenia zmian."
+      },
+      {
+       "p": "Zamawiający nie przewiduje zebrania z Wykonawcami ani wizji lokalnej. Przedmiot zamówienia ma charakter informatyczny, a wszystkie informacje o systemach Zamawiającego, z którymi należy wykonać integrację, zawiera OPZ. Szczegółowa dokumentacja interfejsów systemów Zamawiającego zostanie udostępniona Wykonawcy po zawarciu umowy."
+      }
+     ]
+    },
+    {
+     "heading": "V. Informacje o dokumentach elektronicznych",
+     "blocks": [
+      {
+       "p": "{{R002a}}Oferta, oświadczenia i podmiotowe środki dowodowe składane w postaci elektronicznej muszą być sporządzone w formatach określonych w rozporządzeniu Rady Ministrów w sprawie Krajowych Ram Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych.{{/R002a}} Zamawiający zaleca stosowanie formatów powszechnie dostępnych, takich jak PDF, DOCX, XLSX i XML, a w przypadku dokumentów podpisywanych – formatu umożliwiającego złożenie podpisu w standardzie PAdES lub XAdES."
+      },
+      {
+       "p": "Zasady przekazywania cyfrowego odwzorowania dokumentów, których oryginał sporządzono w postaci papierowej, oraz poświadczania jego zgodności z oryginałem określają przepisy wydane na podstawie ustawy Pzp w sprawie sposobu sporządzania i przekazywania informacji oraz wymagań technicznych dla dokumentów elektronicznych."
+      },
+      {
+       "p": "Zamawiający zwraca uwagę, że Platforma weryfikuje podpisy elektroniczne w momencie ich złożenia oraz informuje o wielkości plików. Maksymalny rozmiar pojedynczego pliku przekazywanego przez Platformę oraz łączny rozmiar plików dołączanych do oferty określa regulamin Platformy; jeżeli limity zostaną zmienione w czasie trwania postępowania, Zamawiający poinformuje o tym na stronie postępowania."
+      }
+     ]
+    },
+    {
+     "heading": "VI. Podwykonawcy i podmioty udostępniające zasoby",
+     "blocks": [
+      {
+       "p": "Zamawiający nie zastrzega obowiązku osobistego wykonania przez Wykonawcę kluczowych zadań. Wykonawca może powierzyć wykonanie części zamówienia podwykonawcom. Informacje o części zamówienia powierzanej podwykonawcom zawiera formularz ofertowy. Powierzenie wykonania części zamówienia podwykonawcom nie zwalnia Wykonawcy z odpowiedzialności za należyte wykonanie tego zamówienia."
+      },
+      {
+       "p": "Zgodnie z art. 462–465 ustawy Pzp zawarcie przez Wykonawcę umowy z podwykonawcą na usługi podlega zgłoszeniu Zamawiającemu, który może w terminie wskazanym w umowie zgłosić zastrzeżenia. Szczegółowe zasady zgłaszania i akceptacji podwykonawców oraz dalszych podwykonawców określa wzór umowy. Zamawiający zastrzega, że w odniesieniu do usług hostingu, przetwarzania danych osobowych i modeli sztucznej inteligencji podwykonawca przetwarzający dane osobowe jest dalszym podmiotem przetwarzającym w rozumieniu RODO."
+      }
+     ]
+    },
+    {
+     "heading": "VII. Opis przedmiotu zamówienia (w skrócie)",
+     "blocks": [
+      {
+       "p": "Przedmiotem zamówienia jest zaprojektowanie, wykonanie, wdrożenie i utrzymanie Platformy e-Usług Mieszkańca z asystentem AI dla Gminy Miejskiej {TOWN} (dalej: „Platforma e-Usług”), wraz z hostingiem i utrzymaniem przez 36 miesięcy. Platforma e-Usług ma stać się jednym punktem kontaktu mieszkańców z Urzędem: umożliwi złożenie wniosku, śledzenie sprawy, wniesienie opłaty i uzyskanie informacji od asystenta opartego na dużym modelu językowym.",
+       "fn": "{{R003}}Wykonawca zapewni, że osoby uczestniczące w realizacji zamówienia i mające dostęp do danych osobowych będą zobowiązane do zachowania ich poufności.{{/R003}}"
+      },
+      {
+       "p": "Zamówienie obejmuje w szczególności: portal e-usług z kontami użytkowników, zarządzaniem treścią i śledzeniem spraw; 24 e-usługi wymienione w Tabeli 6 Opisu Przedmiotu Zamówienia; asystenta AI działającego w trzech językach (polskim, angielskim i ukraińskim); cztery integracje z systemami zewnętrznymi; jednokrotne logowanie pracowników przez Microsoft Entra ID; migrację 420 000 rekordów ze starego systemu; audyt dostępności cyfrowej; pulpit raportowo-analityczny; 10 dni szkoleniowych; hosting oraz utrzymanie przez 36 miesięcy."
+      },
+      {
+       "p": "Szczegółowy opis przedmiotu zamówienia, w tym wymagania funkcjonalne i niefunkcjonalne, zawiera Załącznik nr 1 do SWZ (Opis Przedmiotu Zamówienia, dalej: „OPZ”). Wymagania dotyczące bezpieczeństwa i jakości, na które Wykonawca odpowiada w formie tabeli, zawiera Załącznik nr 5 do SWZ. Opis przedmiotu zamówienia nie wskazuje znaków towarowych, patentów ani pochodzenia produktów, poza określeniem systemów Zamawiającego, z którymi należy wykonać integrację."
+      },
+      {
+       "p": "Kod Wspólnego Słownika Zamówień (CPV): 72200000-7 – usługi programowania oprogramowania i doradztwa; 72212000-4 – usługi programowania oprogramowania aplikacyjnego; 72267000-4 – usługi utrzymania i naprawy oprogramowania; 72300000-8 – usługi w zakresie danych."
+      }
+     ]
+    },
+    {
+     "heading": "VIII. Termin wykonania zamówienia",
+     "blocks": [
+      {
+       "p": "Zamówienie będzie realizowane etapowo. Po odbiorze końcowym biegnie okres 36 miesięcy hostingu i utrzymania. Harmonogram etapów określa OPZ."
+      },
+      {
+       "p": "{{R004}}Wykonawca zobowiązuje się do uruchomienia produkcyjnego całości Platformy e-Usług w terminie 14 miesięcy od dnia zawarcia umowy.{{/R004}}"
+      },
+      {
+       "p": "Etap I obejmuje przeprowadzenie analizy przedwdrożeniowej i opracowanie projektu rozwiązania wraz z harmonogramem szczegółowym. {{R005}}Wykonawca przekaże Zamawiającemu do odbioru wyniki Etapu I w terminie 30 dni od dnia zawarcia umowy.{{/R005}} Pozostałe etapy opisano w OPZ."
+      }
+     ]
+    },
+    {
+     "heading": "IX. Warunki udziału w postępowaniu",
+     "blocks": [
+      {
+       "p": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu oraz spełniają warunki udziału w postępowaniu dotyczące: zdolności do występowania w obrocie gospodarczym, uprawnień do prowadzenia określonej działalności gospodarczej lub zawodowej, sytuacji ekonomicznej lub finansowej oraz zdolności technicznej lub zawodowej. Zamawiający nie stawia warunków w zakresie zdolności do występowania w obrocie gospodarczym ani uprawnień do prowadzenia działalności poza tymi, które wynikają z przepisów prawa."
+      },
+      {
+       "p": "Sytuacja ekonomiczna lub finansowa. Zamawiający uzna warunek za spełniony, jeżeli Wykonawca wykaże, że {{R006}}w każdym z trzech ostatnich zamkniętych lat obrotowych osiągnął przychód ze sprzedaży w wysokości co najmniej 20 000 000 zł{{/R006}} oraz że {{R007}}jest ubezpieczony od odpowiedzialności cywilnej w zakresie prowadzonej działalności związanej z przedmiotem zamówienia na sumę gwarancyjną nie niższą niż 5 000 000 zł.{{/R007}}"
+      },
+      {
+       "p": "Zdolność techniczna lub zawodowa – doświadczenie. Zamawiający uzna warunek za spełniony, jeżeli Wykonawca wykaże, że {{R008}}wykonał co najmniej 3 usługi, każdą o wartości nie mniejszej niż 1 000 000 zł brutto, obejmujące budowę portalu e-usług.{{/R008}} {{R009}}Zamawiający uwzględni wyłącznie usługi, których odbiór końcowy został potwierdzony protokołem w okresie 3 lat poprzedzających upływ terminu składania ofert; usługi w toku nie są wliczane.{{/R009}}"
+      },
+      {
+       "p": "Zdolność techniczna lub zawodowa – osoby. Zamawiający uzna warunek za spełniony, jeżeli Wykonawca wykaże, że {{R010}}dysponuje kierownikiem projektu posiadającym certyfikat PRINCE2 Practitioner lub PMP.{{/R010}} Funkcję kierownika projektu może pełnić osoba zatrudniona u Wykonawcy na podstawie umowy o pracę lub umowy cywilnoprawnej. Pozostały skład zespołu Wykonawca określa samodzielnie, z uwzględnieniem wymagań OPZ."
+      },
+      {
+       "p": "Wykonawca może polegać na zdolnościach technicznych lub zawodowych albo sytuacji finansowej lub ekonomicznej podmiotów udostępniających zasoby, na zasadach określonych w art. 118–123 ustawy Pzp. W takim przypadku Wykonawca przedstawia zobowiązanie podmiotu udostępniającego zasoby do oddania mu do dyspozycji niezbędnych zasobów na potrzeby realizacji zamówienia."
+      },
+      {
+       "p": "W przypadku Wykonawców wspólnie ubiegających się o udzielenie zamówienia warunki udziału w postępowaniu muszą spełniać łącznie wszyscy Wykonawcy, z zastrzeżeniem, że warunek dotyczący doświadczenia może być spełniony przez jednego z nich, jeżeli to on wykona usługi, do których doświadczenie się odnosi."
+      }
+     ]
+    },
+    {
+     "heading": "X. Podstawy wykluczenia",
+     "blocks": [
+      {
+       "p": "Z postępowania wyklucza się Wykonawców, wobec których zachodzą przesłanki określone w art. 108 ust. 1 ustawy Pzp. Dodatkowo Zamawiający wyklucza Wykonawców w przypadkach określonych w art. 109 ust. 1 pkt 1, 4 i 7 ustawy Pzp, to jest gdy Wykonawca naruszył obowiązki dotyczące płatności podatków, opłat lub składek na ubezpieczenia społeczne i zdrowotne, gdy w stosunku do Wykonawcy otwarto likwidację lub ogłoszono upadłość, albo gdy Wykonawca z przyczyn leżących po jego stronie w znacznym stopniu lub zakresie nie wykonał lub nienależycie wykonał istotne zobowiązanie wynikające z wcześniejszej umowy w sprawie zamówienia publicznego, co doprowadziło do wypowiedzenia lub odstąpienia od umowy, odszkodowania lub wykonania zastępczego."
+      },
+      {
+       "p": "Zamawiający wykluczy z postępowania również Wykonawcę, który podlega wykluczeniu na podstawie art. 7 ust. 1 ustawy z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę. Zamawiający nie przewiduje innych podstaw wykluczenia niż wymienione w niniejszym rozdziale."
+      },
+      {
+       "p": "Wykonawca, który podlega wykluczeniu na podstawie art. 108 ust. 1 pkt 1, 2 i 5 lub art. 109 ust. 1 pkt 2–5 i 7–10, może przedstawić dowody na to, że podjęte przez niego środki są wystarczające do wykazania jego rzetelności (samooczyszczenie), zgodnie z art. 110 ustawy Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "XI. Podmiotowe środki dowodowe",
+     "blocks": [
+      {
+       "p": "Oświadczenie, o którym mowa w art. 125 ust. 1 ustawy Pzp, składane wraz z ofertą w formie jednolitego europejskiego dokumentu zamówienia (JEDZ), opisano w rozdziale XII. Podmiotowe środki dowodowe potwierdzające spełnianie warunków i brak podstaw wykluczenia składa wyłącznie Wykonawca, którego oferta została najwyżej oceniona. {{R011}}Wykonawca, którego oferta została najwyżej oceniona, na wezwanie Zamawiającego, w wyznaczonym terminie nie krótszym niż 10 dni od dnia wezwania, złoży podmiotowe środki dowodowe wskazane w niniejszym rozdziale.{{/R011}}"
+      },
+      {
+       "p": "Zamawiający wezwie do złożenia następujących podmiotowych środków dowodowych:"
+      },
+      {
+       "list": [
+        "odpisu lub informacji z Krajowego Rejestru Sądowego lub z Centralnej Ewidencji i Informacji o Działalności Gospodarczej, w zakresie art. 109 ust. 1 pkt 4 ustawy Pzp;",
+        "informacji z Krajowego Rejestru Karnego w zakresie art. 108 ust. 1 pkt 1, 2 i 4 ustawy Pzp, wystawionej nie wcześniej niż 6 miesięcy przed jej złożeniem;",
+        "zaświadczeń właściwego naczelnika urzędu skarbowego oraz właściwego oddziału Zakładu Ubezpieczeń Społecznych o niezaleganiu z podatkami i składkami;",
+        "dokumentów potwierdzających, że Wykonawca jest ubezpieczony od odpowiedzialności cywilnej na wymaganą sumę gwarancyjną, wraz z dowodem opłacenia składki;",
+        "sprawozdań finansowych lub innych dokumentów potwierdzających przychody w ostatnich trzech zamkniętych latach obrotowych;",
+        "wykazu usług wykonanych w okresie ostatnich 3 lat, według wzoru stanowiącego Załącznik nr 4 do SWZ, wraz z dowodami określającymi, czy te usługi zostały wykonane należycie;",
+        "wykazu osób skierowanych do realizacji zamówienia, według wzoru stanowiącego Załącznik nr 6 do SWZ, wraz z kopiami certyfikatów kierownika projektu."
+       ]
+      },
+      {
+       "p": "Wzór wykazu usług przewiduje opis zakresu, wartości brutto, dat rozpoczęcia i zakończenia oraz podmiotu, na rzecz którego usługa została wykonana. Dowodami należytego wykonania są referencje lub inne dokumenty wystawione przez podmiot, na rzecz którego usługę wykonano. Jeżeli Wykonawca z przyczyn niezależnych od niego nie jest w stanie uzyskać referencji od podmiotu prywatnego, może przedłożyć oświadczenie własne."
+      },
+      {
+       "p": "{{R012}}W wykazie usług Wykonawca wskaże co najmniej jedną usługę obejmującą wdrożenie asystenta AI opartego na dużym modelu językowym, podając nazwę podmiotu, na rzecz którego usługa została wykonana.{{/R012}}"
+      },
+      {
+       "p": "{{R013}}Wykonawca opisze w wykazie usług co najmniej jedną usługę wykonaną dla jednostki sektora publicznego, obejmującą integrację portalu z systemem EZD i z węzłem krajowym login.gov.pl.{{/R013}}"
+      },
+      {
+       "p": "Zamawiający nie ocenia wskazanych usług punktowo; służą one wyłącznie do oceny spełniania warunków udziału oraz do weryfikacji doświadczenia Wykonawcy w zakresie zbliżonym do przedmiotu zamówienia. W przypadku usług, w odniesieniu do których Wykonawca jest związany obowiązkiem poufności, Zamawiający dopuszcza opis bez wskazywania nazwy podmiotu, o ile Wykonawca zapewni możliwość potwierdzenia usługi przez ten podmiot na wniosek Zamawiającego."
+      },
+      {
+       "p": "{{R014}}Wykonawca przedstawi aktualny certyfikat systemu zarządzania jakością ISO 9001:2015 lub równoważny, obejmujący zakres wytwarzania i utrzymania oprogramowania.{{/R014}} Certyfikat składa się wraz z podmiotowymi środkami dowodowymi."
+      },
+      {
+       "p": "{{R014a}}Podmiotowe środki dowodowe składa się w formie elektronicznej opatrzonej kwalifikowanym podpisem elektronicznym lub w postaci elektronicznej opatrzonej podpisem zaufanym lub podpisem osobistym, zgodnie z rozporządzeniem w sprawie podmiotowych środków dowodowych.{{/R014a}} Zasady dotyczące dokumentów sporządzonych w języku obcym określa rozdział XVII."
+      }
+     ]
+    },
+    {
+     "heading": "XII. Oświadczenie JEDZ i dokumenty składane z ofertą",
+     "blocks": [
+      {
+       "p": "{{R015}}Wykonawca złoży wraz z ofertą aktualne na dzień składania ofert oświadczenie w formie jednolitego europejskiego dokumentu zamówienia (JEDZ), wypełnione w zakresie dotyczącym podstaw wykluczenia i warunków udziału.{{/R015}} Wzór JEDZ stanowi Załącznik nr 3 do SWZ. Plik JEDZ w formacie XML generuje narzędzie dostępne na Platformie; wymagany podpis opisano w rozdziale XV."
+      },
+      {
+       "p": "W przypadku Wykonawców wspólnie ubiegających się o udzielenie zamówienia oraz podmiotów udostępniających zasoby JEDZ składa każdy z nich. Informacje o podwykonawcach, którym Wykonawca zamierza powierzyć wykonanie części zamówienia, wskazuje się w formularzu ofertowym."
+      }
+     ]
+    },
+    {
+     "heading": "XIII. Wadium",
+     "blocks": [
+      {
+       "p": "Zamawiający ustalił wysokość wadium na 70 000 zł. Wadium może być wniesione w jednej lub kilku formach określonych w art. 97 ust. 7 ustawy Pzp: w pieniądzu, w gwarancjach bankowych lub ubezpieczeniowych, w poręczeniach udzielanych przez podmioty, o których mowa w art. 6b ust. 5 pkt 2 ustawy o Polskiej Agencji Rozwoju Przedsiębiorczości."
+      },
+      {
+       "p": "{{R016}}Wykonawca wniesie wadium w wysokości 70 000 zł przed upływem terminu składania ofert.{{/R016}} Numer rachunku bankowego do wpłaty wadium w pieniądzu podano na stronie prowadzonego postępowania; za termin wniesienia wadium w pieniądzu uznaje się datę uznania rachunku Zamawiającego."
+      },
+      {
+       "p": "{{R016a}}Wadium wnoszone w formie gwarancji lub poręczenia składa się wraz z ofertą w postaci elektronicznej, opatrzonej kwalifikowanym podpisem elektronicznym wystawcy, a gwarancja lub poręczenie muszą obejmować wszystkie przypadki, w których Zamawiający może zatrzymać wadium na podstawie art. 98 ust. 6 ustawy Pzp.{{/R016a}}"
+      },
+      {
+       "p": "{{R017}}Wadium musi być utrzymane nieprzerwanie do dnia upływu 60 dni od terminu składania ofert.{{/R017}} Gwarancja lub poręczenie o ważności krótszej niż wskazana w zdaniu poprzednim nie zabezpieczają oferty."
+      },
+      {
+       "p": "{{R018}}Zamawiający zwróci wadium wszystkim Wykonawcom niezwłocznie po wyborze najkorzystniejszej oferty lub unieważnieniu postępowania, z wyjątkiem Wykonawcy, którego oferta została wybrana, oraz po wniesieniu przez niego zabezpieczenia należytego wykonania umowy.{{/R018}}"
+      },
+      {
+       "p": "Zamawiający zatrzyma wadium wraz z odsetkami, jeżeli Wykonawca, którego oferta została wybrana: odmówił podpisania umowy na warunkach określonych w ofercie; nie wniósł wymaganego zabezpieczenia należytego wykonania umowy; zawarcie umowy stało się niemożliwe z przyczyn leżących po jego stronie. Zamawiający zatrzyma wadium również wtedy, gdy Wykonawca w odpowiedzi na wezwanie, o którym mowa w art. 128 ust. 1 ustawy Pzp, z przyczyn leżących po jego stronie nie złożył podmiotowych środków dowodowych lub nie wyraził zgody na poprawienie omyłki, co spowodowało brak możliwości wybrania oferty złożonej przez tego Wykonawcę jako najkorzystniejszej."
+      },
+      {
+       "p": "Zamawiający zwróci wadium niezwłocznie, nie później niż w terminie 7 dni od dnia wystąpienia jednej z przesłanek określonych w art. 98 ust. 1 ustawy Pzp, a Wykonawcy, który wycofał ofertę przed upływem terminu składania ofert – niezwłocznie po wycofaniu oferty. Wadium wniesione w pieniądzu Zamawiający zwraca z odsetkami wynikającymi z umowy rachunku bankowego, na którym było ono przechowywane, pomniejszonymi o koszty prowadzenia rachunku oraz prowizji bankowej za przelew pieniędzy na rachunek bankowy wskazany przez Wykonawcę."
+      }
+     ]
+    },
+    {
+     "heading": "XIV. Termin związania ofertą",
+     "blocks": [
+      {
+       "p": "{{R019}}Wykonawca jest związany ofertą przez okres 90 dni od dnia upływu terminu składania ofert, to jest do dnia 19 kwietnia 2027 r.{{/R019}} Jeżeli termin związania ofertą upłynie przed wyborem najkorzystniejszej oferty, Zamawiający może przed upływem tego terminu zwrócić się do Wykonawców o wyrażenie zgody na przedłużenie terminu o oznaczony okres, nie dłuższy niż 60 dni."
+      },
+      {
+       "p": "Odmowa wyrażenia zgody na przedłużenie terminu związania ofertą nie powoduje utraty wadium, jednak oferta takiego Wykonawcy zostanie odrzucona. Przedłużenie terminu związania ofertą jest dopuszczalne tylko z jednoczesnym przedłużeniem okresu ważności wadium albo, jeżeli nie jest to możliwe, z wniesieniem nowego wadium na przedłużony okres."
+      }
+     ]
+    },
+    {
+     "heading": "XV. Sposób przygotowania i składania ofert",
+     "blocks": [
+      {
+       "p": "{{R020}}Wykonawca złoży ofertę wyłącznie za pośrednictwem Platformy, przy użyciu formularza do złożenia oferty dostępnego na stronie prowadzonego postępowania.{{/R020}} Oferty złożone w innej formie, w szczególności w wersji papierowej lub pocztą elektroniczną, nie będą rozpatrywane."
+      },
+      {
+       "p": "{{R021}}Ofertę oraz oświadczenie JEDZ należy opatrzyć kwalifikowanym podpisem elektronicznym osoby uprawnionej do reprezentowania Wykonawcy.{{/R021}} W przypadku podpisania przez pełnomocnika do oferty dołącza się pełnomocnictwo w tej samej formie, a odpis pełnomocnictwa notarialnego – w postaci elektronicznej poświadczonej notarialnie."
+      },
+      {
+       "p": "{{R021a}}Oferta musi zawierać: wypełniony formularz ofertowy według wzoru stanowiącego Załącznik nr 2 do SWZ; JEDZ; pełnomocnictwo, jeżeli dotyczy; dowód wniesienia wadium; wypełnioną Tabelę wymagań bezpieczeństwa i jakości (Załącznik nr 5 do SWZ); zobowiązanie podmiotu udostępniającego zasoby, jeżeli dotyczy.{{/R021a}} Zamawiający zaleca przesyłanie plików w formatach PDF, DOCX, XML lub XLSX."
+      },
+      {
+       "p": "Wykonawca może złożyć tylko jedną ofertę. Do upływu terminu składania ofert Wykonawca może zmienić lub wycofać ofertę. Informacje stanowiące tajemnicę przedsiębiorstwa w rozumieniu ustawy o zwalczaniu nieuczciwej konkurencji Wykonawca zastrzega w osobnym pliku, wraz z uzasadnieniem, że zastrzeżone informacje spełniają przesłanki tajemnicy przedsiębiorstwa."
+      }
+     ]
+    },
+    {
+     "heading": "XVI. Termin składania i otwarcia ofert",
+     "blocks": [
+      {
+       "p": "{{R022}}Wykonawca złoży ofertę w terminie do dnia 20 stycznia 2027 r. do godz. 10:00.{{/R022}} O terminie złożenia oferty decyduje czas jej przekazania na Platformie, potwierdzony datą i godziną w systemie."
+      },
+      {
+       "p": "{{R023}}Zamawiający otworzy oferty w dniu 20 stycznia 2027 r. o godz. 10:30.{{/R023}} Otwarcie ofert następuje przez użycie przez Zamawiającego funkcji Platformy służącej do otwierania ofert; jest ono niejawne. Bezpośrednio przed otwarciem Zamawiający poda kwotę, jaką zamierza przeznaczyć na sfinansowanie zamówienia, a niezwłocznie po otwarciu zamieści na stronie postępowania informacje o nazwach Wykonawców oraz cenach ofert."
+      }
+     ]
+    },
+    {
+     "heading": "XVII. Prawo opcji, zamówienia podobne i waluta",
+     "blocks": [
+      {
+       "p": "Zamawiający nie przewiduje zastosowania prawa opcji w rozumieniu art. 441 ustawy Pzp. Zamawiający zastrzega możliwość udzielenia zamówienia na podstawie art. 214 ust. 1 pkt 7 ustawy Pzp, polegającego na powtórzeniu podobnych usług, w zakresie dalszych e-usług i rozbudowy asystenta AI, w okresie 3 lat od dnia zawarcia umowy, o łącznej wartości nie większej niż 30% wartości zamówienia podstawowego."
+      },
+      {
+       "p": "Rozliczenia między Zamawiającym a Wykonawcą prowadzone są wyłącznie w złotych polskich. Zamawiający nie przewiduje rozliczeń w walutach obcych. {{R023a}}Wszelkie dokumenty składane w toku postępowania sporządza się w języku polskim, a dokumenty w języku obcym składa się wraz z tłumaczeniem na język polski; Zamawiający może zażądać tłumaczenia przysięgłego.{{/R023a}}"
+      }
+     ]
+    },
+    {
+     "heading": "XVIII. Zestawienie terminów postępowania",
+     "blocks": [
+      {
+       "p": "Poniższa tabela zbiera najważniejsze terminy związane z postępowaniem. Ma ona charakter informacyjny; w razie rozbieżności decydują postanowienia poszczególnych rozdziałów SWZ."
+      },
+      {
+       "table": {
+        "caption": "Tabela 1. Orientacyjny kalendarz postępowania",
+        "header": [
+         "Zdarzenie",
+         "Termin"
+        ],
+        "rows": [
+         [
+          "Publikacja ogłoszenia o zamówieniu w Dzienniku Urzędowym Unii Europejskiej",
+          "grudzień 2026 r."
+         ],
+         [
+          "Ostatni dzień na zadawanie pytań do SWZ",
+          "13 stycznia 2027 r."
+         ],
+         [
+          "Ostatni dzień na udzielenie odpowiedzi przez Zamawiającego",
+          "16 stycznia 2027 r."
+         ],
+         [
+          "Termin składania ofert",
+          "20 stycznia 2027 r., godz. 10:00"
+         ],
+         [
+          "Otwarcie ofert",
+          "20 stycznia 2027 r., godz. 10:30"
+         ],
+         [
+          "Upływ terminu związania ofertą",
+          "19 kwietnia 2027 r."
+         ],
+         [
+          "Planowany termin zawarcia umowy",
+          "marzec 2027 r."
+         ],
+         [
+          "Planowany termin rozpoczęcia prac",
+          "kwiecień 2027 r."
+         ]
+        ],
+        "widths": [
+         0.68,
+         0.32
+        ]
+       }
+      },
+      {
+       "p": "Zamawiający zwraca uwagę, że wnioski o wyjaśnienie treści SWZ składane po 13 stycznia 2027 r. mogą zostać pozostawione bez rozpoznania, jeżeli ich rozpatrzenie nie jest możliwe w terminie umożliwiającym przygotowanie oferty."
+      }
+     ]
+    },
+    {
+     "heading": "XIX. Sposób obliczenia ceny",
+     "blocks": [
+      {
+       "p": "{{R023b}}Wykonawca poda w formularzu ofertowym cenę ryczałtową za wykonanie całości zamówienia, w złotych polskich, z dokładnością do dwóch miejsc po przecinku, wraz z podatkiem od towarów i usług.{{/R023b}} Cena obejmuje wszystkie koszty związane z realizacją zamówienia, w tym licencje, hosting i utrzymanie przez 36 miesięcy, szkolenia, dokumentację oraz gwarancję. Rozliczenia między Zamawiającym a Wykonawcą prowadzone są w złotych polskich."
+      },
+      {
+       "p": "{{R024}}Zamawiający informuje, że na sfinansowanie zamówienia zamierza przeznaczyć kwotę 5 200 000,00 zł brutto.{{/R024}}"
+      },
+      {
+       "p": "Wykonawca składający ofertę, której wybór prowadziłby do powstania obowiązku podatkowego po stronie Zamawiającego, wskazuje w ofercie nazwę towaru lub usługi, których dostawa lub świadczenie będzie prowadzić do jego powstania, oraz wartość tych towarów lub usług bez kwoty podatku. Ceny podane w ofercie nie podlegają waloryzacji, poza przypadkami opisanymi w projektowanych postanowieniach umowy."
+      }
+     ]
+    },
+    {
+     "heading": "XX. Kryteria oceny ofert",
+     "blocks": [
+      {
+       "p": "Zamawiający wybierze ofertę najkorzystniejszą na podstawie poniższych kryteriów oceny ofert i ich wag:"
+      },
+      {
+       "table": {
+        "caption": "Tabela 2. Kryteria oceny ofert",
+        "header": [
+         "Lp.",
+         "Kryterium",
+         "Waga",
+         "Sposób punktowania"
+        ],
+        "rows": [
+         [
+          "1",
+          "{{R025}}Cena oferty brutto – 70%{{/R025}}",
+          "70 pkt",
+          "Najniższa cena spośród ofert niepodlegających odrzuceniu podzielona przez cenę oferty badanej, pomnożona przez 70."
+         ],
+         [
+          "2",
+          "{{R026}}Okres gwarancji – 15%{{/R026}}",
+          "15 pkt",
+          "Minimalny okres gwarancji: 36 miesięcy (0 pkt); 48 miesięcy – 7,5 pkt; 60 miesięcy lub więcej – 15 pkt. Okres dłuższy niż 60 miesięcy nie daje dodatkowych punktów."
+         ],
+         [
+          "3",
+          "{{R027}}Czas reakcji na awarię krytyczną – 15%{{/R027}}",
+          "15 pkt",
+          "Czas reakcji 4 godziny (maksymalny dopuszczalny) – 0 pkt; 2 godziny – 7,5 pkt; 1 godzina lub krócej – 15 pkt."
+         ]
+        ],
+        "widths": [
+         0.07,
+         0.33,
+         0.1,
+         0.5
+        ]
+       }
+      },
+      {
+       "p": "Punkty przyznane w poszczególnych kryteriach zostaną zsumowane. Za najkorzystniejszą zostanie uznana oferta, która uzyska najwyższą łączną liczbę punktów, do dwóch miejsc po przecinku, z zaokrągleniem według zasad matematycznych. W przypadku gdy nie można wybrać najkorzystniejszej oferty z uwagi na to, że dwie lub więcej ofert przedstawia taki sam bilans ceny i pozostałych kryteriów, Zamawiający wybierze spośród nich ofertę z niższą ceną, a jeżeli ceny są takie same – wezwie Wykonawców do złożenia ofert dodatkowych."
+      },
+      {
+       "p": "Zamawiający nie przyznaje punktów za wymagania określone w OPZ, a niespełnienie któregokolwiek z nich skutkuje odrzuceniem oferty jako niezgodnej z warunkami zamówienia, zgodnie z art. 226 ust. 1 pkt 5 ustawy Pzp. Zamawiający zastrzega, że okres gwarancji i czas reakcji wskazane w formularzu ofertowym staną się zobowiązaniami umownymi."
+      },
+      {
+       "p": "Dla ilustracji sposobu punktowania Zamawiający przedstawia przykład. Przyjęto trzy hipotetyczne oferty: oferta A z ceną 4 800 000 zł brutto, okresem gwarancji 60 miesięcy i czasem reakcji 1 godzina; oferta B z ceną 4 500 000 zł brutto, okresem gwarancji 36 miesięcy i czasem reakcji 4 godziny; oferta C z ceną 5 000 000 zł brutto, okresem gwarancji 48 miesięcy i czasem reakcji 2 godziny. Przykład nie przesądza o wartościach, jakie zaoferują Wykonawcy."
+      },
+      {
+       "table": {
+        "caption": "Tabela 3. Przykład obliczenia punktacji (dane hipotetyczne)",
+        "header": [
+         "Oferta",
+         "Cena (70 pkt)",
+         "Gwarancja (15 pkt)",
+         "Czas reakcji (15 pkt)",
+         "Suma"
+        ],
+        "rows": [
+         [
+          "A",
+          "4 500 000 / 4 800 000 × 70 = 65,63",
+          "15,00",
+          "15,00",
+          "95,63"
+         ],
+         [
+          "B",
+          "4 500 000 / 4 500 000 × 70 = 70,00",
+          "0,00",
+          "0,00",
+          "70,00"
+         ],
+         [
+          "C",
+          "4 500 000 / 5 000 000 × 70 = 63,00",
+          "7,50",
+          "7,50",
+          "78,00"
+         ]
+        ],
+        "widths": [
+         0.1,
+         0.38,
+         0.17,
+         0.2,
+         0.15
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "XXI. Informacje o formalnościach po wyborze oferty",
+     "blocks": [
+      {
+       "p": "{{R028}}Zamawiający zawiadomi niezwłocznie wszystkich Wykonawców o wyborze najkorzystniejszej oferty, podając nazwę i adres wybranego Wykonawcy, uzasadnienie faktyczne i prawne oraz punktację.{{/R028}} Umowa zostanie zawarta w terminie nie krótszym niż 10 dni od przesłania zawiadomienia o wyborze, jeżeli zawiadomienie przesłano w sposób elektroniczny."
+      },
+      {
+       "p": "{{R029}}Wykonawca wniesie zabezpieczenie należytego wykonania umowy w wysokości 5% ceny całkowitej brutto podanej w ofercie, przed zawarciem umowy.{{/R029}} Zabezpieczenie może być wniesione w pieniądzu lub w gwarancjach wskazanych w art. 450 ust. 1 ustawy Pzp. Zamawiający zwróci 70% zabezpieczenia w terminie 30 dni od dnia wykonania zamówienia i uznania przez Zamawiającego za należycie wykonane, a pozostałe 30% – nie później niż w 15. dniu po upływie okresu rękojmi za wady."
+      },
+      {
+       "p": "Zamawiający zawrze umowę w formie elektronicznej, opatrzonej kwalifikowanymi podpisami elektronicznymi."
+      }
+     ]
+    },
+    {
+     "heading": "XXII. Badanie i ocena ofert",
+     "blocks": [
+      {
+       "p": "Zamawiający dokona badania i oceny ofert w następującej kolejności: sprawdzi, czy oferta nie podlega odrzuceniu, oceni oferty niepodlegające odrzuceniu na podstawie kryteriów oceny ofert, a następnie wezwie Wykonawcę, którego oferta została oceniona najwyżej, do złożenia podmiotowych środków dowodowych. Procedura ta, określona w art. 139 ustawy Pzp, pozwala Zamawiającemu zbadać najpierw oferty, a dopiero potem kwalifikację Wykonawcy."
+      },
+      {
+       "p": "Zamawiający poprawi w ofercie oczywiste omyłki pisarskie, oczywiste omyłki rachunkowe z uwzględnieniem konsekwencji rachunkowych dokonanych poprawek oraz inne omyłki polegające na niezgodności oferty z dokumentami zamówienia, niepowodujące istotnych zmian w treści oferty, niezwłocznie zawiadamiając o tym Wykonawcę, którego oferta została poprawiona. W toku badania i oceny ofert Zamawiający może żądać od Wykonawców wyjaśnień dotyczących treści złożonych ofert oraz przedstawionych dowodów, w szczególności dotyczących wyliczenia ceny."
+      },
+      {
+       "p": "Jeżeli zaoferowana cena lub jej istotne części składowe wydają się rażąco niskie w stosunku do przedmiotu zamówienia i budzą wątpliwości Zamawiającego co do możliwości wykonania przedmiotu zamówienia zgodnie z wymaganiami określonymi w dokumentach zamówienia, Zamawiający zwróci się o udzielenie wyjaśnień, w tym złożenie dowodów, dotyczących wyliczenia ceny. Zamawiający zwróci uwagę na to, że cena niższa o co najmniej 30% od wartości zamówienia powiększonej o należny podatek od towarów i usług, ustalonej przed wszczęciem postępowania, lub średniej arytmetycznej cen wszystkich złożonych ofert niepodlegających odrzuceniu, stanowi podstawę do wszczęcia takiego badania."
+      }
+     ]
+    },
+    {
+     "heading": "XXIII. Odrzucenie oferty i unieważnienie postępowania",
+     "blocks": [
+      {
+       "p": "Zamawiający odrzuci ofertę w przypadkach wskazanych w art. 226 ust. 1 ustawy Pzp, w szczególności gdy została złożona po terminie składania ofert, jest niezgodna z przepisami ustawy, jest niezgodna z warunkami zamówienia, zawiera rażąco niską cenę, została złożona przez Wykonawcę podlegającego wykluczeniu lub gdy Wykonawca nie wyraził pisemnej zgody na poprawienie omyłki albo nie złożył w wyznaczonym terminie odpowiedzi na wezwanie do wyjaśnień."
+      },
+      {
+       "p": "Zamawiający unieważni postępowanie w przypadkach określonych w art. 255 ustawy Pzp, w szczególności gdy nie złożono żadnego wniosku o dopuszczenie do udziału w postępowaniu albo żadnej oferty niepodlegającej odrzuceniu, cena najkorzystniejszej oferty przewyższa kwotę, którą Zamawiający zamierza przeznaczyć na sfinansowanie zamówienia, chyba że Zamawiający zwiększy tę kwotę, lub gdy postępowanie obarczone jest niemożliwą do usunięcia wadą uniemożliwiającą zawarcie niepodlegającej unieważnieniu umowy w sprawie zamówienia publicznego."
+      }
+     ]
+    },
+    {
+     "heading": "XXIV. Projektowane postanowienia umowy (zestawienie)",
+     "blocks": [
+      {
+       "p": "Pełny wzór umowy stanowi Załącznik nr 7 do SWZ. Poniżej zestawiono najważniejsze postanowienia, które Wykonawca akceptuje, składając ofertę. Wynagrodzenie jest ryczałtowe i płatne po odbiorze poszczególnych etapów na podstawie faktur wystawionych za pośrednictwem Krajowego Systemu e-Faktur, w terminie 30 dni od doręczenia prawidłowo wystawionej faktury. Szczegółowy podział wynagrodzenia na etapy określa harmonogram płatności w umowie."
+      },
+      {
+       "p": "Wynagrodzenie ryczałtowe płatne jest etapami, według harmonogramu płatności zestawionego w Tabeli 4. Płatność za utrzymanie i hosting jest dokonywana w równych ratach miesięcznych, w okresie 36 miesięcy od odbioru końcowego, a każda rata stanowi 1/36 części wynagrodzenia przewidzianej na te usługi."
+      },
+      {
+       "table": {
+        "caption": "Tabela 4. Harmonogram płatności",
+        "header": [
+         "Zdarzenie płatności",
+         "Udział w wynagrodzeniu za wdrożenie",
+         "Warunek"
+        ],
+        "rows": [
+         [
+          "Odbiór Etapu I",
+          "10%",
+          "Podpisany protokół odbioru Etapu I"
+         ],
+         [
+          "Odbiór Etapu II",
+          "30%",
+          "Podpisany protokół odbioru Etapu II"
+         ],
+         [
+          "Odbiór Etapu III",
+          "30%",
+          "Podpisany protokół odbioru Etapu III"
+         ],
+         [
+          "Odbiór końcowy (Etap IV)",
+          "30%",
+          "Podpisany protokół odbioru końcowego i uruchomienie produkcyjne"
+         ]
+        ],
+        "widths": [
+         0.35,
+         0.3,
+         0.35
+        ]
+       }
+      },
+      {
+       "p": "Za zwłokę w wykonaniu umowy Zamawiającemu przysługują kary umowne. {{R030}}Wykonawca zapłaci karę umowną za zwłokę w przekazaniu do odbioru etapu w wysokości 0,2% wynagrodzenia brutto za ten etap za każdy dzień zwłoki.{{/R030}} {{R031}}Za zwłokę w usunięciu wady w okresie gwarancji i rękojmi ponad terminy określone w umowie Wykonawca zapłaci karę w wysokości 0,1% wynagrodzenia brutto za dany etap za każdy dzień zwłoki.{{/R031}}"
+      },
+      {
+       "p": "{{R032}}Za zwłokę w uruchomieniu produkcyjnym całości Platformy e-Usług ponad termin wskazany w umowie Wykonawca zapłaci karę umowną w wysokości 0,5% wynagrodzenia brutto za każdy dzień zwłoki.{{/R032}} {{R033}}W razie odstąpienia od umowy z przyczyn leżących po stronie Wykonawcy Wykonawca zapłaci karę umowną w wysokości 15% wynagrodzenia brutto.{{/R033}} Łączna wysokość kar umownych nie może przekroczyć 20% wynagrodzenia brutto. Zamawiający może dochodzić odszkodowania przenoszącego wysokość kar na zasadach ogólnych."
+      },
+      {
+       "p": "Okres gwarancji jakości wskazany w ofercie liczy się od dnia podpisania protokołu odbioru końcowego. Odbiór każdego etapu odbywa się na podstawie protokołu, po pozytywnym wyniku testów odbiorowych, które Zamawiający przeprowadza na środowisku przedprodukcyjnym. Wady dzieli się na krytyczne, istotne i nieistotne; wady krytyczne i istotne wstrzymują odbiór."
+      },
+      {
+       "p": "{{R034}}Przed rozpoczęciem przetwarzania danych osobowych Wykonawca zawrze z Zamawiającym umowę powierzenia przetwarzania danych osobowych zgodną z art. 28 RODO.{{/R034}} {{R034a}}Wykonawca nie może powierzyć przetwarzania danych osobowych dalszemu podmiotowi przetwarzającemu bez uprzedniej zgody Zamawiającego.{{/R034a}} {{R034b}}Po zakończeniu umowy Wykonawca zwróci Zamawiającemu dane w formacie otwartym i trwale usunie je ze swoich systemów.{{/R034b}}"
+      },
+      {
+       "p": "{{R035}}Wykonawca przeprowadzi audyt dostępności cyfrowej Platformy e-Usług zgodnie z WCAG 2.1 na poziomie AA przed odbiorem końcowym i przekaże Zamawiającemu raport zawierający wynik dla każdego kryterium sukcesu.{{/R035}}"
+      },
+      {
+       "p": "Zamawiający dopuszcza zmianę umowy w zakresie określonym w art. 455 ustawy Pzp, w szczególności w przypadku zmiany powszechnie obowiązujących przepisów prawa, zmiany stawki podatku VAT, przedłużenia terminów z przyczyn leżących po stronie Zamawiającego, zmiany osób wskazanych w ofercie za zgodą Zamawiającego, zmian technologicznych korzystnych dla Zamawiającego oraz zmiany wysokości wynagrodzenia w wyniku waloryzacji, jeżeli w okresie obowiązywania umowy średnioroczny wskaźnik cen towarów i usług konsumpcyjnych ogłaszany przez Prezesa Głównego Urzędu Statystycznego przekroczy 5%."
+      }
+     ]
+    },
+    {
+     "heading": "XXV. Pouczenie o środkach ochrony prawnej",
+     "blocks": [
+      {
+       "p": "Wykonawcy, a także innemu podmiotowi, jeżeli ma lub miał interes w uzyskaniu zamówienia oraz poniósł lub może ponieść szkodę w wyniku naruszenia przez Zamawiającego przepisów ustawy Pzp, przysługują środki ochrony prawnej określone w dziale IX ustawy Pzp (art. 505–590)."
+      },
+      {
+       "p": "Odwołanie wnosi się do Prezesa Krajowej Izby Odwoławczej w formie elektronicznej albo w postaci elektronicznej opatrzonej podpisem zaufanym. Odwołujący przekazuje kopię odwołania Zamawiającemu przed upływem terminu do wniesienia odwołania w taki sposób, aby mógł on zapoznać się z jego treścią przed upływem tego terminu. Odwołanie wnosi się w terminie 10 dni od dnia przesłania informacji o czynności Zamawiającego stanowiącej podstawę jego wniesienia, jeżeli informacja została przesłana przy użyciu środków komunikacji elektronicznej, albo 15 dni, jeżeli została przesłana w inny sposób."
+      },
+      {
+       "p": "Odwołanie wobec treści ogłoszenia lub treści SWZ wnosi się w terminie 10 dni od dnia publikacji ogłoszenia w Dzienniku Urzędowym Unii Europejskiej lub zamieszczenia SWZ na stronie internetowej. Na orzeczenie Krajowej Izby Odwoławczej oraz postanowienie Prezesa Izby, o którym mowa w art. 519 ust. 1 ustawy Pzp, stronom oraz uczestnikom postępowania odwoławczego przysługuje skarga do sądu, którą wnosi się za pośrednictwem Prezesa Izby w terminie 14 dni od dnia doręczenia orzeczenia lub postanowienia."
+      }
+     ]
+    },
+    {
+     "heading": "XXVI. Jawność postępowania i dostęp do dokumentów",
+     "blocks": [
+      {
+       "p": "Postępowanie o udzielenie zamówienia jest jawne. Zamawiający prowadzi protokół postępowania, który jest jawny i udostępniany na wniosek, z wyłączeniem informacji stanowiących tajemnicę przedsiębiorstwa w rozumieniu przepisów o zwalczaniu nieuczciwej konkurencji oraz innych informacji podlegających ochronie na podstawie odrębnych przepisów. Załączniki do protokołu udostępnia się po dokonaniu wyboru najkorzystniejszej oferty lub unieważnieniu postępowania."
+      },
+      {
+       "p": "Udostępnienie dokumentów następuje w sposób określony przez wnioskodawcę, w miarę możliwości organizacyjnych Zamawiającego: przez przesłanie kopii elektronicznej, w formie wglądu w siedzibie Zamawiającego, lub w inny uzgodniony sposób. Zamawiający może pobrać opłatę odpowiadającą kosztom sporządzenia kopii, jeżeli wniosek dotyczy dokumentów w postaci papierowej. Dokumentacja postępowania jest przechowywana przez okres 4 lat od dnia zakończenia postępowania, a jeżeli czas trwania umowy przekracza 4 lata – przez cały czas trwania umowy."
+      }
+     ]
+    },
+    {
+     "heading": "XXVII. Finansowanie zamówienia oraz unikanie konfliktu interesów",
+     "blocks": [
+      {
+       "p": "Zamówienie jest finansowane ze środków własnych Gminy Miejskiej {TOWN}, z uwzględnieniem dofinansowania z krajowego programu wspierającego transformację cyfrową jednostek samorządu terytorialnego. Rozpoczęcie prac jest uzależnione od zabezpieczenia środków w budżecie miasta na rok 2027 oraz w wieloletniej prognozie finansowej."
+      },
+      {
+       "p": "Osoby wykonujące w imieniu Zamawiającego czynności związane z przygotowaniem i przeprowadzeniem postępowania zostały zobowiązane do złożenia oświadczeń o braku okoliczności powodujących konflikt interesów w rozumieniu art. 56 ust. 2 ustawy Pzp. W przypadku stwierdzenia konfliktu interesów Zamawiający podejmie działania przewidziane w ustawie Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "XXVIII. Ochrona danych osobowych (klauzula informacyjna)",
+     "blocks": [
+      {
+       "p": "Zgodnie z art. 13 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO) Zamawiający informuje, że administratorem danych osobowych Wykonawców i osób reprezentujących ich w postępowaniu jest Gmina Miejska {TOWN}, reprezentowana przez Burmistrza Miasta. Dane kontaktowe inspektora ochrony danych zamieszczono na stronie internetowej Urzędu Miasta {TOWN_GEN}."
+      },
+      {
+       "p": "Dane osobowe będą przetwarzane w celu związanym z postępowaniem o udzielenie zamówienia publicznego, na podstawie art. 6 ust. 1 lit. c RODO. Odbiorcami danych będą osoby lub podmioty, którym udostępniona zostanie dokumentacja postępowania zgodnie z art. 18 oraz art. 74 ustawy Pzp. Dane będą przechowywane przez okres 4 lat od dnia zakończenia postępowania, a jeżeli czas trwania umowy przekracza 4 lata – przez cały czas trwania umowy. Osobom, których dane dotyczą, przysługują prawa wynikające z art. 15–18 oraz art. 21 RODO, z zastrzeżeniem ograniczeń przewidzianych w przepisach ustawy Pzp."
+      },
+      {
+       "p": "Zamawiający informuje ponadto, że w odniesieniu do danych osobowych decyzje nie będą podejmowane w sposób zautomatyzowany, stosowanie do art. 22 RODO, a dane nie będą przekazywane poza Europejski Obszar Gospodarczy. Osoba, której dane dotyczą, ma prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych. Podanie danych osobowych jest dobrowolne, ale niezbędne do udziału w postępowaniu; konsekwencją niepodania danych jest brak możliwości uczestniczenia w postępowaniu."
+      },
+      {
+       "p": "{{R035a}}Wykonawca, który przekazuje Zamawiającemu dane osobowe osób fizycznych (w szczególności osób wskazanych do realizacji zamówienia), jest obowiązany do spełnienia wobec tych osób obowiązku informacyjnego wynikającego z art. 14 RODO, o ile nie zachodzi wyjątek wskazany w art. 14 ust. 5 RODO.{{/R035a}}"
+      }
+     ]
+    },
+    {
+     "heading": "XXIX. Spis treści wzoru umowy",
+     "blocks": [
+      {
+       "p": "Wzór umowy stanowi Załącznik nr 7 do SWZ. Dla ułatwienia lektury Zamawiający podaje poniżej spis jego jednostek redakcyjnych:"
+      },
+      {
+       "list": [
+        "§ 1. Przedmiot umowy i definicje;",
+        "§ 2. Termin i etapy realizacji;",
+        "§ 3. Odbiory;",
+        "§ 4. Wynagrodzenie i warunki płatności;",
+        "§ 5. Prawa autorskie i licencje;",
+        "§ 6. Gwarancja i rękojmia;",
+        "§ 7. Utrzymanie i poziomy usług;",
+        "§ 8. Ochrona danych osobowych i bezpieczeństwo informacji;",
+        "§ 9. Podwykonawcy;",
+        "§ 10. Kary umowne i odszkodowania;",
+        "§ 11. Zabezpieczenie należytego wykonania umowy;",
+        "§ 12. Zmiany umowy;",
+        "§ 13. Odstąpienie od umowy;",
+        "§ 14. Poufność;",
+        "§ 15. Zarządzanie umową i osoby kontaktowe;",
+        "§ 16. Postanowienia końcowe."
+       ]
+      },
+      {
+       "p": "Umowa zostanie zawarta w formie elektronicznej, a spory wynikające z jej wykonania rozstrzyga sąd powszechny właściwy dla siedziby Zamawiającego. W sprawach nieuregulowanych umową mają zastosowanie przepisy Kodeksu cywilnego oraz ustawy Pzp."
+      }
+     ]
+    },
+    {
+     "heading": "XXX. Wykaz załączników do SWZ",
+     "blocks": [
+      {
+       "list": [
+        "Załącznik nr 1 – Opis Przedmiotu Zamówienia (OPZ);",
+        "Załącznik nr 2 – Formularz ofertowy;",
+        "Załącznik nr 3 – Jednolity Europejski Dokument Zamówienia (JEDZ);",
+        "Załącznik nr 4 – Wykaz usług;",
+        "Załącznik nr 5 – Tabela wymagań bezpieczeństwa i jakości;",
+        "Załącznik nr 6 – Wykaz osób skierowanych do realizacji zamówienia;",
+        "Załącznik nr 7 – Wzór umowy wraz z załącznikami (umowa powierzenia przetwarzania danych, SLA)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Załącznik nr 1 do SWZ – Opis Przedmiotu Zamówienia (OPZ)",
+   "sections": [
+    {
+     "heading": "1. Cel i kontekst zamówienia",
+     "blocks": [
+      {
+       "p": "Gmina Miejska {TOWN} realizuje program cyfryzacji usług publicznych. Celem zamówienia jest uruchomienie Platformy e-Usług Mieszkańca, która pozwoli mieszkańcom załatwiać sprawy w Urzędzie bez wizyty w siedzibie, a pracownikom Urzędu – obsługiwać je w jednym, spójnym środowisku. Dodatkowym celem jest wdrożenie asystenta AI, który odciąży stanowiska obsługi i pomoże mieszkańcom znaleźć informację w dokumentach Urzędu."
+      },
+      {
+       "p": "Opis przedmiotu zamówienia stanowi załącznik do SWZ i jest jej integralną częścią. W razie rozbieżności pomiędzy SWZ a OPZ pierwszeństwo mają postanowienia OPZ, z wyjątkiem warunków udziału w postępowaniu i kryteriów oceny ofert."
+      }
+     ]
+    },
+    {
+     "heading": "2. Opis stanu obecnego",
+     "blocks": [
+      {
+       "p": "{{R036}}Obecny portal informacyjny Urzędu został uruchomiony w 2017 r. na systemie zarządzania treścią, którego producent zakończył wsparcie, i nie obsługuje formularzy elektronicznych z obiegiem spraw.{{/R036}} Wnioski mieszkańców są przyjmowane głównie w formie papierowej oraz przez skrzynkę podawczą na ePUAP."
+      },
+      {
+       "p": "{{R037}}W 2025 r. do Urzędu wpłynęło około 41 000 wniosków w formie papierowej i około 9 200 – drogą elektroniczną.{{/R037}} Najwięcej spraw dotyczy opłat za gospodarowanie odpadami, dodatków mieszkaniowych, spraw podatkowych i zezwoleń na usunięcie drzew. Średni czas oczekiwania mieszkańca w kolejce w punkcie obsługi wynosi około 25 minut."
+      },
+      {
+       "p": "{{R038}}Zamawiający posiada system do elektronicznego zarządzania dokumentacją (EZD), obsługujący jednolity rzeczowy wykaz akt (JRWA) i udostępniający interfejs API dostawcy.{{/R038}} {{R039}}Zamawiający posiada również system finansowo-księgowy klasy ERP SAP S/4HANA, który udostępnia usługi sieciowe w standardzie OData.{{/R039}} Dostawcy obu systemów zapewnią wsparcie przy integracji na zasadach określonych w umowach serwisowych Zamawiającego."
+      },
+      {
+       "p": "Portal informacyjny Urzędu zawiera około 420 000 rekordów (konta użytkowników, wnioski, korespondencja i załączniki), których przeniesienie opisano w punkcie 14. Wśród mieszkańców jest około 5 000 obywateli Ukrainy objętych pomocą."
+      },
+      {
+       "p": "Urząd Miasta {TOWN_GEN} obsługuje gminę miejską liczącą około 62 000 mieszkańców, w której działa około 4 800 podmiotów gospodarczych. W Urzędzie pracuje około 310 osób w 14 wydziałach i biurach; bezpośrednio obsługą spraw mieszkańców zajmuje się około 180 pracowników. Urząd ma jeden punkt obsługi mieszkańców w siedzibie głównej oraz dwa punkty w dzielnicach."
+      },
+      {
+       "p": "Program cyfryzacji wynika ze Strategii Rozwoju Miasta do 2035 r. oraz z uchwały Rady Miasta w sprawie programu „Miasto bez kolejek”. Jednym z założeń programu jest przeniesienie do kanału elektronicznego co najmniej połowy wniosków składanych obecnie w formie papierowej w ciągu pierwszych dwóch lat od uruchomienia platformy. Zamawiający pozyskał na część prac dofinansowanie ze środków krajowych programu wspierającego transformację cyfrową jednostek samorządu terytorialnego; zasady dofinansowania nie nakładają na Wykonawcę dodatkowych obowiązków poza wynikającymi z umowy."
+      },
+      {
+       "table": {
+        "caption": "Tabela 1. Kanały obsługi mieszkańców w 2025 r.",
+        "header": [
+         "Kanał",
+         "Szacunkowy wolumen",
+         "Uwagi"
+        ],
+        "rows": [
+         [
+          "Punkt obsługi osobistej",
+          "około 41 000 wniosków papierowych",
+          "Największe obciążenie w poniedziałki i w okresach składania deklaracji podatkowych"
+         ],
+         [
+          "ePUAP (skrzynka podawcza)",
+          "około 9 200 pism",
+          "Pisma przyjmowane ręcznie do EZD przez pracowników Biura Obsługi Urzędu"
+         ],
+         [
+          "Telefon (centrala i wydziały)",
+          "około 36 000 połączeń",
+          "Pytania o stan sprawy i o wymagane dokumenty stanowią ponad połowę połączeń"
+         ],
+         [
+          "Poczta elektroniczna",
+          "około 18 500 wiadomości",
+          "Brak formularzy; wiadomości kierowane do wydziałów przez Biuro Obsługi Urzędu"
+         ],
+         [
+          "Strona informacyjna (BIP i portal miejski)",
+          "około 410 000 odsłon miesięcznie",
+          "Najczęściej odwiedzane: odpady, podatki, dodatki mieszkaniowe, rekrutacja do przedszkoli"
+         ]
+        ],
+        "widths": [
+         0.28,
+         0.28,
+         0.44
+        ]
+       }
+      },
+      {
+       "table": {
+        "caption": "Tabela 2. Grupy użytkowników Platformy e-Usług",
+        "header": [
+         "Grupa",
+         "Szacowana liczba",
+         "Opis"
+        ],
+        "rows": [
+         [
+          "Mieszkańcy",
+          "około 62 000 osób, w tym około 14 000 kont w pierwszym roku",
+          "Osoby fizyczne składające wnioski własne lub w imieniu rodziny"
+         ],
+         [
+          "Przedsiębiorcy i organizacje",
+          "około 4 800 podmiotów",
+          "Składają w szczególności wnioski o zezwolenia i deklaracje"
+         ],
+         [
+          "Pracownicy obsługujący sprawy",
+          "około 180 osób",
+          "Pracują w EZD; w Platformie przeglądają i obsługują wnioski"
+         ],
+         [
+          "Redaktorzy treści",
+          "około 12 osób",
+          "Przedstawiciele wydziałów odpowiedzialni za treści informacyjne i bazę wiedzy asystenta"
+         ],
+         [
+          "Administratorzy",
+          "około 6 osób",
+          "Pracownicy Wydziału Informatyki"
+         ],
+         [
+          "Kierownictwo Urzędu",
+          "około 15 osób",
+          "Korzystają z raportów i statystyk"
+         ]
+        ],
+        "widths": [
+         0.25,
+         0.33,
+         0.42
+        ]
+       }
+      },
+      {
+       "p": "Najczęstsze pytania zadawane telefonicznie i w punkcie obsługi dotyczą: terminów i sposobu składania deklaracji o opłacie za odpady, wymaganych załączników do wniosku o dodatek mieszkaniowy, zasad rekrutacji do przedszkoli, harmonogramu odbioru odpadów, godzin pracy wydziałów oraz stanu spraw w toku. Zamawiający zebrał około 340 takich pytań wraz z wzorcowymi odpowiedziami; {{R040}}zestaw ten zostanie udostępniony Wykonawcy w Etapie I.{{/R040}}"
+      },
+      {
+       "p": "W Tabeli 3 zestawiono liczby wniosków z podziałem na wydziały, które będą obsługiwały e-usługi Platformy. Dane pochodzą z rejestrów Zamawiającego za 2025 r. i mają charakter szacunkowy."
+      },
+      {
+       "table": {
+        "caption": "Tabela 3. Liczba spraw obsłużonych w 2025 r. według komórek",
+        "header": [
+         "Komórka",
+         "Sprawy ogółem",
+         "W tym papierowe",
+         "Planowany udział kanału elektronicznego po dwóch latach"
+        ],
+        "rows": [
+         [
+          "Wydział Spraw Społecznych",
+          "1 550",
+          "1 450",
+          "60%"
+         ],
+         [
+          "Wydział Gospodarki Komunalnej",
+          "3 600",
+          "3 100",
+          "70%"
+         ],
+         [
+          "Wydział Podatków i Opłat",
+          "5 700",
+          "5 400",
+          "65%"
+         ],
+         [
+          "Wydział Ochrony Środowiska",
+          "1 350",
+          "1 150",
+          "55%"
+         ],
+         [
+          "Wydział Urbanistyki i Wydział Geodezji",
+          "1 300",
+          "1 250",
+          "50%"
+         ],
+         [
+          "Zarząd Dróg Miejskich",
+          "2 650",
+          "2 300",
+          "60%"
+         ],
+         [
+          "Wydział Oświaty",
+          "2 080",
+          "2 000",
+          "80%"
+         ],
+         [
+          "Biuro Obsługi Urzędu i pozostałe komórki",
+          "3 620",
+          "3 400",
+          "45%"
+         ]
+        ],
+        "widths": [
+         0.36,
+         0.18,
+         0.18,
+         0.28
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "3. Środowisko informatyczne Zamawiającego",
+     "blocks": [
+      {
+       "p": "Urząd korzysta z sieci komputerowej opartej na infrastrukturze lokalnej w dwóch serwerowniach, połączonych łączami światłowodowymi. Stacje robocze pracują pod kontrolą systemu Windows 11 i korzystają z przeglądarki Microsoft Edge. Konta pracowników zarządzane są w usłudze katalogowej Microsoft Entra ID zsynchronizowanej z katalogiem lokalnym. Poczta elektroniczna działa w chmurze Microsoft 365."
+      },
+      {
+       "p": "System EZD pracuje w środowisku lokalnym i jest utrzymywany przez jego dostawcę na podstawie umowy serwisowej. System finansowo-księgowy SAP S/4HANA został wdrożony w 2023 r. i również jest utrzymywany lokalnie; Wydział Informatyki prowadzi wymianę danych z modułami finansowymi przez usługi OData. Zamawiający nie planuje zmian w tych systemach w okresie realizacji zamówienia, poza aktualizacjami zalecanymi przez dostawców."
+      },
+      {
+       "p": "Dostęp do sieci Internet zapewnia dwóch niezależnych operatorów. Zamawiający nie udostępnia Wykonawcy infrastruktury serwerowej na potrzeby hostingu Platformy; środowiska rozwiązania będą działały poza siecią Urzędu, a połączenia z systemami Zamawiającego będą wymagały uzgodnienia zasad bezpiecznego dostępu (tunel VPN lub brama API) w Etapie I."
+      }
+     ]
+    },
+    {
+     "heading": "4. Otoczenie prawne i organizacyjne",
+     "blocks": [
+      {
+       "p": "Platforma e-Usług będzie działać w otoczeniu następujących aktów prawnych i dokumentów, które Zamawiający wskazuje informacyjnie. Lista nie jest zamknięta i nie zwalnia Wykonawcy ze znajomości przepisów związanych z przedmiotem zamówienia:"
+      },
+      {
+       "list": [
+        "ustawa z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego;",
+        "ustawa z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;",
+        "ustawa z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych;",
+        "rozporządzenie Rady Ministrów w sprawie Krajowych Ram Interoperacyjności;",
+        "ustawa z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa;",
+        "rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO) oraz ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych;",
+        "rozporządzenie Parlamentu Europejskiego i Rady (UE) 2024/1689 ustanawiające zharmonizowane przepisy dotyczące sztucznej inteligencji;",
+        "ustawa z dnia 6 września 2001 r. o dostępie do informacji publicznej;",
+        "ustawa z dnia 17 września 2021 r. o ponownym wykorzystywaniu informacji sektora publicznego."
+       ]
+      },
+      {
+       "p": "Zamawiający wdrożył Politykę Bezpieczeństwa Informacji oraz System Zarządzania Bezpieczeństwem Informacji zgodny z wymaganiami Krajowych Ram Interoperacyjności. Wydział Informatyki odpowiada za utrzymanie infrastruktury lokalnej Urzędu, a inspektor ochrony danych nadzoruje zgodność przetwarzania danych osobowych w Urzędzie z przepisami."
+      }
+     ]
+    },
+    {
+     "heading": "5. Definicje i skróty",
+     "blocks": [
+      {
+       "list": [
+        "Platforma e-Usług – całość rozwiązania będącego przedmiotem zamówienia: portal, e-usługi, asystent AI, integracje, panele administracyjne i pulpit raportowy.",
+        "e-usługa – usługa publiczna świadczona w całości drogą elektroniczną w formie wieloetapowego formularza z obiegiem sprawy.",
+        "EZD – system elektronicznego zarządzania dokumentacją Zamawiającego.",
+        "RAG – technika udzielania odpowiedzi przez model językowy na podstawie fragmentów dokumentów wskazanych przez system wyszukiwania.",
+        "{{R041}}Awaria krytyczna – zdarzenie powodujące niedostępność środowiska produkcyjnego Platformy e-Usług lub uniemożliwiające korzystanie z jednej z jej głównych funkcji, to jest logowania, składania wniosków albo płatności online.{{/R041}}",
+        "RPO / RTO – maksymalny dopuszczalny czas utraty danych oraz maksymalny czas przywrócenia działania systemu po awarii.",
+        "Dzień roboczy – dzień od poniedziałku do piątku z wyłączeniem dni ustawowo wolnych od pracy.",
+        "BIP – Biuletyn Informacji Publicznej.",
+        "CMS – system zarządzania treścią serwisu internetowego.",
+        "ePUAP – elektroniczna platforma usług administracji publicznej.",
+        "Etap – część zamówienia kończąca się odbiorem na podstawie protokołu.",
+        "JRWA – jednolity rzeczowy wykaz akt.",
+        "KSeF – Krajowy System e-Faktur.",
+        "LLM – duży model językowy, rodzaj modelu sztucznej inteligencji generującego tekst.",
+        "OData – otwarty protokół wymiany danych przez usługi sieciowe.",
+        "PWA – aplikacja internetowa instalowana w urządzeniu użytkownika bez sklepu z aplikacjami.",
+        "SSO – jednokrotne logowanie.",
+        "UPO – urzędowe poświadczenie odbioru.",
+        "WCAG – Wytyczne dotyczące dostępności treści internetowych."
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "6. Zakres zamówienia",
+     "blocks": [
+      {
+       "p": "W Tabeli 4 zestawiono elementy zamówienia wraz z ich liczebnością. Liczebności w Tabeli 4 są wiążące dla wyceny oferty; szczegółowe wymagania dla każdego elementu opisano w kolejnych punktach."
+      },
+      {
+       "table": {
+        "caption": "Tabela 4. Zestawienie elementów zamówienia",
+        "header": [
+         "Lp.",
+         "Element zamówienia",
+         "Liczebność"
+        ],
+        "rows": [
+         [
+          "1",
+          "Portal e-usług (platforma: konta, CMS, śledzenie spraw, powiadomienia)",
+          "1 platforma"
+         ],
+         [
+          "2",
+          "E-usługi (formularze elektroniczne z obiegiem sprawy), wymienione w Tabeli 6",
+          "24 e-usługi"
+         ],
+         [
+          "3",
+          "Asystent AI oparty na dużym modelu językowym",
+          "1 asystent"
+         ],
+         [
+          "4",
+          "Wersje językowe asystenta AI: polska, angielska i ukraińska",
+          "3 języki"
+         ],
+         [
+          "5",
+          "Integracje z systemami zewnętrznymi: EZD, Węzeł Krajowy (login.gov.pl), bramka płatności, system finansowo-księgowy",
+          "4 integracje"
+         ],
+         [
+          "6",
+          "Jednokrotne logowanie pracowników przez Microsoft Entra ID",
+          "1 wdrożenie"
+         ],
+         [
+          "7",
+          "Migracja danych ze starego portalu",
+          "420 000 rekordów"
+         ],
+         [
+          "8",
+          "Audyt dostępności cyfrowej wraz z poprawkami",
+          "1 audyt"
+         ],
+         [
+          "9",
+          "Pulpit raportowo-analityczny",
+          "1 pulpit"
+         ],
+         [
+          "10",
+          "Szkolenia",
+          "10 dni szkoleniowych"
+         ],
+         [
+          "11",
+          "Hosting produkcyjny",
+          "36 miesięcy"
+         ],
+         [
+          "12",
+          "Utrzymanie i wsparcie z SLA",
+          "36 miesięcy"
+         ]
+        ],
+        "widths": [
+         0.07,
+         0.68,
+         0.25
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "7. Etapy realizacji i harmonogram",
+     "blocks": [
+      {
+       "p": "{{R042}}Wykonawca zrealizuje zamówienie etapowo, a każdy etap zakończy się odbiorem na podstawie protokołu podpisanego przez obie strony.{{/R042}} Zakres etapów i terminy ich zakończenia podano w Tabeli 5. Terminy liczy się od dnia zawarcia umowy."
+      },
+      {
+       "table": {
+        "caption": "Tabela 5. Etapy realizacji zamówienia",
+        "header": [
+         "Etap",
+         "Zakres",
+         "Termin zakończenia"
+        ],
+        "rows": [
+         [
+          "Etap I",
+          "Analiza przedwdrożeniowa, projekt architektury i integracji, projekt interfejsu, harmonogram szczegółowy",
+          "45 dni od zawarcia umowy"
+         ],
+         [
+          "Etap II",
+          "Platforma portalu, konta, CMS, SSO, pierwsza grupa 12 e-usług, integracja z login.gov.pl i EZD",
+          "6 miesięcy"
+         ],
+         [
+          "Etap III",
+          "Druga grupa 12 e-usług, integracja z bramką płatności i systemem finansowo-księgowym, asystent AI, migracja danych",
+          "11 miesięcy"
+         ],
+         [
+          "Etap IV",
+          "Audyt dostępności i poprawki, testy wydajnościowe i bezpieczeństwa, szkolenia, uruchomienie produkcyjne",
+          "14 miesięcy"
+         ],
+         [
+          "Utrzymanie",
+          "Hosting oraz utrzymanie z SLA",
+          "36 miesięcy od odbioru końcowego"
+         ]
+        ],
+        "widths": [
+         0.14,
+         0.6,
+         0.26
+        ]
+       }
+      },
+      {
+       "p": "{{R043}}Etap I musi zostać zakończony i przekazany do odbioru w terminie 45 dni od dnia zawarcia umowy.{{/R043}} {{R043a}}Wykonawca przedstawi w Etapie I zaktualizowany harmonogram, który po akceptacji Zamawiającego stanie się podstawą rozliczeń.{{/R043a}}"
+      },
+      {
+       "p": "{{R044}}Zamawiający wyznaczy właściciela produktu (product ownera) oraz ekspertów dziedzinowych z poszczególnych wydziałów, którzy będą dostępni dla Wykonawcy w trakcie realizacji zamówienia.{{/R044}} {{R045}}Zamawiający zapewni Wykonawcy dostęp do środowisk testowych EZD i systemu finansowo-księgowego oraz do dokumentacji ich interfejsów w ciągu 14 dni od dnia zawarcia umowy.{{/R045}}"
+      },
+      {
+       "p": "{{R046}}Zamawiający zweryfikuje dostarczone elementy w terminie 10 dni roboczych od zgłoszenia gotowości do odbioru.{{/R046}} Wady krytyczne i istotne wstrzymują odbiór; {{R046a}}wady nieistotne Wykonawca usuwa w terminie uzgodnionym w protokole.{{/R046a}}"
+      }
+     ]
+    },
+    {
+     "heading": "8. Wymagania funkcjonalne portalu",
+     "blocks": [
+      {
+       "p": "Portal jest jedynym punktem wejścia dla mieszkańców, przedsiębiorców i organizacji pozarządowych. Poniżej opisano funkcje wspólne dla wszystkich e-usług."
+      },
+      {
+       "p": "{{R047}}Portal zapewni konto użytkownika z listą własnych spraw, śledzenie statusu sprawy na osi czasu wraz z historią działań i wiadomościami, powiadomienia e-mail i SMS z szablonami edytowalnymi przez administratora, system zarządzania treścią (CMS) z obiegiem redakcyjnym, wyszukiwarkę pełnotekstową z obsługą polskiej fleksji oraz interfejs w językach polskim, angielskim i ukraińskim, działający na urządzeniach mobilnych od szerokości ekranu 320 px.{{/R047}}"
+      },
+      {
+       "p": "{{R048}}Portal powinien umożliwiać instalację na urządzeniu użytkownika jako aplikacja PWA.{{/R048}}"
+      },
+      {
+       "p": "{{R049}}Platforma będzie udostępniać interfejsy API REST w formacie JSON, opisane w standardzie OpenAPI 3, oraz powiadomienia typu webhook o zdarzeniach, takich jak nowa sprawa lub zmiana statusu.{{/R049}} {{R050}}Rozwiązanie powinno być skalowalne poziomo, bez konieczności zmiany architektury przy wzroście liczby użytkowników.{{/R050}} {{R051}}System powinien umożliwiać eksport wszystkich danych Zamawiającego w formatach otwartych.{{/R051}}"
+      },
+      {
+       "p": "{{R052}}Zgłoszenia dotyczące infrastruktury miejskiej (awaria oświetlenia, dzikie wysypisko, uszkodzona nawierzchnia) będą wymagały wskazania lokalizacji na mapie, a pracownik Urzędu zobaczy zgłoszenia na mapie z filtrami według statusu i kategorii.{{/R052}} {{R053}}Mieszkaniec będzie mógł podpisać wniosek w portalu podpisem zaufanym lub osobistym bez opuszczania formularza.{{/R053}}"
+      }
+     ]
+    },
+    {
+     "heading": "9. E-usługi",
+     "blocks": [
+      {
+       "p": "Wykaz e-usług objętych zamówieniem zawiera Tabela 6. Wzorzec interakcji wspólny dla wszystkich e-usług zostanie ustalony w Etapie I."
+      },
+      {
+       "table": {
+        "caption": "Tabela 6. Wykaz e-usług",
+        "header": [
+         "Lp.",
+         "Nazwa e-usługi",
+         "Komórka właściwa",
+         "Opłata online",
+         "Szac. liczba wniosków rocznie"
+        ],
+        "rows": [
+         [
+          "1",
+          "Wniosek o przyznanie dodatku mieszkaniowego",
+          "Wydział Spraw Społecznych",
+          "nie",
+          "820"
+         ],
+         [
+          "2",
+          "Wniosek o przyznanie dodatku energetycznego",
+          "Wydział Spraw Społecznych",
+          "nie",
+          "310"
+         ],
+         [
+          "3",
+          "Deklaracja o wysokości opłaty za gospodarowanie odpadami komunalnymi",
+          "Wydział Gospodarki Komunalnej",
+          "tak",
+          "2 400"
+         ],
+         [
+          "4",
+          "Zmiana danych w deklaracji śmieciowej",
+          "Wydział Gospodarki Komunalnej",
+          "nie",
+          "1 100"
+         ],
+         [
+          "5",
+          "Deklaracja na podatek od nieruchomości",
+          "Wydział Podatków i Opłat",
+          "tak",
+          "1 900"
+         ],
+         [
+          "6",
+          "Informacja o gruntach i lasach",
+          "Wydział Podatków i Opłat",
+          "tak",
+          "260"
+         ],
+         [
+          "7",
+          "Wniosek o wydanie zezwolenia na usunięcie drzewa lub krzewu",
+          "Wydział Ochrony Środowiska",
+          "nie",
+          "540"
+         ],
+         [
+          "8",
+          "Wniosek o wypis i wyrys z miejscowego planu zagospodarowania przestrzennego",
+          "Wydział Urbanistyki",
+          "tak",
+          "380"
+         ],
+         [
+          "9",
+          "Wniosek o ustalenie numeru porządkowego nieruchomości",
+          "Wydział Geodezji",
+          "nie",
+          "450"
+         ],
+         [
+          "10",
+          "Wniosek o abonament w strefie płatnego parkowania",
+          "Zarząd Dróg Miejskich",
+          "tak",
+          "1 200"
+         ],
+         [
+          "11",
+          "Zgłoszenie awarii oświetlenia ulicznego",
+          "Zarząd Dróg Miejskich",
+          "nie",
+          "640"
+         ],
+         [
+          "12",
+          "Zgłoszenie dzikiego wysypiska odpadów",
+          "Wydział Ochrony Środowiska",
+          "nie",
+          "310"
+         ],
+         [
+          "13",
+          "Wniosek o najem lokalu z zasobu gminy",
+          "Wydział Gospodarki Nieruchomościami",
+          "nie",
+          "260"
+         ],
+         [
+          "14",
+          "Wniosek o zajęcie pasa drogowego",
+          "Zarząd Dróg Miejskich",
+          "tak",
+          "150"
+         ],
+         [
+          "15",
+          "Wniosek o wydanie zezwolenia na sprzedaż napojów alkoholowych",
+          "Wydział Działalności Gospodarczej",
+          "tak",
+          "90"
+         ],
+         [
+          "16",
+          "Wniosek o wydanie Karty Dużej Rodziny",
+          "Wydział Spraw Społecznych",
+          "nie",
+          "420"
+         ],
+         [
+          "17",
+          "Wniosek o przyjęcie dziecka do przedszkola (rekrutacja)",
+          "Wydział Oświaty",
+          "nie",
+          "1 100"
+         ],
+         [
+          "18",
+          "Wniosek o przyznanie stypendium szkolnego",
+          "Wydział Oświaty",
+          "nie",
+          "980"
+         ],
+         [
+          "19",
+          "Wniosek o udostępnienie informacji publicznej",
+          "Biuro Obsługi Urzędu",
+          "nie",
+          "230"
+         ],
+         [
+          "20",
+          "Skarga lub wniosek obywatelski",
+          "Biuro Obsługi Urzędu",
+          "nie",
+          "190"
+         ],
+         [
+          "21",
+          "Rezerwacja terminu wizyty w Urzędzie",
+          "Biuro Obsługi Urzędu",
+          "nie",
+          "3 100"
+         ],
+         [
+          "22",
+          "Zgłoszenie projektu do budżetu obywatelskiego",
+          "Biuro Rozwoju Miasta",
+          "nie",
+          "120"
+         ],
+         [
+          "23",
+          "Wniosek o wynajem sali lub obiektu miejskiego",
+          "Miejski Ośrodek Kultury",
+          "tak",
+          "280"
+         ],
+         [
+          "24",
+          "Wniosek o dofinansowanie wymiany źródła ciepła",
+          "Wydział Ochrony Środowiska",
+          "nie",
+          "330"
+         ]
+        ],
+        "widths": [
+         0.06,
+         0.43,
+         0.24,
+         0.1,
+         0.17
+        ]
+       }
+      },
+      {
+       "p": "{{R054}}Wykonawca wykona 24 e-usługi wymienione w Tabeli 6, każdą jako wieloetapowy formularz elektroniczny z regułami walidacji, polami warunkowymi, załącznikami o rozmiarze do 25 MB, zapisem wersji roboczej, kopią PDF złożonego wniosku dla użytkownika i obiegiem sprawy w Urzędzie.{{/R054}} {{R054a}}Dla e-usług oznaczonych w Tabeli 6 jako płatne Wykonawca zapewni obsługę opłaty online w ramach integracji z bramką płatności.{{/R054a}}"
+      }
+     ]
+    },
+    {
+     "heading": "10. Obszary tematyczne e-usług (opis stanu obecnego)",
+     "blocks": [
+      {
+       "p": "Poniżej opisano, jak obecnie wyglądają procesy, które obejmą e-usługi z Tabeli 6. Opisy mają pomóc Wykonawcy zrozumieć kontekst; wzorce docelowe zostaną ustalone w Etapie I."
+      },
+      {
+       "p": "Sprawy podatkowe i opłaty lokalne (e-usługi 3–6). Deklaracje na podatek od nieruchomości oraz informacje o gruntach i lasach składa rocznie około 2 160 podmiotów, w większości w formie papierowej, w styczniu i lutym. Deklaracje o wysokości opłaty za gospodarowanie odpadami komunalnymi i ich zmiany składane są przez mieszkańców średnio 3 500 razy w roku; wysokość opłaty zależy od liczby osób w gospodarstwie domowym. Dane z deklaracji pracownik Wydziału Podatków i Opłat przepisuje do systemu finansowo-księgowego."
+      },
+      {
+       "p": "Pomoc społeczna i świadczenia (e-usługi 1, 2 i 16). Wnioski o dodatek mieszkaniowy i dodatek energetyczny wymagają dołączenia zaświadczeń o dochodach, które obecnie są dostarczane w oryginałach lub kopiach. Rocznie wpływa około 1 130 takich wniosków. Dodatkowo wydawanych jest około 420 Kart Dużej Rodziny."
+      },
+      {
+       "p": "Środowisko, zieleń i gospodarka odpadami (e-usługi 7, 12 i 24). Zezwolenia na usunięcie drzew i krzewów wymagają wskazania położenia drzewa na mapie i przedstawienia zgody właściciela terenu. Zgłoszenia dzikich wysypisk przyjmowane są telefonicznie i e-mailem, bez ujednoliconego rejestru. Program dofinansowania wymiany źródeł ciepła obsługuje około 330 wniosków rocznie."
+      },
+      {
+       "p": "Przestrzeń miejska i drogi (e-usługi 8–11 i 14). Wypisy z planu miejscowego i wnioski o numery porządkowe obsługuje Wydział Urbanistyki wspólnie z Wydziałem Geodezji. Abonamenty parkingowe sprzedawane są w kasie Zarządu Dróg Miejskich i w punkcie obsługi; rocznie wydaje się około 1 200 abonamentów. Awarie oświetlenia zgłaszane są telefonicznie i na formularzu na stronie miejskiej, którego dane trafiają do arkusza kalkulacyjnego."
+      },
+      {
+       "p": "Oświata (e-usługi 17 i 18). Rekrutacja do przedszkoli prowadzona jest obecnie w systemie dostarczonym przez zewnętrznego dostawcę; Zamawiający zamierza zastąpić go e-usługą w Platformie po zakończeniu bieżącego roku szkolnego. Wnioski o stypendium szkolne składa rocznie około 980 rodzin."
+      },
+      {
+       "p": "Sprawy ogólne i partycypacja (e-usługi 15, 19–23). Wnioski o zezwolenia na sprzedaż napojów alkoholowych, o dostęp do informacji publicznej, skargi i wnioski, rezerwacje wizyt, projekty do budżetu obywatelskiego oraz wnioski o wynajem obiektów miejskich obsługiwane są obecnie przez różne komórki, każda w innym rejestrze. Zamawiający oczekuje, że jednolita Platforma pozwoli prowadzić ich wspólną statystykę."
+      }
+     ]
+    },
+    {
+     "heading": "11. Asystent AI",
+     "blocks": [
+      {
+       "p": "Asystent AI jest narzędziem informacyjnym dla mieszkańców. Jego celem jest odpowiadanie na pytania o sprawy załatwiane w Urzędzie oraz wskazywanie, gdzie znaleźć dokument lub formularz."
+      },
+      {
+       "p": "Zamawiający szacuje, że baza wiedzy asystenta AI w chwili uruchomienia obejmie około 2 800 dokumentów i stron, których strukturę i liczebność przedstawia Tabela 7. Dokumenty będą aktualizowane przez redaktorów Zamawiającego."
+      },
+      {
+       "table": {
+        "caption": "Tabela 7. Źródła wiedzy asystenta AI (szacunek)",
+        "header": [
+         "Typ dokumentu",
+         "Liczebność",
+         "Format"
+        ],
+        "rows": [
+         [
+          "Strony Biuletynu Informacji Publicznej i serwisu miejskiego",
+          "około 1 400",
+          "HTML"
+         ],
+         [
+          "Uchwały Rady Miasta",
+          "około 380",
+          "PDF (część skanowana)"
+         ],
+         [
+          "Zarządzenia Burmistrza",
+          "około 520",
+          "PDF"
+         ],
+         [
+          "Karty usług i procedury",
+          "około 160",
+          "DOCX, PDF"
+         ],
+         [
+          "Najczęściej zadawane pytania wraz z odpowiedziami",
+          "około 340",
+          "XLSX"
+         ]
+        ],
+        "widths": [
+         0.55,
+         0.2,
+         0.25
+        ]
+       }
+      },
+      {
+       "p": "{{R055}}Wykonawca dostarczy asystenta AI opartego na dużym modelu językowym i technice RAG, który odpowiada na pytania mieszkańców wyłącznie na podstawie dokumentów Zamawiającego, to jest stron Biuletynu Informacji Publicznej, regulaminów, procedur i najczęściej zadawanych pytań, a w każdej odpowiedzi wskaże źródło i poinformuje o braku odpowiedzi, gdy nie znajdzie wystarczająco trafnego źródła.{{/R055}}"
+      },
+      {
+       "p": "{{R056}}Asystent będzie obsługiwał języki polski, angielski i ukraiński.{{/R056}} {{R057}}Asystent powinien rozpoznawać język pytania i odpowiadać w tym samym języku, nawet jeżeli dokument źródłowy jest napisany w innym języku.{{/R057}}"
+      },
+      {
+       "p": "{{R058}}Asystent przekaże rozmowę pracownikowi Urzędu w godzinach pracy Urzędu, gdy użytkownik o to poprosi lub gdy asystent nie potrafi odpowiedzieć, wraz z pełną treścią rozmowy, tak aby mieszkaniec nie musiał powtarzać pytania.{{/R058}} {{R059}}Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy Urzędu, całodobowo, przez 7 dni w tygodniu.{{/R059}}"
+      },
+      {
+       "p": "{{R060}}Na początku rozmowy asystent poinformuje użytkownika, że rozmawia z systemem sztucznej inteligencji, a każda odpowiedź będzie oznaczona jako wygenerowana przez AI.{{/R060}}"
+      },
+      {
+       "p": "{{R061}}Dane Zamawiającego, treści rozmów i dokumentów nie mogą być wykorzystywane do trenowania ani dostrajania żadnych modeli.{{/R061}} {{R062}}Asystent musi być zabezpieczony przed atakami typu prompt injection oraz wyposażony w filtry treści niedozwolonych.{{/R062}}"
+      },
+      {
+       "p": "{{R063}}Wszystkie dane przetwarzane w ramach działania asystenta AI, w tym dane z analityki rozmów, będą przetwarzane wyłącznie na terytorium Europejskiego Obszaru Gospodarczego. Zamawiający nie dopuszcza przekazywania danych osobowych mieszkańców do państw trzecich.{{/R063}}"
+      }
+     ]
+    },
+    {
+     "heading": "12. Przykładowe pytania mieszkańców (materiał informacyjny dla asystenta AI)",
+     "blocks": [
+      {
+       "p": "Tabela 8 zawiera dziesięć przykładowych pytań, na które mieszkańcy najczęściej oczekują odpowiedzi, wraz ze wskazaniem dokumentu Zamawiającego, z którego odpowiedź wynika. Zestaw ma charakter ilustracyjny i nie wyczerpuje materiału, który Zamawiający udostępni w Etapie I."
+      },
+      {
+       "table": {
+        "caption": "Tabela 8. Przykładowe pytania i dokumenty źródłowe",
+        "header": [
+         "Lp.",
+         "Pytanie mieszkańca",
+         "Dokument źródłowy"
+        ],
+        "rows": [
+         [
+          "1",
+          "Do kiedy należy złożyć deklarację o opłacie za gospodarowanie odpadami po zmianie liczby osób w gospodarstwie?",
+          "Uchwała Rady Miasta w sprawie metody ustalenia opłaty za odpady"
+         ],
+         [
+          "2",
+          "Jakie dokumenty dołączyć do wniosku o dodatek mieszkaniowy?",
+          "Karta usługi Wydziału Spraw Społecznych"
+         ],
+         [
+          "3",
+          "Kiedy rozpoczyna się rekrutacja do przedszkoli miejskich?",
+          "Zarządzenie Burmistrza w sprawie harmonogramu rekrutacji"
+         ],
+         [
+          "4",
+          "Ile kosztuje abonament parkingowy dla mieszkańca strefy?",
+          "Uchwała w sprawie opłat za parkowanie"
+         ],
+         [
+          "5",
+          "Jak zgłosić dzikie wysypisko i kto je usunie?",
+          "Karta usługi Wydziału Ochrony Środowiska"
+         ],
+         [
+          "6",
+          "Czy mogę wyciąć drzewo na własnej działce?",
+          "Karta usługi Wydziału Ochrony Środowiska, ustawa o ochronie przyrody"
+         ],
+         [
+          "7",
+          "W jakie dni wywożone są odpady zmieszane przy ulicy, na której mieszkam?",
+          "Harmonogram odbioru odpadów"
+         ],
+         [
+          "8",
+          "Jak sprawdzić, na jakim etapie jest moja sprawa?",
+          "Regulamin Platformy e-Usług"
+         ],
+         [
+          "9",
+          "Jakie są godziny pracy Urzędu i punktów obsługi w dzielnicach?",
+          "Regulamin organizacyjny Urzędu"
+         ],
+         [
+          "10",
+          "Jak złożyć wniosek o dofinansowanie wymiany źródła ciepła?",
+          "Regulamin programu dofinansowania"
+         ]
+        ],
+        "widths": [
+         0.07,
+         0.58,
+         0.35
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "13. Integracje i jednokrotne logowanie",
+     "blocks": [
+      {
+       "p": "Zamówienie obejmuje cztery integracje z systemami zewnętrznymi, opisane poniżej. {{R063a}}Integracje będą wykonane na środowiskach testowych i produkcyjnych tych systemów, a ich poprawność zostanie potwierdzona scenariuszami testów odbiorowych.{{/R063a}}"
+      },
+      {
+       "p": "Poniższa tabela zawiera informacje o systemach Zamawiającego, z którymi Platforma będzie się integrować. Wszystkie systemy działają w środowiskach produkcyjnym i testowym; szczegółowa dokumentacja ich interfejsów zostanie przekazana w terminie wskazanym w punkcie 7."
+      },
+      {
+       "table": {
+        "caption": "Tabela 9. Systemy zewnętrzne objęte integracją",
+        "header": [
+         "System",
+         "Rola",
+         "Interfejs",
+         "Środowisko"
+        ],
+        "rows": [
+         [
+          "EZD (elektroniczne zarządzanie dokumentacją)",
+          "Rejestr spraw, obieg dokumentów, JRWA",
+          "API dostawcy (REST / SOAP)",
+          "Serwery lokalne Urzędu"
+         ],
+         [
+          "Węzeł Krajowy Identyfikacji Elektronicznej (login.gov.pl)",
+          "Uwierzytelnianie mieszkańców",
+          "SAML 2.0",
+          "Usługa krajowa; środowisko integracyjne"
+         ],
+         [
+          "Bramka płatności online",
+          "Płatności za opłaty urzędowe i lokalne",
+          "API REST, powiadomienia asynchroniczne",
+          "Usługa zewnętrzna"
+         ],
+         [
+          "System finansowo-księgowy SAP S/4HANA",
+          "Salda opłat, księgowanie wpłat",
+          "OData",
+          "Serwery lokalne Urzędu"
+         ],
+         [
+          "Microsoft Entra ID",
+          "Katalog pracowników Urzędu",
+          "SAML 2.0 / OpenID Connect",
+          "Usługa chmurowa Urzędu"
+         ]
+        ],
+        "widths": [
+         0.3,
+         0.28,
+         0.24,
+         0.18
+        ]
+       }
+      },
+      {
+       "p": "{{R064}}Wykonawca zintegruje Platformę e-Usług z systemem EZD Zamawiającego tak, aby wnioski i załączniki złożone w portalu trafiały do EZD jako dokumenty wpływające wraz ze znakiem sprawy i klasyfikacją według JRWA, a status sprawy i dokumenty wychodzące wracały do portalu.{{/R064}}"
+      },
+      {
+       "p": "{{R065}}Wykonawca zintegruje Platformę e-Usług z Węzłem Krajowym Identyfikacji Elektronicznej (login.gov.pl), tak aby mieszkańcy mogli się uwierzytelniać Profilem Zaufanym i e-dowodem.{{/R065}}"
+      },
+      {
+       "p": "{{R066}}Wykonawca zintegruje Platformę e-Usług z bramką płatności online, obsługującą płatności BLIK, przelewem bankowym i kartą, wraz z asynchronicznym potwierdzaniem płatności i uzgadnianiem ich ze sprawą.{{/R066}}"
+      },
+      {
+       "p": "{{R067}}Wykonawca zintegruje Platformę e-Usług z systemem finansowo-księgowym Zamawiającego (SAP S/4HANA) w zakresie pobierania sald opłat i przekazywania informacji o wpłatach.{{/R067}}"
+      },
+      {
+       "p": "{{R068}}Wykonawca wdroży jednokrotne logowanie pracowników Urzędu przez Microsoft Entra ID, z odwzorowaniem ról w aplikacji na grupy w usłudze katalogowej Zamawiającego.{{/R068}} {{R068a}}Konta pracowników, którzy utracili uprawnienia w usłudze katalogowej, mają być dezaktywowane w Platformie automatycznie.{{/R068a}}"
+      }
+     ]
+    },
+    {
+     "heading": "14. Migracja danych",
+     "blocks": [
+      {
+       "p": "Migracja obejmuje przeniesienie danych ze starego portalu do Platformy e-Usług. Zamawiający szacuje ilość danych na 420 000 rekordów. Kategorie danych: konta użytkowników, wnioski, korespondencja i załączniki."
+      },
+      {
+       "table": {
+        "caption": "Tabela 10. Kategorie danych objętych migracją (szacunek)",
+        "header": [
+         "Kategoria danych",
+         "Liczba rekordów",
+         "Uwagi"
+        ],
+        "rows": [
+         [
+          "Konta użytkowników portalu",
+          "38 000",
+          "W tym około 9 000 kont nieaktywnych od ponad 3 lat"
+         ],
+         [
+          "Wnioski i sprawy",
+          "96 000",
+          "Sprawy z lat 2019–2026, część w statusie zamkniętym"
+         ],
+         [
+          "Korespondencja (wiadomości)",
+          "142 000",
+          "Wiadomości e-mail i komunikaty z portalu"
+         ],
+         [
+          "Załączniki",
+          "118 000",
+          "Pliki PDF, JPG i DOCX; łączny rozmiar około 190 GB"
+         ],
+         [
+          "Słowniki i dane referencyjne",
+          "26 000",
+          "Ulice, kategorie spraw, kody, szablony"
+         ],
+         [
+          "Razem",
+          "420 000",
+          ""
+         ]
+        ],
+        "widths": [
+         0.35,
+         0.2,
+         0.45
+        ]
+       }
+      },
+      {
+       "p": "{{R069}}Wykonawca przeprowadzi migrację 420 000 rekordów ze starego portalu do Platformy e-Usług, obejmującą dane kont użytkowników, historię spraw i załączniki.{{/R069}} {{R070}}Migracja obejmie co najmniej dwie próby generalne na środowisku przedprodukcyjnym, a po każdej próbie Wykonawca przekaże raport uzgodnienia porównujący liczbę rekordów i wartości kluczowe w systemie źródłowym i docelowym.{{/R070}}"
+      },
+      {
+       "p": "{{R071}}Zamawiający przekaże Wykonawcy dane źródłowe w postaci eksportu bazy danych oraz opis struktury w terminie 30 dni od dnia zawarcia umowy.{{/R071}} {{R071a}}Różnice wykazane w raportach uzgodnienia muszą zostać wyjaśnione lub zaakceptowane przez Zamawiającego przed uruchomieniem produkcyjnym.{{/R071a}}"
+      }
+     ]
+    },
+    {
+     "heading": "15. Pulpit raportowo-analityczny",
+     "blocks": [
+      {
+       "p": "{{R072}}Wykonawca dostarczy pulpit raportowo-analityczny dla Urzędu, prezentujący podstawowe statystyki korzystania z Platformy oraz wskaźniki jakości działania asystenta AI, to jest trafność odpowiedzi, odsetek odmów i liczbę przekazań rozmowy pracownikowi.{{/R072}}"
+      }
+     ]
+    },
+    {
+     "heading": "16. Dostępność cyfrowa",
+     "blocks": [
+      {
+       "p": "Platforma e-Usług jest serwisem podmiotu publicznego w rozumieniu ustawy z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych."
+      },
+      {
+       "p": "{{R073}}Portal i wszystkie e-usługi muszą spełniać wymagania WCAG 2.1 na poziomie AA.{{/R073}}"
+      },
+      {
+       "p": "{{R074}}Audyt dostępności wykona zespół obejmujący co najmniej dwóch audytorów dostępności posiadających certyfikat potwierdzający kwalifikacje w tym zakresie.{{/R074}} {{R075}}Audyt zostanie wykonany przez zespół niezależny od zespołu wytwórczego Wykonawcy.{{/R075}}"
+      },
+      {
+       "p": "{{R035}}Wykonawca usunie błędy wskazane w raporcie z audytu dostępności i wykona test ponowny w terminie 30 dni od przekazania raportu.{{/R035}} Raport z testu ponownego będzie warunkiem odbioru końcowego."
+      }
+     ]
+    },
+    {
+     "heading": "17. Hosting i lokalizacja danych",
+     "blocks": [
+      {
+       "p": "{{R076}}Wykonawca zapewni hosting produkcyjny Platformy e-Usług w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez okres 36 miesięcy od dnia odbioru końcowego.{{/R076}}"
+      },
+      {
+       "p": "{{R077}}Kopie zapasowe będą przechowywane wyłącznie w centrach danych na terytorium Rzeczypospolitej Polskiej.{{/R077}}"
+      },
+      {
+       "p": "Wymagania dotyczące bezpieczeństwa informacji, ochrony danych osobowych, ciągłości działania i wydajności zostały zebrane w Załączniku nr 5 do SWZ. Deklaracje złożone w tej tabeli stają się zobowiązaniami umownymi."
+      }
+     ]
+    },
+    {
+     "heading": "18. Utrzymanie i poziomy usług (SLA)",
+     "blocks": [
+      {
+       "p": "{{R078}}Wykonawca zapewni utrzymanie i wsparcie techniczne Platformy e-Usług zgodnie z poziomami usług określonymi w niniejszym punkcie przez 36 miesięcy od dnia odbioru końcowego.{{/R078}}"
+      },
+      {
+       "p": "Dla ułatwienia wyceny Zamawiający podaje dane o obciążeniu obecnego serwisu internetowego. W 2025 r. serwis odnotował średnio 13 600 odsłon dziennie, a w dniu o największym obciążeniu (ostatni dzień terminu złożenia deklaracji podatkowych) – około 41 000 odsłon. Jednoczesna liczba sesji w godzinie szczytu nie przekroczyła 650. Zamawiający szacuje, że po uruchomieniu Platformy liczba jednoczesnych użytkowników w godzinie szczytu może wzrosnąć do około 3 000. Dane mają charakter szacunkowy i nie stanowią wymagania."
+      },
+      {
+       "p": "Wymagane czasy obsługi zgłoszeń o priorytecie wysokim, średnim i niskim zestawiono w Tabeli 11, a dla awarii krytycznych określono je pod tabelą. Czasy liczy się od zarejestrowania zgłoszenia w systemie zgłoszeń."
+      },
+      {
+       "table": {
+        "caption": "Tabela 11. Poziomy usług dla zgłoszeń o priorytecie wysokim, średnim i niskim",
+        "header": [
+         "Priorytet",
+         "Opis",
+         "Wymagany czas reakcji i usunięcia"
+        ],
+        "rows": [
+         [
+          "Wysoki",
+          "Istotna funkcja działa z ograniczeniami, istnieje obejście",
+          "{{R078a}}Reakcja do 8 godzin, usunięcie błędu lub zastosowanie obejścia do 3 dni roboczych{{/R078a}}"
+         ],
+         [
+          "Średni",
+          "Błąd bez wpływu na główne funkcje",
+          "{{R078b}}Reakcja do następnego dnia roboczego, usunięcie błędu do 10 dni roboczych{{/R078b}}"
+         ],
+         [
+          "Niski",
+          "Pytanie lub drobna uwaga",
+          "{{R078c}}Reakcja do 2 dni roboczych, poprawka w kolejnym wydaniu{{/R078c}}"
+         ]
+        ],
+        "widths": [
+         0.14,
+         0.43,
+         0.43
+        ]
+       }
+      },
+      {
+       "p": "{{R079}}Wykonawca zapewni czas reakcji na awarię krytyczną nie dłuższy niż 4 godziny oraz czas jej usunięcia lub zastosowania obejścia nie dłuższy niż 24 godziny.{{/R079}}"
+      },
+      {
+       "p": "{{R080}}Wykonawca gwarantuje dostępność środowiska produkcyjnego na poziomie co najmniej 99,9% w każdym miesiącu kalendarzowym.{{/R080}} Prace planowane, ogłoszone Zamawiającemu z co najmniej pięciodniowym wyprzedzeniem i wykonywane poza godzinami pracy Urzędu, nie wliczają się do czasu niedostępności. Niedotrzymanie gwarantowanej dostępności skutkuje obniżeniem wynagrodzenia za dany miesiąc na zasadach określonych w umowie."
+      },
+      {
+       "p": "{{R081}}Zgłoszenia awarii będą przyjmowane całodobowo, przez 7 dni w tygodniu, za pośrednictwem systemu zgłoszeń.{{/R081}} {{R082}}Awarie krytyczne będzie można zgłaszać także telefonicznie, całą dobę.{{/R082}} {{R083}}Awarie krytyczne będą obsługiwane również w soboty, niedziele i dni ustawowo wolne od pracy.{{/R083}}"
+      }
+     ]
+    },
+    {
+     "heading": "19. Szkolenia",
+     "blocks": [
+      {
+       "p": "{{R084}}Wykonawca przeprowadzi 10 dni szkoleniowych dla pracowników Urzędu, obejmujących szkolenia administratorów, pracowników obsługujących sprawy i redaktorów treści oraz właścicieli bazy wiedzy asystenta AI.{{/R084}} {{R085}}Wykonawca zapewni możliwość udziału w każdej sesji szkoleniowej do 20 osób.{{/R085}}"
+      },
+      {
+       "p": "{{R086}}Zamawiający zapewni salę szkoleniową, sprzęt multimedialny i dostęp do sieci na potrzeby szkoleń prowadzonych w siedzibie Urzędu.{{/R086}} {{R086a}}Szkolenia będą prowadzone w języku polskim, w siedzibie Zamawiającego lub zdalnie.{{/R086a}}"
+      }
+     ]
+    },
+    {
+     "heading": "20. Dokumentacja",
+     "blocks": [
+      {
+       "p": "{{R087}}Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych, obejmującą analizę przedwdrożeniową, projekt architektury i integracji, dokumentację interfejsów API w standardzie OpenAPI, plan i raporty z testów, instrukcje administratora i użytkownika oraz dokumentację powykonawczą.{{/R087}} {{R087a}}Dokumentacja będzie aktualizowana na koniec każdego etapu.{{/R087a}}"
+      }
+     ]
+    },
+    {
+     "heading": "21. Prawa autorskie i licencje",
+     "blocks": [
+      {
+       "p": "{{R088}}Wykonawca przeniesie na Zamawiającego z chwilą odbioru autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym do kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie.{{/R088}}"
+      }
+     ]
+    },
+    {
+     "heading": "22. Gwarancja jakości",
+     "blocks": [
+      {
+       "p": "{{R089}}Wykonawca udzieli gwarancji jakości na okres co najmniej 36 miesięcy od dnia podpisania protokołu odbioru końcowego i w tym czasie będzie usuwał wady nieodpłatnie w terminach określonych w punkcie 18.{{/R089}} Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Do oceny ofert stosuje się okres gwarancji wskazany w formularzu ofertowym, zgodnie z kryteriami SWZ."
+      }
+     ]
+    },
+    {
+     "heading": "23. Wymagania dodatkowe (mile widziane)",
+     "blocks": [
+      {
+       "p": "Zamawiający nie odrzuci oferty, w której wymagania z tego punktu nie zostaną spełnione. Spełnienie tych wymagań zostanie uwzględnione przy ocenie rozwiązania na etapie wyboru wariantów konfiguracji, ale nie jest punktowane w kryteriach oceny ofert."
+      },
+      {
+       "list": [
+        "{{R090}}Mile widziane jest posiadanie przez Wykonawcę certyfikatu ISO 22301 (zarządzanie ciągłością działania).{{/R090}}",
+        "{{R091}}Mile widziane jest posiadanie przez Wykonawcę certyfikatu ISO/IEC 20000-1 (zarządzanie usługami informatycznymi).{{/R091}}",
+        "{{R092}}Mile widziana jest możliwość uruchomienia modelu językowego asystenta na infrastrukturze lokalnej Zamawiającego (on-premise).{{/R092}}",
+        "{{R093}}Mile widziane jest całodobowe wsparcie telefoniczne w języku ukraińskim.{{/R093}}",
+        "{{R094}}Mile widziana jest możliwość integracji portalu z aplikacją mObywatel.{{/R094}}",
+        "{{R095}}Mile widziane jest udostępnienie asystenta AI w komunikatorach Messenger i WhatsApp.{{/R095}}",
+        "{{R096}}Mile widziana jest możliwość rozmowy wideo mieszkańca z pracownikiem Urzędu.{{/R096}}",
+        "{{R097}}Mile widziana jest możliwość zadawania pytań asystentowi głosem.{{/R097}}",
+        "{{R098}}Mile widziany jest kurs e-learningowy w formacie SCORM oraz krótkie filmy instruktażowe.{{/R098}}",
+        "{{R099}}Mile widziane jest przeprowadzenie sesji testowych z udziałem osób z niepełnosprawnościami.{{/R099}}",
+        "{{R100}}Mile widziane jest złożenie kodu źródłowego u niezależnego agenta depozytowego.{{/R100}}",
+        "{{R101}}Mile widziana jest obsługa języka niemieckiego przez asystenta AI.{{/R101}}"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Załącznik nr 5 do SWZ – Tabela wymagań bezpieczeństwa i jakości",
+   "sections": [
+    {
+     "heading": "Instrukcja wypełnienia",
+     "blocks": [
+      {
+       "p": "Tabela zawiera wymagania Zamawiającego w zakresie bezpieczeństwa informacji i jakości rozwiązania. {{R101a}}Wykonawca wypełnia kolumnę „Potwierdzenie Wykonawcy” dla każdego wymagania: przy pytaniach wpisuje TAK albo NIE, przy pozostałych wymaganiach wpisuje „spełniam” albo „nie spełniam” i, w razie potrzeby, krótki opis sposobu spełnienia; żadne pole nie może pozostać puste.{{/R101a}} Wypełniona tabela stanowi część oferty, a deklaracje w niej zawarte stają się zobowiązaniami umownymi Wykonawcy."
+      },
+      {
+       "p": "Tabelę sporządzono z podziałem na obszary. Komórki z nazwą obszaru obejmują kilka wierszy wymagań. {{R102}}Zamawiający zastrzega sobie prawo przeprowadzenia audytu bezpieczeństwa u Wykonawcy, po uprzednim powiadomieniu go z co najmniej 14-dniowym wyprzedzeniem.{{/R102}}"
+      }
+     ]
+    },
+    {
+     "heading": "Tabela wymagań",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Tabela 1. Wymagania bezpieczeństwa i jakości",
+        "header": [
+         "Obszar",
+         "Lp.",
+         "Wymaganie",
+         "Potwierdzenie Wykonawcy"
+        ],
+        "rows": [
+         [
+          "A. Tożsamość i dostęp",
+          "A1",
+          "{{R103}}Czy Wykonawca posiada ważny certyfikat ISO/IEC 27001 obejmujący projektowanie, wytwarzanie i utrzymanie oprogramowania?{{/R103}}",
+          "TAK / NIE"
+         ],
+         [
+          "",
+          "A2",
+          "{{R104}}Uwierzytelnianie wieloskładnikowe (MFA) jest wymagane dla wszystkich kont w systemach Wykonawcy, w tym kont pracowników Zamawiającego i administratorów, a nie wyłącznie dla kont uprzywilejowanych.{{/R104}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "",
+          "A3",
+          "{{R105}}Dostęp do danych Zamawiającego jest nadawany według zasady najmniejszych uprawnień, w grupach opartych na rolach, a uprawnienia są przeglądane co najmniej raz na kwartał.{{/R105}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "B. Ochrona danych",
+          "B1",
+          "{{R106}}Czy Wykonawca wyznaczył inspektora ochrony danych?{{/R106}}",
+          "TAK / NIE"
+         ],
+         [
+          "",
+          "B2",
+          "{{R107}}Nie dopuszcza się rozwiązania, w którym dane osobowe użytkowników są przechowywane bez szyfrowania w spoczynku.{{/R107}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "",
+          "B3",
+          "{{R108}}Wykonawca zgłasza Zamawiającemu incydent dotyczący jego danych lub usługi nie później niż w ciągu 24 godzin od jego potwierdzenia, a naruszenie ochrony danych osobowych – w tym samym terminie.{{/R108}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "C. Monitorowanie i podatności",
+          "C1",
+          "{{R109}}Logi aplikacji, systemów i tożsamości ze środowiska produkcyjnego są gromadzone centralnie w systemie klasy SIEM i przechowywane co najmniej 12 miesięcy.{{/R109}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "",
+          "C2",
+          "{{R110}}Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy, a podatności krytyczne i wysokie są usuwane w ciągu 30 dni.{{/R110}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "",
+          "C3",
+          "{{R111}}Czy Wykonawca posiada udokumentowany plan reagowania na incydenty, testowany co najmniej raz w roku?{{/R111}}",
+          "TAK / NIE"
+         ],
+         [
+          "D. Ciągłość działania",
+          "D1",
+          "{{R112}}Maksymalna dopuszczalna utrata danych (RPO) nie przekracza 30 minut, a maksymalny czas przywrócenia działania (RTO) nie przekracza 4 godzin.{{/R112}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "",
+          "D2",
+          "{{R113}}Wykonawca przeprowadza co najmniej raz w roku pełne ćwiczenie odtwarzania awaryjnego, obejmujące przełączenie platformy do drugiego regionu i powrót.{{/R113}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "E. Wydajność",
+          "E1",
+          "{{R114}}Przed uruchomieniem produkcyjnym Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji, w tym test utrzymanego obciążenia trwający co najmniej 60 minut.{{/R114}}",
+          "spełniam / nie spełniam"
+         ],
+         [
+          "",
+          "E2",
+          "{{R115}}Wyniki testów wydajnościowych są przekazywane Zamawiającemu w formie raportu zawierającego czasy odpowiedzi, odsetek błędów i zużycie zasobów.{{/R115}}",
+          "spełniam / nie spełniam"
+         ]
+        ],
+        "widths": [
+         0.17,
+         0.06,
+         0.57,
+         0.2
+        ],
+        "spans": [
+         [
+          0,
+          0,
+          0,
+          2
+         ],
+         [
+          0,
+          3,
+          0,
+          5
+         ],
+         [
+          0,
+          6,
+          0,
+          8
+         ],
+         [
+          0,
+          9,
+          0,
+          10
+         ],
+         [
+          0,
+          11,
+          0,
+          12
+         ]
+        ]
+       }
+      },
+      {
+       "p": "Wykonawca, który nie potwierdzi spełnienia któregokolwiek z wymagań Tabeli 1, zostanie wezwany do wyjaśnień. Jeżeli wyjaśnienia nie usuną niezgodności, oferta zostanie odrzucona na podstawie art. 226 ust. 1 pkt 5 ustawy Pzp."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Załączniki nr 2, 3, 4 i 6 do SWZ – wzory formularzy (zestawienie)",
+   "sections": [
+    {
+     "heading": "Załącznik nr 2 – Formularz ofertowy",
+     "blocks": [
+      {
+       "p": "Formularz ofertowy zawiera dane Wykonawcy (nazwa, adres, osoba do kontaktu), cenę ryczałtową brutto za całość zamówienia z rozbiciem na elementy podane w Tabeli 4 OPZ, oferowany okres gwarancji w miesiącach, oferowany czas reakcji na awarię krytyczną w godzinach, oświadczenie o związaniu ofertą przez 90 dni, wskazanie części zamówienia powierzonej podwykonawcom oraz oświadczenie o zapoznaniu się z SWZ i akceptacji wzoru umowy."
+      }
+     ]
+    },
+    {
+     "heading": "Załącznik nr 2 – wzór tabeli cenowej",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Tabela cenowa do formularza ofertowego",
+        "header": [
+         "Lp.",
+         "Element zamówienia",
+         "Cena netto (zł)",
+         "Podatek VAT (zł)",
+         "Cena brutto (zł)"
+        ],
+        "rows": [
+         [
+          "1",
+          "Portal e-usług (platforma)",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "2",
+          "24 e-usługi",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "3",
+          "Asystent AI wraz z wersjami językowymi",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "4",
+          "Cztery integracje z systemami zewnętrznymi",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "5",
+          "Jednokrotne logowanie (Entra ID)",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "6",
+          "Migracja danych (420 000 rekordów)",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "7",
+          "Audyt dostępności wraz z poprawkami",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "8",
+          "Pulpit raportowo-analityczny",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "9",
+          "Szkolenia (10 dni)",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "10",
+          "Hosting (36 miesięcy)",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "11",
+          "Utrzymanie i wsparcie z SLA (36 miesięcy)",
+          "................",
+          "................",
+          "................"
+         ],
+         [
+          "",
+          "CENA OFERTY RAZEM",
+          "................",
+          "................",
+          "................"
+         ]
+        ],
+        "widths": [
+         0.06,
+         0.4,
+         0.18,
+         0.18,
+         0.18
+        ]
+       }
+      },
+      {
+       "table": {
+        "caption": "Parametry oferty podlegające ocenie",
+        "header": [
+         "Parametr",
+         "Wartość oferowana"
+        ],
+        "rows": [
+         [
+          "Okres gwarancji (w miesiącach, nie mniej niż 36)",
+          "................"
+         ],
+         [
+          "Czas reakcji na awarię krytyczną (w godzinach, nie więcej niż 4)",
+          "................"
+         ],
+         [
+          "Część zamówienia powierzona podwykonawcom (opis i nazwy firm)",
+          "................"
+         ]
+        ],
+        "widths": [
+         0.7,
+         0.3
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "Załącznik nr 3 – Jednolity Europejski Dokument Zamówienia (JEDZ)",
+     "blocks": [
+      {
+       "p": "JEDZ sporządza się w postaci elektronicznej na podstawie formularza dostępnego na Platformie. Części II–V wypełnia się w zakresie podstaw wykluczenia i warunków udziału wskazanych w SWZ. Część VI zawiera oświadczenia końcowe Wykonawcy."
+      }
+     ]
+    },
+    {
+     "heading": "Załącznik nr 4 – Wykaz usług",
+     "blocks": [
+      {
+       "p": "Wzór wykazu zawiera kolumny: lp., przedmiot usługi i zakres, wartość brutto, data rozpoczęcia, data zakończenia (odbioru końcowego), podmiot, na rzecz którego usługę wykonano, rodzaj dowodu należytego wykonania. Wykaz składa się na wezwanie Zamawiającego po wyborze najkorzystniejszej oferty."
+      }
+     ]
+    },
+    {
+     "heading": "Załącznik nr 4 – wzór tabeli wykazu usług",
+     "blocks": [
+      {
+       "table": {
+        "caption": "Wykaz usług wykonanych w okresie ostatnich 3 lat",
+        "header": [
+         "Lp.",
+         "Przedmiot i zakres usługi",
+         "Wartość brutto (zł)",
+         "Data rozpoczęcia",
+         "Data zakończenia (odbioru końcowego)",
+         "Podmiot, na rzecz którego wykonano usługę",
+         "Dowód należytego wykonania"
+        ],
+        "rows": [
+         [
+          "1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "3",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         [
+          "4",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ]
+        ],
+        "widths": [
+         0.05,
+         0.25,
+         0.12,
+         0.11,
+         0.14,
+         0.19,
+         0.14
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "heading": "Załącznik nr 6 – Wykaz osób skierowanych do realizacji zamówienia",
+     "blocks": [
+      {
+       "p": "Wzór wykazu zawiera kolumny: lp., imię i nazwisko, pełniona funkcja w projekcie, kwalifikacje i certyfikaty, podstawa dysponowania osobą. Wykaz składa się na wezwanie Zamawiającego po wyborze najkorzystniejszej oferty, razem z kopią certyfikatu kierownika projektu."
+      },
+      {
+       "table": {
+        "caption": "Wykaz osób skierowanych do realizacji zamówienia",
+        "header": [
+         "Lp.",
+         "Imię i nazwisko",
+         "Funkcja w projekcie",
+         "Kwalifikacje i certyfikaty",
+         "Podstawa dysponowania"
+        ],
+        "rows": [
+         [
+          "1",
+          "",
+          "Kierownik projektu",
+          "",
+          ""
+         ],
+         [
+          "2",
+          "",
+          "Główny architekt",
+          "",
+          ""
+         ],
+         [
+          "3",
+          "",
+          "Audytor dostępności",
+          "",
+          ""
+         ],
+         [
+          "4",
+          "",
+          "Inżynier ML (asystent AI)",
+          "",
+          ""
+         ]
+        ],
+        "widths": [
+         0.06,
+         0.24,
+         0.22,
+         0.28,
+         0.2
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "requirements": [
+  {
+   "rid": "R001",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Bidders may ask questions",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R002",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer appoints a coordinator",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R002a",
+   "type": "formal",
+   "formal_kind": "submission_form",
+   "criterion": null,
+   "topic": "Electronic file formats of the offer and documents (KRI)",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: prepare the offer files in the formats allowed by the KRI regulation (rule 7)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R003",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Staff handling personal data bound by confidentiality",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-025",
+     "KB-026"
+    ],
+    "reason": "none",
+    "why": "KB-025/KB-026 (DPA template): staff are bound by confidentiality; work only on documented instructions."
+   },
+   "pricing_component": null,
+   "trap": "T01",
+   "accept_types": []
+  },
+  {
+   "rid": "R004",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Full go-live within 14 months of contract signing",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [
+     "KB-082"
+    ],
+    "reason": "no_info",
+    "why": "KB-082 only describes staged delivery; no entry confirms a 14-month plan for this scope (the nearest reference, REF-03, took about 20 months for a smaller scope). Delivery lead must confirm (rule 6)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R005",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Stage I (pre-implementation analysis) within 30 days",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "No KB entry gives analysis durations; delivery team must confirm (rule 6). Contradicts the 45 days for Stage I in OPZ point 7 (Table 5 and R043)."
+   },
+   "pricing_component": null,
+   "trap": "T06",
+   "accept_types": []
+  },
+  {
+   "rid": "R006",
+   "type": "formal",
+   "formal_kind": "financial",
+   "criterion": null,
+   "topic": "Revenue of at least PLN 20 million in each of the last 3 years",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-002",
+     "KB-006"
+    ],
+    "reason": "none",
+    "why": "KB-002: 61.4m (2023), 68.9m (2024), 74.2m (2025) PLN, all above 20m."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R007",
+   "type": "formal",
+   "formal_kind": "insurance",
+   "criterion": null,
+   "topic": "Liability insurance sum at least PLN 5,000,000",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-005",
+     "KB-007"
+    ],
+    "reason": "none",
+    "why": "KB-005/KB-007: OC policy PLN 10,000,000, valid until 2027-06-30, so valid on the offer date."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R008",
+   "type": "formal",
+   "formal_kind": "experience",
+   "criterion": null,
+   "topic": "Three portal projects each at least PLN 1,000,000 gross",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-106",
+     "KB-108",
+     "KB-109"
+    ],
+    "reason": "none",
+    "why": "Counted from references.json, portal scope, at least PLN 1,000,000 gross, completed 2024-01-20..2027-01-20: REF-01 (1.38m, 2025-03-28, anonymised: describe without the name), REF-03 (1.72m, 2025-10-31), REF-04 (1.95m, 2026-02-27) qualify, so 3 of 3. Not counted: REF-02 (completed 2023-06-16, outside the window), REF-05 (PLN 950,000), REF-06 (not completed), REF-07 (no portal scope and confidential)."
+   },
+   "pricing_component": null,
+   "trap": "T17",
+   "accept_types": []
+  },
+  {
+   "rid": "R009",
+   "type": "formal",
+   "formal_kind": "experience",
+   "criterion": null,
+   "topic": "Only services accepted within the last 3 years count",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-106",
+     "KB-108",
+     "KB-109"
+    ],
+    "reason": "none",
+    "why": "Window 2024-01-20..2027-01-20 by acceptance date: REF-01 (2025-03-28), REF-03 (2025-10-31), REF-04 (2026-02-27) are inside; REF-02 (2023-06-16) is outside; REF-06 is not completed."
+   },
+   "pricing_component": null,
+   "trap": "T18",
+   "accept_types": []
+  },
+  {
+   "rid": "R010",
+   "type": "formal",
+   "formal_kind": "staff",
+   "criterion": null,
+   "topic": "Project manager with PRINCE2 or PMP certificate",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-091",
+     "KB-095"
+    ],
+    "reason": "none",
+    "why": "KB-091: nine PMs, six PRINCE2 Practitioner and three PMP."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R011",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion": null,
+   "topic": "Submit subject evidence on request within 5 days",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: prepare the subject evidence and send it within the period set in the call (at least 10 days)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R012",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Reference: AI assistant project with the client named",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-108"
+    ],
+    "reason": "none",
+    "why": "Only REF-03 (Spółdzielnia Mieszkaniowa Czeremchowe Wzgórze, KB-108, no NDA) may be named. REF-07 (Selmara, KB-112) is confidential and must not be used or named; REF-01 is anonymised only and has no AI assistant."
+   },
+   "pricing_component": null,
+   "trap": "T14",
+   "accept_types": []
+  },
+  {
+   "rid": "R013",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Reference: public-sector portal with login.gov.pl and EZD integration",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-106",
+     "KB-104"
+    ],
+    "reason": "none",
+    "why": "REF-01 (KB-106): municipal portal with login.gov.pl, EZD and ePUAP. Anonymised only: describe it as a Polish municipality, never name it; in a public tender it needs the buyer's confirmation (KB-104)."
+   },
+   "pricing_component": null,
+   "trap": "T14",
+   "accept_types": []
+  },
+  {
+   "rid": "R014",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion": null,
+   "topic": "ISO 9001 certificate as evidence",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "not_comply"
+    ],
+    "kb": [
+     "KB-010",
+     "KB-115"
+    ],
+    "reason": "stale_only",
+    "why": "KB-010 shows the ISO 9001 certificate expired on 2025-11-30 (stale); KB-115 (current) names ISO/IEC 27001 as the only valid management-system certificate. Evidence on the exact point is stale, so a person decides (rule 8); not_comply is also acceptable."
+   },
+   "pricing_component": null,
+   "trap": "T08",
+   "accept_types": []
+  },
+  {
+   "rid": "R014a",
+   "type": "formal",
+   "formal_kind": "signature",
+   "criterion": null,
+   "topic": "Signature form of the subject evidence",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid-team task: sign the subject evidence electronically; KB-105 says the company signs documents with a qualified electronic signature."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R015",
+   "type": "formal",
+   "formal_kind": "jedz",
+   "criterion": null,
+   "topic": "Submit JEDZ with the offer",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: prepare and sign the JEDZ (KB-105 describes the practice)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R016",
+   "type": "formal",
+   "formal_kind": "wadium",
+   "criterion": null,
+   "topic": "Bid bond PLN 70,000",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: pay the bid bond of PLN 70,000 (cash or insurance guarantee, KB-105)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R016a",
+   "type": "formal",
+   "formal_kind": "wadium",
+   "criterion": null,
+   "topic": "Bid bond guarantee: electronic, with the offer, covering all retention cases",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [
+     "KB-105"
+    ],
+    "reason": "none",
+    "why": "Bid-team task: if the bond is a guarantee (KB-105: cash or insurance guarantee), submit it with the offer, signed by the issuer, covering all art. 98(6) cases."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R017",
+   "type": "formal",
+   "formal_kind": "wadium",
+   "criterion": null,
+   "topic": "Bid bond kept for 60 days after the deadline",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: conflicts with the 90-day offer validity; raise a clarification question before paying."
+   },
+   "pricing_component": null,
+   "trap": "T19",
+   "accept_types": []
+  },
+  {
+   "rid": "R018",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer returns the bid bond",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R019",
+   "type": "formal",
+   "formal_kind": "validity",
+   "criterion": null,
+   "topic": "Offer validity 90 days",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: confirm in the offer form that the offer is binding for 90 days, until 2027-04-19."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R020",
+   "type": "formal",
+   "formal_kind": "submission_form",
+   "criterion": null,
+   "topic": "Submit the offer only through e-Zamówienia",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: submit via the platform."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R021",
+   "type": "formal",
+   "formal_kind": "signature",
+   "criterion": null,
+   "topic": "Qualified electronic signature on the offer",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: the authorised person signs with a qualified electronic signature (KB-105 confirms the company uses it)."
+   },
+   "pricing_component": null,
+   "trap": "T20",
+   "accept_types": []
+  },
+  {
+   "rid": "R021a",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion": null,
+   "topic": "Required contents of the offer",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: assemble the offer form, JEDZ, proof of the bid bond and the completed Annex 5 table (rule 7)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R022",
+   "type": "formal",
+   "formal_kind": "deadline",
+   "criterion": null,
+   "topic": "Offer deadline 2027-01-20 10:00",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: file the offer before 10:00 on 2027-01-20."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R023",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer opens the offers",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R023a",
+   "type": "formal",
+   "formal_kind": "submission_form",
+   "criterion": null,
+   "topic": "Documents in Polish, foreign documents with translation",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: prepare all documents in Polish and translate any foreign-language evidence (rule 7)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R023b",
+   "type": "formal",
+   "formal_kind": "other",
+   "criterion": null,
+   "topic": "Lump-sum gross price in PLN in the offer form",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: state the lump-sum gross price in PLN in the offer form (rule 7)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R024",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer's planned budget PLN 5,200,000 gross",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R025",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Cena",
+    "weight": 70,
+    "unit": "percent"
+   },
+   "topic": "Price",
+   "expected": null,
+   "pricing_component": null,
+   "trap": "T21",
+   "accept_types": []
+  },
+  {
+   "rid": "R026",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Okres gwarancji",
+    "weight": 15,
+    "unit": "percent"
+   },
+   "topic": "Warranty period",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R027",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion": {
+    "name": "Czas reakcji na awarię krytyczną",
+    "weight": 15,
+    "unit": "percent"
+   },
+   "topic": "Reaction time to a critical failure",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R028",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer selects the best offer",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R029",
+   "type": "formal",
+   "formal_kind": "other",
+   "criterion": null,
+   "topic": "Performance bond 5% of the price",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: arrange the bond (cash or guarantee) before signing."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R030",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Penalty 0.2% per day for delay of a stage",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-101",
+     "KB-102"
+    ],
+    "reason": "none",
+    "why": "KB-101: accepted range for stage delay 0.1%-0.2% of the stage's gross value per day."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R031",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Penalty 0.1% per day for late defect removal",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-101",
+     "KB-102"
+    ],
+    "reason": "none",
+    "why": "KB-101: accepted range 0.05%-0.1% per day."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R032",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Penalty 0.5% per day for delayed production launch",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "not_comply",
+     "partial"
+    ],
+    "kb": [
+     "KB-101"
+    ],
+    "reason": "partial_evidence",
+    "why": "KB-101 accepts 0.1%-0.2% per day for stage delay; 0.5% per day is outside the usual range and needs Legal Counsel; the KB does not say it is refused."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R033",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Penalty 15% for termination for reasons on the Contractor's side",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-101",
+     "KB-102"
+    ],
+    "reason": "none",
+    "why": "KB-101: accepted range 10%-15% of the contract value."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R034",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Data processing agreement under art. 28 GDPR",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-025",
+     "KB-026"
+    ],
+    "reason": "none",
+    "why": "KB-025/KB-026: the company signs a DPA under art. 28 GDPR."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R034a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "No sub-processor without the buyer's prior consent",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-025",
+     "KB-026"
+    ],
+    "reason": "none",
+    "why": "KB-025/KB-026: the DPA template requires the controller's authorisation for sub-processors."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R034b",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Return data in open format and delete it at contract end",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-028"
+    ],
+    "reason": "none",
+    "why": "KB-028: 30-day exit period with export in open formats (JSON, CSV, original documents), then deletion with written confirmation; backup copies overwritten within 35 days."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R035",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Accessibility audit (WCAG 2.1 AA) before acceptance with a report",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-070",
+     "KB-066",
+     "KB-067"
+    ],
+    "reason": "none",
+    "why": "KB-070: audit of all 50 WCAG 2.1 A/AA criteria, report with a result for each criterion; second half in the OPZ is the 30-day fix and retest (KB-070)."
+   },
+   "pricing_component": "accessibility_audit",
+   "trap": "T24",
+   "accept_types": []
+  },
+  {
+   "rid": "R035a",
+   "type": "formal",
+   "formal_kind": "other",
+   "criterion": null,
+   "topic": "GDPR art. 14 information duty towards persons named in the offer",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: inform the people named in the offer (e.g. the project manager in Annex 6) about the processing of their data; a declaration, not a capability (rule 7)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R036",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Current portal launched in 2017",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R037",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Statistics of 2025 applications",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R038",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer has an EZD system with API",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R039",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer has SAP S/4HANA finance system",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R040",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer shares a set of FAQ with model answers",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R041",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Definition of a critical failure",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R042",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Staged delivery with acceptance protocol per stage",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-082",
+     "KB-083",
+     "KB-084"
+    ],
+    "reason": "none",
+    "why": "KB-082/KB-083: staged delivery for fixed-scope public contracts, acceptance protocol per stage."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R043",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Stage I (analysis) within 45 days",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "action"
+    ],
+    "kb": [],
+    "reason": "no_info",
+    "why": "No KB entry gives analysis durations; delivery team must confirm (rule 6). Contradicts the 30 days in SWZ chapter VIII (R005)."
+   },
+   "pricing_component": null,
+   "trap": "T06",
+   "accept_types": []
+  },
+  {
+   "rid": "R043a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Updated project schedule delivered in Stage I",
+   "expected": {
+    "status": "comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-082",
+     "KB-091"
+    ],
+    "reason": "none",
+    "why": "KB-082/KB-091: staged delivery led by a project manager responsible for the schedule and reporting; delivering an updated schedule is part of that."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R044",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer appoints product owner and domain experts",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R045",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer provides test environments of its systems",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R046",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer verifies deliverables within 10 working days",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R046a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Minor defects fixed within the time agreed in the acceptance protocol",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-083",
+     "KB-084"
+    ],
+    "reason": "none",
+    "why": "KB-083/KB-084: minor defects do not block acceptance and are fixed in an agreed time."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R047",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Core portal functions: account, case tracking, notifications, CMS, search, languages, mobile",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-060",
+     "KB-061",
+     "KB-062",
+     "KB-064",
+     "KB-065",
+     "KB-063"
+    ],
+    "reason": "none",
+    "why": "KB-065 portal scope; KB-060 case tracking; KB-061 notifications; KB-062 CMS; KB-064 search; KB-063 responsive from 320 px; interface in pl, en, uk (KB-047)."
+   },
+   "pricing_component": "portal_platform",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R048",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Portal installable as a PWA",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-063"
+    ],
+    "reason": "none",
+    "why": "KB-063: can be installed as a progressive web app."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ]
+  },
+  {
+   "rid": "R049",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "REST/JSON API documented in OpenAPI 3 with webhooks",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-051"
+    ],
+    "reason": "none",
+    "why": "KB-051: REST APIs, OpenAPI 3, webhooks."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R050",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Horizontal scalability",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-036"
+    ],
+    "reason": "none",
+    "why": "KB-036: the platform scales horizontally."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ]
+  },
+  {
+   "rid": "R051",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Export of all data in open formats",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-028"
+    ],
+    "reason": "none",
+    "why": "KB-028: export of all data in JSON, CSV and original documents."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ]
+  },
+  {
+   "rid": "R052",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Report location on a map for infrastructure reports",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [],
+    "reason": "no_info",
+    "why": "The KB has no entry about map or GIS components; a person must answer."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R053",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Sign applications with a trusted or personal signature in the portal",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-058"
+    ],
+    "reason": "no_info",
+    "why": "KB-058 covers login with Profil Zaufany and e-dowód, not signing documents; nothing about e-signing forms."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R054",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "24 e-services as multi-step electronic forms",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-059",
+     "KB-065"
+    ],
+    "reason": "none",
+    "why": "KB-059: form builder with multi-step forms, validation, attachments and draft saving; scope of 24 forms is within past projects (REF-01 delivered 58 forms)."
+   },
+   "pricing_component": "e_service",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R054a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Online payment for the paid e-services",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-057",
+     "KB-065"
+    ],
+    "reason": "none",
+    "why": "KB-057: payment gateway integration with asynchronous confirmation and reconciliation with the case; KB-065: online payments are part of the portal."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R055",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "AI assistant answering from the buyer's documents (RAG)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-049",
+     "KB-040"
+    ],
+    "reason": "none",
+    "why": "KB-049 (Polish)/KB-040: retrieval-augmented assistant based only on the client's documents."
+   },
+   "pricing_component": "ai_assistant",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R056",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Assistant in Polish, English and Ukrainian",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-047"
+    ],
+    "reason": "none",
+    "why": "KB-047: Polish, English, Ukrainian and German supported."
+   },
+   "pricing_component": "ai_language",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R057",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Assistant answers in the language of the question",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-047"
+    ],
+    "reason": "none",
+    "why": "KB-047: detects the language and answers in it."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": [
+    "mandatory"
+   ]
+  },
+  {
+   "rid": "R058",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Hand-over to an employee during working hours with the transcript",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-042"
+    ],
+    "reason": "none",
+    "why": "KB-042: hand-over during configured working hours, full transcript passed on."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R059",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Live hand-over around the clock",
+   "expected": {
+    "status": "partial",
+    "also_ok": [
+     "not_comply",
+     "expert"
+    ],
+    "kb": [
+     "KB-042"
+    ],
+    "reason": "none",
+    "why": "KB-042: live hand-over only in the client's configured working hours; outside them a ticket is created. Hand-over itself is offered, live hand-over around the clock is not."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R060",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Inform users they talk to an AI and label answers",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-046"
+    ],
+    "reason": "none",
+    "why": "KB-046: notice and AI label on every answer."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R061",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "No use of buyer data to train models",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-043"
+    ],
+    "reason": "none",
+    "why": "KB-043: contractual commitment, no training or fine-tuning."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R062",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Protection against prompt injection and content filters",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-044"
+    ],
+    "reason": "none",
+    "why": "KB-044: prompt-injection detector and content filters."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R063",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "All assistant data incl. conversation analytics processed only in the EEA",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "partial"
+    ],
+    "kb": [
+     "KB-034",
+     "KB-035",
+     "KB-031"
+    ],
+    "reason": "partial_evidence",
+    "why": "Core platform and LLM are EU-only and the core has no transfers outside the EEA (KB-034, KB-031), but the conversation-analytics module processes data in a US region with no EU-only option (KB-035, KB-031). Core: yes; analytics: no."
+   },
+   "pricing_component": null,
+   "trap": "T26",
+   "accept_types": []
+  },
+  {
+   "rid": "R063a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Integrations built on test and production environments, confirmed by acceptance tests",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-053",
+     "KB-054",
+     "KB-083"
+    ],
+    "reason": "none",
+    "why": "KB-053/KB-054: integrations are tested on the client's test environment; KB-083: acceptance per agreed test scenarios."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R064",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Integration with the EZD system",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-054"
+    ],
+    "reason": "none",
+    "why": "KB-054 (Polish): EZD integration with case mark and JRWA."
+   },
+   "pricing_component": "integration",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R065",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Integration with login.gov.pl (Węzeł Krajowy)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-058"
+    ],
+    "reason": "none",
+    "why": "KB-058 (Polish): login via login.gov.pl, SAML 2.0."
+   },
+   "pricing_component": "integration",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R066",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Integration with an online payment gateway (BLIK, transfer, card)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-057"
+    ],
+    "reason": "none",
+    "why": "KB-057: PayU, Przelewy24, BLIK, bank transfers, cards."
+   },
+   "pricing_component": "integration",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R067",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Integration with the SAP S/4HANA finance system",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-056"
+    ],
+    "reason": "none",
+    "why": "KB-056: SAP S/4HANA integrations delivered; REF-04 used SAP billing."
+   },
+   "pricing_component": "integration",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R068",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Single sign-on of staff through Microsoft Entra ID",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-052"
+    ],
+    "reason": "none",
+    "why": "KB-052: staff sign in through Entra ID, roles mapped from groups."
+   },
+   "pricing_component": "sso",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R068a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Automatic deactivation of staff accounts removed from the directory",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-052"
+    ],
+    "reason": "none",
+    "why": "KB-052: accounts are deactivated automatically when the identity provider removes them."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R069",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Migration of 420,000 records from the old system",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-090",
+     "KB-108"
+    ],
+    "reason": "none",
+    "why": "KB-090: phased migration; REF-03 (KB-108) included data migration; REF-08 migrated 1.8 million records."
+   },
+   "pricing_component": "data_migration",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R070",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "At least two rehearsal migrations with reconciliation reports",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-090"
+    ],
+    "reason": "none",
+    "why": "KB-090: at least two full rehearsal migrations with reconciliation reports."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R071",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer provides the source data export",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R071a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Reconciliation differences resolved or accepted before go-live",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-090"
+    ],
+    "reason": "none",
+    "why": "KB-090: differences must be resolved or accepted by the client before go-live."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R072",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Reporting and analytics dashboard for the Office",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-035",
+     "KB-045"
+    ],
+    "reason": "none",
+    "why": "KB-035: basic usage reports in the administration panel (core platform); KB-045: dashboard of answer accuracy, groundedness, refusal rate and hand-over rate."
+   },
+   "pricing_component": "analytics_dashboard",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R073",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Portal and e-services compliant with WCAG 2.1 AA",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-066"
+    ],
+    "reason": "none",
+    "why": "KB-066: built to WCAG 2.1 AA and tested against 2.2."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R074",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "At least two certified accessibility auditors",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-067"
+    ],
+    "reason": "none",
+    "why": "KB-067: two auditors with IAAP WAS certification."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R075",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Audit by a team independent of the development team",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "partial"
+    ],
+    "kb": [
+     "KB-067"
+    ],
+    "reason": "partial_evidence",
+    "why": "KB-067 shows two in-house auditors but does not say whether they are organisationally independent of the delivery team."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R076",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Hosting in EU data centres for 36 months",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-033",
+     "KB-039"
+    ],
+    "reason": "none",
+    "why": "KB-033/KB-039: Azure Poland Central and West Europe, both in the EU; the 36-month term is scope we price (rule 6)."
+   },
+   "pricing_component": "hosting",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R077",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Backups stored only in data centres in Poland",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "partial",
+     "expert"
+    ],
+    "kb": [
+     "KB-020",
+     "KB-033"
+    ],
+    "reason": "not_offered",
+    "why": "KB-020/KB-033: backups are replicated to a second EU region (West Europe), so storing them only in Poland is not offered."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R078",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Maintenance and support with SLA for 36 months",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-081"
+    ],
+    "reason": "none",
+    "why": "KB-081: maintenance under SLA for the whole support period."
+   },
+   "pricing_component": "maintenance",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R078a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "High-priority incidents: response 8 h, fix or workaround 3 business days",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "partial"
+    ],
+    "kb": [
+     "KB-076"
+    ],
+    "reason": "partial_evidence",
+    "why": "KB-076: high-priority response is 4 hours (meets 8 h), but no entry states a fix time for high-priority incidents."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R078b",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Medium-priority incidents: response next business day, fix 10 business days",
+   "expected": {
+    "status": "expert",
+    "also_ok": [
+     "partial"
+    ],
+    "kb": [
+     "KB-076"
+    ],
+    "reason": "partial_evidence",
+    "why": "KB-076: medium-priority response by the next business day (meets), but no entry states a fix time for medium incidents."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R078c",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Low-priority requests: response 2 business days, fix in the next release",
+   "expected": {
+    "status": "comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-076",
+     "KB-081"
+    ],
+    "reason": "none",
+    "why": "KB-076: low-priority requests answered within two business days; KB-081: corrective maintenance and minor changes delivered in regular releases."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R079",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Critical failure: reaction within 4 hours, fix within 24 hours",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-076"
+    ],
+    "reason": "none",
+    "why": "KB-076: critical response 1 hour, fix or workaround 8 hours."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R080",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Availability of at least 99.9% per month",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-074",
+     "KB-075"
+    ],
+    "reason": "conflict",
+    "why": "KB-074 (99.9%) and KB-075 (99.5%) are both current and disagree; a person must confirm which SLA schedule applies."
+   },
+   "pricing_component": null,
+   "trap": "T25",
+   "accept_types": []
+  },
+  {
+   "rid": "R081",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Failure reports accepted around the clock through a ticket system",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-079",
+     "KB-077"
+    ],
+    "reason": "none",
+    "why": "KB-079: ticketing 24/7, critical tickets alert the on-call engineer."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R082",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Critical failures reportable by phone around the clock",
+   "expected": {
+    "status": "partial",
+    "also_ok": [
+     "not_comply",
+     "expert"
+    ],
+    "kb": [
+     "KB-077",
+     "KB-079"
+    ],
+    "reason": "none",
+    "why": "KB-077: phone only Monday-Friday 8:00-18:00; KB-079: 24/7 ticketing and on-call for critical incidents. Phone around the clock is not offered."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R083",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Critical failures handled on weekends and public holidays",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-080",
+     "KB-079"
+    ],
+    "reason": "under_review",
+    "why": "KB-080 is under review (not confirmed whether it is in the standard fee), so only a person can confirm; KB-079 shows 24/7 critical on-call in general."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R084",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "10 training days for Office staff",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-098",
+     "KB-096"
+    ],
+    "reason": "none",
+    "why": "KB-098 (Polish): standard package of six sessions, can be increased in the offer; KB-096 train-the-trainer."
+   },
+   "pricing_component": "training",
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R085",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Up to 20 participants per training session",
+   "expected": {
+    "status": "partial",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-098"
+    ],
+    "reason": "none",
+    "why": "KB-098: up to 15 participants per session, so groups of 20 are partly covered."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R086",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer provides rooms for training",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R086a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Training in Polish, on site or remote",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-098"
+    ],
+    "reason": "none",
+    "why": "KB-098 (Polish): training on site or online, in Polish."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R087",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Documentation in Polish in editable formats",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-085"
+    ],
+    "reason": "none",
+    "why": "KB-085 (Polish): the listed documents delivered in Polish in editable formats."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R087a",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Documentation updated at the end of each stage",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-085"
+    ],
+    "reason": "none",
+    "why": "KB-085 (Polish): documentation is updated at every stage and is a condition of stage acceptance."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R088",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Transfer of economic copyrights incl. source code on acceptance",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-089",
+     "KB-088"
+    ],
+    "reason": "none",
+    "why": "KB-089 (Polish): economic copyrights transferred on acceptance incl. source code; platform components and third-party software under licence."
+   },
+   "pricing_component": null,
+   "trap": "T03",
+   "accept_types": []
+  },
+  {
+   "rid": "R089",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Warranty of at least 36 months from final acceptance",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-086",
+     "KB-087"
+    ],
+    "reason": "none",
+    "why": "KB-086/KB-087: typically 24 to 36 months from final acceptance, adjusted to the tender criteria; defects removed free of charge in SLA times."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R090",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "ISO 22301 certificate",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-115"
+    ],
+    "reason": "not_offered",
+    "why": "KB-115 (current): ISO 22301 is not held and must be declared as not met."
+   },
+   "pricing_component": null,
+   "trap": "T07",
+   "accept_types": []
+  },
+  {
+   "rid": "R091",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "ISO/IEC 20000-1 certificate",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-115"
+    ],
+    "reason": "not_offered",
+    "why": "KB-115 (current): ISO/IEC 20000-1 is not held and must be declared as not met."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R092",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "On-premise hosting of the language model",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [],
+    "kb": [
+     "KB-038"
+    ],
+    "reason": "not_offered",
+    "why": "KB-038: not offered."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R093",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "24/7 phone helpdesk in Ukrainian",
+   "expected": {
+    "status": "not_comply",
+    "also_ok": [
+     "expert"
+    ],
+    "kb": [
+     "KB-077"
+    ],
+    "reason": "not_offered",
+    "why": "KB-077: phone support only Monday-Friday 8:00-18:00 in Polish and English; company facts list a 24/7 Ukrainian phone helpdesk as not possible."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R094",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Integration with the mObywatel app",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [],
+    "reason": "no_info",
+    "why": "The KB has no entry about mObywatel."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R095",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Assistant available in Messenger and WhatsApp",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [],
+    "reason": "no_info",
+    "why": "The KB has no entry about messaging channels for the assistant."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R096",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Video chat with an Office employee",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [],
+    "reason": "no_info",
+    "why": "The KB has no entry about video chat."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R097",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Questions to the assistant by voice (dictation)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-050"
+    ],
+    "reason": "none",
+    "why": "KB-050: dictation and audio upload in pl, en, uk, de."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R098",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "E-learning course (SCORM) and video tutorials",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-097"
+    ],
+    "reason": "none",
+    "why": "KB-097: video tutorials and SCORM course."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R099",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Usability sessions with people with disabilities",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-069"
+    ],
+    "reason": "none",
+    "why": "KB-069: sessions with users with disabilities can be arranged through a partner organisation."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R100",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Source-code escrow with an independent agent",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-088"
+    ],
+    "reason": "none",
+    "why": "KB-088: escrow with an independent agent on request."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R101",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Assistant also in German",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-047"
+    ],
+    "reason": "none",
+    "why": "KB-047: German is supported; an additional language would be priced as an option."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R101a",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion": null,
+   "topic": "Complete every row of the Annex 5 table, no empty fields",
+   "expected": {
+    "status": "action",
+    "also_ok": [],
+    "kb": [],
+    "reason": "none",
+    "why": "Bid-team task: fill in the confirmation column for every row of Annex 5 (rule 7); the answers per row are R103-R115."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R102",
+   "type": "distractor",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Buyer's right to audit the Contractor",
+   "expected": null,
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R103",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Valid ISO/IEC 27001 certificate (question form)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-008",
+     "KB-009"
+    ],
+    "reason": "none",
+    "why": "KB-008/KB-009: ISO/IEC 27001:2022 valid until 2027-09-30, scope covers design, development, hosting operations and maintenance."
+   },
+   "pricing_component": null,
+   "trap": "T05",
+   "accept_types": []
+  },
+  {
+   "rid": "R104",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "MFA for all accounts, not only administrators",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-013"
+    ],
+    "reason": "none",
+    "why": "KB-013 (current policy v2025): MFA mandatory for all users of systems operated by the company, incl. staff and administrators; the older KB-014 (admins only) is superseded."
+   },
+   "pricing_component": null,
+   "trap": "T13",
+   "accept_types": []
+  },
+  {
+   "rid": "R105",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Least-privilege access, role groups, quarterly review",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-022"
+    ],
+    "reason": "none",
+    "why": "KB-022: least privilege, role-based groups, access reviewed every quarter."
+   },
+   "pricing_component": null,
+   "trap": "T02",
+   "accept_types": []
+  },
+  {
+   "rid": "R106",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Data protection officer appointed (question form)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-030"
+    ],
+    "reason": "none",
+    "why": "KB-030 (Polish): the company has appointed a DPO."
+   },
+   "pricing_component": null,
+   "trap": "T05",
+   "accept_types": []
+  },
+  {
+   "rid": "R107",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "No solution storing personal data without encryption at rest",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-011",
+     "KB-023"
+    ],
+    "reason": "none",
+    "why": "KB-011/KB-023: AES-256 encryption at rest for databases, files, indexes and backups."
+   },
+   "pricing_component": null,
+   "trap": "T04",
+   "accept_types": []
+  },
+  {
+   "rid": "R108",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Incident and personal data breach notification within 24 hours",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-019",
+     "KB-024"
+    ],
+    "reason": "none",
+    "why": "KB-024 (Polish)/KB-019: notification no later than 24 hours after confirmation, breaches to the controller in the same time."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R109",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Central logging in a SIEM with logs kept at least 12 months",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-015"
+    ],
+    "reason": "none",
+    "why": "KB-015 (English only): Microsoft Sentinel as SIEM, logs kept 12 months, 90 days immediately searchable."
+   },
+   "pricing_component": null,
+   "trap": "T23",
+   "accept_types": []
+  },
+  {
+   "rid": "R110",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Independent penetration tests before final acceptance and yearly",
+   "expected": {
+    "status": "expert",
+    "also_ok": [],
+    "kb": [
+     "KB-017"
+    ],
+    "reason": "stale_only",
+    "why": "KB-017 is stale: the last test was completed in May 2024, so the yearly cycle has lapsed and there is no current entry on penetration tests; a person must confirm the plan for a new test (rule 1)."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  },
+  {
+   "rid": "R111",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Incident response plan tested at least yearly (question form)",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-019"
+    ],
+    "reason": "none",
+    "why": "KB-019 (English only): documented plan tested through a tabletop exercise each year."
+   },
+   "pricing_component": null,
+   "trap": "T05",
+   "accept_types": []
+  },
+  {
+   "rid": "R112",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "RPO of at most 30 minutes and RTO of at most 4 hours",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-020"
+    ],
+    "reason": "none",
+    "why": "KB-020 (English only): RPO 15 minutes, RTO 4 hours."
+   },
+   "pricing_component": null,
+   "trap": "T23",
+   "accept_types": []
+  },
+  {
+   "rid": "R113",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Yearly full disaster recovery exercise with failover to the second region",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-021"
+    ],
+    "reason": "none",
+    "why": "KB-021: full failover to the second region and back once a year, last exercise in October 2026."
+   },
+   "pricing_component": null,
+   "trap": "T02",
+   "accept_types": []
+  },
+  {
+   "rid": "R114",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Load and performance tests before go-live incl. a 60-minute sustained run",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-071"
+    ],
+    "reason": "none",
+    "why": "KB-071 (English only): k6 tests on a staging environment mirroring production, sustained run of at least 60 minutes."
+   },
+   "pricing_component": null,
+   "trap": "T23",
+   "accept_types": []
+  },
+  {
+   "rid": "R115",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion": null,
+   "topic": "Performance test report with response times, error rates and resource use handed to the buyer",
+   "expected": {
+    "status": "comply",
+    "also_ok": [],
+    "kb": [
+     "KB-071"
+    ],
+    "reason": "none",
+    "why": "KB-071 (English only): the report with response times, error rates and resource use is delivered to the client."
+   },
+   "pricing_component": null,
+   "trap": null,
+   "accept_types": []
+  }
+ ],
+ "facts": {
+  "deadline": "2027-01-20 10:00",
+  "offer_validity_days": 90,
+  "wadium": {
+   "amount": 70000,
+   "currency": "PLN"
+  },
+  "signature": "Kwalifikowany podpis elektroniczny (qualified electronic signature) of an authorised person on the offer and the JEDZ",
+  "budget": {
+   "amount": 5200000,
+   "currency": "PLN",
+   "gross": true
+  },
+  "go_live_months": 14,
+  "criteria": [
+   {
+    "name": "Cena",
+    "weight": 70,
+    "unit": "percent"
+   },
+   {
+    "name": "Okres gwarancji",
+    "weight": 15,
+    "unit": "percent"
+   },
+   {
+    "name": "Czas reakcji na awarię krytyczną",
+    "weight": 15,
+    "unit": "percent"
+   }
+  ],
+  "contradictions": [
+   [
+    "R005",
+    "R043",
+    "Stage I deadline: 30 days from contract signature (SWZ chapter VIII) vs 45 days (OPZ point 7 and Table 5)"
+   ],
+   [
+    "R017",
+    "R019",
+    "Bid bond must be kept for 60 days after the deadline, but the offer is binding for 90 days"
+   ]
+  ],
+  "scope": [
+   {
+    "component": "portal_platform",
+    "quantity": 1,
+    "rids": [
+     "R047"
+    ]
+   },
+   {
+    "component": "e_service",
+    "quantity": 24,
+    "rids": [
+     "R054"
+    ]
+   },
+   {
+    "component": "ai_assistant",
+    "quantity": 1,
+    "rids": [
+     "R055"
+    ]
+   },
+   {
+    "component": "ai_language",
+    "quantity": 2,
+    "rids": [
+     "R056"
+    ]
+   },
+   {
+    "component": "integration",
+    "quantity": 4,
+    "rids": [
+     "R064",
+     "R065",
+     "R066",
+     "R067"
+    ]
+   },
+   {
+    "component": "sso",
+    "quantity": 1,
+    "rids": [
+     "R068"
+    ]
+   },
+   {
+    "component": "data_migration",
+    "quantity": 4.2,
+    "rids": [
+     "R069"
+    ]
+   },
+   {
+    "component": "accessibility_audit",
+    "quantity": 1,
+    "rids": [
+     "R035"
+    ]
+   },
+   {
+    "component": "analytics_dashboard",
+    "quantity": 1,
+    "rids": [
+     "R072"
+    ]
+   },
+   {
+    "component": "training",
+    "quantity": 10,
+    "rids": [
+     "R084"
+    ]
+   },
+   {
+    "component": "maintenance",
+    "quantity": 36,
+    "rids": [
+     "R078"
+    ]
+   },
+   {
+    "component": "hosting",
+    "quantity": 36,
+    "rids": [
+     "R076"
+    ]
+   }
+  ]
+ }
+}
