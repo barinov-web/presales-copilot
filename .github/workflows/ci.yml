@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install (no keys)
+        run: pip install -c constraints.txt -e ".[dev]"
+      - name: Lint
+        run: ruff check src tests
+      - name: Unit tests
+        run: pytest -q
+      - name: Synthetic tenders, knowledge base, deals and calls match the generator
+        run: presales generate --check
+      - name: Replay the test tenders and calls on the saved model answers; same outputs; quality bar
+        run: |
+          presales run --split test --run replay-check --brain replay --replay-from test --fresh
+          presales eval --run replay-check --split test --no-judge --name replay-check --min-mandatory 0.9
+      - name: Demo data is up to date
+        run: |
+          presales build-site
+          git diff --exit-code site/data
