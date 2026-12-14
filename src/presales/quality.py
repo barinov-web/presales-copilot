@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 
 from . import CONFIG_DIR, RESULTS_DIR
+from .brain import PRICES
 from .evals import load_json, rate
 
 TRAPS = {
@@ -77,6 +78,22 @@ def _cost(evals: dict) -> tuple[float, float, int]:
     return usd, wall, len(evals["tenders"])
 
 
+def _list_cost(evals: dict) -> float:
+    """Tokens of the saved model calls × the list prices in brain.PRICES (what the API would charge without
+    prompt caching). The CLI's own reported cost also counts its cache writes, so it is higher."""
+    usd = 0.0
+    for d, t in evals["tenders"].items():
+        run = (t.get("run_meta") or {}).get("run")
+        f = RESULTS_DIR / "runs" / str(run) / d / "model_calls.jsonl"
+        if not run or not f.exists():
+            continue
+        for line in f.read_text("utf-8").splitlines():
+            r = json.loads(line)
+            pin, pout = PRICES[r["model"]]
+            usd += (r["usage"]["input_tokens"] * pin + r["usage"]["output_tokens"] * pout) / 1e6
+    return usd
+
+
 def build_quality() -> dict:
     ev = {n: load_json(RESULTS_DIR / "evals" / f"{n}.json") for n in
           ("calibration", "test", "test-haiku", "baseline-calibration", "baseline-test")}
@@ -95,16 +112,21 @@ def build_quality() -> dict:
     usd, wall, n_t = _cost(test)
     calls = test.get("calls") or {}
 
+    unsupported = _count(test, "unsupported")
+    list_usd = _list_cost(test)
     headline = [
-        {"value": _kn(mand), "label": "mandatory requirements found in the test tenders",
+        {"value": _kn(mand), "label": "requirements that can get an offer rejected, found in the test tenders",
          "note": f"{_pct(mand)}, 95% interval {_ci(mand)}"},
-        {"value": f"{over}", "label": "answers that claimed more than the evidence shows",
-         "note": f"out of {strict['n'] if strict else 0} scored answers"},
+        {"value": f"{over} of {strict['n'] if strict else 0}",
+         "label": "answers that say 'meets' (or 'partly') where the answer key says otherwise",
+         "note": f"separately, the judge found a sentence not backed by the cited entry in {unsupported} of "
+                 f"{faithful['n'] if faithful else 0} answers"},
         {"value": f"{traps_ok} of {len(traps)}", "label": "trap checks passed",
          "note": f"{len({t['trap'] for _, t in traps})} kinds of planted trap: footnotes, merged cells, "
                  "stale or confidential evidence, hidden text…"},
-        {"value": f"${usd / n_t:.2f}", "label": "model cost per tender",
-         "note": f"{wall / n_t / 60:.1f} min per tender, list prices checked 14.12.2026"},
+        {"value": f"${list_usd / n_t:.2f}", "label": "model cost per tender at API list prices",
+         "note": f"${usd / n_t:.2f} as reported by the Claude CLI (incl. cache writes); "
+                 f"{wall / n_t / 60:.1f} min per tender; prices checked 14.12.2026"},
     ]
 
     sections = []
@@ -139,12 +161,17 @@ def build_quality() -> dict:
                  f"{_kn(faithful)} ({_pct(faithful)})" if faithful else "—"])
     sections.append({"title": "Answers (test set)",
                      "intro": "Strict: the status equals the key. Lenient: the key also accepts it. Routed: it goes "
-                              "the right way (the bid team can answer it vs a person must look). Overclaim: we say "
-                              "more than the key allows, the expensive error. Supported: a second model (Opus 5.5) "
-                              "found every claim in the cited entries.",
-                     "columns": ["Tender", "Strict", "Lenient", "Routed", "Overclaims", "Too cautious", "Supported"],
+                              "the right way (the bid team can answer it vs a person must look). Overclaim: 'meets' "
+                              "where the key says 'does not meet' or 'ask a person', or 'partly' where the key "
+                              "says 'does not meet': the expensive error. Expert without need: sent to a person "
+                              "where the key expects an answer. Supported: a second model (Claude Opus 5.5) found "
+                              "every claim of the answer in the entries it cites.",
+                     "columns": ["Tender", "Strict", "Lenient", "Routed", "Overclaims", "Expert without need",
+                                 "Supported (judge)"],
                      "rows": rows,
-                     "notes": [f"Strict, 95% interval {_ci(strict)}."]})
+                     "notes": [f"Strict, 95% interval {_ci(strict)}."] + [
+                         f"{u['id']}: {u['claims'][0]}" for e in test["tenders"].values()
+                         for u in (e.get("unsupported") or [])]})
 
     rows = []
     for d, t in traps:
@@ -185,16 +212,22 @@ def build_quality() -> dict:
                      ("Keyword checklist, no model", ev["baseline-test"])):
         if not e:
             continue
-        cost = _cost(e)
+        lc = _list_cost(e)
+        exp = [x["expert_share"] for x in e["tenders"].values() if x.get("expert_share")]
+        k, n = sum(x["k"] for x in exp), sum(x["n"] for x in exp)
         cmp_rows.append([label, _kn(_sum(e, "mandatory_found")), _kn(_sum(e, "answers_strict")),
-                         _kn(_sum(e, "answers_routed")), f"{_count(e, 'overclaims')}",
-                         f"${cost[0] / cost[2]:.2f}" if cost[2] and cost[0] else "$0"])
+                         _kn(_sum(e, "answers_lenient")), f"{_count(e, 'overclaims')}",
+                         f"{k} of {n} ({k / n:.0%})" if n else "—",
+                         f"${lc / len(e['tenders']):.2f}" if lc else "$0"])
     sections.append({"title": "Compared with simpler setups (test set)",
-                     "intro": "The keyword checklist is what a bid team does by hand with Ctrl+F: every sentence "
-                              "with an obligation word, answered with the nearest knowledge-base entry if the "
-                              "match is strong (threshold chosen on the calibration tenders).",
-                     "columns": ["Setup", "Mandatory found", "Answers strict", "Answers routed", "Overclaims",
-                                 "Cost per tender"], "rows": cmp_rows})
+                     "intro": "The keyword checklist takes every sentence with an obligation word as a requirement "
+                              "and answers it 'meets' when the best-matching knowledge-base entry scores above a "
+                              "threshold (chosen on the calibration tenders), otherwise 'ask a person'. It cannot "
+                              "say 'does not meet', 'partly' or 'bid-team task', so its answer rows are scored only "
+                              "on the requirements it found and favour it little; the fair comparison is the "
+                              "first column.",
+                     "columns": ["Setup", "Mandatory found", "Answers strict", "Answers lenient", "Overclaims",
+                                 "Sent to a person", "Cost per tender (list price)"], "rows": cmp_rows})
 
     if cal:
         rows = []
@@ -204,13 +237,16 @@ def build_quality() -> dict:
                          f"{sum(sum(t['ok'] for t in x.get('traps', [])) for x in e['tenders'].values())} of "
                          f"{sum(len(x.get('traps', [])) for x in e['tenders'].values())}"])
         sections.append({"title": "Calibration and test",
-                         "intro": "Prompts and rules were tuned on the calibration tenders in three rounds. A big "
+                         "intro": "Prompts and rules were tuned on the calibration tenders in three rounds "
+                                  "(seven changes, all "
+                                  "in the CHANGELOG). A big "
                                   "gap between the two rows would mean the tuning fit those documents only.",
                          "columns": ["Set", "Mandatory found", "Answers strict", "Overclaims", "Traps handled"],
                          "rows": rows})
 
     summary = (f"Two test tenders ({' and '.join(test['tenders'])}) and five sales calls were written with a "
-               "hidden answer key, checked by an independent reviewer, and run once after the rules were frozen. "
+               "hidden answer key, checked by a separate Claude Opus 5.5 session (not a human) before the run, and "
+               "run once after the rules were frozen; code fixes made after the run are listed at the bottom. "
                "Every number below is counted against that key. The sets are small, so each rate comes with its "
                "count and a 95% interval.")
     return {"summary": summary, "headline": headline, "sections": sections, "changes": changes,

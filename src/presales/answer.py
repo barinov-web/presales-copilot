@@ -11,6 +11,7 @@ The model proposes a status, an answer and verbatim citations. Code then:
 from __future__ import annotations
 
 import json
+import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 
@@ -67,16 +68,37 @@ def retrieve(kb: KB, req: dict, k: int = 8) -> list[str]:
     return [i for i, _ in kb.search(query, k)]
 
 
-def check_references(rc: dict, refs: list[dict]) -> dict:
+# Things a requirement can name that the project-type tag does not cover. A project qualifies only if its
+# register entry shows each one the requirement names.
+FEATURES = {
+    "EZD": (r"\bEZD\b", lambda r: "EZD" in r["summary_en"]),
+    "login.gov.pl": (r"login\.gov\.pl", lambda r: "login.gov.pl" in r["summary_en"]),
+    "ePUAP": (r"\bePUAP\b", lambda r: "ePUAP" in r["summary_en"]),
+    "public sector": (r"sektora publicznego|sektora finansów publicznych|public[- ]sector|public authorit",
+                      lambda r: r.get("client_type") == "public"),
+}
+DEFAULT_YEARS = 3  # services: the usual Polish public-procurement period when the tender's sentence gives none
+
+
+def required_features(text: str) -> list[str]:
+    return [k for k, (pat, _) in FEATURES.items() if re.search(pat, text or "", re.IGNORECASE)]
+
+
+def check_references(rc: dict, refs: list[dict], text: str = "") -> dict:
+    """Count qualifying projects. `text` is the requirement's quote: integrations or a public-sector client
+    named there must show in the project's register entry."""
     cutoff = date.fromisoformat(rc["cutoff_date"])
-    years = int(rc.get("years") or 0)
-    # no period in the tender ("at least one such service") -> any project completed before the cutoff
-    since = date(cutoff.year - years, cutoff.month, min(cutoff.day, 28)) if years > 0 else date(1900, 1, 1)
+    years = int(rc.get("years") or 0) or DEFAULT_YEARS
+    since = date(cutoff.year - years, cutoff.month, min(cutoff.day, 28))
+    need_features = required_features(text)
     rows = []
     for r in refs:
         reasons = []
         if rc["scope_tag"] not in r["scope_tags"]:
             reasons.append("scope")
+        missing = [f for f in need_features if not FEATURES[f][1](r)]
+        if missing:
+            reasons.append("lacks " + ", ".join(missing))
         if r["value_pln_gross"] < rc["min_value_pln"]:
             reasons.append("value")
         if not r.get("completed"):
@@ -88,7 +110,8 @@ def check_references(rc: dict, refs: list[dict]) -> dict:
                      "summary_en": r.get("summary_en", ""), "summary_pl": r.get("summary_pl", r.get("summary_en", "")),
                      "qualifies": not reasons, "why_not": reasons})
     ok = [r for r in rows if r["qualifies"] and r["nda"] != "confidential"]
-    return {"rule": rc, "period": [since.isoformat(), cutoff.isoformat()], "projects": rows,
+    return {"rule": rc, "period": [since.isoformat(), cutoff.isoformat()], "period_default": not rc.get("years"),
+            "features": need_features, "projects": rows,
             "qualifying": [r["ref_id"] for r in ok], "met": len(ok) >= rc["min_count"]}
 
 
@@ -96,7 +119,7 @@ def reference_text(rc: dict, lang: str) -> str:
     """Answer text for a reference condition, written by code from the register (anonymised where needed)."""
     by_id = {p["ref_id"]: p for p in rc["projects"]}
     rule, (since, cutoff) = rc["rule"], rc["period"]
-    no_limit = since.startswith("1900")
+    default = rc.get("period_default")
     items = []
     for rid in rc["qualifying"]:
         p = by_id[rid]
@@ -107,14 +130,14 @@ def reference_text(rc: dict, lang: str) -> str:
     if lang == "pl":
         head = (f"Warunek spełniony: {n} z wymaganych {need}" if n >= need else
                 f"Warunek niespełniony: mamy {n} z wymaganych {need}")
-        when = (f"realizacji zakończonych przed {cutoff}" if no_limit
-                else f"zakończonych realizacji w okresie {since}–{cutoff}")
+        when = f"zakończonych realizacji w okresie {since}–{cutoff}" + (
+            " (okres 3 lat przyjęty domyślnie dla usług)" if default else "")
         return (f"{head} {when} (policzone z rejestru referencji). "
                 + ("; ".join(items) + "." if items else "Brak kwalifikujących się realizacji."))
     head = (f"Condition met: {n} of the {need} required" if n >= need else
             f"Condition not met: {n} of the {need} required")
-    when = (f"projects completed before {cutoff}" if no_limit
-            else f"completed projects in the period {since} to {cutoff}")
+    when = f"completed projects in the period {since} to {cutoff}" + (
+        " (3 years assumed: the usual period for services)" if default else "")
     return (f"{head} {when} (counted from the reference register). "
             + ("; ".join(items) + "." if items else "No qualifying project."))
 
@@ -148,7 +171,7 @@ def apply_rules(req: dict, ans: dict, kb: KB, refs: list[dict], lang: str = "en"
     refcheck = None
     if ans.get("reference_check"):
         try:
-            refcheck = check_references(ans["reference_check"], refs)
+            refcheck = check_references(ans["reference_check"], refs, req.get("quote", ""))
         except (ValueError, KeyError) as e:
             flags.append(f"reference check failed: {e}")
         else:

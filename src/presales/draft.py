@@ -2,8 +2,13 @@
 
 Files in results/runs/<run>/<doc>/draft/:
   matrix.csv, matrix.xlsx   compliance matrix (one row per requirement)
-  proposal.html, proposal.docx   the draft proposal: summary, matrix, price with sources and floor,
-                            references that may be named, what is not included, open questions
+  proposal.html, proposal.docx   the proposal draft as the buyer would read it: answers, price in the
+                            tender's currency (lines still to be priced are marked, so is the total),
+                            references that may be named, what is not included. No floor, no deal rows,
+                            no internal questions.
+  review.html               the bid team's internal sheet: counts, go/no-go, price in PLN with the floor and
+                            the deals.csv rows behind every line, questions for owners and for the buyer,
+                            assumptions
   crm.json                  deal fields for a CRM (mock; nothing is sent)
 """
 
@@ -21,6 +26,7 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 
 from .kb import KB, load_references
+from .pricing import load_config
 
 L = {
     "pl": {"draft": "PROJEKT — do weryfikacji przez zespół ofertowy, nie do wysłania",
@@ -34,7 +40,13 @@ L = {
                   "expert": "pytanie do eksperta", "action": "zadanie zespołu"},
            "ask": "brak porównywalnej transakcji — cenę ustala człowiek",
            "below": "poniżej progu — decyzja człowieka",
-           "anon": "polska gmina (nazwa zamawiającego nie może być ujawniona)"},
+           "anon": "polska gmina (nazwa zamawiającego nie może być ujawniona)",
+           "review": "ARKUSZ WEWNĘTRZNY zespołu ofertowego — nie dla zamawiającego",
+           "netc": "Cena netto ({c})", "todo": "do wyceny", "total_part": "Razem netto za wycenione pozycje",
+           "incomplete": "Cena nie jest kompletna: {n} poz. czeka na wycenę.",
+           "pending": "[do uzupełnienia — pytanie do: {o}]", "task": "[zadanie zespołu] {a}",
+           "buyer_q": "Pytania do zamawiającego", "gng": "Rekomendacja go/no-go", "budget": "Budżet zamawiającego",
+           "fxnote": "Kwoty w {c} przeliczone z PLN po kursie {fx} PLN/{c} (przykładowy kurs, do potwierdzenia)."},
     "en": {"draft": "DRAFT — for review by the bid team, not for sending",
            "summary": "Summary", "matrix": "Compliance matrix", "price": "Price",
            "refs": "References", "excl": "Not included in this offer", "open": "Open questions",
@@ -46,7 +58,13 @@ L = {
                   "expert": "needs an expert", "action": "bid-team task"},
            "ask": "no comparable deal — a person sets the price",
            "below": "under the floor — a person decides",
-           "anon": "a Polish municipality (the client may not be named)"},
+           "anon": "a Polish municipality (the client may not be named)",
+           "review": "INTERNAL SHEET for the bid team — not for the buyer",
+           "netc": "Net price ({c})", "todo": "to be priced", "total_part": "Total net for the priced lines",
+           "incomplete": "The price is not complete: {n} line(s) are still to be priced.",
+           "pending": "[open — question for: {o}]", "task": "[bid-team task] {a}",
+           "buyer_q": "Questions for the buyer", "gng": "Go / no-go suggestion", "budget": "Buyer's budget",
+           "fxnote": "Amounts in {c} converted from PLN at {fx} PLN/{c} (an example rate, to be confirmed)."},
 }
 SCOPE_TAG = {"portal_platform": "portal", "e_service": "portal", "ai_assistant": "ai_assistant",
              "crm_integration": "crm_integration", "data_migration": "data_migration",
@@ -93,6 +111,23 @@ def pick_references(facts: dict, lang: str) -> list[dict]:
     return out[:3]
 
 
+def offer_prices(priced: dict, facts: dict) -> dict:
+    """The price as the buyer sees it: in the tender's currency, no floor, unpriced lines marked.
+    Every amount is a price line (or their sum) converted by the configured example rate."""
+    cur = ((facts.get("budget") or {}).get("currency") or "PLN").upper()
+    cur = cur if cur in ("PLN", "EUR") else "PLN"
+    fx = load_config()["fx"]["EUR_PLN"] if cur == "EUR" else 1.0
+    lines, todo = [], 0
+    for ln in priced["lines"]:
+        ok = ln["status"] == "priced" and ln["price"] is not None
+        todo += not ok
+        lines.append({"name": ln["name"], "qty": f"{ln['quantity']:g} {ln['unit']}",
+                      "price": round(ln["price"] / fx) if ok else None})
+    total = sum(x["price"] for x in lines if x["price"] is not None)
+    return {"currency": cur, "fx": fx, "lines": lines, "total_net": total, "to_price": todo,
+            "total_gross": round(total * (1 + priced["vat_rate"])) if cur == "PLN" else None}
+
+
 def build_draft(doc: dict, reqs: list[dict], answers: list[dict], facts: dict, priced: dict, gng: dict,
                 kb: KB, out: Path) -> dict:
     lang = doc["language"]
@@ -106,8 +141,6 @@ def build_draft(doc: dict, reqs: list[dict], answers: list[dict], facts: dict, p
         counts[a["status"]] = counts.get(a["status"], 0) + 1
     exclusions = [{"ids": [a["id"]], "text": next(r["summary_en"] for r in reqs if r["id"] == a["id"])}
                   for a in answers if a["status"] == "not_comply"]
-    exclusions += [{"ids": ln["rids"], "text": f"{ln['name']}: {t['ask']}"} for ln in priced["lines"]
-                   if ln["status"] == "ask_human"]
     open_q = [{"ids": [a["id"]], "owner": a["owner"], "text": a["expert_question"]}
               for a in answers if a["status"] == "expert"]
 
@@ -118,11 +151,15 @@ def build_draft(doc: dict, reqs: list[dict], answers: list[dict], facts: dict, p
             w.writerow({**r, "pages": " ".join(r["pages"])})
     _xlsx(rows, d / "matrix.xlsx")
 
-    package = {"doc": doc, "language": lang, "counts": counts, "matrix": rows, "price": priced,
+    offer = offer_prices(priced, facts)
+    package = {"doc": doc, "language": lang, "counts": counts, "matrix": rows, "price": priced, "offer": offer,
                "references": refs, "exclusions": exclusions, "open_questions": open_q,
-               "questions_for_buyer": gng["questions_for_buyer"], "gonogo": gng["recommendation"]}
+               "questions_for_buyer": gng["questions_for_buyer"], "gonogo": gng["recommendation"],
+               "gonogo_decision": gng["decision"]}
     html = _html(package, t)
+    review = _review_html(package, t)
     (d / "proposal.html").write_text(html, "utf-8")
+    (d / "review.html").write_text(review, "utf-8")
     _docx(package, t, d / "proposal.docx")
     crm = {"deal_name": f"{doc['buyer']} — {doc['title']}"[:120], "stage": "proposal draft",
            "amount_net_pln": priced["total_net"] if not any(f["kind"] in ("ask_human", "below_floor")
@@ -134,6 +171,7 @@ def build_draft(doc: dict, reqs: list[dict], answers: list[dict], facts: dict, p
            "open_questions": len(open_q), "sent": False}
     (d / "crm.json").write_text(json.dumps(crm, ensure_ascii=False, indent=1) + "\n", "utf-8")
     package["html"] = html
+    package["review_html"] = review
     package["crm"] = crm
     return package
 
@@ -184,43 +222,23 @@ def _html(p: dict, t: dict) -> str:
              "</style>",
              f"<p class='banner'><b>{e(t['draft'])}</b></p>",
              f"<h1>{e(doc['title'])}</h1><p>{e(doc['buyer'])} · {e(doc['reference_no'])}</p>",
-             f"<h2>{t['summary']}</h2><ul>"]
-    for k, v in sorted(p["counts"].items()):
-        parts.append(f"<li>{e(t['st'].get(k, k))}: {v}</li>")
-    parts.append(f"<li>go/no-go: {e(p['gonogo'])}</li></ul>")
+             ]
     parts.append(f"<h2>{t['matrix']}</h2><table><tr><th>ID</th><th>{t['req']}</th><th>{t['status']}</th>"
-                 f"<th>{t['answer']}</th><th>{t['source']}</th></tr>")
+                 f"<th>{t['answer']}</th></tr>")
     for r in p["matrix"]:
         if r["type"] == "criterion":
             continue
         parts.append(f"<tr><td>{e(r['id'])}</td><td>{e(r['requirement'])}</td>"
-                     f"<td>{e(t['st'].get(r['status'], r['status']))}</td><td>{e(r['answer'])}</td>"
-                     f"<td>{e(r['sources'])}</td></tr>")
+                     f"<td>{e(t['st'].get(r['status'], r['status']))}</td><td>{e(_buyer_answer(r, t))}</td></tr>")
     parts.append("</table>")
-    pr = p["price"]
-    parts.append(f"<section id='price'><h2>{t['price']}</h2><table><tr><th>{t['item']}</th>"
-                 f"<th>{t['qty']}</th><th>{t['net']}</th>"
-                 f"<th>{t['floor']}</th><th>{t['rows']}</th><th></th></tr>")
-    for row in _price_rows(pr, t):
-        parts.append("<tr>" + "".join(f"<td>{e(c)}</td>" for c in row) + "</tr>")
-    parts.append(f"<tr><th>{t['total']}</th><td></td><th>{money(pr['total_net'])}</th>"
-                 f"<th>{money(pr['floor_net'])}</th><td></td><td></td></tr>"
-                 f"<tr><th>{t['gross']}</th><td></td><th>{money(pr['total_gross'])}</th><td></td><td></td><td></td></tr>"
-                 "</table></section>")
+    parts.append(_offer_price_html(p, t))
     parts.append(f"<h2>{t['refs']}</h2><ul>")
     for r in p["references"]:
         parts.append(f"<li>{e(r['name'])} ({e(r['completed'])}): {e(r['summary'])}</li>")
     parts.append(f"</ul><h2>{t['excl']}</h2><ul>")
     for x in p["exclusions"] or [{"ids": [], "text": t["none"]}]:
         parts.append(f"<li>{e(', '.join(x['ids']))} {e(x['text'])}</li>")
-    parts.append(f"</ul><h2>{t['open']}</h2><ul>")
-    for q in p["open_questions"]:
-        parts.append(f"<li>{e(q['ids'][0])} → {e(q['owner'])}: {e(q['text'])}</li>")
-    for q in p["questions_for_buyer"]:
-        parts.append(f"<li>{e(', '.join(q['ids']))} → buyer: {e(q['text'])}</li>")
-    a = pr["assumptions"]
-    parts.append(f"</ul><h2>{t['assump']}</h2><ul><li>{e(a['indexation'])}</li><li>{e(a['fx'])}</li>"
-                 f"<li>{e(a['cost_rate'])}; reserve {a['risk_reserve']:.0%}</li></ul></html>")
+    parts.append("</ul></html>")
     return "\n".join(parts)
 
 
@@ -232,10 +250,6 @@ def _docx(p: dict, t: dict, path: Path) -> None:
     doc.add_paragraph(t["draft"]).runs[0].bold = True
     doc.add_heading(p["doc"]["title"], level=1)
     doc.add_paragraph(f"{p['doc']['buyer']} · {p['doc']['reference_no']}")
-    doc.add_heading(t["summary"], level=2)
-    for k, v in sorted(p["counts"].items()):
-        doc.add_paragraph(f"{t['st'].get(k, k)}: {v}", style="List Bullet")
-    doc.add_paragraph(f"go/no-go: {p['gonogo']}", style="List Bullet")
     doc.add_heading(t["matrix"], level=2)
     rows = [r for r in p["matrix"] if r["type"] != "criterion"]
     tbl = doc.add_table(rows=1, cols=4)
@@ -245,25 +259,95 @@ def _docx(p: dict, t: dict, path: Path) -> None:
     for r in rows:
         cells = tbl.add_row().cells
         cells[0].text, cells[1].text = r["id"], r["requirement"]
-        cells[2].text, cells[3].text = t["st"].get(r["status"], r["status"]), r["answer"]
+        cells[2].text, cells[3].text = t["st"].get(r["status"], r["status"]), _buyer_answer(r, t)
+    o = p["offer"]
     doc.add_heading(t["price"], level=2)
-    pt = doc.add_table(rows=1, cols=6)
+    pt = doc.add_table(rows=1, cols=3)
     pt.style = "Table Grid"
-    for c, h in zip(pt.rows[0].cells, [t["item"], t["qty"], t["net"], t["floor"], t["rows"], ""], strict=True):
+    for c, h in zip(pt.rows[0].cells, [t["item"], t["qty"], t["netc"].format(c=o["currency"])], strict=True):
         c.text = h
-    for row in _price_rows(p["price"], t):
-        for c, v in zip(pt.add_row().cells, row, strict=True):
+    for ln in o["lines"]:
+        for c, v in zip(pt.add_row().cells, [ln["name"], ln["qty"], money(ln["price"]) if ln["price"] is not None
+                                             else t["todo"]], strict=True):
             c.text = v
-    doc.add_paragraph(f"{t['total']}: {money(p['price']['total_net'])} PLN · {t['gross']}: "
-                      f"{money(p['price']['total_gross'])} PLN · {t['floor']}: {money(p['price']['floor_net'])}")
+    total = f"{t['total_part']}: {money(o['total_net'])} {o['currency']}"
+    if o["total_gross"] is not None:
+        total += f" · {t['gross']}: {money(o['total_gross'])} {o['currency']}"
+    doc.add_paragraph(total)
+    if o["to_price"]:
+        doc.add_paragraph(t["incomplete"].format(n=o["to_price"])).runs[0].bold = True
+    if o["currency"] != "PLN":
+        doc.add_paragraph(t["fxnote"].format(c=o["currency"], fx=o["fx"]))
     doc.add_heading(t["refs"], level=2)
     for r in p["references"]:
         doc.add_paragraph(f"{r['name']} ({r['completed']}): {r['summary']}", style="List Bullet")
     doc.add_heading(t["excl"], level=2)
     for x in p["exclusions"] or [{"ids": [], "text": t["none"]}]:
         doc.add_paragraph(f"{', '.join(x['ids'])} {x['text']}", style="List Bullet")
-    doc.add_heading(t["open"], level=2)
-    for q in p["open_questions"]:
-        doc.add_paragraph(f"{q['ids'][0]} → {q['owner']}: {q['text']}", style="List Bullet")
     doc.core_properties.author = "presales-copilot"
     doc.save(path)
+
+
+def _buyer_answer(r: dict, t: dict) -> str:
+    if r["status"] == "expert" or not r["answer"].strip():
+        return t["pending"].format(o=r["owner"] or "Bid Manager")
+    if r["status"] == "action":
+        return t["task"].format(a=r["answer"])
+    return r["answer"]
+
+
+def _offer_price_html(p: dict, t: dict) -> str:
+    e, o = escape, p["offer"]
+    rows = [f"<section id='price'><h2>{t['price']}</h2><table><tr><th>{t['item']}</th><th>{t['qty']}</th>"
+            f"<th>{t['netc'].format(c=o['currency'])}</th></tr>"]
+    for ln in o["lines"]:
+        rows.append(f"<tr><td>{e(ln['name'])}</td><td>{e(ln['qty'])}</td>"
+                    f"<td>{money(ln['price']) if ln['price'] is not None else e(t['todo'])}</td></tr>")
+    rows.append(f"<tr><th>{t['total_part']}</th><td></td><th>{money(o['total_net'])}</th></tr>")
+    if o["total_gross"] is not None:
+        rows.append(f"<tr><th>{t['gross']}</th><td></td><th>{money(o['total_gross'])}</th></tr>")
+    rows.append("</table>")
+    if o["to_price"]:
+        rows.append(f"<p><b>{e(t['incomplete'].format(n=o['to_price']))}</b></p>")
+    if o["currency"] != "PLN":
+        rows.append(f"<p>{e(t['fxnote'].format(c=o['currency'], fx=o['fx']))}</p>")
+    rows.append("</section>")
+    return "\n".join(rows)
+
+
+def _review_html(p: dict, t: dict) -> str:
+    """The bid team's internal sheet: everything the proposal leaves out on purpose."""
+    doc, e, pr = p["doc"], escape, p["price"]
+    parts = [f"<!doctype html><html lang='{p['language']}'><meta charset='utf-8'><title>{e(doc['title'])}</title>",
+             "<style>body{font:14px/1.5 system-ui,sans-serif;max-width:980px;margin:2rem auto;padding:0 1rem}"
+             "table{border-collapse:collapse;width:100%;font-size:12.5px}td,th{border:1px solid #bbb;padding:4px 6px;"
+             "vertical-align:top;text-align:left}.banner{background:#f9d7d3;padding:.6rem;border:1px solid #d98b82}"
+             "</style>",
+             f"<p class='banner'><b>{e(t['review'])}</b></p>",
+             f"<h1>{e(doc['title'])}</h1><p>{e(doc['buyer'])} · {e(doc['reference_no'])}</p>",
+             f"<h2>{t['gng']}</h2><p><b>{e(p['gonogo'])}</b> · {e(p['gonogo_decision'])}</p>",
+             f"<h2>{t['summary']}</h2><ul>"]
+    for k, v in sorted(p["counts"].items()):
+        parts.append(f"<li>{e(t['st'].get(k, k))}: {v}</li>")
+    parts.append(f"</ul><section id='price'><h2>{t['price']}</h2><table><tr><th>{t['item']}</th>"
+                 f"<th>{t['qty']}</th><th>{t['net']}</th><th>{t['floor']}</th><th>{t['rows']}</th><th></th></tr>")
+    for row in _price_rows(pr, t):
+        parts.append("<tr>" + "".join(f"<td>{e(c)}</td>" for c in row) + "</tr>")
+    parts.append(f"<tr><th>{t['total']}</th><td></td><th>{money(pr['total_net'])}</th>"
+                 f"<th>{money(pr['floor_net'])}</th><td></td><td></td></tr>")
+    if pr.get("budget_net_pln"):
+        parts.append(f"<tr><th>{t['budget']}</th><td></td><th>{money(pr['budget_net_pln'])}</th>"
+                     "<td></td><td></td><td></td></tr>")
+    parts.append("</table>")
+    for f in pr["flags"]:
+        parts.append(f"<p>⚠ {e(f['text'])}</p>")
+    parts.append(f"</section><h2>{t['open']}</h2><ul>")
+    for q in p["open_questions"]:
+        parts.append(f"<li>{e(q['ids'][0])} → {e(q['owner'])}: {e(q['text'])}</li>")
+    parts.append(f"</ul><h2>{t['buyer_q']}</h2><ul>")
+    for q in p["questions_for_buyer"]:
+        parts.append(f"<li>{e(', '.join(q['ids']))}: {e(q['text'])}</li>")
+    a = pr["assumptions"]
+    parts.append(f"</ul><h2>{t['assump']}</h2><ul><li>{e(a['indexation'])}</li><li>{e(a['fx'])}</li>"
+                 f"<li>{e(a['cost_rate'])}; reserve {a['risk_reserve']:.0%}</li></ul></html>")
+    return "\n".join(parts)

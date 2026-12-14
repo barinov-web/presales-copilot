@@ -66,7 +66,9 @@ def price_line(component: str, quantity: float, basis: str, rids: list[str], dea
                cfg: dict) -> PriceLine:
     comps = cfg["components"]
     if component not in comps:
-        return PriceLine(component, component, "", quantity, basis, rids, "ask_human",
+        short = basis if len(basis) <= 90 else basis[:87].rsplit(" ", 1)[0] + "…"
+        return PriceLine(component, f"Not in the price list: {short}" if basis else "Not in the price list", "",
+                         quantity, basis, rids, "ask_human",
                          note="not a component in the price list: a person must scope and price it")
     c = comps[component]
     when = date.fromisoformat(cfg["price_date"])
@@ -99,6 +101,8 @@ def price_line(component: str, quantity: float, basis: str, rids: list[str], dea
     if line.price < line.floor:
         line.status = "below_floor"
         line.note = "past deals priced this under today's floor; a person decides the price"
+    elif len(rows) < 3:
+        line.note = f"low confidence: only {len(rows)} comparable deal{'s' if len(rows) > 1 else ''}; check the price"
     return line
 
 

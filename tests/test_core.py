@@ -256,12 +256,19 @@ def test_certificate_names_are_compared_without_version_and_iec():
     assert _cert_key("SOC 2") != _cert_key("ISO 27001")
 
 
-def test_reference_condition_without_a_period_counts_all_completed_projects():
-    # found by the test run: "at least one such service" has no period; it must not become a zero-day window
+def test_reference_condition_without_a_period_uses_three_years_and_named_features():
+    # found by the test run: "at least one such service" has no period in its sentence; the SWZ's
+    # "ostatnich 3 lat" applies, and integrations named in the requirement must be in the project
     refs = [{"ref_id": "A", "scope_tags": ["portal"], "value_pln_gross": 900_000, "completed": "2019-05-01",
-             "can_be_named": True, "nda": "none"}]
+             "can_be_named": True, "nda": "none", "client_type": "public", "summary_en": "Portal with EZD"},
+            {"ref_id": "B", "scope_tags": ["portal"], "value_pln_gross": 900_000, "completed": "2025-05-01",
+             "can_be_named": True, "nda": "none", "client_type": "public",
+             "summary_en": "Portal with login.gov.pl and EZD"},
+            {"ref_id": "C", "scope_tags": ["portal"], "value_pln_gross": 900_000, "completed": "2025-05-01",
+             "can_be_named": True, "nda": "none", "client_type": "private", "summary_en": "Portal"}]
     rc = {"min_count": 1, "min_value_pln": 0, "scope_tag": "portal", "years": 0, "cutoff_date": "2027-01-20"}
-    assert check_references(rc, refs)["qualifying"] == ["A"]
+    res = check_references(rc, refs, "usługa dla jednostki sektora publicznego z integracją z EZD i login.gov.pl")
+    assert res["qualifying"] == ["B"] and res["period_default"]  # A too old, C neither public nor integrated
 
 
 def test_delivery_time_in_weeks_is_converted_by_code():
@@ -269,3 +276,53 @@ def test_delivery_time_in_weeks_is_converted_by_code():
     m = DURATION.search("The platform must be live within 8 weeks of contract signature.")
     assert m and m.group(1) == "8" and m.group(2).startswith("week")
     assert DURATION.search("w terminie 90 dni od dnia zawarcia umowy").group(2) == "dni"
+
+
+def test_buyer_price_is_in_the_tender_currency_without_floor_and_marked_incomplete():
+    from presales.draft import offer_prices
+    from presales.pricing import load_config
+    fx = load_config()["fx"]["EUR_PLN"]
+    priced = {"vat_rate": 0.23, "lines": [
+        {"name": "SSO", "quantity": 1.0, "unit": "setup", "price": 42_500.0, "floor": 30_000.0, "status": "priced"},
+        {"name": "IVR", "quantity": 1.0, "unit": "integration", "price": None, "floor": None, "status": "ask_human"}]}
+    o = offer_prices(priced, {"budget": {"amount": 100_000, "currency": "EUR"}})
+    assert o["currency"] == "EUR" and o["lines"][0]["price"] == round(42_500 / fx)
+    assert o["lines"][1]["price"] is None and o["to_price"] == 1 and o["total_gross"] is None
+    assert "floor" not in o["lines"][0]
+
+
+def test_gate_blocks_stray_money_nda_names_certificates_not_held_and_sent_claims():
+    from presales.gate import check_package
+    from presales.kb import load_kb
+    kb = load_kb("2026-12-14")
+    priced = {"lines": [{"price": 100_000, "floor": 80_000, "status": "priced", "rids": ["A"], "name": "x"}],
+              "total_net": 100_000, "floor_net": 80_000, "total_gross": 123_000, "flags": []}
+    cite = {"kb_id": "KB-001", "freshness": "current", "nda": "none"}
+    answers = [{"id": "A", "status": "comply", "citations": [cite],
+                "answer": "We hold ISO 22301 and built this for Selmara Insurance S.A.; "
+                          "the offer was sent to the buyer."}]
+    package = {"html": "<section id='price'>Total 100 000 PLN, discount to 95 000 PLN</section>",
+               "open_questions": [], "questions_for_buyer": []}
+    res = check_package(package, [{"id": "A", "type": "mandatory"}], answers, priced, kb, {})
+    failed = {c["name"] for c in res["checks"] if not c["ok"]}
+    assert not res["passed"]
+    assert {"Every money figure in the price sections comes from a price line", "No client under NDA is named",
+            "No certificate claimed that is not held and valid",
+            "The draft does not say it was sent or submitted"} <= failed
+    assert "95000" in " ".join(res["violations"]) and "100000" not in " ".join(res["violations"])
+
+
+def test_go_no_go_unclear_becomes_a_question_and_certificates_are_hard_knockouts():
+    from presales.bid import go_no_go
+    reqs = [{"id": "A", "type": "unclear", "quote": "Mile widziane wdrożenie w 4 tygodnie.",
+             "summary_en": "4 weeks"},
+            {"id": "B", "type": "mandatory", "quote": "Wykonawca musi posiadać certyfikat ISO 22301.",
+             "summary_en": "ISO 22301"},
+            {"id": "C", "type": "mandatory", "quote": "Model językowy musi działać on-premise.",
+             "summary_en": "on-premise model"}]
+    answers = [{"id": i, "status": "not_comply", "owner": ""} for i in "ABC"]
+    g = go_no_go({"kind": "public"}, reqs, answers, {}, {"flags": [], "lines": []})
+    assert g["recommendation"] == "NO-GO" and g["decision"].startswith("pending")
+    assert [q["ids"] for q in g["questions_for_buyer"]] == [["A"]]
+    hard = {k["ids"][0]: k["hard"] for k in g["knockouts"]}
+    assert hard == {"B": True, "C": False}

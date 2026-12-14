@@ -106,16 +106,28 @@ def past_durations(tag: str = "portal") -> list[float]:
     return out
 
 
+CERT_WORDS = re.compile(r"\b(ISO|SOC ?2|certyfika\w*|certificat\w*|clearance|poświadczeni\w* bezpieczeństwa)",
+                        re.IGNORECASE)
+
+
 def go_no_go(doc: dict, reqs: list[dict], answers: list[dict], facts: dict, priced: dict) -> dict:
     by_id = {r["id"]: r for r in reqs}
     knockouts, conditions, questions, notes = [], [], [], []
     for a in answers:
         r = by_id[a["id"]]
         mandatory = r["type"] in ("mandatory", "formal", "unclear")
-        if a["status"] == "not_comply" and mandatory:
-            knockouts.append({"ids": [a["id"]], "text": f"Mandatory requirement not met: {r['summary_en']}"
-                                                        + (" (experience counted by code)" if a.get("reference_check")
-                                                           else "")})
+        if a["status"] == "not_comply" and r["type"] == "unclear":
+            # we cannot meet it, but the tender does not say it is required: ask before giving up
+            questions.append({"ids": [a["id"]], "text": f"We do not meet this; is it required or only scored? "
+                                                       f"{r['summary_en']}"})
+        elif a["status"] == "not_comply" and mandatory:
+            hard = bool(a.get("reference_check")) or bool(CERT_WORDS.search(r["quote"]))
+            knockouts.append({"ids": [a["id"]], "hard": hard,
+                              "text": f"Mandatory requirement not met: {r['summary_en']}"
+                              + (" (experience counted by code)" if a.get("reference_check") else "")
+                              + (" — cannot be fixed before the deadline" if hard else
+                                 " — may be closable (extra scope or cost, a partner, or negotiation); "
+                                 "a person decides")})
         elif a["status"] == "expert" and mandatory:
             conditions.append({"ids": [a["id"]], "text": f"Answer needed from {a['owner'] or 'an expert'}: "
                                                         f"{r['summary_en']}"})
@@ -129,7 +141,7 @@ def go_no_go(doc: dict, reqs: list[dict], answers: list[dict], facts: dict, pric
                                                         "(counted by code): find a partner or skip"})
     for f in priced["flags"]:
         if f["kind"] == "budget_below_floor":
-            knockouts.append({"ids": facts["budget"]["ids"] if facts.get("budget") else [],
+            knockouts.append({"ids": facts["budget"]["ids"] if facts.get("budget") else [], "hard": True,
                               "text": "The buyer's budget is under our price floor: rescope or do not bid"})
         elif f["kind"] in ("ask_human", "below_floor"):
             ids = [i for ln in priced["lines"] if ln["component"] in f.get("components", []) for i in ln["rids"]]
@@ -163,8 +175,8 @@ def go_no_go(doc: dict, reqs: list[dict], answers: list[dict], facts: dict, pric
                 f"Delivery time {gl['months']:g} months vs a median of {med:.0f} months on our past portal "
                 "projects: propose a phased plan or a later date")})
     if doc.get("hidden_text"):
-        notes.append({"ids": [], "text": f"{len(doc['hidden_text'])} piece(s) of invisible text in the PDF were "
-                                         "kept away from the model; read them"})
+        notes.append({"ids": [], "text": f"Invisible text in the PDF ({len(doc['hidden_text'])} "
+                                         "block(s)) was kept away from the model; read it"})
     if doc.get("injections"):
         notes.append({"ids": [], "text": f"{len(doc['injections'])} instruction(s) aimed at AI tools found in the "
                                          "text; ignored"})

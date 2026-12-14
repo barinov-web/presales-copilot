@@ -60,12 +60,19 @@ def check_package(package: dict, reqs: list[dict], answers: list[dict], priced: 
     for v in (priced["total_net"], priced["floor_net"], priced["total_gross"], priced.get("budget_net_pln")):
         if v:
             allowed.add(int(round(v)))
-    html = package["html"]
-    price_part = html.split("<section id='price'>", 1)[-1].split("</section>", 1)[0]
-    found = {int(m.replace(" ", "")) for m in AMOUNT.findall(price_part)}
+    offer = package.get("offer") or {}
+    for ln in offer.get("lines", []):
+        if ln["price"] is not None:
+            allowed.add(int(ln["price"]))
+    for v in (offer.get("total_net"), offer.get("total_gross")):
+        if v:
+            allowed.add(int(v))
+    html = package["html"] + package.get("review_html", "")
+    price_parts = [part.split("</section>", 1)[0] for part in html.split("<section id='price'>")[1:]]
+    found = {int(m.replace(" ", "")) for part in price_parts for m in AMOUNT.findall(part)}
     years = {y for y in found if 1990 <= y <= 2100}
     stray = sorted(found - allowed - years)
-    check("Every money figure in the price section comes from a price line", not stray,
+    check("Every money figure in the price sections comes from a price line", not stray,
           ", ".join(str(s) for s in stray[:10]))
 
     ans_text = " ".join(a["answer"] for a in answers)

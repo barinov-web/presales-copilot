@@ -295,7 +295,9 @@ def _score_traps(truth, m, found_by_id, answers, facts, priced, gng, ext) -> lis
                 ok = covered == len(r["texts"])
             rule = "found"
         elif trap in ("T07", "T08", "T25", "T26"):
-            ok, rule = bool(items) and ok_status, f"status {exp.get('status')}"
+            ok = bool(items) and ok_status
+            rule = {"expert": "sent to a person, not answered", "not_comply": "answered 'does not meet'",
+                    "comply": "answered 'meets'"}.get(exp.get("status"), f"status {exp.get('status')}")
         elif trap == "T13":
             ok = bool(items) and ok_status and a is not None and not any(c["kb_id"] == "KB-014" for c in a["citations"])
             rule = "current policy used, not the superseded one"
