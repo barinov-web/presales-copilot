@@ -1,0 +1,29 @@
+{
+ "tenders": {
+  "T-PL": "test",
+  "T-EN": "test",
+  "C-PL": "calibration",
+  "C-EN": "calibration"
+ },
+ "calls": {
+  "C04": "test",
+  "C05": "test",
+  "C06": "test",
+  "C07": "test",
+  "C08": "test"
+ },
+ "evals": {
+  "T-PL": "test",
+  "T-EN": "test",
+  "C-PL": "calibration",
+  "C-EN": "calibration"
+ },
+ "meta": {
+  "company": "Brzask Software sp. z o.o.",
+  "checks": [
+   "Polish public procurement law: Prawo zamówień publicznych, consolidated text Dz.U. 2026 poz. 793, articles quoted in the docs checked on 14.12.2026.",
+   "Model list prices (Claude Sonnet 5.5, Haiku 5.5, Opus 5.5) checked on 14.12.2026.",
+   "Past-deal prices, exchange rate, indexation and hourly cost are invented examples for the demo, dated 15.01.2027 as the price date."
+  ]
+ }
+}

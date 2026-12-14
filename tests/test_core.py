@@ -254,3 +254,18 @@ def test_certificate_names_are_compared_without_version_and_iec():
     from presales.gate import _cert_key
     assert _cert_key("ISO/IEC 27001") == _cert_key("ISO 27001")
     assert _cert_key("SOC 2") != _cert_key("ISO 27001")
+
+
+def test_reference_condition_without_a_period_counts_all_completed_projects():
+    # found by the test run: "at least one such service" has no period; it must not become a zero-day window
+    refs = [{"ref_id": "A", "scope_tags": ["portal"], "value_pln_gross": 900_000, "completed": "2019-05-01",
+             "can_be_named": True, "nda": "none"}]
+    rc = {"min_count": 1, "min_value_pln": 0, "scope_tag": "portal", "years": 0, "cutoff_date": "2027-01-20"}
+    assert check_references(rc, refs)["qualifying"] == ["A"]
+
+
+def test_delivery_time_in_weeks_is_converted_by_code():
+    from presales.bid import DURATION
+    m = DURATION.search("The platform must be live within 8 weeks of contract signature.")
+    assert m and m.group(1) == "8" and m.group(2).startswith("week")
+    assert DURATION.search("w terminie 90 dni od dnia zawarcia umowy").group(2) == "dni"

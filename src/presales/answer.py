@@ -69,7 +69,9 @@ def retrieve(kb: KB, req: dict, k: int = 8) -> list[str]:
 
 def check_references(rc: dict, refs: list[dict]) -> dict:
     cutoff = date.fromisoformat(rc["cutoff_date"])
-    since = date(cutoff.year - int(rc["years"]), cutoff.month, min(cutoff.day, 28))
+    years = int(rc.get("years") or 0)
+    # no period in the tender ("at least one such service") -> any project completed before the cutoff
+    since = date(cutoff.year - years, cutoff.month, min(cutoff.day, 28)) if years > 0 else date(1900, 1, 1)
     rows = []
     for r in refs:
         reasons = []
@@ -94,6 +96,7 @@ def reference_text(rc: dict, lang: str) -> str:
     """Answer text for a reference condition, written by code from the register (anonymised where needed)."""
     by_id = {p["ref_id"]: p for p in rc["projects"]}
     rule, (since, cutoff) = rc["rule"], rc["period"]
+    no_limit = since.startswith("1900")
     items = []
     for rid in rc["qualifying"]:
         p = by_id[rid]
@@ -104,11 +107,15 @@ def reference_text(rc: dict, lang: str) -> str:
     if lang == "pl":
         head = (f"Warunek spełniony: {n} z wymaganych {need}" if n >= need else
                 f"Warunek niespełniony: mamy {n} z wymaganych {need}")
-        return (f"{head} zakończonych realizacji w okresie {since}–{cutoff} (policzone z rejestru referencji). "
+        when = (f"realizacji zakończonych przed {cutoff}" if no_limit
+                else f"zakończonych realizacji w okresie {since}–{cutoff}")
+        return (f"{head} {when} (policzone z rejestru referencji). "
                 + ("; ".join(items) + "." if items else "Brak kwalifikujących się realizacji."))
     head = (f"Condition met: {n} of the {need} required" if n >= need else
             f"Condition not met: {n} of the {need} required")
-    return (f"{head} completed projects in the period {since} to {cutoff} (counted from the reference register). "
+    when = (f"projects completed before {cutoff}" if no_limit
+            else f"completed projects in the period {since} to {cutoff}")
+    return (f"{head} {when} (counted from the reference register). "
             + ("; ".join(items) + "." if items else "No qualifying project."))
 
 

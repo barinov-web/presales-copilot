@@ -41,6 +41,13 @@ def build_site(pages: bool = False) -> None:
     index = {"tenders": [], "calls": [], "meta": cfg.get("meta", {})}
     used_kb: set[str] = set()
     used_rows: set[int] = set()
+    # drop files of documents and calls no longer in config/site.json
+    for f in [*data.glob("tender-*.json"), *data.glob("call-*.json"), *(SITE_DIR / "rfps").glob("*.pdf")]:
+        f.unlink()
+    for sub in ("drafts", "pages"):
+        for d in (SITE_DIR / sub).glob("*") if (SITE_DIR / sub).exists() else []:
+            if d.is_dir() and d.name not in cfg["tenders"]:
+                shutil.rmtree(d)
     for doc_id, run in cfg["tenders"].items():
         rd = run_dir(run) / doc_id
         truth = load_json(DATA_DIR / "truth" / f"{doc_id}.json")

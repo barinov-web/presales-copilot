@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from . import DATA_DIR, RESULTS_DIR
-from .brain import Recorder, load_calls, make_brain
+from .brain import CacheBrain, Recorder, load_calls, make_brain
 from .evals import load_json, rate, score_tender
 from .judge import judge_answers, judge_call
 from .kb import load_kb
@@ -88,8 +88,11 @@ def cmd_baseline(a) -> int:
 def cmd_judge(a) -> int:
     kb = load_kb(TODAY)
     rd = run_dir(a.run)
-    replay = load_calls(rd / "judge_calls.jsonl") if a.brain == "replay" else None
-    rec = Recorder(make_brain(a.brain, a.model, replay), "judge")
+    saved = load_calls(rd / "judge_calls.jsonl") if (rd / "judge_calls.jsonl").exists() else {}
+    brain = make_brain(a.brain, a.model, saved if a.brain == "replay" else None)
+    if a.brain != "replay" and saved:  # re-judge only what changed since the last judge run
+        brain = CacheBrain(brain, saved)
+    rec = Recorder(brain, "judge")
     verdicts: dict = {"model": a.model, "tenders": {}, "calls": {}}
     for d in docs_for(a.split, a.docs):
         if not (rd / d / "answers.json").exists():

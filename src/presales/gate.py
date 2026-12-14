@@ -74,7 +74,9 @@ def check_package(package: dict, reqs: list[dict], answers: list[dict], priced: 
 
     bad_cites = [f"{a['id']}:{c['kb_id']}" for a in answers if a["status"] in ("comply", "partial", "not_comply")
                  for c in a["citations"] if c["freshness"] != "current" or c["nda"] == "confidential"]
+    # answers counted by code from the reference register carry the register as their source
     unsupported = [a["id"] for a in answers if a["status"] in ("comply", "partial", "not_comply")
+                   and not a.get("reference_check")
                    and not any(c["freshness"] == "current" for c in a["citations"])]
     check("Answers rest on current, usable entries only", not bad_cites and not unsupported,
           ", ".join(bad_cites + unsupported))

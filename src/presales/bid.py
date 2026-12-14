@@ -67,6 +67,9 @@ MONEY_OR_BUDGET = re.compile(r"\d[\d\s.,]*\s?(?:zł|pln|eur|euro|€)\b|budżet|
                              re.IGNORECASE)
 
 
+DURATION = re.compile(r"(\d+)\s*(weeks?|tygodni\w*|tydzie\w*|days?|dni)\b", re.IGNORECASE)
+
+
 def tender_facts(doc_id: str, reqs: list[dict], ask, company: str) -> dict:
     """Facts come from the requirements plus, found by code, the other lines that name money or a budget
     (a budget sentence is not a requirement, so the extraction step rightly leaves it out)."""
@@ -78,7 +81,15 @@ def tender_facts(doc_id: str, reqs: list[dict], ask, company: str) -> dict:
     if other:
         user += ("\n\nFull lines of the tender that name money or a budget (ids are line ids):\n"
                  + other)
-    return ask(prompt("facts", company), user, SCHEMA, f"{doc_id}/facts")
+    facts = ask(prompt("facts", company), user, SCHEMA, f"{doc_id}/facts")
+    gl = facts.get("go_live")
+    if gl and gl.get("months") is None:  # "8 weeks", "90 dni": convert by code, not by the model
+        m = DURATION.search(gl.get("as_written") or "")
+        if m:
+            n = float(m.group(1))
+            per_month = 30.44 / 7 if m.group(2).lower().startswith(("week", "tydz", "tygod")) else 30.44
+            facts["go_live"] = {**gl, "months": round(n / per_month, 1), "months_by": "code"}
+    return facts
 
 
 def price(facts: dict, public: bool) -> dict:
