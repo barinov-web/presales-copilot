@@ -187,6 +187,14 @@ def _line(d: str, s: dict) -> str:
     return ", ".join(parts)
 
 
+def cmd_quality(a) -> int:
+    from .quality import write_quality
+    q = write_quality()
+    for k in q["headline"]:
+        print(f"{k['value']:>12}  {k['label']}")
+    return 0
+
+
 def cmd_show(a) -> int:
     rd = run_dir(a.run) / a.doc
     ext, ans = load_json(rd / "requirements.json"), {x["id"]: x for x in load_json(rd / "answers.json") or []}
@@ -254,6 +262,9 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("doc")
     s.add_argument("--run", required=True)
     s.set_defaults(fn=cmd_show)
+
+    q = sub.add_parser("quality", help="collect the published scores into results/quality.json")
+    q.set_defaults(fn=cmd_quality)
 
     bs = sub.add_parser("build-site", help="rebuild the demo data from saved results")
     bs.add_argument("--pages", action="store_true", help="also render the tender pages to images")

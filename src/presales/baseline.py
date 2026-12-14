@@ -1,6 +1,7 @@
 """The simple way, for comparison: a keyword checklist plus the nearest knowledge-base entry. No model.
 
-Extraction: every sentence (and table row) with an obligation word becomes a requirement; "mile widziane",
+Extraction: every sentence (and table row) with an obligation word, or with the contractor as the one who acts
+("Wykonawca zapewni…", "the Supplier will…"), becomes a requirement; "mile widziane",
 "preferred", "should", "could" make it desirable; a percentage next to "cena/price/kryterium/criterion"
 makes it a criterion.
 Answer: word search (BM25) over every entry's full text, both languages; the top entry, if its score is
@@ -24,6 +25,10 @@ DESIRABLE = re.compile(r"\b(mile widzian\w*|dodatkowo punktowan\w*|preferred|nic
 CRITERION = re.compile(r"(\d+\s?%|\d+\s?pkt|\d+\s?points)", re.IGNORECASE)
 CRIT_WORD = re.compile(r"\b(cena|price|kryteri\w*|criteri\w*|waga|weight)\b", re.IGNORECASE)
 WORD = re.compile(r"\w+", re.UNICODE)
+# what a bid team searches for by hand: modal words plus "the contractor does X" sentences
+# (Polish tenders state most obligations as "Wykonawca zapewni / wdroży / dostarczy ...")
+ACTOR = re.compile(r"\b(wykonawc\w*|the (?:supplier|bidder|contractor|vendor) (?:will|is to|provides|delivers))\b",
+                   re.IGNORECASE)
 
 
 def _tok(text: str) -> list[str]:
@@ -63,7 +68,7 @@ def extract_baseline(view: DocView) -> dict:
             if not s:
                 continue
             is_crit = bool(CRITERION.search(s) and CRIT_WORD.search(s))
-            if not (OBLIGATION_WORDS.search(s) or is_crit):
+            if not (OBLIGATION_WORDS.search(s) or ACTOR.search(s) or is_crit):
                 continue
             typ = "criterion" if is_crit else ("desirable" if DESIRABLE.search(s) else "mandatory")
             items.append({"line_ids": [ln.id], "quote": s, "type": typ, "pass": "pass1"})
