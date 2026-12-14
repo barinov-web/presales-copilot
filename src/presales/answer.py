@@ -172,7 +172,8 @@ def apply_rules(req: dict, ans: dict, kb: KB, refs: list[dict], lang: str = "en"
 
 
 def answer_all(doc_id: str, language: str, reqs: list[dict], kb: KB, ask, company: str, batch: int = 6,
-               workers: int = 4) -> list[dict]:
+               workers: int = 4, cutoff: str | None = None) -> list[dict]:
+    """`cutoff`: the offer deadline read from the tender; experience periods count back from it."""
     todo = [r for r in reqs if r["type"] in ANSWERABLE]
     system = prompt("answer", company).replace("{LANG}", {"pl": "Polish", "en": "English"}[language])
     refs = load_references()
@@ -208,6 +209,8 @@ def answer_all(doc_id: str, language: str, reqs: list[dict], kb: KB, ask, compan
                             "owner": "Bid Manager", "reference_check": None,
                             "flags": ["no answer from the model"], "model_status": None, "candidates": ids})
                 continue
+            if cutoff and a.get("reference_check"):
+                a = {**a, "reference_check": {**a["reference_check"], "cutoff_date": cutoff}}
             res = apply_rules(r, a, kb, refs, language)
             res["candidates"] = ids
             out.append(res)

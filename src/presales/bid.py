@@ -71,12 +71,12 @@ def tender_facts(doc_id: str, reqs: list[dict], ask, company: str) -> dict:
     """Facts come from the requirements plus, found by code, the other lines that name money or a budget
     (a budget sentence is not a requirement, so the extraction step rightly leaves it out)."""
     lines = "\n".join(f"[{r['id']}] ({r['type']}) {r['quote']}" for r in reqs)
-    used = {lid for r in reqs for lid in r["line_ids"]}
-    extra = [ln for ln in load_view(doc_id).lines if ln.id not in used and MONEY_OR_BUDGET.search(ln.text)]
+    # whole lines, also when a requirement quotes part of the same paragraph
+    extra = [ln for ln in load_view(doc_id).lines if MONEY_OR_BUDGET.search(ln.text)]
     other = "\n".join(f"[{ln.id}] {ln.text}" for ln in extra)
     user = f"Tender {doc_id}. Requirements:\n{lines}"
     if other:
-        user += ("\n\nOther lines of the tender that name money or a budget (not requirements; ids are line ids):\n"
+        user += ("\n\nFull lines of the tender that name money or a budget (ids are line ids):\n"
                  + other)
     return ask(prompt("facts", company), user, SCHEMA, f"{doc_id}/facts")
 

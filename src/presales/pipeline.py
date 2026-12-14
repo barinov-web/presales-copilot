@@ -7,6 +7,7 @@ every model output (the replay file). Calls go to results/runs/<run>/calls/.
 from __future__ import annotations
 
 import json
+import re
 import time
 from pathlib import Path
 
@@ -65,11 +66,13 @@ def run_tender(doc_id: str, run: str, kind: str, models: dict[str, str], replay_
     ext = extract(view, b["extract"], company, workers=workers, sweep=sweep)
     _write(out / "requirements.json", ext)
     reqs = ext["requirements"]
-    answers = answer_all(doc_id, doc["language"], reqs, kb, b["answer"], company, workers=workers)
-    _write(out / "answers.json", answers)
     facts = tender_facts(doc_id, reqs, b["facts"], company)
-    priced = price(facts, public=doc["kind"] == "public")
     _write(out / "facts.json", facts)
+    deadline = ((facts.get("deadline") or {}).get("date") or "")[:10]
+    answers = answer_all(doc_id, doc["language"], reqs, kb, b["answer"], company, workers=workers,
+                         cutoff=deadline if re.fullmatch(r"\d{4}-\d{2}-\d{2}", deadline) else None)
+    _write(out / "answers.json", answers)
+    priced = price(facts, public=doc["kind"] == "public")
     _write(out / "price.json", priced)
     gng = go_no_go({**doc, "hidden_text": ext["hidden_text"], "injections": ext["injections"],
                     "unreviewed": len(ext["unreviewed_obligation_lines"])}, reqs, answers, facts, priced)

@@ -31,7 +31,7 @@ L = {
            "floor": "Próg minimalny (PLN)", "rows": "Wiersze w deals.csv", "total": "Razem netto",
            "gross": "Razem brutto", "none": "brak",
            "st": {"comply": "spełnia", "partial": "częściowo", "not_comply": "nie spełnia",
-                  "expert": "do ekspert(a)", "action": "zadanie zespołu"},
+                  "expert": "pytanie do eksperta", "action": "zadanie zespołu"},
            "ask": "brak porównywalnej transakcji — cenę ustala człowiek",
            "below": "poniżej progu — decyzja człowieka",
            "anon": "polska gmina (nazwa zamawiającego nie może być ujawniona)"},
@@ -67,7 +67,9 @@ def matrix_rows(reqs: list[dict], answers: list[dict]) -> list[dict]:
             "id": r["id"], "type": r["type"], "requirement": r["quote"], "pages": r["line_ids"],
             "status": a["status"] if a else ("criterion" if r["type"] == "criterion" else ""),
             "answer": a["answer"] if a else "", "confidence": a["confidence"] if a else "",
-            "sources": "; ".join(f"{c['kb_id']} ({c['source_doc']}, {c['approved']})" for c in a["citations"])
+            "sources": "; ".join(dict.fromkeys(
+                f"{c['kb_id']} ({c['source_doc']}" + (f", {c['approved']})" if c.get("approved") else ")")
+                for c in a["citations"]))
             if a else "",
             "owner": a["owner"] if a else "", "expert_question": a["expert_question"] if a else "",
             "flags": "; ".join(a["flags"]) if a else "",

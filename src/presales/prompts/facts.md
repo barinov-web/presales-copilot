@@ -5,7 +5,7 @@ Return:
 - `offer_validity_days`: the offer validity period ("termin związania ofertą") in days, with id, or null.
 - `wadium`: bid bond amount and currency, the forms allowed and until when it must be kept (as written), with id, or null.
 - `signature`: required form of the offer and signature (as written), with id, or null.
-- `budget`: an amount the buyer says it has or will spend: amount (number), currency ("PLN", "EUR" or null if not said), gross (true if "brutto"/incl. VAT, false if "netto", null if not said), with id and quote; null if no amount is given. Do not convert or guess. The budget sentence is usually among the "other lines" (it is not a requirement); give its line id. A bid bond, a liability or insurance sum, a turnover threshold or a reference value is not the budget.
+- `budget`: an amount the buyer says it has or will spend: amount (number), currency ("PLN", "EUR" or null if not said), gross (true if "brutto"/incl. VAT, false if "netto", null if not said), with id and quote; null if no amount is given. Do not convert or guess. The budget sentence is usually only in the "full lines" list (it is not a requirement); give its line id. A bid bond, a liability or insurance sum, a turnover threshold or a reference value is not the budget.
 - `go_live`: the time the buyer gives for delivery: as written, and in months from contract signature if it can be read directly (else null), with id.
 - `criteria`: every evaluation criterion: name, weight as a number, unit ("percent" or "points"), id.
 - `contradictions`: places where two requirements state different values for the same thing (for example two different deadlines or durations): both ids, both quotes, what differs. Do not resolve them.

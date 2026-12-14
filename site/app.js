@@ -339,7 +339,7 @@
 
   function gonogoTab(d, statusOf) {
     const g = d.gonogo || {};
-    const link = (ids) => ids.map((i) => `<a class="mono" href="#/tender/${esc(d.doc.doc_id)}/requirements/${esc(i)}">${esc(i.replace(/^.*-/, "#"))}</a>`).join(" ");
+    const link = (ids) => ids.map((i) => /^p\d/.test(i) ? `<span class="mono small">line ${esc(i)}</span>` : `<a class="mono" href="#/tender/${esc(d.doc.doc_id)}/requirements/${esc(i)}">${esc(i.replace(/^.*-/, "#"))}</a>`).join(" ");
     const list = (items, empty) => items && items.length ? `<ul class="list">${items.map((x) => `<li>${esc(x.text)} ${link(x.ids || [])}</li>`).join("")}</ul>` : `<p class="muted small">${empty}</p>`;
     const unrev = (d.unreviewed || []).map((u) => `<li><span class="mono small">p.${u.page}</span> ${esc(u.text)}</li>`).join("");
     const inj = (d.injections || []).map((u) => `<li>${esc(u.quote)}</li>`).join("");
@@ -418,7 +418,7 @@
 
   function factsTab(d) {
     const f = d.facts || {};
-    const link = (ids) => (ids || []).map((i) => `<a class="mono" href="#/tender/${esc(d.doc.doc_id)}/requirements/${esc(i)}">${esc(i.replace(/^.*-/, "#"))}</a>`).join(" ");
+    const link = (ids) => (ids || []).map((i) => /^p\d/.test(i) ? `<span class="mono small" title="A line of the document, not a requirement">line ${esc(i)}</span>` : `<a class="mono" href="#/tender/${esc(d.doc.doc_id)}/requirements/${esc(i)}">${esc(i.replace(/^.*-/, "#"))}</a>`).join(" ");
     const row = (label, x, val) => `<tr><td>${label}</td><td>${x ? esc(val) : `<span class="muted">not stated</span>`}</td><td lang="${esc(d.doc.language)}">${x ? esc(x.as_written || "") : ""}</td><td>${x ? link(x.ids) : ""}</td></tr>`;
     const crit = (f.criteria || []).map((c) => `<tr><td>${esc(c.name)}</td><td class="n">${esc(c.weight)} ${c.unit === "percent" ? "%" : esc(c.unit)}</td><td>${link([c.id])}</td></tr>`).join("");
     const contra = (f.contradictions || []).map((c) => `<li>${esc(c.what)} ${link(c.ids)}</li>`).join("");
