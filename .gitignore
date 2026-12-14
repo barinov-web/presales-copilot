@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.env
+tools/bin/
+work/
+.playwright-cli/
+.DS_Store
+.claude/
+results/runs/dev*/
+results/evals/dev*.json
+results/runs/replay-check/
+results/evals/replay-check.json
