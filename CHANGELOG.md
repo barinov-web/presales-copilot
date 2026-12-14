@@ -27,7 +27,7 @@ First public version.
 
 ### After the test run (code only; listed with their effect in the README)
 
-- Experience conditions with no period use the usual 3-year period for services and check every integration or client type the sentence names.
+- Experience conditions with no period use the usual 3-year period for services and check the integrations or client type the sentence names (EZD, login.gov.pl, ePUAP, a public-sector client).
 - Delivery times in weeks or days are converted to months by code.
 - The gate accepts a "condition not met" answer counted from the reference register.
 - Go/no-go: an unmet requirement of unclear force becomes a question for the buyer; knock-outs are marked "cannot be fixed before the deadline" or "may be closable at a cost".

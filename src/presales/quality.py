@@ -162,10 +162,10 @@ def build_quality() -> dict:
     sections.append({"title": "Answers (test set)",
                      "intro": "Strict: the status equals the key. Lenient: the key also accepts it. Routed: it goes "
                               "the right way (the bid team can answer it vs a person must look). Overclaim: 'meets' "
-                              "where the key says 'does not meet' or 'ask a person', or 'partly' where the key "
-                              "says 'does not meet': the expensive error. Expert without need: sent to a person "
-                              "where the key expects an answer. Supported: a second model (Claude Opus 5.5) found "
-                              "every claim of the answer in the entries it cites.",
+                              "where the key says 'does not meet', 'ask a person' or 'partly', or 'partly' where "
+                              "the key says 'does not meet': the expensive error. Expert without need: sent to a "
+                              "person where the key expects an answer. Supported: a second model (Claude Opus 5.5) "
+                              "found every claim of the answer in the entries it cites.",
                      "columns": ["Tender", "Strict", "Lenient", "Routed", "Overclaims", "Expert without need",
                                  "Supported (judge)"],
                      "rows": rows,
@@ -193,7 +193,9 @@ def build_quality() -> dict:
                      "intro": "Key facts: deadline, offer validity, bid bond, budget, go-live, scoring criteria. "
                               "Scope: price-list components with the right quantity.",
                      "columns": ["Tender", "Key facts right", "Contradictions found", "Scope lines right",
-                                 "Go/no-go suggestion", "Gate"], "rows": rows})
+                                 "Go/no-go suggestion", "Gate"], "rows": rows,
+                     "notes": ["All four tenders (test and calibration) should be declined according to the key, so "
+                               "this does not yet test the rule on a tender worth bidding."]})
 
     if calls:
         rows = [["Fields with the right status (said / not said / unclear)", _kn(calls["status_right"]),
@@ -250,7 +252,7 @@ def build_quality() -> dict:
                "Every number below is counted against that key. The sets are small, so each rate comes with its "
                "count and a 95% interval.")
     return {"summary": summary, "headline": headline, "sections": sections, "changes": changes,
-            "cost_per_tender_usd": round(usd / n_t, 2)}
+            "cost_per_tender_usd": round(list_usd / n_t, 2), "cli_cost_per_tender_usd": round(usd / n_t, 2)}
 
 
 def write_quality() -> dict:

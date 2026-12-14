@@ -9,7 +9,7 @@
   {
    "value": "0 of 198",
    "label": "answers that say 'meets' (or 'partly') where the answer key says otherwise",
-   "note": "separately, the judge found a sentence not backed by the cited entry in 7 of 162 answers"
+   "note": "separately, the judge found a sentence not backed by the cited entry in 8 of 162 answers"
   },
   {
    "value": "49 of 53",
@@ -72,7 +72,7 @@
   },
   {
    "title": "Answers (test set)",
-   "intro": "Strict: the status equals the key. Lenient: the key also accepts it. Routed: it goes the right way (the bid team can answer it vs a person must look). Overclaim: 'meets' where the key says 'does not meet' or 'ask a person', or 'partly' where the key says 'does not meet': the expensive error. Expert without need: sent to a person where the key expects an answer. Supported: a second model (Claude Opus 5.5) found every claim of the answer in the entries it cites.",
+   "intro": "Strict: the status equals the key. Lenient: the key also accepts it. Routed: it goes the right way (the bid team can answer it vs a person must look). Overclaim: 'meets' where the key says 'does not meet', 'ask a person' or 'partly', or 'partly' where the key says 'does not meet': the expensive error. Expert without need: sent to a person where the key expects an answer. Supported: a second model (Claude Opus 5.5) found every claim of the answer in the entries it cites.",
    "columns": [
     "Tender",
     "Strict",
@@ -99,7 +99,7 @@
      "110 of 114",
      "0",
      "0",
-     "92 of 96"
+     "91 of 96"
     ],
     [
      "Both",
@@ -108,18 +108,19 @@
      "189 of 198 (95.5%)",
      "0",
      "2",
-     "155 of 162 (95.7%)"
+     "154 of 162 (95.1%)"
     ]
    ],
    "notes": [
     "Strict, 95% interval 88–96%.",
     "T-EN-017: The hosting term of 24 months is a service term we price in the offer",
-    "T-EN-053: Reference period 2024-01-18 to 2027-01-18 (submission deadline date not stated in cited entry or requirement)",
+    "T-EN-053: Qualifying period 2024-01-18 to 2027-01-18 (the dates and the submission deadline are not in the cited entry)",
     "T-EN-110: The hand-over hours can be set to the Customer's 06:00–22:00 CET window. KB-042 only says live hand-over works during the client's configured working hours. It does not say which time ranges can be configured, or that a 16-hour window is possible.",
-    "T-PL-010: Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 tylko wymienia obecnych podprocesorów i nie wspomina o rejestrze",
+    "T-PL-010: Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 wymienia podprzetwarzających, ale nie wspomina o rejestrze",
+    "T-PL-016: Okres kwalifikacji 2024-01-20–2027-01-20 i 'policzone z rejestru referencji' – brak w cytowanych wpisach",
+    "T-PL-017: Okres kwalifikacji 2024-01-20–2027-01-20 i 'policzone z rejestru referencji' – brak w cytowanych wpisach",
     "T-PL-070: Nie akceptujemy kar bez limitu ani powyżej 20%.",
-    "T-PL-107: Integracje z systemami dziedzinowymi testujemy na środowisku testowym zamawiającego — KB-054 states this only for the EZD integration, not for domain-system integrations in general",
-    "T-PL-179: Wymagana liczba realizacji: 1 ('4 z wymaganych 1') — nie występuje w cytowanych wpisach"
+    "T-PL-107: Integracje z systemami dziedzinowymi testujemy na środowisku testowym zamawiającego — KB-054 states this only for the EZD integration, not for domain-system integrations in general"
    ]
   },
   {
@@ -534,6 +535,9 @@
      "NO-GO (key: NO-GO)",
      "passed"
     ]
+   ],
+   "notes": [
+    "All four tenders (test and calibration) should be declined according to the key, so this does not yet test the rule on a tender worth bidding."
    ]
   },
   {
@@ -635,11 +639,12 @@
   }
  ],
  "changes": [
-  "Experience conditions (code, after the test run): a condition whose sentence gives no period was counted with a zero-year window, so two Polish reference questions came out 'not met'. Code now uses the usual 3-year period for services and also checks that each project has what the sentence names (EZD, login.gov.pl, ePUAP, a public-sector client). Without this the Polish test tender scores 105/114 strict instead of 107/114.",
+  "Experience conditions (code, after the test run): a condition whose sentence gives no period was counted with a zero-year window, so two Polish reference questions came out 'not met'. Code now uses the usual 3-year period for services and also checks that each project has what the sentence names (EZD, login.gov.pl, ePUAP, a public-sector client). Without this the Polish test tender scores 105/114 strict instead of 107/114, and has 4 knock-outs instead of 2 (still NO-GO).",
   "Delivery time (code, after the test run): a deadline written in weeks ('within 8 weeks of signature') was left without a number, so the unrealistic-deadline check did not run. Code now converts weeks and days to months. Without this 48 of 53 trap checks pass instead of 49.",
   "Gate (code, after the test run): a 'condition not met' answer counted from the reference register cites nothing when no project qualifies, and the gate read that as an answer without evidence. Such answers are now exempt from that one check; without this the Polish draft was blocked. No score changes.",
   "Go/no-go (code, after the test run): a requirement of unclear force ('is it required or only scored?') that we do not meet became a knock-out; it is now a question for the buyer. Each knock-out is also marked as either 'cannot be fixed before the deadline' (certificates, experience, budget) or 'a gap a person may close at a cost'. The English tender goes from 7 to 5 knock-outs and stays NO-GO; no score changes.",
   "Draft (code, after a head-of-presales review of the test output): the proposal no longer shows the price floor, the deal rows or internal questions, prices are in the tender's currency, and a total with unpriced lines is marked incomplete; those details moved to an internal sheet. Price lines based on fewer than three past deals are marked low confidence. No score changes."
  ],
- "cost_per_tender_usd": 3.39
+ "cost_per_tender_usd": 2.32,
+ "cli_cost_per_tender_usd": 3.39
 }

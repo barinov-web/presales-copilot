@@ -128,15 +128,15 @@ def reference_text(rc: dict, lang: str) -> str:
                      if lang == "en" else f"{p['summary_pl']} ({value} zł brutto, zakończone {p['completed']})")
     need, n = int(rule["min_count"]), len(rc["qualifying"])
     if lang == "pl":
-        head = (f"Warunek spełniony: {n} z wymaganych {need}" if n >= need else
-                f"Warunek niespełniony: mamy {n} z wymaganych {need}")
-        when = f"zakończonych realizacji w okresie {since}–{cutoff}" + (
+        head = (f"Warunek spełniony: liczba kwalifikujących się realizacji {n} (wymagane: {need})" if n >= need else
+                f"Warunek niespełniony: liczba kwalifikujących się realizacji {n} (wymagane: {need})")
+        when = f"zakończonych w okresie {since}–{cutoff}" + (
             " (okres 3 lat przyjęty domyślnie dla usług)" if default else "")
         return (f"{head} {when} (policzone z rejestru referencji). "
                 + ("; ".join(items) + "." if items else "Brak kwalifikujących się realizacji."))
-    head = (f"Condition met: {n} of the {need} required" if n >= need else
-            f"Condition not met: {n} of the {need} required")
-    when = f"completed projects in the period {since} to {cutoff}" + (
+    head = (f"Condition met: qualifying projects {n} (required: {need})" if n >= need else
+            f"Condition not met: qualifying projects {n} (required: {need})")
+    when = f"completed in the period {since} to {cutoff}" + (
         " (3 years assumed: the usual period for services)" if default else "")
     return (f"{head} {when} (counted from the reference register). "
             + ("; ".join(items) + "." if items else "No qualifying project."))

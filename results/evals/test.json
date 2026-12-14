@@ -953,7 +953,7 @@
     {
      "id": "T-EN-053",
      "claims": [
-      "Reference period 2024-01-18 to 2027-01-18 (submission deadline date not stated in cited entry or requirement)"
+      "Qualifying period 2024-01-18 to 2027-01-18 (the dates and the submission deadline are not in the cited entry)"
      ]
     },
     {
@@ -2165,12 +2165,12 @@
     ]
    },
    "faithful": {
-    "k": 92,
+    "k": 91,
     "n": 96,
-    "rate": 0.9583,
+    "rate": 0.9479,
     "ci95": [
-     0.8977,
-     0.9837
+     0.8838,
+     0.9776
     ]
    },
    "on_topic": {
@@ -2186,7 +2186,21 @@
     {
      "id": "T-PL-010",
      "claims": [
-      "Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 tylko wymienia obecnych podprocesorów i nie wspomina o rejestrze"
+      "Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 wymienia podprzetwarzających, ale nie wspomina o rejestrze"
+     ]
+    },
+    {
+     "id": "T-PL-016",
+     "claims": [
+      "Okres kwalifikacji 2024-01-20–2027-01-20 i 'policzone z rejestru referencji' – brak w cytowanych wpisach",
+      "Określenie realizacji dla spółdzielni jako 'Portal e-usług dla mieszkańców' – KB-108 mówi o 'portalu mieszkańca'"
+     ]
+    },
+    {
+     "id": "T-PL-017",
+     "claims": [
+      "Okres kwalifikacji 2024-01-20–2027-01-20 i 'policzone z rejestru referencji' – brak w cytowanych wpisach",
+      "Określenie realizacji dla spółdzielni jako 'Portal e-usług dla mieszkańców' – KB-108 mówi o 'portalu mieszkańca'"
      ]
     },
     {
@@ -2199,13 +2213,6 @@
      "id": "T-PL-107",
      "claims": [
       "Integracje z systemami dziedzinowymi testujemy na środowisku testowym zamawiającego — KB-054 states this only for the EZD integration, not for domain-system integrations in general"
-     ]
-    },
-    {
-     "id": "T-PL-179",
-     "claims": [
-      "Wymagana liczba realizacji: 1 ('4 z wymaganych 1') — nie występuje w cytowanych wpisach",
-      "Okres oceny 2024-01-20–2027-01-20 — daty nie występują w cytowanych wpisach"
      ]
     }
    ],

@@ -15,8 +15,8 @@
 - **What the copilot does.** It prepares that first pass: a list of requirements with an answer and a source for each, questions for the people who own the missing answers, a price built from past deals with the lowest acceptable price (the floor) next to it, a bid / no-bid suggestion with reasons, and a proposal draft that code checks before anyone reads it.
 - **Result on two test tenders** (one Polish, one English; the right answers were written down before the run):
   - found **174 of 177** requirements that can get an offer rejected;
-  - **0 of 198** answers said "we meet this" where the right answer was "no" or "ask an expert";
-  - a word-search checklist without AI found 133 and said "we meet this" wrongly 23 times.
+  - **0 of 198** answers said "we meet this" where the right answer was "no", "partly" or "ask an expert";
+  - a word-search checklist without AI found 133 and said "we meet this" 23 times where the right answer was "no", "partly" or "ask an expert".
 - **What it will not do.** Send, sign or submit anything; make up a price; give a discount below the floor; claim a certificate the company does not hold; use a client under NDA as a reference. A person decides whether to bid.
 - **Cost.** About **$2.30** of model cost per tender at API list prices (about 3 minutes). A cheaper model costs $0.20 but finds fewer requirements and sends about one answer in four to a person. The [calculator](https://barinov-web.github.io/presales-copilot/#/calculator) shows hours and cost with every assumption visible.
 - **Limits.** The tenders are synthetic, the test set is small, and both test tenders should be declined, so the bid / no-bid rule is not really tested yet. See [Limitations](#limitations--next-steps).
@@ -100,20 +100,20 @@ The two tenders hide planted traps of 26 kinds, each with a known right answer: 
 | | Copilot | Same pipeline on a cheaper model (Haiku 5.5) | Word-search checklist, no AI |
 | --- | ---: | ---: | ---: |
 | **Requirements that can get an offer rejected, found** | **174 of 177 (98.3%)**<br/><sub>95% interval 95–99%</sub> | 170 of 177 | 133 of 177 (75%) |
-| **Says "meets" (or "partly") where the key says "does not meet" or "ask an expert"** | **0** of 198 | 0 of 194 | 23 of 137 |
+| **Says "meets" where the key says "does not meet", "partly" or "ask an expert"** (or "partly" where it says "does not meet") | **0** of 198 | 0 of 194 | 23 of 137 |
 | Answer status equals the key (strict) | 184 of 198 (92.9%)<br/><sub>95% interval 88–96%</sub> | 164 of 194 | 88 of 137 |
 | Status the key also accepts (lenient) | 192 of 198 (97.0%)<br/><sub>95% interval 94–99%</sub> | 174 of 194 (89.7%)<br/><sub>95% interval 85–93%</sub> | 89 of 137 |
 | Answers sent to a person (expert question) | 45 of 327 (14%) | 83 of 361 (23%) | 39 of 224 |
-| Every sentence backed by the cited entries (judge) | 155 of 162 (95.7%) | not judged | not judged |
+| Every sentence backed by the cited entries (judge) | 154 of 162 (95.1%) | not judged | not judged |
 | Trap checks passed | 49 of 53 | 49 of 53 | — |
 | Model cost per tender at API list prices | **$2.32** · 2.9 min | $0.20 | $0 |
 
 How to read it:
 
 - **The checklist** takes every sentence with "must", "shall", "musi", "Wykonawca zapewni"… as a requirement and answers "meets" when the best-matching knowledge-base entry scores above a threshold (set on the calibration tenders), otherwise "ask a person". It cannot say "does not meet", "partly" or "bid-team task", so its answer rows are weak by design and scored only on what it found. The fair comparison is the first row: finding the requirements.
-- **The cheaper model** costs about 11 times less. It found 4 fewer requirements, was right less often (the lenient intervals do not overlap), sent almost one answer in four to a person instead of one in seven, and invented one more call field. It also made no "meets" overclaim. Each model ran once.
+- **The cheaper model** costs about 12 times less. It found 4 fewer requirements, was right less often (the lenient intervals do not overlap), sent almost one answer in four to a person instead of one in seven, and invented one more call field. It also made no "meets" overclaim. Each model ran once.
 - **Cost.** $2.32 is the tokens of the saved calls times the list prices (checked 14.12.2026). The Claude command-line tool that ran the test reported $3.39, because it also counts its prompt-cache writes. The time is the wall time on a laptop with four parallel requests.
-- **The judge** found a sentence the cited entry does not support in 7 of 162 answers. Two are the experience lines written by code ("4 of the required 1 projects in the period …"): the count and the period come from the tender and the register, not from the cited entry, so the judge is strict there. Five are model sentences that go a step beyond the entry, for example a hand-over window of 06:00–22:00 where the entry only says "during the client's configured working hours". The key accepts the status of all seven; the extra sentence is for the person who reviews the draft, and it is why every answer shows its source.
+- **The judge** found a sentence the cited entry does not support in 8 of 162 answers. Three are the experience lines written by code ("Warunek spełniony: liczba kwalifikujących się realizacji 3 (wymagane: 3) …", condition met: 3 qualifying projects, 3 required): the period and the count come from the tender and the reference register, not from the cited entry, so the judge is strict there. Five are model sentences that go a step beyond the entry, for example a hand-over window of 06:00–22:00 where the entry only says "during the client's configured working hours". Six of the eight are on requirements in the key, and the key accepts their status; the other two are on items the key does not list. The extra sentence is for the person who reviews the draft, and it is why every answer shows its source. The judge is a model too: each time the code-written experience lines were reworded it was run again on those answers, and its count moved between 7 and 9; the latest run is reported.
 - **Bid / no-bid.** Both test tenders and both calibration tenders should be declined according to the key, and the copilot said NO-GO for all four. A rule that always says NO-GO would score the same, so this is not evidence that the rule works; tenders that should be bid are the first next step.
 
 **Calls** (5 test calls, 10 fields each): 47 of 50 fields have the right status (said, not said, unclear), checked by code; 37 of 38 filled values match the key (judge); 1 field was filled although the buyer did not say it (C06, "pain").
@@ -138,7 +138,7 @@ These are known issues of version 1.0. They were not fixed and re-run on the sam
 
 **Changed after the test run.** Five changes in code (none in the prompts, the model or the answer key). The saved model answers were run again through the changed code, with no new model calls:
 
-1. Experience conditions (code, after the test run): a condition whose sentence gives no period was counted with a zero-year window, so two Polish reference questions came out 'not met'. Code now uses the usual 3-year period for services and also checks that each project has what the sentence names (EZD, login.gov.pl, ePUAP, a public-sector client). Without this the Polish test tender scores 105/114 strict instead of 107/114.
+1. Experience conditions (code, after the test run): a condition whose sentence gives no period was counted with a zero-year window, so two Polish reference questions came out 'not met'. Code now uses the usual 3-year period for services and also checks that each project has what the sentence names (EZD, login.gov.pl, ePUAP, a public-sector client). Without this the Polish test tender scores 105/114 strict instead of 107/114, and has 4 knock-outs instead of 2 (still NO-GO).
 2. Delivery time (code, after the test run): a deadline written in weeks ('within 8 weeks of signature') was left without a number, so the unrealistic-deadline check did not run. Code now converts weeks and days to months. Without this 48 of 53 trap checks pass instead of 49.
 3. Gate (code, after the test run): a 'condition not met' answer counted from the reference register cites nothing when no project qualifies, and the gate read that as an answer without evidence. Such answers are now exempt from that one check; without this the Polish draft was blocked. No score changes.
 4. Go/no-go (code, after the test run): a requirement of unclear force ('is it required or only scored?') that we do not meet became a knock-out; it is now a question for the buyer. Each knock-out is also marked as either 'cannot be fixed before the deadline' (certificates, experience, budget) or 'a gap a person may close at a cost'. The English tender goes from 7 to 5 knock-outs and stays NO-GO; no score changes.

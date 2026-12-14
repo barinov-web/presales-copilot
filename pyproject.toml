@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "presales-copilot"
 version = "1.0.0"
-description = "From a tender document to a checked bid draft: every requirement found, answers only from the company's knowledge base with sources, prices only from past deals, go/no-go as a checklist, and a person decides."
+description = "From a tender document to a checked bid draft: requirements with their source lines, answers only from the company's knowledge base with sources, prices only from past deals, go/no-go by rules, and a person decides."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

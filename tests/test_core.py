@@ -233,11 +233,11 @@ def test_reference_condition_decides_status_and_text_by_code():
            "citations": [], "expert_question": "", "owner": "Bid Manager", "reference_check": rc}
     out = apply_rules({"id": "X-003"}, ans, kb, refs, "pl")
     assert out["status"] == "partial"  # one of two: the model's "comply" is overruled
-    assert out["answer"].startswith("Warunek niespełniony: mamy 1 z wymaganych 2")
+    assert out["answer"].startswith("Warunek niespełniony: liczba kwalifikujących się realizacji 1 (wymagane: 2)")
     assert "Portal dla miasta" in out["answer"]
     assert [c["kb_id"] for c in out["citations"]] == ["KB-1"]
     out = apply_rules({"id": "X-004"}, dict(ans, reference_check=dict(rc, min_count=1)), kb, refs, "en")
-    assert out["status"] == "comply" and out["answer"].startswith("Condition met: 1 of the 1 required")
+    assert out["status"] == "comply" and out["answer"].startswith("Condition met: qualifying projects 1 (required: 1)")
 
 
 def test_a_requirement_split_into_two_pieces_counts_as_found():

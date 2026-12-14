@@ -1,6 +1,6 @@
 {
  "reviewed": "2026-12-14",
- "reviewer": "independent agent (Claude Sonnet 5.5), no access to the tool's answers",
+ "reviewer": "a separate Claude Sonnet 5.5 session (a model, not a human), no access to the tool's answers",
  "items": [
   {
    "doc": "T-EN",

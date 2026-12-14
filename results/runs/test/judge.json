@@ -146,7 +146,7 @@
     "id": "T-EN-053",
     "supported": false,
     "unsupported_claims": [
-     "Reference period 2024-01-18 to 2027-01-18 (submission deadline date not stated in cited entry or requirement)"
+     "Qualifying period 2024-01-18 to 2027-01-18 (the dates and the submission deadline are not in the cited entry)"
     ],
     "addresses_requirement": true
    },
@@ -416,7 +416,7 @@
     "id": "T-PL-010",
     "supported": false,
     "unsupported_claims": [
-     "Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 tylko wymienia obecnych podprocesorów i nie wspomina o rejestrze"
+     "Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 wymienia podprzetwarzających, ale nie wspomina o rejestrze"
     ],
     "addresses_requirement": true
    },
@@ -440,14 +440,20 @@
    },
    "T-PL-016": {
     "id": "T-PL-016",
-    "supported": true,
-    "unsupported_claims": [],
+    "supported": false,
+    "unsupported_claims": [
+     "Okres kwalifikacji 2024-01-20–2027-01-20 i 'policzone z rejestru referencji' – brak w cytowanych wpisach",
+     "Określenie realizacji dla spółdzielni jako 'Portal e-usług dla mieszkańców' – KB-108 mówi o 'portalu mieszkańca'"
+    ],
     "addresses_requirement": true
    },
    "T-PL-017": {
     "id": "T-PL-017",
-    "supported": true,
-    "unsupported_claims": [],
+    "supported": false,
+    "unsupported_claims": [
+     "Okres kwalifikacji 2024-01-20–2027-01-20 i 'policzone z rejestru referencji' – brak w cytowanych wpisach",
+     "Określenie realizacji dla spółdzielni jako 'Portal e-usług dla mieszkańców' – KB-108 mówi o 'portalu mieszkańca'"
+    ],
     "addresses_requirement": true
    },
    "T-PL-018": {
@@ -984,11 +990,8 @@
    },
    "T-PL-179": {
     "id": "T-PL-179",
-    "supported": false,
-    "unsupported_claims": [
-     "Wymagana liczba realizacji: 1 ('4 z wymaganych 1') — nie występuje w cytowanych wpisach",
-     "Okres oceny 2024-01-20–2027-01-20 — daty nie występują w cytowanych wpisach"
-    ],
+    "supported": true,
+    "unsupported_claims": [],
     "addresses_requirement": true
    }
   }
