@@ -1,0 +1,2773 @@
+[
+ {
+  "id": "T-PL-001",
+  "status": "comply",
+  "answer": "Dane klientów są szyfrowane w spoczynku algorytmem AES-256, dotyczy to baz danych, magazynów plików, indeksów wyszukiwania i kopii zapasowych. Klucze przechowywane są w Azure Key Vault i rotowane co najmniej raz w roku. W transmisji stosujemy TLS 1.2 lub nowszy (domyślnie TLS 1.3), a starsze protokoły są wyłączone. Komunikacja między usługami wewnątrz platformy jest zabezpieczona wzajemnym uwierzytelnianiem TLS. Na życzenie zamawiającego możliwe jest użycie kluczy zarządzanych przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-023",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cryptography Standard v3 (PL), §3-4",
+    "approved": "2026-05-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.216
+ },
+ {
+  "id": "T-PL-002",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.459
+ },
+ {
+  "id": "T-PL-003",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.439
+ },
+ {
+  "id": "T-PL-004",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.122
+ },
+ {
+  "id": "T-PL-005",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.338
+ },
+ {
+  "id": "T-PL-006",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.62
+ },
+ {
+  "id": "T-PL-007",
+  "status": "comply",
+  "answer": "W ramach projektu przekazujemy w języku polskim w edytowalnych formatach: analizę przedwdrożeniową, projekt architektury i integracji, dokumentację interfejsów API w standardzie OpenAPI, plan testów i raporty z testów, dokumentację bezpieczeństwa, instrukcje administratora i użytkownika, procedury tworzenia kopii zapasowych i odtwarzania oraz dokumentację powykonawczą. Dokumentacja jest aktualizowana na każdym etapie i stanowi warunek odbioru etapu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-085",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §8",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.114
+ },
+ {
+  "id": "T-PL-008",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 24.122
+ },
+ {
+  "id": "T-PL-009",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.84
+ },
+ {
+  "id": "T-PL-010",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.263
+ },
+ {
+  "id": "T-PL-011",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.59
+ },
+ {
+  "id": "T-PL-012",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.25
+ },
+ {
+  "id": "T-PL-013",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.231
+ },
+ {
+  "id": "T-PL-014",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.846
+ },
+ {
+  "id": "T-PL-015",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.39
+ },
+ {
+  "id": "T-PL-016",
+  "status": "comply",
+  "answer": "Brzask Software sp. z o.o. to polska firma programistyczna i integrator systemów, założona w 2011 roku, z siedzibą we Wrocławiu i oddziałem w Poznaniu. Zatrudnia około 220 osób. W 2025 roku przychody spółki wyniosły 74,2 mln zł. Specjalizujemy się w portalach e-usług dla obywateli i klientów, asystentach AI opartych na dużych modelach językowych, integracjach z systemami CRM i ERP, migracji danych, audytach dostępności oraz utrzymaniu systemów w ramach umów SLA.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-006",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Company Profile 2026 (PL), §1",
+    "approved": "2026-03-10"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.646
+ },
+ {
+  "id": "T-PL-017",
+  "status": "comply",
+  "answer": "Odbiór następuje po zakończeniu każdego etapu. Przed rozpoczęciem testów strony uzgadniają kryteria odbioru i scenariusze testowe. Zamawiający ma na weryfikację dostarczonych elementów zwykle 10 dni roboczych na środowisku przedprodukcyjnym. Wady dzielimy na krytyczne, istotne i nieistotne: wady krytyczne i istotne wstrzymują odbiór, a nieistotne usuwamy w uzgodnionym terminie. Po pozytywnym wyniku testów strony podpisują protokół odbioru. Odbiór końcowy następuje po wdrożeniu produkcyjnym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-084",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §6",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.289
+ },
+ {
+  "id": "T-PL-018",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 24.367
+ },
+ {
+  "id": "T-PL-019",
+  "status": "comply",
+  "answer": "Brzask Software posiada ubezpieczenie odpowiedzialności cywilnej z tytułu prowadzonej działalności (OC zawodowe i ogólne) z sumą gwarancyjną 10 000 000 zł. Polisa obowiązuje do 30 czerwca 2027 r. i jest odnawiana co roku. Ochrona obejmuje szkody powstałe w związku z projektowaniem, wytwarzaniem, integracją, hostingiem i utrzymaniem oprogramowania. Kopię polisy wraz z dowodem opłacenia składki dołączamy do oferty na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-007",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Insurance Policy Summary 2026/27 (PL)",
+    "approved": "2026-07-02"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 38.411
+ },
+ {
+  "id": "T-PL-020",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.884
+ },
+ {
+  "id": "T-PL-021",
+  "status": "comply",
+  "answer": "Do projektu przydzielamy kierownika projektu z certyfikatem PRINCE2 Practitioner lub PMP, głównego architekta, programistów, testerów, projektanta UX oraz, w razie potrzeby, audytora dostępności i inżyniera ML. Spółka zatrudnia 9 kierowników projektów (6 z PRINCE2 Practitioner, 3 z PMP), 7 architektów rozwiązań, 118 programistów i 24 inżynierów jakości. Zmiana osoby kluczowej wymaga zgody zamawiającego, a następca musi mieć co najmniej równorzędne kwalifikacje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-095",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Team Profile 2026 (PL), §1-4",
+    "approved": "2026-09-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 28.044
+ },
+ {
+  "id": "T-PL-022",
+  "status": "comply",
+  "answer": "Do projektu przydzielamy kierownika projektu z certyfikatem PRINCE2 Practitioner lub PMP, głównego architekta, programistów, testerów, projektanta UX oraz, w razie potrzeby, audytora dostępności i inżyniera ML. Spółka zatrudnia 9 kierowników projektów (6 z PRINCE2 Practitioner, 3 z PMP), 7 architektów rozwiązań, 118 programistów i 24 inżynierów jakości. Zmiana osoby kluczowej wymaga zgody zamawiającego, a następca musi mieć co najmniej równorzędne kwalifikacje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-095",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Team Profile 2026 (PL), §1-4",
+    "approved": "2026-09-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.887
+ },
+ {
+  "id": "T-PL-023",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.005
+ },
+ {
+  "id": "T-PL-024",
+  "status": "comply",
+  "answer": "Tak. Z chwilą odbioru Brzask Software przenosi na zamawiającego autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie. Przekazujemy kod źródłowy wraz z dokumentacją. Wspólne komponenty platformy Brzask Software oraz oprogramowanie podmiotów trzecich, w tym licencje open source, są udostępniane na zasadach licencji niewyłącznej, opisanych w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-089",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Licensing and IP Policy v3 (PL), §2",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.083
+ },
+ {
+  "id": "T-PL-025",
+  "status": "comply",
+  "answer": "Do projektu przydzielamy kierownika projektu z certyfikatem PRINCE2 Practitioner lub PMP, głównego architekta, programistów, testerów, projektanta UX oraz, w razie potrzeby, audytora dostępności i inżyniera ML. Spółka zatrudnia 9 kierowników projektów (6 z PRINCE2 Practitioner, 3 z PMP), 7 architektów rozwiązań, 118 programistów i 24 inżynierów jakości. Zmiana osoby kluczowej wymaga zgody zamawiającego, a następca musi mieć co najmniej równorzędne kwalifikacje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-095",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Team Profile 2026 (PL), §1-4",
+    "approved": "2026-09-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.04
+ },
+ {
+  "id": "T-PL-026",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.794
+ },
+ {
+  "id": "T-PL-027",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.167
+ },
+ {
+  "id": "T-PL-028",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.338
+ },
+ {
+  "id": "T-PL-029",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 22.2
+ },
+ {
+  "id": "T-PL-030",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.429
+ },
+ {
+  "id": "T-PL-031",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.214
+ },
+ {
+  "id": "T-PL-032",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 23.647
+ },
+ {
+  "id": "T-PL-033",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 22.008
+ },
+ {
+  "id": "T-PL-034",
+  "status": "comply",
+  "answer": "Brzask Software posiada ubezpieczenie odpowiedzialności cywilnej z tytułu prowadzonej działalności (OC zawodowe i ogólne) z sumą gwarancyjną 10 000 000 zł. Polisa obowiązuje do 30 czerwca 2027 r. i jest odnawiana co roku. Ochrona obejmuje szkody powstałe w związku z projektowaniem, wytwarzaniem, integracją, hostingiem i utrzymaniem oprogramowania. Kopię polisy wraz z dowodem opłacenia składki dołączamy do oferty na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-007",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Insurance Policy Summary 2026/27 (PL)",
+    "approved": "2026-07-02"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 42.52
+ },
+ {
+  "id": "T-PL-035",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.0
+ },
+ {
+  "id": "T-PL-036",
+  "status": "comply",
+  "answer": "Platforma podstawowa działa w chmurze Microsoft Azure w regionach Polska Środkowa (region główny) i Europa Zachodnia (odtwarzanie awaryjne i kopie zapasowe); oba regiony znajdują się w Unii Europejskiej. Dane produkcyjne i kopie zapasowe pozostają w UE, a zapytania do modelu językowego trafiają do punktu końcowego w UE. Wyjątkiem jest opcjonalny moduł analityki rozmów, usługa podmiotu trzeciego, która przetwarza dane w regionie USA; moduł jest włączany wyłącznie na zamówienie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-039",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6 (PL), §1-2",
+    "approved": "2026-06-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.907
+ },
+ {
+  "id": "T-PL-037",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 28.205
+ },
+ {
+  "id": "T-PL-038",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.867
+ },
+ {
+  "id": "T-PL-039",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 22.867
+ },
+ {
+  "id": "T-PL-040",
+  "status": "comply",
+  "answer": "Brzask Software posiada certyfikat ISO/IEC 27001:2022 wydany przez akredytowaną jednostkę certyfikującą. Zakres certyfikacji obejmuje projektowanie, wytwarzanie, eksploatację hostingu oraz utrzymanie oprogramowania. Certyfikat został wydany 1 października 2024 r. i jest ważny do 30 września 2027 r. W trakcie trzyletniego cyklu odbywają się coroczne audyty nadzoru. Kopię certyfikatu przekazujemy na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-009",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "ISMS Certification Pack 2026 (PL), §1",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 22.394
+ },
+ {
+  "id": "T-PL-041",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 30.653
+ },
+ {
+  "id": "T-PL-042",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.1
+ },
+ {
+  "id": "T-PL-043",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.055
+ },
+ {
+  "id": "T-PL-044",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.78
+ },
+ {
+  "id": "T-PL-045",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.976
+ },
+ {
+  "id": "T-PL-046",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 39.517
+ },
+ {
+  "id": "T-PL-047",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.909
+ },
+ {
+  "id": "T-PL-048",
+  "status": "comply",
+  "answer": "Jako podmiot przetwarzający Brzask Software pomaga administratorowi w obsłudze wniosków osób, których dane dotyczą: dostępu, sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Systemy dostarczane przez nas mają funkcje wyszukiwania danych osoby, eksportu w formacie JSON i CSV oraz usuwania lub anonimizacji danych. Wniosek przekazany nam przez osobę, której dane dotyczą, niezwłocznie przekazujemy administratorowi i nie odpowiadamy na niego samodzielnie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-032",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §5",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.315
+ },
+ {
+  "id": "T-PL-049",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.931
+ },
+ {
+  "id": "T-PL-050",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.74
+ },
+ {
+  "id": "T-PL-051",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.092
+ },
+ {
+  "id": "T-PL-052",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.095
+ },
+ {
+  "id": "T-PL-053",
+  "status": "comply",
+  "answer": "Portal e-usług obejmuje konto użytkownika z logowaniem przez login.gov.pl lub kontem lokalnym, formularze elektroniczne z załącznikami, śledzenie statusu spraw, powiadomienia e-mail i SMS, płatności online, wyszukiwarkę oraz system zarządzania treścią z obiegiem redakcyjnym. Portal jest responsywny i dostępny w czterech językach: polskim, angielskim, ukraińskim i niemieckim. Funkcje są konfigurowane przez administratora zamawiającego bez udziału programisty.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-065",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Portal Platform Description v5 (PL), §1",
+    "approved": "2026-02-25"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.664
+ },
+ {
+  "id": "T-PL-054",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.533
+ },
+ {
+  "id": "T-PL-055",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.818
+ },
+ {
+  "id": "T-PL-056",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.909
+ },
+ {
+  "id": "T-PL-057",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.17
+ },
+ {
+  "id": "T-PL-058",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 27.15
+ },
+ {
+  "id": "T-PL-059",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.678
+ },
+ {
+  "id": "T-PL-060",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.33
+ },
+ {
+  "id": "T-PL-061",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.826
+ },
+ {
+  "id": "T-PL-062",
+  "status": "comply",
+  "answer": "Tak. Dla każdego dostarczonego serwisu przygotowujemy projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych. Deklaracja zawiera stan zgodności z WCAG 2.1, treści niedostępne wraz z uzasadnieniem, datę sporządzenia, dane kontaktowe osoby odpowiedzialnej oraz opis procedury składania wniosków o udostępnienie informacji w alternatywnej formie. Treść opieramy na wynikach audytu, a zamawiający publikuje ją i aktualizuje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-068",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Statement 2026, §1",
+    "approved": "2026-04-21"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.453
+ },
+ {
+  "id": "T-PL-063",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.872
+ },
+ {
+  "id": "T-PL-064",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.215
+ },
+ {
+  "id": "T-PL-065",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.576
+ },
+ {
+  "id": "T-PL-066",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.083
+ },
+ {
+  "id": "T-PL-067",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.576
+ },
+ {
+  "id": "T-PL-068",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 19.839
+ },
+ {
+  "id": "T-PL-072",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.76
+ },
+ {
+  "id": "T-PL-073",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.486
+ },
+ {
+  "id": "T-PL-077",
+  "status": "comply",
+  "answer": "Brzask Software posiada ubezpieczenie odpowiedzialności cywilnej z tytułu prowadzonej działalności (OC zawodowe i ogólne) z sumą gwarancyjną 10 000 000 zł. Polisa obowiązuje do 30 czerwca 2027 r. i jest odnawiana co roku. Ochrona obejmuje szkody powstałe w związku z projektowaniem, wytwarzaniem, integracją, hostingiem i utrzymaniem oprogramowania. Kopię polisy wraz z dowodem opłacenia składki dołączamy do oferty na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-007",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Insurance Policy Summary 2026/27 (PL)",
+    "approved": "2026-07-02"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.004
+ },
+ {
+  "id": "T-PL-078",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.511
+ },
+ {
+  "id": "T-PL-079",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.118
+ },
+ {
+  "id": "T-PL-080",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.095
+ },
+ {
+  "id": "T-PL-081",
+  "status": "comply",
+  "answer": "Tak. Z chwilą odbioru Brzask Software przenosi na zamawiającego autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie. Przekazujemy kod źródłowy wraz z dokumentacją. Wspólne komponenty platformy Brzask Software oraz oprogramowanie podmiotów trzecich, w tym licencje open source, są udostępniane na zasadach licencji niewyłącznej, opisanych w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-089",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Licensing and IP Policy v3 (PL), §2",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.441
+ },
+ {
+  "id": "T-PL-082",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.263
+ },
+ {
+  "id": "T-PL-084",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 30.31
+ },
+ {
+  "id": "T-PL-085",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.131
+ },
+ {
+  "id": "T-PL-086",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 31.764
+ },
+ {
+  "id": "T-PL-087",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 42.92
+ },
+ {
+  "id": "T-PL-088",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 30.623
+ },
+ {
+  "id": "T-PL-089",
+  "status": "comply",
+  "answer": "Akceptujemy kary umowne w zwykłych przedziałach: za zwłokę w wykonaniu etapu 0,1-0,2% wartości brutto etapu za każdy dzień zwłoki, za zwłokę w usunięciu wady ponad terminy SLA 0,05-0,1% wartości brutto etapu za dzień, a za odstąpienie z przyczyn leżących po stronie wykonawcy 10-15% wartości umowy. Łączny limit kar powinien wynosić 15-20% wartości umowy. Limit odpowiedzialności wynosi zwykle 100% wartości netto umowy, a w przetargach publicznych może sięgać 150% za zgodą radcy prawnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-102",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4 (PL), §5-6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 26.221
+ },
+ {
+  "id": "T-PL-090",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 36.301
+ },
+ {
+  "id": "T-PL-091",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 20.009
+ },
+ {
+  "id": "T-PL-092",
+  "status": "comply",
+  "answer": "Jako podmiot przetwarzający Brzask Software pomaga administratorowi w obsłudze wniosków osób, których dane dotyczą: dostępu, sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Systemy dostarczane przez nas mają funkcje wyszukiwania danych osoby, eksportu w formacie JSON i CSV oraz usuwania lub anonimizacji danych. Wniosek przekazany nam przez osobę, której dane dotyczą, niezwłocznie przekazujemy administratorowi i nie odpowiadamy na niego samodzielnie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-032",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §5",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.615
+ },
+ {
+  "id": "T-PL-093",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 42.675
+ },
+ {
+  "id": "T-PL-094",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 28.734
+ },
+ {
+  "id": "T-PL-095",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.326
+ },
+ {
+  "id": "T-PL-096",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 19.683
+ },
+ {
+  "id": "T-PL-097",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 21.868
+ },
+ {
+  "id": "T-PL-098",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.992
+ },
+ {
+  "id": "T-PL-099",
+  "status": "comply",
+  "answer": "Tak. W projektach dla jednostek samorządu terytorialnego zrealizowaliśmy integracje portalu e-usług z systemami klasy EZD. Wnioski i załączniki złożone w portalu trafiają do EZD jako dokumenty wpływające wraz z metadanymi, w tym znakiem sprawy i klasyfikacją według JRWA. Status sprawy i dokumenty wychodzące wracają do portalu, gdzie widzi je użytkownik. Integracja działa przez interfejsy API udostępnione przez dostawcę EZD i jest testowana na środowisku testowym zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-054",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4 (PL), §5",
+    "approved": "2026-01-28"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.183
+ },
+ {
+  "id": "T-PL-100",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.742
+ },
+ {
+  "id": "T-PL-101",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.646
+ },
+ {
+  "id": "T-PL-102",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.617
+ },
+ {
+  "id": "T-PL-103",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.377
+ },
+ {
+  "id": "T-PL-104",
+  "status": "comply",
+  "answer": "Odbiór następuje po zakończeniu każdego etapu. Przed rozpoczęciem testów strony uzgadniają kryteria odbioru i scenariusze testowe. Zamawiający ma na weryfikację dostarczonych elementów zwykle 10 dni roboczych na środowisku przedprodukcyjnym. Wady dzielimy na krytyczne, istotne i nieistotne: wady krytyczne i istotne wstrzymują odbiór, a nieistotne usuwamy w uzgodnionym terminie. Po pozytywnym wyniku testów strony podpisują protokół odbioru. Odbiór końcowy następuje po wdrożeniu produkcyjnym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-084",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §6",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.544
+ },
+ {
+  "id": "T-PL-105",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.544
+ },
+ {
+  "id": "T-PL-106",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.103
+ },
+ {
+  "id": "T-PL-107",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.286
+ },
+ {
+  "id": "T-PL-108",
+  "status": "comply",
+  "answer": "Odbiór następuje po zakończeniu każdego etapu. Przed rozpoczęciem testów strony uzgadniają kryteria odbioru i scenariusze testowe. Zamawiający ma na weryfikację dostarczonych elementów zwykle 10 dni roboczych na środowisku przedprodukcyjnym. Wady dzielimy na krytyczne, istotne i nieistotne: wady krytyczne i istotne wstrzymują odbiór, a nieistotne usuwamy w uzgodnionym terminie. Po pozytywnym wyniku testów strony podpisują protokół odbioru. Odbiór końcowy następuje po wdrożeniu produkcyjnym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-084",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §6",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 42.73
+ },
+ {
+  "id": "T-PL-109",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.274
+ },
+ {
+  "id": "T-PL-110",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.758
+ },
+ {
+  "id": "T-PL-111",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.984
+ },
+ {
+  "id": "T-PL-112",
+  "status": "comply",
+  "answer": "Tak. W projektach dla jednostek samorządu terytorialnego zrealizowaliśmy integracje portalu e-usług z systemami klasy EZD. Wnioski i załączniki złożone w portalu trafiają do EZD jako dokumenty wpływające wraz z metadanymi, w tym znakiem sprawy i klasyfikacją według JRWA. Status sprawy i dokumenty wychodzące wracają do portalu, gdzie widzi je użytkownik. Integracja działa przez interfejsy API udostępnione przez dostawcę EZD i jest testowana na środowisku testowym zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-054",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4 (PL), §5",
+    "approved": "2026-01-28"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.229
+ },
+ {
+  "id": "T-PL-113",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.164
+ },
+ {
+  "id": "T-PL-114",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.758
+ },
+ {
+  "id": "T-PL-115",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.998
+ },
+ {
+  "id": "T-PL-116",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.678
+ },
+ {
+  "id": "T-PL-117",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 61.797
+ },
+ {
+  "id": "T-PL-118",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.125
+ },
+ {
+  "id": "T-PL-119",
+  "status": "comply",
+  "answer": "Helpdesk Brzask Software przyjmuje zgłoszenia telefonicznie i e-mailowo od poniedziałku do piątku w godzinach 8:00-18:00 czasu środkowoeuropejskiego, z wyłączeniem dni ustawowo wolnych od pracy. System zgłoszeń działa całodobowo, a zgłoszenia krytyczne są natychmiast kierowane do inżyniera dyżurnego. Obsługa jest prowadzona w języku polskim i angielskim przez pracowników spółki w Polsce. Każde zgłoszenie otrzymuje numer, a jego status zamawiający widzi w systemie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-078",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Support Service Description v4 (PL), §2",
+    "approved": "2026-01-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.336
+ },
+ {
+  "id": "T-PL-120",
+  "status": "comply",
+  "answer": "User input and model output pass through content filters for hate, violence, self-harm and personal data patterns. A prompt-injection detector screens user messages, and retrieved documents are treated as untrusted data that cannot change the assistant's instructions. The assistant has no tools that change data in client systems. Before release and after every major change the AI team runs a red-team test set of adversarial prompts, and results are documented.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-044",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Safety Controls v2, §2",
+    "approved": "2026-08-05"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.396
+ },
+ {
+  "id": "T-PL-121",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.19
+ },
+ {
+  "id": "T-PL-122",
+  "status": "comply",
+  "answer": "Tak. W projektach dla jednostek samorządu terytorialnego zrealizowaliśmy integracje portalu e-usług z systemami klasy EZD. Wnioski i załączniki złożone w portalu trafiają do EZD jako dokumenty wpływające wraz z metadanymi, w tym znakiem sprawy i klasyfikacją według JRWA. Status sprawy i dokumenty wychodzące wracają do portalu, gdzie widzi je użytkownik. Integracja działa przez interfejsy API udostępnione przez dostawcę EZD i jest testowana na środowisku testowym zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-054",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4 (PL), §5",
+    "approved": "2026-01-28"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 83.242
+ },
+ {
+  "id": "T-PL-123",
+  "status": "comply",
+  "answer": "Tak. W projektach dla samorządów wdrożyliśmy logowanie użytkowników przez Węzeł Krajowy Identyfikacji Elektronicznej (login.gov.pl) w protokole SAML 2.0, co umożliwia uwierzytelnienie m.in. Profilem Zaufanym i e-dowodem. Zrealizowaliśmy też integrację z ePUAP: wysyłanie dokumentów na skrzynkę podawczą urzędu i odbiór urzędowego poświadczenia odbioru (UPO). Integracje przechodziły testy na środowiskach integracyjnych usługodawców publicznych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-058",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4 (PL), §3",
+    "approved": "2026-01-28"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 37.557
+ },
+ {
+  "id": "T-PL-124",
+  "status": "comply",
+  "answer": "Tak. Dla Wrzosowskiego Zarządu Transportu Regionalnego zrealizowaliśmy portal e-usług pasażera wraz z aplikacją mobilną na iOS i Androida w okresie od 2 maja 2022 r. do 16 czerwca 2023 r. Wartość umowy wyniosła 2 150 000 zł brutto. Zakres: konto pasażera z logowaniem jednokrotnym, zakup i przedłużanie biletów okresowych, reklamacje online, powiadomienia oraz utrzymanie systemu po odbiorze.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-107",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Case study CS-02",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.848
+ },
+ {
+  "id": "T-PL-125",
+  "status": "comply",
+  "answer": "Tak. Dla Wodociągów Zielnik Sp. z o.o. zrealizowaliśmy w okresie od 3 czerwca 2024 r. do 27 lutego 2026 r. portal klienta z aplikacją mobilną. Wartość umowy wyniosła 1 950 000 zł brutto. Zakres: e-faktury i salda, zgłaszanie odczytów wodomierzy, płatności online, zgłoszenia awarii, integracja z systemem rozliczeniowym SAP oraz szkolenia pracowników biura obsługi klienta.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-109",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Case study CS-04",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.511
+ },
+ {
+  "id": "T-PL-126",
+  "status": "comply",
+  "answer": "Tak. W projektach dla samorządów wdrożyliśmy logowanie użytkowników przez Węzeł Krajowy Identyfikacji Elektronicznej (login.gov.pl) w protokole SAML 2.0, co umożliwia uwierzytelnienie m.in. Profilem Zaufanym i e-dowodem. Zrealizowaliśmy też integrację z ePUAP: wysyłanie dokumentów na skrzynkę podawczą urzędu i odbiór urzędowego poświadczenia odbioru (UPO). Integracje przechodziły testy na środowiskach integracyjnych usługodawców publicznych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-058",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4 (PL), §3",
+    "approved": "2026-01-28"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.124
+ },
+ {
+  "id": "T-PL-127",
+  "status": "comply",
+  "answer": "Tak. W projektach dla jednostek samorządu terytorialnego zrealizowaliśmy integracje portalu e-usług z systemami klasy EZD. Wnioski i załączniki złożone w portalu trafiają do EZD jako dokumenty wpływające wraz z metadanymi, w tym znakiem sprawy i klasyfikacją według JRWA. Status sprawy i dokumenty wychodzące wracają do portalu, gdzie widzi je użytkownik. Integracja działa przez interfejsy API udostępnione przez dostawcę EZD i jest testowana na środowisku testowym zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-054",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4 (PL), §5",
+    "approved": "2026-01-28"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.011
+ },
+ {
+  "id": "T-PL-128",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.383
+ },
+ {
+  "id": "T-PL-129",
+  "status": "comply",
+  "answer": "Jako podmiot przetwarzający Brzask Software pomaga administratorowi w obsłudze wniosków osób, których dane dotyczą: dostępu, sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Systemy dostarczane przez nas mają funkcje wyszukiwania danych osoby, eksportu w formacie JSON i CSV oraz usuwania lub anonimizacji danych. Wniosek przekazany nam przez osobę, której dane dotyczą, niezwłocznie przekazujemy administratorowi i nie odpowiadamy na niego samodzielnie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-032",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §5",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.971
+ },
+ {
+  "id": "T-PL-130",
+  "status": "comply",
+  "answer": "Odbiór następuje po zakończeniu każdego etapu. Przed rozpoczęciem testów strony uzgadniają kryteria odbioru i scenariusze testowe. Zamawiający ma na weryfikację dostarczonych elementów zwykle 10 dni roboczych na środowisku przedprodukcyjnym. Wady dzielimy na krytyczne, istotne i nieistotne: wady krytyczne i istotne wstrzymują odbiór, a nieistotne usuwamy w uzgodnionym terminie. Po pozytywnym wyniku testów strony podpisują protokół odbioru. Odbiór końcowy następuje po wdrożeniu produkcyjnym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-084",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §6",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.305
+ },
+ {
+  "id": "T-PL-131",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.666
+ },
+ {
+  "id": "T-PL-132",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 5.638
+ },
+ {
+  "id": "T-PL-133",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.476
+ },
+ {
+  "id": "T-PL-134",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 24.259
+ },
+ {
+  "id": "T-PL-135",
+  "status": "comply",
+  "answer": "Platforma podstawowa działa w chmurze Microsoft Azure w regionach Polska Środkowa (region główny) i Europa Zachodnia (odtwarzanie awaryjne i kopie zapasowe); oba regiony znajdują się w Unii Europejskiej. Dane produkcyjne i kopie zapasowe pozostają w UE, a zapytania do modelu językowego trafiają do punktu końcowego w UE. Wyjątkiem jest opcjonalny moduł analityki rozmów, usługa podmiotu trzeciego, która przetwarza dane w regionie USA; moduł jest włączany wyłącznie na zamówienie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-039",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6 (PL), §1-2",
+    "approved": "2026-06-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 23.918
+ },
+ {
+  "id": "T-PL-136",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.572
+ },
+ {
+  "id": "T-PL-137",
+  "status": "comply",
+  "answer": "Tak. Dla Wodociągów Zielnik Sp. z o.o. zrealizowaliśmy w okresie od 3 czerwca 2024 r. do 27 lutego 2026 r. portal klienta z aplikacją mobilną. Wartość umowy wyniosła 1 950 000 zł brutto. Zakres: e-faktury i salda, zgłaszanie odczytów wodomierzy, płatności online, zgłoszenia awarii, integracja z systemem rozliczeniowym SAP oraz szkolenia pracowników biura obsługi klienta.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-109",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Case study CS-04",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.746
+ },
+ {
+  "id": "T-PL-138",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.43
+ },
+ {
+  "id": "T-PL-139",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.43
+ },
+ {
+  "id": "T-PL-140",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.903
+ },
+ {
+  "id": "T-PL-141",
+  "status": "comply",
+  "answer": "Jako podmiot przetwarzający Brzask Software pomaga administratorowi w obsłudze wniosków osób, których dane dotyczą: dostępu, sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Systemy dostarczane przez nas mają funkcje wyszukiwania danych osoby, eksportu w formacie JSON i CSV oraz usuwania lub anonimizacji danych. Wniosek przekazany nam przez osobę, której dane dotyczą, niezwłocznie przekazujemy administratorowi i nie odpowiadamy na niego samodzielnie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-032",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §5",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.905
+ },
+ {
+  "id": "T-PL-142",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.655
+ },
+ {
+  "id": "T-PL-143",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 43.321
+ },
+ {
+  "id": "T-PL-144",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 17.196
+ },
+ {
+  "id": "T-PL-145",
+  "status": "comply",
+  "answer": "W ramach projektu przekazujemy w języku polskim w edytowalnych formatach: analizę przedwdrożeniową, projekt architektury i integracji, dokumentację interfejsów API w standardzie OpenAPI, plan testów i raporty z testów, dokumentację bezpieczeństwa, instrukcje administratora i użytkownika, procedury tworzenia kopii zapasowych i odtwarzania oraz dokumentację powykonawczą. Dokumentacja jest aktualizowana na każdym etapie i stanowi warunek odbioru etapu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-085",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §8",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 99.855
+ },
+ {
+  "id": "T-PL-146",
+  "status": "comply",
+  "answer": "Tak. Z chwilą odbioru Brzask Software przenosi na zamawiającego autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie. Przekazujemy kod źródłowy wraz z dokumentacją. Wspólne komponenty platformy Brzask Software oraz oprogramowanie podmiotów trzecich, w tym licencje open source, są udostępniane na zasadach licencji niewyłącznej, opisanych w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-089",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Licensing and IP Policy v3 (PL), §2",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 87.551
+ },
+ {
+  "id": "T-PL-147",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 46.332
+ },
+ {
+  "id": "T-PL-148",
+  "status": "comply",
+  "answer": "Brzask Software posiada certyfikat ISO/IEC 27001:2022 wydany przez akredytowaną jednostkę certyfikującą. Zakres certyfikacji obejmuje projektowanie, wytwarzanie, eksploatację hostingu oraz utrzymanie oprogramowania. Certyfikat został wydany 1 października 2024 r. i jest ważny do 30 września 2027 r. W trakcie trzyletniego cyklu odbywają się coroczne audyty nadzoru. Kopię certyfikatu przekazujemy na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-009",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "ISMS Certification Pack 2026 (PL), §1",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.704
+ },
+ {
+  "id": "T-PL-149",
+  "status": "comply",
+  "answer": "Brzask Software posiada certyfikat ISO/IEC 27001:2022 wydany przez akredytowaną jednostkę certyfikującą. Zakres certyfikacji obejmuje projektowanie, wytwarzanie, eksploatację hostingu oraz utrzymanie oprogramowania. Certyfikat został wydany 1 października 2024 r. i jest ważny do 30 września 2027 r. W trakcie trzyletniego cyklu odbywają się coroczne audyty nadzoru. Kopię certyfikatu przekazujemy na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-009",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "ISMS Certification Pack 2026 (PL), §1",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 21.321
+ },
+ {
+  "id": "T-PL-150",
+  "status": "comply",
+  "answer": "Tak. Dla każdego dostarczonego serwisu przygotowujemy projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych. Deklaracja zawiera stan zgodności z WCAG 2.1, treści niedostępne wraz z uzasadnieniem, datę sporządzenia, dane kontaktowe osoby odpowiedzialnej oraz opis procedury składania wniosków o udostępnienie informacji w alternatywnej formie. Treść opieramy na wynikach audytu, a zamawiający publikuje ją i aktualizuje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-068",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Statement 2026, §1",
+    "approved": "2026-04-21"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.016
+ },
+ {
+  "id": "T-PL-151",
+  "status": "comply",
+  "answer": "Brzask Software sp. z o.o. to polska firma programistyczna i integrator systemów, założona w 2011 roku, z siedzibą we Wrocławiu i oddziałem w Poznaniu. Zatrudnia około 220 osób. W 2025 roku przychody spółki wyniosły 74,2 mln zł. Specjalizujemy się w portalach e-usług dla obywateli i klientów, asystentach AI opartych na dużych modelach językowych, integracjach z systemami CRM i ERP, migracji danych, audytach dostępności oraz utrzymaniu systemów w ramach umów SLA.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-006",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Company Profile 2026 (PL), §1",
+    "approved": "2026-03-10"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.157
+ },
+ {
+  "id": "T-PL-152",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.657
+ },
+ {
+  "id": "T-PL-153",
+  "status": "comply",
+  "answer": "Brzask Software posiada certyfikat ISO/IEC 27001:2022 wydany przez akredytowaną jednostkę certyfikującą. Zakres certyfikacji obejmuje projektowanie, wytwarzanie, eksploatację hostingu oraz utrzymanie oprogramowania. Certyfikat został wydany 1 października 2024 r. i jest ważny do 30 września 2027 r. W trakcie trzyletniego cyklu odbywają się coroczne audyty nadzoru. Kopię certyfikatu przekazujemy na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-009",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "ISMS Certification Pack 2026 (PL), §1",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 55.131
+ },
+ {
+  "id": "T-PL-154",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 21.667
+ },
+ {
+  "id": "T-PL-155",
+  "status": "comply",
+  "answer": "Dane klientów są szyfrowane w spoczynku algorytmem AES-256, dotyczy to baz danych, magazynów plików, indeksów wyszukiwania i kopii zapasowych. Klucze przechowywane są w Azure Key Vault i rotowane co najmniej raz w roku. W transmisji stosujemy TLS 1.2 lub nowszy (domyślnie TLS 1.3), a starsze protokoły są wyłączone. Komunikacja między usługami wewnątrz platformy jest zabezpieczona wzajemnym uwierzytelnianiem TLS. Na życzenie zamawiającego możliwe jest użycie kluczy zarządzanych przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-023",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cryptography Standard v3 (PL), §3-4",
+    "approved": "2026-05-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.325
+ },
+ {
+  "id": "T-PL-156",
+  "status": "comply",
+  "answer": "Tak. Brzask Software wyznaczyła inspektora ochrony danych i zgłosiła jego dane organowi nadzorczemu. Dane kontaktowe inspektora są opublikowane w polityce prywatności na stronie internetowej spółki. Inspektor nadzoruje zgodność przetwarzania danych w spółce z RODO, prowadzi rejestr kategorii czynności przetwarzania wykonywanych w imieniu administratorów i jest punktem kontaktowym dla zamawiających w sprawach ochrony danych osobowych. W projektach współpracuje z inspektorami ochrony danych zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-030",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Privacy Policy 2026, §9",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 33.292
+ },
+ {
+  "id": "T-PL-157",
+  "status": "comply",
+  "answer": "Dane klientów są szyfrowane w spoczynku algorytmem AES-256, dotyczy to baz danych, magazynów plików, indeksów wyszukiwania i kopii zapasowych. Klucze przechowywane są w Azure Key Vault i rotowane co najmniej raz w roku. W transmisji stosujemy TLS 1.2 lub nowszy (domyślnie TLS 1.3), a starsze protokoły są wyłączone. Komunikacja między usługami wewnątrz platformy jest zabezpieczona wzajemnym uwierzytelnianiem TLS. Na życzenie zamawiającego możliwe jest użycie kluczy zarządzanych przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-023",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cryptography Standard v3 (PL), §3-4",
+    "approved": "2026-05-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.085
+ },
+ {
+  "id": "T-PL-158",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 63.834
+ },
+ {
+  "id": "T-PL-159",
+  "status": "comply",
+  "answer": "Brzask Software sp. z o.o. to polska firma programistyczna i integrator systemów, założona w 2011 roku, z siedzibą we Wrocławiu i oddziałem w Poznaniu. Zatrudnia około 220 osób. W 2025 roku przychody spółki wyniosły 74,2 mln zł. Specjalizujemy się w portalach e-usług dla obywateli i klientów, asystentach AI opartych na dużych modelach językowych, integracjach z systemami CRM i ERP, migracji danych, audytach dostępności oraz utrzymaniu systemów w ramach umów SLA.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-006",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Company Profile 2026 (PL), §1",
+    "approved": "2026-03-10"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.359
+ },
+ {
+  "id": "T-PL-160",
+  "status": "comply",
+  "answer": "Dane klientów są szyfrowane w spoczynku algorytmem AES-256, dotyczy to baz danych, magazynów plików, indeksów wyszukiwania i kopii zapasowych. Klucze przechowywane są w Azure Key Vault i rotowane co najmniej raz w roku. W transmisji stosujemy TLS 1.2 lub nowszy (domyślnie TLS 1.3), a starsze protokoły są wyłączone. Komunikacja między usługami wewnątrz platformy jest zabezpieczona wzajemnym uwierzytelnianiem TLS. Na życzenie zamawiającego możliwe jest użycie kluczy zarządzanych przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-023",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cryptography Standard v3 (PL), §3-4",
+    "approved": "2026-05-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.159
+ },
+ {
+  "id": "T-PL-161",
+  "status": "comply",
+  "answer": "Brzask Software posiada ubezpieczenie odpowiedzialności cywilnej z tytułu prowadzonej działalności (OC zawodowe i ogólne) z sumą gwarancyjną 10 000 000 zł. Polisa obowiązuje do 30 czerwca 2027 r. i jest odnawiana co roku. Ochrona obejmuje szkody powstałe w związku z projektowaniem, wytwarzaniem, integracją, hostingiem i utrzymaniem oprogramowania. Kopię polisy wraz z dowodem opłacenia składki dołączamy do oferty na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-007",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Insurance Policy Summary 2026/27 (PL)",
+    "approved": "2026-07-02"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.939
+ },
+ {
+  "id": "T-PL-162",
+  "status": "comply",
+  "answer": "Production databases use continuous backup with point-in-time restore, plus a daily full backup of files and configuration. Backups are encrypted, replicated to a second EU region and kept for 35 days; monthly copies are kept for 12 months. The recovery point objective (RPO) for the core platform is 15 minutes and the recovery time objective (RTO) is 4 hours. Restore from backup is tested every quarter.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-020",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Business Continuity and Backup Standard v3, §3",
+    "approved": "2026-06-30"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.89
+ },
+ {
+  "id": "T-PL-163",
+  "status": "comply",
+  "answer": "Dane klientów są szyfrowane w spoczynku algorytmem AES-256, dotyczy to baz danych, magazynów plików, indeksów wyszukiwania i kopii zapasowych. Klucze przechowywane są w Azure Key Vault i rotowane co najmniej raz w roku. W transmisji stosujemy TLS 1.2 lub nowszy (domyślnie TLS 1.3), a starsze protokoły są wyłączone. Komunikacja między usługami wewnątrz platformy jest zabezpieczona wzajemnym uwierzytelnianiem TLS. Na życzenie zamawiającego możliwe jest użycie kluczy zarządzanych przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-023",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cryptography Standard v3 (PL), §3-4",
+    "approved": "2026-05-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.159
+ },
+ {
+  "id": "T-PL-164",
+  "status": "comply",
+  "answer": "Odbiór następuje po zakończeniu każdego etapu. Przed rozpoczęciem testów strony uzgadniają kryteria odbioru i scenariusze testowe. Zamawiający ma na weryfikację dostarczonych elementów zwykle 10 dni roboczych na środowisku przedprodukcyjnym. Wady dzielimy na krytyczne, istotne i nieistotne: wady krytyczne i istotne wstrzymują odbiór, a nieistotne usuwamy w uzgodnionym terminie. Po pozytywnym wyniku testów strony podpisują protokół odbioru. Odbiór końcowy następuje po wdrożeniu produkcyjnym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-084",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §6",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.41
+ },
+ {
+  "id": "T-PL-165",
+  "status": "comply",
+  "answer": "W ramach projektu przekazujemy w języku polskim w edytowalnych formatach: analizę przedwdrożeniową, projekt architektury i integracji, dokumentację interfejsów API w standardzie OpenAPI, plan testów i raporty z testów, dokumentację bezpieczeństwa, instrukcje administratora i użytkownika, procedury tworzenia kopii zapasowych i odtwarzania oraz dokumentację powykonawczą. Dokumentacja jest aktualizowana na każdym etapie i stanowi warunek odbioru etapu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-085",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §8",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.367
+ },
+ {
+  "id": "T-PL-166",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 5.832
+ },
+ {
+  "id": "T-PL-167",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.341
+ },
+ {
+  "id": "T-PL-168",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.078
+ }
+]

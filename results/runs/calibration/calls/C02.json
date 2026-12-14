@@ -1,0 +1,155 @@
+{
+ "call_id": "C02",
+ "model": "claude-sonnet-5-5",
+ "fields": {
+  "metrics": {
+   "status": "stated",
+   "value": "Cut first-response time from 2 days to 4 hours (first meaningful response, claim registered, customer told next steps), incl. evenings/weekends",
+   "quotes": [
+    {
+     "t": "04:40",
+     "text": "We want to cut first-response time from 2 days to 4 hours."
+    },
+    {
+     "t": "05:17",
+     "text": "includes evenings and weekends"
+    }
+   ],
+   "why": "Rachel stated a concrete target number.",
+   "dropped_quotes": []
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "COO (name not given)",
+   "quotes": [
+    {
+     "t": "09:47",
+     "text": "the money would come out of the claims transformation line, so our COO signs it off"
+    }
+   ],
+   "why": "Role stated; name deliberately withheld.",
+   "dropped_quotes": []
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Integration with claims platform via existing APIs (no side system with own data copy); audit trail for every answer incl. conversation log and source policy document; no six-month integration, fast time to value",
+   "quotes": [
+    {
+     "t": "07:19",
+     "text": "It has to plug into our claims platform via the existing APIs"
+    },
+    {
+     "t": "07:19",
+     "text": "Every answer the assistant gives needs an audit trail"
+    },
+    {
+     "t": "07:19",
+     "text": "I don't want a six month integration project."
+    }
+   ],
+   "why": "Martin listed three requirements for his side.",
+   "dropped_quotes": []
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Architecture review board first, then Rachel takes the business case to the executive committee; COO signs off the money",
+   "quotes": [
+    {
+     "t": "09:26",
+     "text": "it goes to the architecture review board first, then Rachel takes the business case to the executive committee."
+    },
+    {
+     "t": "09:47",
+     "text": "so our COO signs it off"
+    }
+   ],
+   "why": "Order of steps and bodies described.",
+   "dropped_quotes": []
+  },
+  "paper_process": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No procurement, legal, security review or contract steps were discussed; audit trail is a requirement, not a paper process.",
+   "dropped_quotes": []
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Claims arrive in a shared mailbox and are triaged and keyed in manually; customers wait ~2 days for first response, causing complaints; storm peaks overload handlers",
+   "quotes": [
+    {
+     "t": "02:13",
+     "text": "Right now a customer waits about two days for a first response, and that is the number that gets us into trouble with complaints."
+    },
+    {
+     "t": "03:46",
+     "text": "the handlers are clearing the queue instead of handling claims"
+    }
+   ],
+   "why": "Clear problem with business impact described.",
+   "dropped_quotes": []
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Rachel Doyle, Head of Claims Operations",
+   "quotes": [
+    {
+     "t": "06:04",
+     "text": "I've been pushing this internally for over a year."
+    },
+    {
+     "t": "06:04",
+     "text": "I'll keep pushing until it's live."
+    }
+   ],
+   "why": "She owns the project and took it to the executive committee.",
+   "dropped_quotes": []
+  },
+  "competition": {
+   "status": "stated",
+   "value": "One of the big consultancies with a larger transformation proposal; name not disclosed",
+   "quotes": [
+    {
+     "t": "10:49",
+     "text": "we are also talking to one of the big consultancies about this."
+    },
+    {
+     "t": "11:17",
+     "text": "I'd rather not say right now, sorry."
+    }
+   ],
+   "why": "Competitor exists but the name was withheld.",
+   "dropped_quotes": []
+  },
+  "budget": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "Rachel declined to give a number until she checks with finance; only the funding source (claims transformation line) was mentioned.",
+   "dropped_quotes": []
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Pilot live by end of May 2027 at the latest; architecture board not meeting until January (2027)",
+   "quotes": [
+    {
+     "t": "12:01",
+     "text": "end of May 2027 at the latest"
+    },
+    {
+     "t": "12:26",
+     "text": "if the architecture board doesn't meet until January"
+    }
+   ],
+   "why": "Pilot deadline and a board meeting month were given.",
+   "dropped_quotes": []
+  }
+ },
+ "usage": {
+  "input_tokens": 13749,
+  "output_tokens": 1432,
+  "cost_usd": 0.015699,
+  "latency_s": 8.845,
+  "api_s": 7.842
+ }
+}

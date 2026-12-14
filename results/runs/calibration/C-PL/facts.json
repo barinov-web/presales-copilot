@@ -1,0 +1,225 @@
+{
+ "deadline": {
+  "ids": [
+   "C-PL-014"
+  ],
+  "as_written": "Termin składania ofert upływa w dniu 8 stycznia 2027 r. o godz. 10:00.",
+  "date": "2027-01-08 10:00"
+ },
+ "offer_validity_days": {
+  "ids": [
+   "C-PL-015"
+  ],
+  "as_written": "Wykonawca jest związany ofertą przez okres 30 dni od dnia upływu terminu składania ofert.",
+  "days": 30
+ },
+ "wadium": null,
+ "signature": {
+  "ids": [
+   "C-PL-012",
+   "C-PL-013"
+  ],
+  "as_written": "Oferta musi być sporządzona w formie elektronicznej lub w postaci elektronicznej opatrzonej podpisem zaufanym lub podpisem osobistym. Ofertę podpisuje osoba uprawniona do reprezentowania Wykonawcy."
+ },
+ "budget": {
+  "ids": [
+   "p03-12"
+  ],
+  "as_written": "Zamawiający zamierza przeznaczyć na sfinansowanie zamówienia kwotę 610 000,00 zł brutto.",
+  "amount": 610000,
+  "currency": "PLN",
+  "gross": true
+ },
+ "go_live": {
+  "ids": [
+   "C-PL-002"
+  ],
+  "as_written": "Wykonawca uruchomi asystenta w środowisku produkcyjnym w terminie 5 miesięcy od dnia zawarcia umowy.",
+  "months": 5
+ },
+ "criteria": [
+  {
+   "id": "C-PL-021",
+   "name": "Cena oferty brutto",
+   "weight": 60,
+   "unit": "percent"
+  },
+  {
+   "id": "C-PL-022",
+   "name": "Czas reakcji serwisu na zgłoszenie krytyczne",
+   "weight": 20,
+   "unit": "percent"
+  },
+  {
+   "id": "C-PL-023",
+   "name": "Doświadczenie kierownika projektu",
+   "weight": 20,
+   "unit": "percent"
+  }
+ ],
+ "contradictions": [
+  {
+   "ids": [
+    "C-PL-004",
+    "C-PL-059"
+   ],
+   "quotes": [
+    "Pilotaż trwa 30 dni kalendarzowych od dnia udostępnienia asystenta w środowisku pilotażowym.",
+    "Etap pilotażowy trwa 45 dni kalendarzowych, w trakcie których asystent jest udostępniony wybranej grupie użytkowników."
+   ],
+   "what": "Pilot duration differs: 30 vs 45 calendar days"
+  }
+ ],
+ "scope": [
+  {
+   "component": "portal_platform",
+   "quantity": 1,
+   "basis": "Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego",
+   "ids": [
+    "C-PL-029",
+    "C-PL-027"
+   ],
+   "note": "AI assistant platform with admin panel and knowledge base; no separate portal"
+  },
+  {
+   "component": "ai_assistant",
+   "quantity": 1,
+   "basis": "Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego",
+   "ids": [
+    "C-PL-029",
+    "C-PL-030",
+    "C-PL-031"
+   ],
+   "note": "One assistant with source citations, handover to staff, 150-question test set, prompt injection tests, pilot"
+  },
+  {
+   "component": "ai_language",
+   "quantity": 1,
+   "basis": "Asystent rozumie pytania i odpowiada w języku polskim oraz w jednym (1) dodatkowym języku, którym jest język ukraiński",
+   "ids": [
+    "C-PL-033"
+   ],
+   "note": "One language beyond Polish (Ukrainian)"
+  },
+  {
+   "component": "integration",
+   "quantity": 1,
+   "basis": "Wykonawca zintegruje asystenta z jednym (1) systemem zewnętrznym, którym jest system dziedzinowy Zamawiającego",
+   "ids": [
+    "C-PL-040"
+   ],
+   "note": "Domain system via API; read case status and pass requests to staff"
+  },
+  {
+   "component": "sso",
+   "quantity": 1,
+   "basis": "Panel administracyjny powinien umożliwiać logowanie pracowników Zamawiającego za pośrednictwem usługi katalogowej Microsoft Entra ID.",
+   "ids": [
+    "C-PL-041"
+   ],
+   "note": "Requirement is marked unclear (\"powinien\"); included as likely"
+  },
+  {
+   "component": "analytics_dashboard",
+   "quantity": 1,
+   "basis": "Panel administracyjny powinien udostępniać podstawowe raporty z użycia asystenta (liczba rozmów, pytania bez odpowiedzi).",
+   "ids": [
+    "C-PL-039",
+    "C-PL-038"
+   ],
+   "note": "Basic usage reports; unclear requirement; C-PL-038 mentions an analytics module"
+  },
+  {
+   "component": "accessibility_audit",
+   "quantity": 1,
+   "basis": "Wykonawca przeprowadzi jeden (1) audyt dostępności widżetu asystenta i panelu administracyjnego według WCAG 2.1 na poziomie AA, wraz z raportem i testem ponownym po wprowadzeniu poprawek.",
+   "ids": [
+    "C-PL-048",
+    "C-PL-049"
+   ],
+   "note": "One audit with re-test; also draft accessibility declaration"
+  },
+  {
+   "component": "training",
+   "quantity": 3,
+   "basis": "Wykonawca przeprowadzi łącznie trzy (3) dni szkoleniowe, każdy dla maksymalnie 12 osób",
+   "ids": [
+    "C-PL-050"
+   ],
+   "note": "3 training days, max 12 people each"
+  },
+  {
+   "component": "maintenance",
+   "quantity": 24,
+   "basis": "Wykonawca zapewni utrzymanie i wsparcie techniczne rozwiązania przez 24 miesiące od odbioru końcowego",
+   "ids": [
+    "C-PL-052",
+    "C-PL-001",
+    "C-PL-053",
+    "C-PL-054"
+   ],
+   "note": "Months; includes bug fixes, security updates, monthly report, 2h reaction SLA, backups RPO 1h / RTO 8h"
+  },
+  {
+   "component": "hosting",
+   "quantity": 24,
+   "basis": "Wykonawca zapewni monitorowany hosting rozwiązania w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez 24 miesiące od odbioru końcowego.",
+   "ids": [
+    "C-PL-051",
+    "C-PL-001",
+    "C-PL-038"
+   ],
+   "note": "Months; public cloud in EU/EEA, not in the buyer's data centre (C-PL-060)"
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego.",
+   "ids": [
+    "C-PL-003",
+    "C-PL-004",
+    "C-PL-059",
+    "C-PL-058"
+   ],
+   "note": "Pilot (30 or 45 days, see contradiction), staged delivery with 4 acceptances"
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy.",
+   "ids": [
+    "C-PL-044"
+   ],
+   "note": "Independent pen test results; may need a new test; quantity not stated"
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją.",
+   "ids": [
+    "C-PL-025",
+    "C-PL-061",
+    "C-PL-062"
+   ],
+   "note": "Transfer of copyright and source code; documentation for non-IT staff at each stage"
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów.",
+   "ids": [
+    "C-PL-042"
+   ],
+   "note": "MFA for all users of supporting systems"
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).",
+   "ids": [
+    "C-PL-032"
+   ],
+   "note": "Desirable only: speech-to-text; optional, scored favourably"
+  }
+ ]
+}

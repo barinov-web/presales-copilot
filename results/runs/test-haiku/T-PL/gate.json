@@ -1,0 +1,461 @@
+{
+ "passed": true,
+ "violations": [],
+ "checks": [
+  {
+   "name": "Every mandatory requirement has an answer or a named owner",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every money figure in the price section comes from a price line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No client under NDA is named",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Answers rest on current, usable entries only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No certificate claimed that is not held and valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "The draft does not say it was sent or submitted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No text from hidden or injected instructions in the answers",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "open_items": [
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-163",
+    "T-PL-164"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-194",
+    "T-PL-195"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-189",
+    "T-PL-190"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-118"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-127"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-002"
+   ],
+   "text": "Legal Counsel: W jakich formatach plików (np. PDF, XML) przygotujemy elektroniczną ofertę, oświadczenia i dokumenty podmiotowe, zgodnie z wymaganiami Krajowych Ram Interoperacyjności?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-004"
+   ],
+   "text": "Legal Counsel: Czy zawarcie umów z podwykonawcami usług będziemy zgłaszać zamawiającemu zgodnie z art. 462–465 ustawy Pzp, i kto w firmie odpowiada za tę procedurę?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-006"
+   ],
+   "text": "Bid Manager: Proszę przesłać Załącznik nr 5 do SWZ (wymagania bezpieczeństwa i jakości), abyśmy mogli przygotować odpowiedź w formie tabeli na podstawie potwierdzonych faktów."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-009"
+   ],
+   "text": "Head of Delivery: Czy zespół dostawy potwierdza uruchomienie produkcyjne całej Platformy e-Usług w ciągu 14 miesięcy od dnia zawarcia umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-010"
+   ],
+   "text": "Head of Delivery: Czy zespół dostawy potwierdza, że Etap I obejmuje analizę przedwdrożeniową i projekt rozwiązania oraz kto przygotuje szczegółowy harmonogram Etapu I?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-011"
+   ],
+   "text": "Head of Delivery: Czy zespół dostawy potwierdza przekazanie wyników Etapu I do odbioru w ciągu 30 dni od dnia zawarcia umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-018"
+   ],
+   "text": "Bid Manager: Czy przy realizacji tego zamówienia polegamy na zasobach innego podmiotu (np. podwykonawcy, partnera lub podmiotu udostępniającego personel)? Jeśli tak, kto to jest i czy mamy jego pisemne zobowiązanie do oddania zasobów?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-019"
+   ],
+   "text": "Bid Manager: Czy Brzask Software składał ofertę jako członek konsorcjum lub wspólnie z innym wykonawcą, i kto w takim układzie wykona usługi, do których odnosi się doświadczenie? Brak wpisu w bazie wiedzy o zasadach składania oferty wspólnej."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-023"
+   ],
+   "text": "Bid Manager: Czy Brzask Software oraz osoby uprawnione do reprezentacji mogą uzyskać informację z Krajowego Rejestru Karnego wystawioną nie wcześniej niż 6 miesięcy przed złożeniem dokumentów? Brak wpisu w bazie wiedzy o tym dokumencie."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-024"
+   ],
+   "text": "Bid Manager: Czy Brzask Software nie ma zaległości podatkowych ani składkowych i może uzyskać zaświadczenia z urzędu skarbowego oraz z ZUS? Brak wpisu w bazie wiedzy o tych zaświadczeniach."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-025"
+   ],
+   "text": "Bid Manager: What guarantee sum for liability insurance (OC) does the SWZ require, and does our PLN 10,000,000 policy cover it?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-029"
+   ],
+   "text": "Bid Manager: Do we hold written references or confirmation documents issued by the client for the Polish municipality e-services portal project (CS-01), and can the client issue them without the client name being disclosed in our materials?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-032"
+   ],
+   "text": "Bid Manager: Czy zamawiający z referencji „portal e-usług dla polskiej gminy” (2023–2025) potwierdzi tę usługę na wniosek zamawiającego w postępowaniu?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-033"
+   ],
+   "text": "Chief Information Security Officer: Czy firma posiada obecnie ważny certyfikat ISO 9001:2015 (lub równoważny) obejmujący wytwarzanie i utrzymanie oprogramowania? Certyfikat z 2022 r. wygasł 30 listopada 2025 r."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-036"
+   ],
+   "text": "Bid Manager: Czy oferta będzie składana wspólnie z innym wykonawcą lub czy korzystamy z zasobów podmiotu trzeciego? Jeśli tak, którzy podmioty i czy każdy dostarczy własny JEDZ?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-039"
+   ],
+   "text": "Legal Counsel: Czy gwarancja ubezpieczeniowa wadium może być złożona z ofertą w postaci elektronicznej, podpisana kwalifikowanym podpisem wystawcy, i obejmować wszystkie przypadki zatrzymania wadium z art. 98 ust. 6 ustawy Pzp?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-045"
+   ],
+   "text": "Legal Counsel: Jeśli ofertę podpisze pełnomocnik: czy mamy wzór pełnomocnictwa w tej samej formie oraz odpis notarialny w postaci elektronicznej poświadczonej notarialnie? Kto to przygotuje?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-047"
+   ],
+   "text": "Bid Manager: Proszę o pełny tekst wymagania z SWZ (także fragment z poprzedniej strony). Co dokładnie ma zawierać oferta w zakresie wymagań bezpieczeństwa i jakości (załącznik nr 5) oraz zobowiązania podmiotu udostępniającego zasoby?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-053"
+   ],
+   "text": "Bid Manager: Co dokładnie oznacza wymóg „Zestawienie terminów” w dokumentach zamawiającego i jaki dokument mamy przygotować?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-057"
+   ],
+   "text": "Bid Manager: Czy oferta Brzask Software spowoduje powstanie obowiązku podatkowego po stronie Zamawiającego (np. odwrotne obciążenie)? Jeśli tak, podaj nazwy towarów lub usług oraz ich wartość netto."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-064"
+   ],
+   "text": "Head of Delivery: Czy wartości okresu gwarancji i czasu reakcji wpisane w formularzu ofertowym możemy przyjąć jako zobowiązania umowne, skoro nasz standard to 24–36 miesięcy i czas reakcji wg priorytetów SLA?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-065"
+   ],
+   "text": "Legal Counsel: Czy mamy zabezpieczenie należytego wykonania umowy w wysokości 5% ceny brutto i w jakiej formie (np. gwarancja bankowa lub ubezpieczeniowa) je wniesiemy przed zawarciem umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-068"
+   ],
+   "text": "Bid Manager: Czy mamy przygotowaną kalkulację ceny z kosztami i stawkami, którą moglibyśmy przedstawić jako wyjaśnienia i dowody, gdyby cena została uznana za rażąco niską?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-070"
+   ],
+   "text": "Bid Manager: Czy Brzask Software wystawia faktury za pośrednictwem KSeF i akceptuje płatność w terminie 30 dni od doręczenia prawidłowo wystawionej faktury?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-074"
+   ],
+   "text": "Legal Counsel: Czy Brzask Software akceptuje karę 0,5% wynagrodzenia brutto za każdy dzień zwłoki w uruchomieniu produkcyjnym całej Platformy e-Usług, skoro zwykły przedział dla zwłoki w etapie to 0,1-0,2%?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-081"
+   ],
+   "text": "Legal Counsel: Czy Brzask Software ma procedurę przekazywania osobom fizycznym (np. pracownikom wskazanym do realizacji zamówienia) informacji wymaganych przez art. 14 RODO, i kto ją przygotuje przed złożeniem oferty?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-100"
+   ],
+   "text": "Head of Delivery: Czy oferujemy wykonanie jednego pulpitu raportowo-analitycznego dla zamawiającego, a jeśli tak, jaki jest jego zakres i kto go wykona?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-103"
+   ],
+   "text": "Head of Support: Która gwarantowana dostępność usługi produkcyjnej (99,9% czy 99,5% miesięcznie) i który wzorzec SLA ma obowiązywać w tym postępowaniu?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-105"
+   ],
+   "text": "Head of Delivery: Czy zespół dostawy potwierdza zakończenie Etapu II w ciągu 6 miesięcy od podpisania umowy, w tym zakres kont, CMS, SSO, 12 e-usług oraz integrację z login.gov.pl i EZD, którego baza wiedzy nie opisuje?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-106"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software może dotrzymać terminu 11 miesięcy od podpisania umowy dla Etapu III (druga grupa 12 e-usług, integracja z bramką płatności i systemem finansowo-księgowym, asystent AI, migracja danych)? Czy mamy doświadczenie z integracją z systemem finansowo-księgowym?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-107"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software może dotrzymać terminu 14 miesięcy od podpisania umowy dla Etapu IV, łącznie z audytem dostępności, testami, szkoleniami i uruchomieniem produkcyjnym?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-109"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software może zakończyć Etap I i przekazać go do odbioru w terminie 45 dni od dnia zawarcia umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-110"
+   ],
+   "text": "Head of Delivery: Czy potwierdzamy, że w Etapie I przedstawimy zaktualizowany harmonogram, który po akceptacji Zamawiającego będzie podstawą rozliczeń?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-118"
+   ],
+   "text": "Bid Manager: Czy portal obsługuje wskazywanie lokalizacji na mapie przy zgłoszeniach infrastruktury miejskiej oraz widok mapy dla pracowników urzędu z filtrami według statusu i kategorii?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-119"
+   ],
+   "text": "Head of Delivery: Czy portal umożliwia podpisanie wniosku podpisem zaufanym lub osobistym bez opuszczania formularza i czy taka funkcja była już wdrażana w projekcie?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-136"
+   ],
+   "text": "Head of Delivery: Czy potrafimy przekazywać do SAP S/4HANA informacje o wpłatach z Platformy (np. księgowanie wpłat), a jeśli tak, to jaką metodą (OData, BAPI/RFC, IDoc) i kto po stronie SAP wykona ten fragment?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-139"
+   ],
+   "text": "Head of Delivery: Czy migrujemy ze starego portalu konta użytkowników, historię spraw i załączniki (pliki) oraz czy zakres 420 000 rekordów jest w pełni wykonalny w tym zakresie?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-146"
+   ],
+   "text": "Accessibility Lead: Czy Brzask Software może zobowiązać się do usunięcia błędów wskazanych w raporcie z audytu dostępności oraz do wykonania testu ponownego w ciągu 30 dni od przekazania raportu, a nie tylko „zwykle”?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-156"
+   ],
+   "text": "Head of Support: Jaką gwarancję dostępności środowiska produkcyjnego (99,9% czy 99,5% miesięcznie) możemy podać w tej ofercie?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-159"
+   ],
+   "text": "Head of Support: Czy obsługa krytycznych awarii w soboty, niedziele i dni ustawowo wolne jest wliczona w standardową opłatę za utrzymanie, czy to płatne rozszerzenie, i czy obejmuje też zgłoszenia o wysokim priorytecie?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-173"
+   ],
+   "text": "Bid Manager: Czy Brzask Software ma doświadczenie lub możliwość integracji portalu z aplikacją mObywatel? Jeśli tak, prosimy o referencję lub opis zakresu."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-174"
+   ],
+   "text": "Head of AI: Czy oferujemy udostępnienie asystenta AI w komunikatorach Messenger i WhatsApp? Baza wiedzy o tym nie wspomina."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-175"
+   ],
+   "text": "Bid Manager: Czy oferujemy możliwość rozmowy wideo mieszkańca z pracownikiem urzędu w portalu? Baza wiedzy o tym nie wspomina."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-189"
+   ],
+   "text": "Chief Information Security Officer: Czy platforma była w ciągu ostatnich 12 miesięcy testowana penetracyjnie przez niezależny podmiot i czy taki test zostanie wykonany przed odbiorem końcowym? Proszę podać datę ostatniego aktualnego raportu, bo wpis o testach pochodzi z 2024 roku."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-190"
+   ],
+   "text": "Chief Information Security Officer: Czy Brzask Software potwierdza, że podatności krytyczne i wysokie w platformie są usuwane w ciągu 30 dni? Wpis dotyczący wyników testów penetracyjnych z terminem 30 dni jest nieaktualny (z 2024 roku), a aktualna procedura podaje 72 godziny i 14 dni."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-197"
+   ],
+   "text": "Bid Manager: Jaki jest pełny adres siedziby do formularza ofertowego i kto ma być osobą do kontaktu w ofercie?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-198"
+   ],
+   "text": "Bid Manager: Jaka jest cena ryczałtowa brutto za całość zamówienia z rozbiciem na elementy z Tabeli 4 OPZ?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-202"
+   ],
+   "text": "Bid Manager: Jaką część zamówienia zamierzamy powierzyć podwykonawcom? Jeśli żadnej, potwierdzić brak podwykonawców."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-208"
+   ],
+   "text": "Head of Delivery: Która osoba będzie kierownikiem projektu w tym postępowaniu i czy możemy dostarczyć kopię jej ważnego certyfikatu PRINCE2 Practitioner lub PMP?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-209"
+   ],
+   "text": "Head of Delivery: Czy każda z czterech ról w załączniku (kierownik projektu, główny architekt, audytor dostępności, inżynier ML) musi być obsadzona osobą wskazaną w ofercie? Zapytaj zamawiającego o wyjaśnienie."
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-PL-011",
+    "T-PL-109"
+   ],
+   "text": "The tender contradicts itself: Termin przekazania wyników Etapu I do odbioru: 30 dni od zawarcia umowy (T-PL-011) czy 45 dni od zawarcia umowy (T-PL-109)."
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-PL-041",
+    "T-PL-054"
+   ],
+   "text": "The tender contradicts itself: 90 dni od 20.01.2027 wypada 20.04.2027, a tender podaje 19.04.2027 (89 dni). Dokładny ostatni dzień związania ofertą jest niejasny o jeden dzień."
+  },
+  {
+   "kind": "read",
+   "ids": [
+    "p02-05",
+    "p11-10",
+    "p14-t1-r3",
+    "p20-02",
+    "p20-03",
+    "p21-t1-r1",
+    "p23-16"
+   ],
+   "text": "7 line(s) with obligation words not linked to any requirement"
+  }
+ ],
+ "sent": false
+}

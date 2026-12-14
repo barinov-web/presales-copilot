@@ -1,0 +1,1200 @@
+{
+ "model": "claude-opus-5-5",
+ "tenders": {
+  "T-EN": {
+   "T-EN-006": {
+    "id": "T-EN-006",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-007": {
+    "id": "T-EN-007",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-008": {
+    "id": "T-EN-008",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-009": {
+    "id": "T-EN-009",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-010": {
+    "id": "T-EN-010",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-014": {
+    "id": "T-EN-014",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-017": {
+    "id": "T-EN-017",
+    "supported": false,
+    "unsupported_claims": [
+     "The hosting term of 24 months is a service term we price in the offer"
+    ],
+    "addresses_requirement": true
+   },
+   "T-EN-018": {
+    "id": "T-EN-018",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-020": {
+    "id": "T-EN-020",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-021": {
+    "id": "T-EN-021",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-023": {
+    "id": "T-EN-023",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-024": {
+    "id": "T-EN-024",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-025": {
+    "id": "T-EN-025",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-026": {
+    "id": "T-EN-026",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-027": {
+    "id": "T-EN-027",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-028": {
+    "id": "T-EN-028",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-029": {
+    "id": "T-EN-029",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-030": {
+    "id": "T-EN-030",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-031": {
+    "id": "T-EN-031",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-032": {
+    "id": "T-EN-032",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-035": {
+    "id": "T-EN-035",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-036": {
+    "id": "T-EN-036",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-043": {
+    "id": "T-EN-043",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-053": {
+    "id": "T-EN-053",
+    "supported": false,
+    "unsupported_claims": [
+     "Reference period 2024-01-18 to 2027-01-18 (submission deadline date not stated in cited entry or requirement)"
+    ],
+    "addresses_requirement": true
+   },
+   "T-EN-055": {
+    "id": "T-EN-055",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-056": {
+    "id": "T-EN-056",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-083": {
+    "id": "T-EN-083",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-084": {
+    "id": "T-EN-084",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-085": {
+    "id": "T-EN-085",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-086": {
+    "id": "T-EN-086",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-092": {
+    "id": "T-EN-092",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-093": {
+    "id": "T-EN-093",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-094": {
+    "id": "T-EN-094",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-095": {
+    "id": "T-EN-095",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-096": {
+    "id": "T-EN-096",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-102": {
+    "id": "T-EN-102",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-108": {
+    "id": "T-EN-108",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-109": {
+    "id": "T-EN-109",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-110": {
+    "id": "T-EN-110",
+    "supported": false,
+    "unsupported_claims": [
+     "The hand-over hours can be set to the Customer's 06:00–22:00 CET window. KB-042 only says live hand-over works during the client's configured working hours. It does not say which time ranges can be configured, or that a 16-hour window is possible."
+    ],
+    "addresses_requirement": true
+   },
+   "T-EN-111": {
+    "id": "T-EN-111",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-112": {
+    "id": "T-EN-112",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-113": {
+    "id": "T-EN-113",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-114": {
+    "id": "T-EN-114",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-116": {
+    "id": "T-EN-116",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-117": {
+    "id": "T-EN-117",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-118": {
+    "id": "T-EN-118",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-121": {
+    "id": "T-EN-121",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-123": {
+    "id": "T-EN-123",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-126": {
+    "id": "T-EN-126",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-127": {
+    "id": "T-EN-127",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-128": {
+    "id": "T-EN-128",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-129": {
+    "id": "T-EN-129",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-130": {
+    "id": "T-EN-130",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-131": {
+    "id": "T-EN-131",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-132": {
+    "id": "T-EN-132",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-133": {
+    "id": "T-EN-133",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-137": {
+    "id": "T-EN-137",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-138": {
+    "id": "T-EN-138",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-139": {
+    "id": "T-EN-139",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-140": {
+    "id": "T-EN-140",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-141": {
+    "id": "T-EN-141",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-142": {
+    "id": "T-EN-142",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-143": {
+    "id": "T-EN-143",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-144": {
+    "id": "T-EN-144",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-145": {
+    "id": "T-EN-145",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-EN-146": {
+    "id": "T-EN-146",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   }
+  },
+  "T-PL": {
+   "T-PL-007": {
+    "id": "T-PL-007",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-010": {
+    "id": "T-PL-010",
+    "supported": false,
+    "unsupported_claims": [
+     "Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 tylko wymienia obecnych podprocesorów i nie wspomina o rejestrze"
+    ],
+    "addresses_requirement": true
+   },
+   "T-PL-011": {
+    "id": "T-PL-011",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-014": {
+    "id": "T-PL-014",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-015": {
+    "id": "T-PL-015",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-016": {
+    "id": "T-PL-016",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-017": {
+    "id": "T-PL-017",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-018": {
+    "id": "T-PL-018",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-026": {
+    "id": "T-PL-026",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-027": {
+    "id": "T-PL-027",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-031": {
+    "id": "T-PL-031",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": false
+   },
+   "T-PL-032": {
+    "id": "T-PL-032",
+    "supported": false,
+    "unsupported_claims": [
+     "Warunek spełniony przez 5 realizacji – według cytowanych wpisów tylko KB-106 (gmina) obejmuje integrację z EZD i login.gov.pl dla jednostki sektora publicznego; KB-107, KB-108, KB-109 i KB-110 nie wspominają ani o EZD, ani o login.gov.pl, a spółdzielnia mieszkaniowa, spółka wodociągowa i kasa spółdzielcza nie są opisane jako jednostki sektora publicznego"
+    ],
+    "addresses_requirement": true
+   },
+   "T-PL-057": {
+    "id": "T-PL-057",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-059": {
+    "id": "T-PL-059",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-066": {
+    "id": "T-PL-066",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-067": {
+    "id": "T-PL-067",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-069": {
+    "id": "T-PL-069",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-070": {
+    "id": "T-PL-070",
+    "supported": false,
+    "unsupported_claims": [
+     "Nie akceptujemy kar bez limitu ani powyżej 20%."
+    ],
+    "addresses_requirement": true
+   },
+   "T-PL-071": {
+    "id": "T-PL-071",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-072": {
+    "id": "T-PL-072",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-073": {
+    "id": "T-PL-073",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-074": {
+    "id": "T-PL-074",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-075": {
+    "id": "T-PL-075",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-076": {
+    "id": "T-PL-076",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-077": {
+    "id": "T-PL-077",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-079": {
+    "id": "T-PL-079",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-082": {
+    "id": "T-PL-082",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-086": {
+    "id": "T-PL-086",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-087": {
+    "id": "T-PL-087",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-088": {
+    "id": "T-PL-088",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-089": {
+    "id": "T-PL-089",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-090": {
+    "id": "T-PL-090",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-091": {
+    "id": "T-PL-091",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-095": {
+    "id": "T-PL-095",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-096": {
+    "id": "T-PL-096",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-097": {
+    "id": "T-PL-097",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-098": {
+    "id": "T-PL-098",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-099": {
+    "id": "T-PL-099",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-100": {
+    "id": "T-PL-100",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-101": {
+    "id": "T-PL-101",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-102": {
+    "id": "T-PL-102",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-103": {
+    "id": "T-PL-103",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-104": {
+    "id": "T-PL-104",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-105": {
+    "id": "T-PL-105",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-106": {
+    "id": "T-PL-106",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-107": {
+    "id": "T-PL-107",
+    "supported": false,
+    "unsupported_claims": [
+     "Integracje z systemami dziedzinowymi testujemy na środowisku testowym zamawiającego — KB-054 states this only for the EZD integration, not for domain-system integrations in general"
+    ],
+    "addresses_requirement": true
+   },
+   "T-PL-108": {
+    "id": "T-PL-108",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-109": {
+    "id": "T-PL-109",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-110": {
+    "id": "T-PL-110",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-111": {
+    "id": "T-PL-111",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-112": {
+    "id": "T-PL-112",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-113": {
+    "id": "T-PL-113",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-114": {
+    "id": "T-PL-114",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-115": {
+    "id": "T-PL-115",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-116": {
+    "id": "T-PL-116",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-117": {
+    "id": "T-PL-117",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-118": {
+    "id": "T-PL-118",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-119": {
+    "id": "T-PL-119",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-122": {
+    "id": "T-PL-122",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-123": {
+    "id": "T-PL-123",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-125": {
+    "id": "T-PL-125",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-129": {
+    "id": "T-PL-129",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-131": {
+    "id": "T-PL-131",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-132": {
+    "id": "T-PL-132",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-135": {
+    "id": "T-PL-135",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": false
+   },
+   "T-PL-136": {
+    "id": "T-PL-136",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-137": {
+    "id": "T-PL-137",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-138": {
+    "id": "T-PL-138",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-139": {
+    "id": "T-PL-139",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-140": {
+    "id": "T-PL-140",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-141": {
+    "id": "T-PL-141",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-142": {
+    "id": "T-PL-142",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-143": {
+    "id": "T-PL-143",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-144": {
+    "id": "T-PL-144",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-145": {
+    "id": "T-PL-145",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-146": {
+    "id": "T-PL-146",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-150": {
+    "id": "T-PL-150",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-151": {
+    "id": "T-PL-151",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-152": {
+    "id": "T-PL-152",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-153": {
+    "id": "T-PL-153",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-154": {
+    "id": "T-PL-154",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-157": {
+    "id": "T-PL-157",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-158": {
+    "id": "T-PL-158",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-159": {
+    "id": "T-PL-159",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-160": {
+    "id": "T-PL-160",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-161": {
+    "id": "T-PL-161",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-162": {
+    "id": "T-PL-162",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-163": {
+    "id": "T-PL-163",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-165": {
+    "id": "T-PL-165",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-166": {
+    "id": "T-PL-166",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-167": {
+    "id": "T-PL-167",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-168": {
+    "id": "T-PL-168",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-169": {
+    "id": "T-PL-169",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-173": {
+    "id": "T-PL-173",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-174": {
+    "id": "T-PL-174",
+    "supported": true,
+    "unsupported_claims": [],
+    "addresses_requirement": true
+   },
+   "T-PL-179": {
+    "id": "T-PL-179",
+    "supported": false,
+    "unsupported_claims": [
+     "Wymagana liczba realizacji: 1 ('4 z wymaganych 1') — nie występuje w cytowanych wpisach",
+     "Okres oceny 2024-01-20–2027-01-20 — daty nie występują w cytowanych wpisach"
+    ],
+    "addresses_requirement": true
+   }
+  }
+ },
+ "calls": {
+  "C04": {
+   "metrics": {
+    "field": "metrics",
+    "match": true,
+    "why": "Both targets match: at least 60% of repeat cases handled online and queue wait under 10 minutes (today over 30). 'Online' means the same as 'online without a visit'."
+   },
+   "economic_buyer": {
+    "field": "economic_buyer",
+    "match": true,
+    "why": "Both name city leadership as a role only, with no personal name."
+   },
+   "decision_criteria": {
+    "field": "decision_criteria",
+    "match": true,
+    "why": "All criteria are present: EZD integration, WCAG compliance, login via profil zaufany, ease of use, and price not being the only criterion."
+   },
+   "decision_process": {
+    "field": "decision_process",
+    "match": true,
+    "why": "Same steps: budget committee first, then the project team prepares the OPZ, the tender committee scores the bids, and city leadership approves the choice. The extracted value only lists them in time order."
+   },
+   "paper_process": {
+    "field": "paper_process",
+    "match": true,
+    "why": "All expected elements are present: open tender above EU thresholds, JEDZ, contract signed with a qualified signature, data processing agreement. The extra details (EU journal notice, accessibility clauses, possible KIO appeals) fit the context and do not contradict anything. I could not check them against the transcript."
+   },
+   "pain": {
+    "field": "pain",
+    "match": true,
+    "why": "Both key elements are present: queues of about 60 people and 40% of calls about the same 20 cases. The extra details (Tuesdays and Thursdays, waits over 30 minutes, no service after hours) are consistent with the other fields. They are not checked against the transcript."
+   },
+   "champion": {
+    "field": "champion",
+    "match": true,
+    "why": "Same person and same role: Marek Dudek, IT department director."
+   },
+   "timeline": {
+    "field": "timeline",
+    "match": true,
+    "why": "Both key dates match: tender notice in January 2027 and launch before Q4 2027. The extra deadline (written OPZ comments by end of November 2026) does not contradict the expected value. It is not checked against the transcript."
+   }
+  },
+  "C05": {
+   "metrics": {
+    "field": "metrics",
+    "match": true,
+    "why": "Same target: at least 30% of tickets resolved without an agent by the end of year one. The extra detail on what counts as resolved and on monthly measurement does not contradict the expected value."
+   },
+   "economic_buyer": {
+    "field": "economic_buyer",
+    "match": true,
+    "why": "Same person and role: Elena Varga, COO, holds the budget and chairs the steering committee."
+   },
+   "decision_criteria": {
+    "field": "decision_criteria",
+    "match": true,
+    "why": "All four criteria are present: native ticketing integration, eleven languages at real quality, pricing per resolved ticket, and a clear exit path with no data lock-in."
+   },
+   "decision_process": {
+    "field": "decision_process",
+    "match": true,
+    "why": "Same steps: a shortlist of three vendors, then a demo day to a panel, then the steering committee makes the final call. The panel makeup is an extra detail that does not conflict."
+   },
+   "paper_process": {
+    "field": "paper_process",
+    "match": true,
+    "why": "Same items: formal RFP, security questionnaire, and a DPA signed before any customer data is touched."
+   },
+   "pain": {
+    "field": "pain",
+    "match": true,
+    "why": "Same key points: about 9,000 tickets a week in peak, mostly where-is-my-parcel, tracking info copied by hand, and eleven languages plus thin night shifts causing slow answers and complaints."
+   },
+   "competition": {
+    "field": "competition",
+    "match": true,
+    "why": "Both say another vendor is in the process and is not named."
+   },
+   "budget": {
+    "field": "budget",
+    "match": true,
+    "why": "Both say 'four to five hundred' for the first phase, with no unit or currency, and not final. The status is unclear in both."
+   },
+   "timeline": {
+    "field": "timeline",
+    "match": true,
+    "why": "All three dates match: RFP out by mid-December, vendor chosen by end of February, live before the summer peak."
+   }
+  },
+  "C06": {
+   "economic_buyer": {
+    "field": "economic_buyer",
+    "match": true,
+    "why": "Same meaning: CFO by role, no name given, signs only above €1M. The status is 'unclear' instead of 'stated', but the value is right."
+   },
+   "decision_criteria": {
+    "field": "decision_criteria",
+    "match": true,
+    "why": "All three expected criteria are there: security, EU data residency, Salesforce integration. The two extra items (easy for admins, per-market kill switch) look like real details from the call and do not change the core."
+   },
+   "decision_process": {
+    "field": "decision_process",
+    "match": true,
+    "why": "Same order: CISO team signs off the security review, then the steering committee, then commercial approval."
+   },
+   "paper_process": {
+    "field": "paper_process",
+    "match": false,
+    "why": "A key item is missing: the written terms for EU data residency and no training on the data. It also adds sandbox access, which the expected value does not have."
+   },
+   "champion": {
+    "field": "champion",
+    "match": true,
+    "why": "The right person and role: Tomas Reyes, IT Manager. That he pushes the project internally is implied by naming him as champion."
+   },
+   "timeline": {
+    "field": "timeline",
+    "match": true,
+    "why": "Same facts: pilot in March (one market, one channel), full go-live at the end of June. The missing year 2027 does not change the meaning."
+   }
+  },
+  "C07": {
+   "metrics": {
+    "field": "metrics",
+    "match": true,
+    "why": "Same metric: calls drop from about 300 to about 150 a week, so by half. The note about tracking defects is extra detail and does not conflict."
+   },
+   "economic_buyer": {
+    "field": "economic_buyer",
+    "match": true,
+    "why": "Both name the management board, with president Kamil Rosiak as the final decision maker."
+   },
+   "decision_criteria": {
+    "field": "decision_criteria",
+    "match": true,
+    "why": "All three expected criteria are there: CRM integration, rollout of 4 months at most, and a maintenance-cost comparison. The simple staff panel is an extra criterion that does not conflict."
+   },
+   "decision_process": {
+    "field": "decision_process",
+    "match": true,
+    "why": "Same process: the COO makes a shortlist, shows 2–3 offers at a board meeting, and the board chooses. The meeting frequency is extra detail."
+   },
+   "pain": {
+    "field": "pain",
+    "match": true,
+    "why": "Both have the same two problems: about 50 calls a day to the office, and defects sent by email, SMS and paper, then retyped into Excel."
+   },
+   "champion": {
+    "field": "champion",
+    "match": true,
+    "why": "Same person and role: Robert Michalak, COO."
+   },
+   "competition": {
+    "field": "competition",
+    "match": true,
+    "why": "Same alternative: an in-house build by their two developers."
+   },
+   "budget": {
+    "field": "budget",
+    "match": true,
+    "why": "Same amount (350,000 net), same first stage, already approved in next year's budget. The extraction is unsure about the currency but does not contradict PLN."
+   },
+   "timeline": {
+    "field": "timeline",
+    "match": true,
+    "why": "All expected dates are there: vendor choice in December, the March pilot at Wierzbowy Szlak, and the full portal before the June handovers. The January start is extra detail."
+   }
+  },
+  "C08": {
+   "economic_buyer": {
+    "field": "economic_buyer",
+    "match": true,
+    "why": "Both name the rada nadzorcza (supervisory board) as a role. The note about larger expenses is missing from the extracted value, but the decision-maker is the same."
+   },
+   "decision_criteria": {
+    "field": "decision_criteria",
+    "match": true,
+    "why": "The same three criteria, translated: ease of use including for older residents, GDPR (RODO) compliance, and integration with the billing program."
+   },
+   "decision_process": {
+    "field": "decision_process",
+    "match": true,
+    "why": "Same core: the zarząd prepares a draft resolution and the rada nadzorcza approves it. The extra details (January council meeting, June walne) fit the expected timeline."
+   },
+   "pain": {
+    "field": "pain",
+    "match": true,
+    "why": "Covers all three expected pains: billing calls, a 2-person office, and outage reports on paper slips that get lost. The password/login resets point is extra and cannot be checked against the expected value, but it does not contradict it."
+   },
+   "budget": {
+    "field": "budget",
+    "match": true,
+    "why": "Both say unclear: only a guess of about 2 million, not to be taken seriously, with no approved amount. The extra details hedge the guess further and do not change its meaning."
+   },
+   "timeline": {
+    "field": "timeline",
+    "match": true,
+    "why": "Same dates: shown at the walne in June 2027 and launched in September 2027. The January board meeting is extra context and does not contradict anything."
+   }
+  }
+ }
+}

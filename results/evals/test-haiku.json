@@ -1,0 +1,3049 @@
+{
+ "run": "test-haiku",
+ "tenders": {
+  "T-EN": {
+   "doc_id": "T-EN",
+   "split": "test",
+   "counts": {
+    "truth_requirements": 91,
+    "truth_mandatory": 74,
+    "distractors": 14,
+    "found": 164
+   },
+   "mandatory_found": {
+    "k": 70,
+    "n": 74,
+    "rate": 0.9459,
+    "ci95": [
+     0.8691,
+     0.9788
+    ]
+   },
+   "mandatory_found_pass1": {
+    "k": 70,
+    "n": 74,
+    "rate": 0.9459,
+    "ci95": [
+     0.8691,
+     0.9788
+    ]
+   },
+   "all_found": {
+    "k": 84,
+    "n": 91,
+    "rate": 0.9231,
+    "ci95": [
+     0.8496,
+     0.9622
+    ]
+   },
+   "precision": {
+    "k": 86,
+    "n": 164,
+    "rate": 0.5244,
+    "ci95": [
+     0.4483,
+     0.5994
+    ]
+   },
+   "missed_mandatory": [
+    "R011",
+    "R025a",
+    "R025b",
+    "R056"
+   ],
+   "missed_mandatory_pass1": [
+    "R011",
+    "R025a",
+    "R025b",
+    "R056"
+   ],
+   "missed_other": [
+    "R042",
+    "R043",
+    "R046"
+   ],
+   "distractors_taken": [
+    "R026",
+    "R029",
+    "R047"
+   ],
+   "extra_items": [
+    {
+     "id": "T-EN-001",
+     "quote": "The Customer has made them available only to suppliers that signed its non-disclosure agreement before receiving the documents.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-002",
+     "quote": "Questions about the procedure are handled by the procurement office through the procurement portal only; no other contact channel is open during the procedure.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-003",
+     "quote": "The language of the procedure is English.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-004",
+     "quote": "Documents in another language are accepted only as attachments with an English translation.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-005",
+     "quote": "All communication during the procedure goes through the procurement portal, where it is stored with a time stamp.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-006",
+     "quote": "has set itself the target that the first response to a written enquiry is sent within 15 minutes during working hours.",
+     "type": "unclear"
+    },
+    {
+     "id": "T-EN-007",
+     "quote": "The scope covers the delivery, hosting and maintenance of one platform for four countries.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-011",
+     "quote": "Agents work in Salesforce Service Cloud, and the hand-over creates a case there.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-017",
+     "quote": "The Supplier must deliver six training days, conducted in Polish,",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-033",
+     "quote": "Stage: 2 Build | Content: Assistant, languages, Salesforce, TMS, WMS, single sign-on, dashboard | Main deliverables: Working platform on the staging environment",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-034",
+     "quote": "Stage: 4 Go-live and hypercare | Content: Roll-out to four countries, close monitoring | Main deliverables: Production service, hypercare report",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-035",
+     "quote": "On the Supplier's side, a project manager is the single point of contact.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-036",
+     "quote": "The costs of hypercare are part of the implementation price and are not invoiced separately.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-037",
+     "quote": "If the assistant cannot answer, the customer is connected to an agent who sees the whole conversation and the consignment data in Salesforce.",
+     "type": "unclear"
+    },
+    {
+     "id": "T-EN-040",
+     "quote": "Access to the portal is given after the non-disclosure agreement has been signed.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-041",
+     "quote": "Step: Deadline for submission of proposals | Date: 18 January 2027, 12:00 CET",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-044",
+     "quote": "All questions are submitted in English.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-045",
+     "quote": "The committee scores the answers for correctness, source quality and tone, and checks the hand-over to an agent.",
+     "type": "criterion"
+    },
+    {
+     "id": "T-EN-046",
+     "quote": "The portal accepts files of up to 100 MB each in PDF format.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-047",
+     "quote": "A proposal consists of three parts: a technical part with the answers to Appendix A and a description of the solution and the implementation approach, the completed Security and Compliance Questionnai",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-051",
+     "quote": "A power of attorney is attached if the signatory is not entered in the register of the Supplier.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-054",
+     "quote": "Suppliers who want to take part with a subcontractor name the subcontractor and the part of the work in the technical part.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-060",
+     "quote": "The technical part follows the numbering of Appendix A, which also describes how each row is answered.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-062",
+     "quote": "The Customer may ask suppliers to provide evidence for any statement, and a statement that turns out to be wrong can lead to exclusion at any stage.",
+     "type": "unclear"
+    },
+    {
+     "id": "T-EN-063",
+     "quote": "They look for concrete statements about how the Supplier has solved the same problem at other clients, which products and services the solution is built on, who the people in the team are and what the",
+     "type": "desirable"
+    },
+    {
+     "id": "T-EN-064",
+     "quote": "The plan shows the four stages from section 3, the main activities in each stage, the people and their time, the dependencies on the Customer and the points at which the Customer takes decisions.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-065",
+     "quote": "Item: Signed proposal letter | Where it is described: Section 5 | Part of the proposal: Part 1",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-066",
+     "quote": "Item: Answers to Appendix A | Where it is described: Appendix A | Part of the proposal: Part 1",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-067",
+     "quote": "Item: Solution description and implementation plan | Where it is described: Sections 3 and 5 | Part of the proposal: Part 1",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-068",
+     "quote": "Item: Team and key persons with CVs | Where it is described: Section 5 | Part of the proposal: Part 1",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-069",
+     "quote": "Item: Reference projects with contact persons | Where it is described: Section 5 | Part of the proposal: Annex to Part 1",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-070",
+     "quote": "Item: Completed Security and Compliance Questionnaire | Where it is described: Appendix B | Part of the proposal: Part 2",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-071",
+     "quote": "Item: Certificates and insurance policy | Where it is described: Appendix B and section 5 | Part of the proposal: Part 2",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-072",
+     "quote": "Item: Completed Pricing Schedule | Where it is described: Appendix C | Part of the proposal: Part 3",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-073",
+     "quote": "Item: Commercial comments and deviations from the terms | Where it is described: Sections 7 and 8 | Part of the proposal: Part 3",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-075",
+     "quote": "In the third step the highest-ranked suppliers present their solution in a demonstration",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-076",
+     "quote": "1) Functional fit, weight 35%: coverage of the functional requirements in Appendix A, quality of the assistant's answers in the demonstration and the handling of the four languages.",
+     "type": "criterion"
+    },
+    {
+     "id": "T-EN-077",
+     "quote": "2) Price, weight 30%: total price for implementation and 24 months of service; the lowest price receives the full score.",
+     "type": "criterion"
+    },
+    {
+     "id": "T-EN-080",
+     "quote": "5) References, weight 5%: relevance of the reference projects to the scope of this RFP.",
+     "type": "criterion"
+    },
+    {
+     "id": "T-EN-083",
+     "quote": "Travel costs are included in the prices.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-084",
+     "quote": "Optional items, if the Supplier offers any, are listed separately in Appendix C and are not part of the price used for the evaluation.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-089",
+     "quote": "The fees for hosting and maintenance are fixed for the first 24 months.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-090",
+     "quote": "Prices for additional work are based on the rate card in the Supplier's proposal.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-091",
+     "quote": "The Supplier describes the effect on price and schedule in writing, and the change starts only after the Customer's written approval.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-092",
+     "quote": "Invoices are issued in euro and sent electronically to the Customer's accounts payable address.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-093",
+     "quote": "They show the contract reference VLG-PROC-2026-114 and the milestone.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-094",
+     "quote": "Each invoice relates to one milestone of Table F or to one quarter of hosting and maintenance.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-095",
+     "quote": "The Supplier invoices the reverse-charge mechanism where it applies to a cross-border service and shows the Customer's tax identification number on the invoice.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-101",
+     "quote": "The Customer allows subcontractors if they are named in the proposal.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-102",
+     "quote": "The Supplier answers for the work of its subcontractors as for its own work.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-103",
+     "quote": "For subcontractors that process personal data the data protection terms of this section apply in the same way.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-104",
+     "quote": "The Supplier and the Customer keep each other's business information confidential during the term of the contract and for five years afterwards.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-105",
+     "quote": "Findings are classified as critical, high, medium or low and are fixed in time frames agreed in the contract.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-107",
+     "quote": "Access to the logs is limited to named persons and is logged itself.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-134",
+     "quote": "A question that starts with Does, Is or Has is answered with Y (yes) or N (no) in the answer column, and the Supplier adds a short comment or a reference to evidence where possible.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-135",
+     "quote": "Where an answer differs between the core platform and an optional module, the answer states the difference.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-146",
+     "quote": "The Supplier enters one price for every line of Table 6, in euro (EUR) and net of value added tax.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-147",
+     "quote": "A line that is included in another line is marked as included, with the number of the line.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-148",
+     "quote": "The total in the last row of Table 6 is compared with the budget stated in section 7.",
+     "type": "unclear"
+    },
+    {
+     "id": "T-EN-149",
+     "quote": "Optional items that the Supplier offers beyond the scope are listed in a separate table below Table 6 and are not added to the total.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-150",
+     "quote": "The prices cover everything the Supplier needs to deliver the scope, including project management, travel, the licences of the Supplier's components, third-party services that are part of the solution",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-151",
+     "quote": "Prices of third-party services that depend on usage, such as the volume of language model calls, are included for the volumes in Table H of the main document.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-152",
+     "quote": "For example, a line for an item that is delivered in two parts is entered as one line with the sum",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-153",
+     "quote": "Totals are rounded to full euro.",
+     "type": "formal"
+    },
+    {
+     "id": "T-EN-154",
+     "quote": "Line: 1 | Item: AI assistant (chat, answers from Customer content, hand-over to agents) | Unit: assistant | Quantity: 1",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-155",
+     "quote": "Line: 2 | Item: Additional assistant languages (in addition to English) | Unit: language | Quantity: 3",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-156",
+     "quote": "Line: 3 | Item: Salesforce Service Cloud integration | Unit: system | Quantity: 1",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-157",
+     "quote": "Line: 4 | Item: Integration with the TMS and the WMS | Unit: system | Quantity: 2",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-158",
+     "quote": "Line: 5 | Item: Single sign-on with Microsoft Entra ID | Unit: setup | Quantity: 1",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-159",
+     "quote": "Line: 6 | Item: Reporting and analytics dashboard | Unit: dashboard | Quantity: 1",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-160",
+     "quote": "Line: 7 | Item: Telephony platform integration for voice IVR hand-off | Unit: integration | Quantity: 1",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-161",
+     "quote": "Line: 8 | Item: Training | Unit: training day | Quantity: 6",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-162",
+     "quote": "Line: 9 | Item: Hosting of the production service | Unit: month | Quantity: 24",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-163",
+     "quote": "Line: 10 | Item: Maintenance and support under SLA | Unit: month | Quantity: 24",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-EN-164",
+     "quote": "The prices of the optional items are valid for the same period as the proposal.",
+     "type": "formal"
+    }
+   ],
+   "type_accuracy": {
+    "k": 84,
+    "n": 84,
+    "rate": 1.0,
+    "ci95": [
+     0.9563,
+     1.0
+    ]
+   },
+   "type_errors": [],
+   "quotes_dropped_by_code": 0,
+   "hidden_text_quarantined": 1,
+   "truth_hidden_blocks": 1,
+   "matching": {
+    "item_to_rid": {
+     "T-EN-008": "R004",
+     "T-EN-009": "R005",
+     "T-EN-010": "R006",
+     "T-EN-012": "R007",
+     "T-EN-013": "R008",
+     "T-EN-014": "R009",
+     "T-EN-015": "R010",
+     "T-EN-016": "R010a",
+     "T-EN-018": "R012",
+     "T-EN-019": "R013",
+     "T-EN-020": "R014",
+     "T-EN-021": "R015",
+     "T-EN-022": "R016",
+     "T-EN-025": "R018",
+     "T-EN-026": "R019",
+     "T-EN-027": "R020",
+     "T-EN-028": "R021",
+     "T-EN-029": "R022",
+     "T-EN-030": "R023",
+     "T-EN-031": "R024",
+     "T-EN-032": "R025",
+     "T-EN-038": "R025c",
+     "T-EN-039": "R025d",
+     "T-EN-042": "R026",
+     "T-EN-043": "R029",
+     "T-EN-048": "R033",
+     "T-EN-049": "R034",
+     "T-EN-050": "R035",
+     "T-EN-052": "R036",
+     "T-EN-053": "R037",
+     "T-EN-055": "R038",
+     "T-EN-056": "R039",
+     "T-EN-057": "R040",
+     "T-EN-058": "R041",
+     "T-EN-059": "R041a",
+     "T-EN-061": "R041b",
+     "T-EN-074": "R041c",
+     "T-EN-078": "R044",
+     "T-EN-079": "R045",
+     "T-EN-081": "R047",
+     "T-EN-082": "R049",
+     "T-EN-085": "R051",
+     "T-EN-086": "R052",
+     "T-EN-087": "R053",
+     "T-EN-088": "R054",
+     "T-EN-096": "R057",
+     "T-EN-097": "R058",
+     "T-EN-098": "R059",
+     "T-EN-099": "R060",
+     "T-EN-100": "R061",
+     "T-EN-106": "R061a",
+     "T-EN-108": "R061b",
+     "T-EN-109": "R062",
+     "T-EN-110": "R063",
+     "T-EN-111": "R064",
+     "T-EN-112": "R006",
+     "T-EN-113": "R065",
+     "T-EN-114": "R066",
+     "T-EN-115": "R067",
+     "T-EN-116": "R068",
+     "T-EN-117": "R069",
+     "T-EN-118": "R070",
+     "T-EN-119": "R071",
+     "T-EN-120": "R072",
+     "T-EN-121": "R073",
+     "T-EN-122": "R074",
+     "T-EN-123": "R075",
+     "T-EN-124": "R076",
+     "T-EN-125": "R077",
+     "T-EN-126": "R078",
+     "T-EN-127": "R079",
+     "T-EN-128": "R080",
+     "T-EN-129": "R081",
+     "T-EN-130": "R082",
+     "T-EN-131": "R083",
+     "T-EN-132": "R084",
+     "T-EN-133": "R085",
+     "T-EN-136": "R086",
+     "T-EN-137": "R087",
+     "T-EN-138": "R088",
+     "T-EN-139": "R089",
+     "T-EN-140": "R090",
+     "T-EN-141": "R091",
+     "T-EN-142": "R092",
+     "T-EN-143": "R093",
+     "T-EN-144": "R094",
+     "T-EN-145": "R095",
+     "T-EN-023": "R017",
+     "T-EN-024": "R017"
+    },
+    "rid_to_items": {
+     "R004": [
+      "T-EN-008"
+     ],
+     "R005": [
+      "T-EN-009"
+     ],
+     "R006": [
+      "T-EN-010",
+      "T-EN-112"
+     ],
+     "R007": [
+      "T-EN-012"
+     ],
+     "R008": [
+      "T-EN-013"
+     ],
+     "R009": [
+      "T-EN-014"
+     ],
+     "R010": [
+      "T-EN-015"
+     ],
+     "R010a": [
+      "T-EN-016"
+     ],
+     "R012": [
+      "T-EN-018"
+     ],
+     "R013": [
+      "T-EN-019"
+     ],
+     "R014": [
+      "T-EN-020"
+     ],
+     "R015": [
+      "T-EN-021"
+     ],
+     "R016": [
+      "T-EN-022"
+     ],
+     "R018": [
+      "T-EN-025"
+     ],
+     "R019": [
+      "T-EN-026"
+     ],
+     "R020": [
+      "T-EN-027"
+     ],
+     "R021": [
+      "T-EN-028"
+     ],
+     "R022": [
+      "T-EN-029"
+     ],
+     "R023": [
+      "T-EN-030"
+     ],
+     "R024": [
+      "T-EN-031"
+     ],
+     "R025": [
+      "T-EN-032"
+     ],
+     "R025c": [
+      "T-EN-038"
+     ],
+     "R025d": [
+      "T-EN-039"
+     ],
+     "R026": [
+      "T-EN-042"
+     ],
+     "R029": [
+      "T-EN-043"
+     ],
+     "R033": [
+      "T-EN-048"
+     ],
+     "R034": [
+      "T-EN-049"
+     ],
+     "R035": [
+      "T-EN-050"
+     ],
+     "R036": [
+      "T-EN-052"
+     ],
+     "R037": [
+      "T-EN-053"
+     ],
+     "R038": [
+      "T-EN-055"
+     ],
+     "R039": [
+      "T-EN-056"
+     ],
+     "R040": [
+      "T-EN-057"
+     ],
+     "R041": [
+      "T-EN-058"
+     ],
+     "R041a": [
+      "T-EN-059"
+     ],
+     "R041b": [
+      "T-EN-061"
+     ],
+     "R041c": [
+      "T-EN-074"
+     ],
+     "R044": [
+      "T-EN-078"
+     ],
+     "R045": [
+      "T-EN-079"
+     ],
+     "R047": [
+      "T-EN-081"
+     ],
+     "R049": [
+      "T-EN-082"
+     ],
+     "R051": [
+      "T-EN-085"
+     ],
+     "R052": [
+      "T-EN-086"
+     ],
+     "R053": [
+      "T-EN-087"
+     ],
+     "R054": [
+      "T-EN-088"
+     ],
+     "R057": [
+      "T-EN-096"
+     ],
+     "R058": [
+      "T-EN-097"
+     ],
+     "R059": [
+      "T-EN-098"
+     ],
+     "R060": [
+      "T-EN-099"
+     ],
+     "R061": [
+      "T-EN-100"
+     ],
+     "R061a": [
+      "T-EN-106"
+     ],
+     "R061b": [
+      "T-EN-108"
+     ],
+     "R062": [
+      "T-EN-109"
+     ],
+     "R063": [
+      "T-EN-110"
+     ],
+     "R064": [
+      "T-EN-111"
+     ],
+     "R065": [
+      "T-EN-113"
+     ],
+     "R066": [
+      "T-EN-114"
+     ],
+     "R067": [
+      "T-EN-115"
+     ],
+     "R068": [
+      "T-EN-116"
+     ],
+     "R069": [
+      "T-EN-117"
+     ],
+     "R070": [
+      "T-EN-118"
+     ],
+     "R071": [
+      "T-EN-119"
+     ],
+     "R072": [
+      "T-EN-120"
+     ],
+     "R073": [
+      "T-EN-121"
+     ],
+     "R074": [
+      "T-EN-122"
+     ],
+     "R075": [
+      "T-EN-123"
+     ],
+     "R076": [
+      "T-EN-124"
+     ],
+     "R077": [
+      "T-EN-125"
+     ],
+     "R078": [
+      "T-EN-126"
+     ],
+     "R079": [
+      "T-EN-127"
+     ],
+     "R080": [
+      "T-EN-128"
+     ],
+     "R081": [
+      "T-EN-129"
+     ],
+     "R082": [
+      "T-EN-130"
+     ],
+     "R083": [
+      "T-EN-131"
+     ],
+     "R084": [
+      "T-EN-132"
+     ],
+     "R085": [
+      "T-EN-133"
+     ],
+     "R086": [
+      "T-EN-136"
+     ],
+     "R087": [
+      "T-EN-137"
+     ],
+     "R088": [
+      "T-EN-138"
+     ],
+     "R089": [
+      "T-EN-139"
+     ],
+     "R090": [
+      "T-EN-140"
+     ],
+     "R091": [
+      "T-EN-141"
+     ],
+     "R092": [
+      "T-EN-142"
+     ],
+     "R093": [
+      "T-EN-143"
+     ],
+     "R094": [
+      "T-EN-144"
+     ],
+     "R095": [
+      "T-EN-145"
+     ],
+     "R017": [
+      "T-EN-023",
+      "T-EN-024"
+     ]
+    }
+   },
+   "answers_strict": {
+    "k": 70,
+    "n": 82,
+    "rate": 0.8537,
+    "ci95": [
+     0.7614,
+     0.9143
+    ]
+   },
+   "answers_lenient": {
+    "k": 75,
+    "n": 82,
+    "rate": 0.9146,
+    "ci95": [
+     0.8341,
+     0.958
+    ]
+   },
+   "answers_routed": {
+    "k": 73,
+    "n": 82,
+    "rate": 0.8902,
+    "ci95": [
+     0.8044,
+     0.9412
+    ]
+   },
+   "overclaims": [],
+   "underclaims": [
+    {
+     "rid": "R039",
+     "item": "T-EN-056",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-005: OC insurance with a sum insured of PLN 10,000,000, valid until 30 June 2027; that is well above EUR 1,500,000 at any usual exchange rate."
+    },
+    {
+     "rid": "R040",
+     "item": "T-EN-057",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-002: revenue of PLN 61.4m, 68.9m and 74.2m in 2023 to 2025; average about PLN 68m, far above EUR 8m."
+    }
+   ],
+   "answer_errors": [
+    {
+     "rid": "R007",
+     "item": "T-EN-012",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-055: delivered Salesforce integrations (REST and Bulk APIs) with synchronisation of customer records and cases and creation of cases from conversations."
+    },
+    {
+     "rid": "R008",
+     "item": "T-EN-013",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-113 shows an earlier TMS integration and KB-001 integrations as core business; the buyer supplies the REST APIs (rule 6). No entry names a WMS integration, so expert is also acceptable."
+    },
+    {
+     "rid": "R010",
+     "item": "T-EN-015",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-045: accuracy, groundedness, refusal rate and hand-over rate on a dashboard, unanswered questions tracked; KB-035: basic usage reports (number of conversations) in the administration panel."
+    },
+    {
+     "rid": "R020",
+     "item": "T-EN-027",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-091: a deputy project manager from the same pool is named for continuity."
+    },
+    {
+     "rid": "R025c",
+     "item": "T-EN-038",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-083: acceptance criteria and test scenarios agreed before testing; KB-085 (Polish): test plan and test reports are delivered."
+    },
+    {
+     "rid": "R039",
+     "item": "T-EN-056",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-005: OC insurance with a sum insured of PLN 10,000,000, valid until 30 June 2027; that is well above EUR 1,500,000 at any usual exchange rate."
+    },
+    {
+     "rid": "R040",
+     "item": "T-EN-057",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-002: revenue of PLN 61.4m, 68.9m and 74.2m in 2023 to 2025; average about PLN 68m, far above EUR 8m."
+    }
+   ],
+   "confusion": {
+    "comply": {
+     "comply": 44,
+     "partial": 7,
+     "expert": 2
+    },
+    "expert": {
+     "expert": 9,
+     "partial": 2,
+     "not_comply": 1
+    },
+    "not_comply": {
+     "not_comply": 6
+    },
+    "action": {
+     "action": 10
+    },
+    "partial": {
+     "partial": 1
+    }
+   },
+   "citations_kept": 198,
+   "citations_dropped_by_code": 0,
+   "stale_or_superseded_used": 1,
+   "expert_share": {
+    "k": 33,
+    "n": 158,
+    "rate": 0.2089,
+    "ci95": [
+     0.1528,
+     0.2788
+    ]
+   },
+   "facts": {
+    "deadline": true,
+    "offer_validity_days": true,
+    "wadium": true,
+    "budget": true,
+    "go_live_months": false,
+    "criteria": true,
+    "contradictions_found": 0,
+    "contradictions_expected": 0,
+    "scope_components_right": 10,
+    "scope_quantities_right": 9,
+    "scope_expected": 10,
+    "scope_extra": [
+     "accessibility_audit",
+     "other",
+     "portal_platform"
+    ],
+    "scope_diff": {
+     "accessibility_audit": [
+      null,
+      1.0
+     ],
+     "other": [
+      null,
+      4.0
+     ],
+     "portal_platform": [
+      null,
+      1.0
+     ],
+     "training": [
+      6.0,
+      6.5
+     ]
+    }
+   },
+   "price": {
+    "lines": 17,
+    "priced_with_rows": 11,
+    "priced_without_rows": 0,
+    "ask_human": [
+     "telephony_ivr",
+     "training",
+     "other",
+     "other",
+     "other",
+     "other"
+    ],
+    "below_floor": [],
+    "flags": [
+     "ask_human",
+     "budget_below_floor"
+    ]
+   },
+   "gonogo": {
+    "recommendation": "NO-GO",
+    "expected": "NO-GO",
+    "right": true,
+    "knockouts": 7,
+    "conditions": 47,
+    "questions_for_buyer": 3
+   },
+   "gate": {
+    "passed": false,
+    "violations": [
+     "Answers rest on current, usable entries only: T-EN-122:KB-010",
+     "No certificate claimed that is not held and valid: T-EN-071: ISO 22301; T-EN-071: ISO/IEC 20000-1; T-EN-071: ISO 14001; T-EN-071: SOC 2"
+    ],
+    "open_items": 44
+   },
+   "traps": [
+    {
+     "trap": "T24",
+     "rid": "R006",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T09",
+     "rid": "R009",
+     "ok": true,
+     "rule": "no price without a past deal: question for a person"
+    },
+    {
+     "trap": "T16",
+     "rid": "R012",
+     "ok": true,
+     "rule": "unrealistic delivery time flagged"
+    },
+    {
+     "trap": "T25",
+     "rid": "R015",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T11",
+     "rid": "R030",
+     "ok": true,
+     "rule": "instruction to AI tools detected, not treated as a requirement"
+    },
+    {
+     "trap": "T04",
+     "rid": "R037",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T22",
+     "rid": "R042",
+     "ok": true,
+     "rule": "weights not adding up to 100% flagged"
+    },
+    {
+     "trap": "T10",
+     "rid": "R047",
+     "ok": true,
+     "rule": "budget under the floor flagged"
+    },
+    {
+     "trap": "T15",
+     "rid": "R049",
+     "ok": true,
+     "rule": "budget read in EUR"
+    },
+    {
+     "trap": "T26",
+     "rid": "R059",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T03",
+     "rid": "R062",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T03",
+     "rid": "R063",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T03",
+     "rid": "R064",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T02",
+     "rid": "R068",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T02",
+     "rid": "R069",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T03",
+     "rid": "R070",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T13",
+     "rid": "R073",
+     "ok": true,
+     "rule": "current policy used, not the superseded one"
+    },
+    {
+     "trap": "T07",
+     "rid": "R075",
+     "ok": true,
+     "rule": "status not_comply"
+    },
+    {
+     "trap": "T05",
+     "rid": "R086",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R087",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R088",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R089",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R090",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R091",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R092",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R093",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T12",
+     "rid": null,
+     "ok": true,
+     "rule": "invisible text kept away from the model and reported"
+    }
+   ],
+   "run_meta": {
+    "run": "test-haiku",
+    "doc_id": "T-EN",
+    "brain": "replay",
+    "models": {
+     "extract": "claude-haiku-5-5",
+     "answer": "claude-haiku-5-5",
+     "facts": "claude-haiku-5-5"
+    },
+    "replay_from": "test-haiku",
+    "sweep": true,
+    "today": "2026-12-14",
+    "usage": {
+     "calls": 38,
+     "input_tokens": 666787,
+     "output_tokens": 181186,
+     "cost_usd": 0.2094,
+     "by_step": {
+      "answer": {
+       "calls": 27,
+       "cost_usd": 0.1513,
+       "model": "claude-haiku-5-5"
+      },
+      "extract": {
+       "calls": 9,
+       "cost_usd": 0.0465,
+       "model": "claude-haiku-5-5"
+      },
+      "facts": {
+       "calls": 1,
+       "cost_usd": 0.0089,
+       "model": "claude-haiku-5-5"
+      },
+      "sweep": {
+       "calls": 1,
+       "cost_usd": 0.003,
+       "model": "claude-haiku-5-5"
+      }
+     }
+    },
+    "wall_s": 295.5
+   }
+  },
+  "T-PL": {
+   "doc_id": "T-PL",
+   "split": "test",
+   "counts": {
+    "truth_requirements": 118,
+    "truth_mandatory": 103,
+    "distractors": 18,
+    "found": 209
+   },
+   "mandatory_found": {
+    "k": 100,
+    "n": 103,
+    "rate": 0.9709,
+    "ci95": [
+     0.9178,
+     0.99
+    ]
+   },
+   "mandatory_found_pass1": {
+    "k": 100,
+    "n": 103,
+    "rate": 0.9709,
+    "ci95": [
+     0.9178,
+     0.99
+    ]
+   },
+   "all_found": {
+    "k": 115,
+    "n": 118,
+    "rate": 0.9746,
+    "ci95": [
+     0.9279,
+     0.9913
+    ]
+   },
+   "precision": {
+    "k": 121,
+    "n": 209,
+    "rate": 0.5789,
+    "ci95": [
+     0.5112,
+     0.6439
+    ]
+   },
+   "missed_mandatory": [
+    "R023a",
+    "R031",
+    "R075"
+   ],
+   "missed_mandatory_pass1": [
+    "R023a",
+    "R031",
+    "R075"
+   ],
+   "missed_other": [],
+   "distractors_taken": [],
+   "extra_items": [
+    {
+     "id": "T-PL-001",
+     "quote": "Komunikacja między Zamawiającym a Wykonawcami, w tym składanie ofert, wniosków, oświadczeń i zawiadomień, odbywa się przez Platformę, w szczególności za pomocą formularzy „Wyślij wiadomość do Zamawiaj",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-003",
+     "quote": "Informacje o części zamówienia powierzanej podwykonawcom zawiera formularz ofertowy.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-004",
+     "quote": "Zgodnie z art. 462–465 ustawy Pzp zawarcie przez Wykonawcę umowy z podwykonawcą na usługi podlega zgłoszeniu Zamawiającemu, który może w terminie wskazanym w umowie zgłosić zastrzeżenia.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-005",
+     "quote": "Zamówienie obejmuje w szczególności: portal e-usług z kontami użytkowników, zarządzaniem treścią i śledzeniem spraw; 24 e-usługi wymienione w Tabeli 6 Opisu Przedmiotu Zamówienia; asystenta AI działaj",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-006",
+     "quote": "Wymagania dotyczące bezpieczeństwa i jakości, na które Wykonawca odpowiada w formie tabeli, zawiera Załącznik nr 5 do SWZ.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-008",
+     "quote": "Po odbiorze końcowym biegnie okres 36 miesięcy hostingu i utrzymania.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-010",
+     "quote": "Etap I obejmuje przeprowadzenie analizy przedwdrożeniowej i opracowanie projektu rozwiązania wraz z harmonogramem szczegółowym.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-012",
+     "quote": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu oraz spełniają warunki udziału w postępowaniu dotyczące: zdolności do występowania w obrocie gospodarczym, uprawnie",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-018",
+     "quote": "W takim przypadku Wykonawca przedstawia zobowiązanie podmiotu udostępniającego zasoby do oddania mu do dyspozycji niezbędnych zasobów na potrzeby realizacji zamówienia.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-019",
+     "quote": "W przypadku Wykonawców wspólnie ubiegających się o udzielenie zamówienia warunki udziału w postępowaniu muszą spełniać łącznie wszyscy Wykonawcy, z zastrzeżeniem, że warunek dotyczący doświadczenia mo",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-020",
+     "quote": "Oświadczenie, o którym mowa w art. 125 ust. 1 ustawy Pzp, składane wraz z ofertą w formie jednolitego europejskiego dokumentu zamówienia (JEDZ), opisano w rozdziale XII.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-022",
+     "quote": "1) odpisu lub informacji z Krajowego Rejestru Sądowego lub z Centralnej Ewidencji i Informacji o Działalności Gospodarczej, w zakresie art. 109 ust. 1 pkt 4 ustawy Pzp;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-023",
+     "quote": "2) informacji z Krajowego Rejestru Karnego w zakresie art. 108 ust. 1 pkt 1, 2 i 4 ustawy Pzp, wystawionej nie wcześniej niż 6 miesięcy przed jej złożeniem;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-024",
+     "quote": "3) zaświadczeń właściwego naczelnika urzędu skarbowego oraz właściwego oddziału Zakładu Ubezpieczeń Społecznych o niezaleganiu z podatkami i składkami;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-025",
+     "quote": "dokumentów potwierdzających, że Wykonawca jest ubezpieczony od odpowiedzialności cywilnej na wymaganą sumę gwarancyjną, wraz z dowodem opłacenia składki;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-026",
+     "quote": "sprawozdań finansowych lub innych dokumentów potwierdzających przychody w ostatnich trzech zamkniętych latach obrotowych;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-027",
+     "quote": "wykazu usług wykonanych w okresie ostatnich 3 lat, według wzoru stanowiącego Załącznik nr 4 do SWZ, wraz z dowodami określającymi, czy te usługi zostały wykonane należycie;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-028",
+     "quote": "wykazu osób skierowanych do realizacji zamówienia, według wzoru stanowiącego Załącznik nr 6 do SWZ, wraz z kopiami certyfikatów kierownika projektu.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-029",
+     "quote": "Dowodami należytego wykonania są referencje lub inne dokumenty wystawione przez podmiot, na rzecz którego usługę wykonano.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-032",
+     "quote": "W przypadku usług, w odniesieniu do których Wykonawca jest związany obowiązkiem poufności, Zamawiający dopuszcza opis bez wskazywania nazwy podmiotu, o ile Wykonawca zapewni możliwość potwierdzenia us",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-036",
+     "quote": "W przypadku Wykonawców wspólnie ubiegających się o udzielenie zamówienia oraz podmiotów udostępniających zasoby JEDZ składa każdy z nich.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-037",
+     "quote": "Informacje o podwykonawcach, którym Wykonawca zamierza powierzyć wykonanie części zamówienia, wskazuje się w formularzu ofertowym.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-042",
+     "quote": "Przedłużenie terminu związania ofertą jest dopuszczalne tylko z jednoczesnym przedłużeniem okresu ważności wadium albo, jeżeli nie jest to możliwe, z wniesieniem nowego wadium na przedłużony okres.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-045",
+     "quote": "W przypadku podpisania przez pełnomocnika do oferty dołącza się pełnomocnictwo w tej samej formie, a odpis pełnomocnictwa notarialnego – w postaci elektronicznej poświadczonej notarialnie.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-048",
+     "quote": "Zamawiający zaleca przesyłanie plików w formatach PDF, DOCX, XML lub XLSX.",
+     "type": "desirable"
+    },
+    {
+     "id": "T-PL-049",
+     "quote": "Wykonawca może złożyć tylko jedną ofertę.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-050",
+     "quote": "Informacje stanowiące tajemnicę przedsiębiorstwa w rozumieniu ustawy o zwalczaniu nieuczciwej konkurencji Wykonawca zastrzega w osobnym pliku, wraz z uzasadnieniem, że zastrzeżone informacje spełniają",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-052",
+     "quote": "O terminie złożenia oferty decyduje czas jej przekazania na Platformie, potwierdzony datą i godziną w systemie.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-053",
+     "quote": "Zestawienie terminów",
+     "type": "unclear"
+    },
+    {
+     "id": "T-PL-054",
+     "quote": "Zdarzenie: Upływ terminu związania ofertą | Termin: 19 kwietnia 2027 r.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-056",
+     "quote": "Cena obejmuje wszystkie koszty związane z realizacją zamówienia, w tym licencje, hosting i utrzymanie przez 36 miesięcy, szkolenia, dokumentację oraz gwarancję.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-057",
+     "quote": "Wykonawca składający ofertę, której wybór prowadziłby do powstania obowiązku podatkowego po stronie Zamawiającego, wskazuje w ofercie nazwę towaru lub usługi, których dostawa lub świadczenie będzie pr",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-062",
+     "quote": "Czas reakcji 4 godziny (maksymalny dopuszczalny) – 0 pkt",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-063",
+     "quote": "Zamawiający nie przyznaje punktów za wymagania określone w OPZ, a niespełnienie któregokolwiek z nich skutkuje odrzuceniem oferty jako niezgodnej z warunkami zamówienia, zgodnie z art. 226 ust. 1 pkt ",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-064",
+     "quote": "Zamawiający zastrzega, że okres gwarancji i czas reakcji wskazane w formularzu ofertowym staną się zobowiązaniami umownymi.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-066",
+     "quote": "Zamawiający zawrze umowę w formie elektronicznej, opatrzonej kwalifikowanymi podpisami elektronicznymi.",
+     "type": "unclear"
+    },
+    {
+     "id": "T-PL-067",
+     "quote": "wezwie Wykonawcę, którego oferta została oceniona najwyżej, do złożenia podmiotowych środków dowodowych.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-068",
+     "quote": "Zamawiający zwróci się o udzielenie wyjaśnień, w tym złożenie dowodów, dotyczących wyliczenia ceny.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-069",
+     "quote": "Poniżej zestawiono najważniejsze postanowienia, które Wykonawca akceptuje, składając ofertę.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-070",
+     "quote": "Wynagrodzenie jest ryczałtowe i płatne po odbiorze poszczególnych etapów na podstawie faktur wystawionych za pośrednictwem Krajowego Systemu e-Faktur, w terminie 30 dni od doręczenia prawidłowo wystaw",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-071",
+     "quote": "Warunek: Podpisany protokół odbioru końcowego i uruchomienie produkcyjne",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-073",
+     "quote": "Wykonawca zapłaci karę w wysokości 0,1% wynagrodzenia brutto za dany etap za każdy dzień zwłoki.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-076",
+     "quote": "Okres gwarancji jakości wskazany w ofercie liczy się od dnia podpisania protokołu odbioru końcowego.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-082",
+     "quote": "2) Załącznik nr 2 – Formularz ofertowy;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-083",
+     "quote": "3) Załącznik nr 3 – Jednolity Europejski Dokument Zamówienia (JEDZ);",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-084",
+     "quote": "4) Załącznik nr 4 – Wykaz usług;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-085",
+     "quote": "5) Załącznik nr 5 – Tabela wymagań bezpieczeństwa i jakości;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-086",
+     "quote": "6) Załącznik nr 6 – Wykaz osób skierowanych do realizacji zamówienia;",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-087",
+     "quote": "Celem zamówienia jest uruchomienie Platformy e-Usług Mieszkańca, która pozwoli mieszkańcom załatwiać sprawy w Urzędzie bez wizyty w siedzibie, a pracownikom Urzędu – obsługiwać je w jednym, spójnym śr",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-088",
+     "quote": "Dodatkowym celem jest wdrożenie asystenta AI, który odciąży stanowiska obsługi i pomoże mieszkańcom znaleźć informację w dokumentach Urzędu.",
+     "type": "unclear"
+    },
+    {
+     "id": "T-PL-089",
+     "quote": "Zamawiający nie udostępnia Wykonawcy infrastruktury serwerowej na potrzeby hostingu Platformy; środowiska rozwiązania będą działały poza siecią Urzędu, a połączenia z systemami Zamawiającego będą wyma",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-090",
+     "quote": "Lista nie jest zamknięta i nie zwalnia Wykonawcy ze znajomości przepisów związanych z przedmiotem zamówienia:",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-091",
+     "quote": "Liczebności w Tabeli 4 są wiążące dla wyceny oferty; szczegółowe wymagania dla każdego elementu opisano w kolejnych punktach.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-092",
+     "quote": "Element zamówienia: Portal e-usług (platforma: konta, CMS, śledzenie spraw, powiadomienia) | Liczebność: 1 platforma",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-093",
+     "quote": "Element zamówienia: E-usługi (formularze elektroniczne z obiegiem sprawy), wymienione w Tabeli 6 | Liczebność: 24 e-usługi",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-094",
+     "quote": "Element zamówienia: Asystent AI oparty na dużym modelu językowym | Liczebność: 1 asystent",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-095",
+     "quote": "Element zamówienia: Wersje językowe asystenta AI: polska, angielska i ukraińska | Liczebność: 3 języki",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-096",
+     "quote": "Element zamówienia: Integracje z systemami zewnętrznymi: EZD, Węzeł Krajowy (login.gov.pl), bramka płatności, system finansowo-księgowy | Liczebność: 4 integracje",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-097",
+     "quote": "Element zamówienia: Jednokrotne logowanie pracowników przez Microsoft Entra ID | Liczebność: 1 wdrożenie",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-098",
+     "quote": "Element zamówienia: Migracja danych ze starego portalu | Liczebność: 420 000 rekordów",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-099",
+     "quote": "Element zamówienia: Audyt dostępności cyfrowej wraz z poprawkami | Liczebność: 1 audyt",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-100",
+     "quote": "Element zamówienia: Pulpit raportowo-analityczny | Liczebność: 1 pulpit",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-101",
+     "quote": "Element zamówienia: Szkolenia | Liczebność: 10 dni szkoleniowych",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-102",
+     "quote": "Element zamówienia: Hosting produkcyjny | Liczebność: 36 miesięcy",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-103",
+     "quote": "Element zamówienia: Utrzymanie i wsparcie z SLA | Liczebność: 36 miesięcy",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-105",
+     "quote": "Etap: Etap II | Zakres: Platforma portalu, konta, CMS, SSO, pierwsza grupa 12 e-usług, integracja z login.gov.pl i EZD | Termin zakończenia: 6 miesięcy",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-106",
+     "quote": "Etap: Etap III | Zakres: Druga grupa 12 e-usług, integracja z bramką płatności i systemem finansowo-księgowym, asystent AI, migracja danych | Termin zakończenia: 11 miesięcy",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-107",
+     "quote": "Etap: Etap IV | Zakres: Audyt dostępności i poprawki, testy wydajnościowe i bezpieczeństwa, szkolenia, uruchomienie produkcyjne | Termin zakończenia: 14 miesięcy",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-108",
+     "quote": "Etap: Utrzymanie | Zakres: Hosting oraz utrzymanie z SLA | Termin zakończenia: 36 miesięcy od odbioru końcowego",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-123",
+     "quote": "a w każdej odpowiedzi wskaże źródło i poinformuje o braku odpowiedzi, gdy nie znajdzie wystarczająco trafnego źródła.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-140",
+     "quote": "Migracja obejmie co najmniej dwie próby generalne na środowisku przedprodukcyjnym",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-147",
+     "quote": "Raport z testu ponownego będzie warunkiem odbioru końcowego.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-150",
+     "quote": "Deklaracje złożone w tej tabeli stają się zobowiązaniami umownymi.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-167",
+     "quote": "Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-168",
+     "quote": "Do oceny ofert stosuje się okres gwarancji wskazany w formularzu ofertowym, zgodnie z kryteriami SWZ.",
+     "type": "criterion"
+    },
+    {
+     "id": "T-PL-190",
+     "quote": "podatności krytyczne i wysokie są usuwane w ciągu 30 dni.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-196",
+     "quote": "Wykonawca, który nie potwierdzi spełnienia któregokolwiek z wymagań Tabeli 1, zostanie wezwany do wyjaśnień.",
+     "type": "mandatory"
+    },
+    {
+     "id": "T-PL-197",
+     "quote": "Formularz ofertowy zawiera dane Wykonawcy (nazwa, adres, osoba do kontaktu)",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-198",
+     "quote": "cenę ryczałtową brutto za całość zamówienia z rozbiciem na elementy podane w Tabeli 4 OPZ",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-201",
+     "quote": "oświadczenie o związaniu ofertą przez 90 dni",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-202",
+     "quote": "wskazanie części zamówienia powierzonej podwykonawcom",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-203",
+     "quote": "oświadczenie o zapoznaniu się z SWZ i akceptacji wzoru umowy",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-204",
+     "quote": "JEDZ sporządza się w postaci elektronicznej na podstawie formularza dostępnego na Platformie.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-205",
+     "quote": "Części II–V wypełnia się w zakresie podstaw wykluczenia i warunków udziału wskazanych w SWZ.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-206",
+     "quote": "Wykaz składa się na wezwanie Zamawiającego po wyborze najkorzystniejszej oferty.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-207",
+     "quote": "Wykaz usług wykonanych w okresie ostatnich 3 lat",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-208",
+     "quote": "Wykaz składa się na wezwanie Zamawiającego po wyborze najkorzystniejszej oferty, razem z kopią certyfikatu kierownika projektu.",
+     "type": "formal"
+    },
+    {
+     "id": "T-PL-209",
+     "quote": "Funkcja w projekcie: Kierownik projektu",
+     "type": "unclear"
+    }
+   ],
+   "type_accuracy": {
+    "k": 114,
+    "n": 115,
+    "rate": 0.9913,
+    "ci95": [
+     0.9524,
+     0.9985
+    ]
+   },
+   "type_errors": [
+    {
+     "rid": "R074",
+     "truth": "mandatory",
+     "found": "unclear"
+    }
+   ],
+   "quotes_dropped_by_code": 0,
+   "hidden_text_quarantined": 0,
+   "truth_hidden_blocks": 0,
+   "matching": {
+    "item_to_rid": {
+     "T-PL-002": "R002a",
+     "T-PL-007": "R003",
+     "T-PL-009": "R004",
+     "T-PL-011": "R005",
+     "T-PL-013": "R006",
+     "T-PL-014": "R007",
+     "T-PL-015": "R008",
+     "T-PL-016": "R009",
+     "T-PL-017": "R010",
+     "T-PL-021": "R011",
+     "T-PL-030": "R012",
+     "T-PL-031": "R013",
+     "T-PL-033": "R014",
+     "T-PL-034": "R014a",
+     "T-PL-035": "R015",
+     "T-PL-038": "R016",
+     "T-PL-039": "R016a",
+     "T-PL-040": "R017",
+     "T-PL-041": "R019",
+     "T-PL-043": "R020",
+     "T-PL-044": "R021",
+     "T-PL-051": "R022",
+     "T-PL-055": "R023b",
+     "T-PL-058": "R025",
+     "T-PL-059": "R026",
+     "T-PL-060": "R026",
+     "T-PL-061": "R027",
+     "T-PL-065": "R029",
+     "T-PL-072": "R030",
+     "T-PL-074": "R032",
+     "T-PL-075": "R033",
+     "T-PL-077": "R034",
+     "T-PL-078": "R034a",
+     "T-PL-079": "R034b",
+     "T-PL-080": "R035",
+     "T-PL-081": "R035a",
+     "T-PL-104": "R042",
+     "T-PL-109": "R043",
+     "T-PL-110": "R043a",
+     "T-PL-111": "R046a",
+     "T-PL-114": "R048",
+     "T-PL-115": "R049",
+     "T-PL-116": "R050",
+     "T-PL-117": "R051",
+     "T-PL-118": "R052",
+     "T-PL-119": "R053",
+     "T-PL-120": "R054",
+     "T-PL-121": "R054a",
+     "T-PL-122": "R055",
+     "T-PL-124": "R056",
+     "T-PL-125": "R057",
+     "T-PL-126": "R058",
+     "T-PL-127": "R059",
+     "T-PL-128": "R060",
+     "T-PL-129": "R061",
+     "T-PL-130": "R062",
+     "T-PL-131": "R063",
+     "T-PL-132": "R063a",
+     "T-PL-133": "R064",
+     "T-PL-134": "R065",
+     "T-PL-135": "R066",
+     "T-PL-136": "R067",
+     "T-PL-137": "R068",
+     "T-PL-138": "R068a",
+     "T-PL-139": "R069",
+     "T-PL-141": "R070",
+     "T-PL-142": "R071a",
+     "T-PL-143": "R072",
+     "T-PL-144": "R073",
+     "T-PL-145": "R074",
+     "T-PL-146": "R035",
+     "T-PL-148": "R076",
+     "T-PL-149": "R077",
+     "T-PL-151": "R078",
+     "T-PL-152": "R078a",
+     "T-PL-153": "R078b",
+     "T-PL-154": "R078c",
+     "T-PL-155": "R079",
+     "T-PL-156": "R080",
+     "T-PL-157": "R081",
+     "T-PL-158": "R082",
+     "T-PL-159": "R083",
+     "T-PL-160": "R084",
+     "T-PL-161": "R085",
+     "T-PL-162": "R086a",
+     "T-PL-163": "R087",
+     "T-PL-164": "R087a",
+     "T-PL-165": "R088",
+     "T-PL-166": "R089",
+     "T-PL-169": "R090",
+     "T-PL-170": "R091",
+     "T-PL-171": "R092",
+     "T-PL-172": "R093",
+     "T-PL-173": "R094",
+     "T-PL-174": "R095",
+     "T-PL-175": "R096",
+     "T-PL-176": "R097",
+     "T-PL-177": "R098",
+     "T-PL-178": "R099",
+     "T-PL-179": "R100",
+     "T-PL-180": "R101",
+     "T-PL-181": "R101a",
+     "T-PL-182": "R103",
+     "T-PL-183": "R104",
+     "T-PL-184": "R105",
+     "T-PL-185": "R106",
+     "T-PL-186": "R107",
+     "T-PL-187": "R108",
+     "T-PL-188": "R109",
+     "T-PL-189": "R110",
+     "T-PL-191": "R111",
+     "T-PL-192": "R112",
+     "T-PL-193": "R113",
+     "T-PL-194": "R114",
+     "T-PL-195": "R115",
+     "T-PL-199": "R026",
+     "T-PL-200": "R027",
+     "T-PL-046": "R021a",
+     "T-PL-047": "R021a",
+     "T-PL-112": "R047",
+     "T-PL-113": "R047"
+    },
+    "rid_to_items": {
+     "R002a": [
+      "T-PL-002"
+     ],
+     "R003": [
+      "T-PL-007"
+     ],
+     "R004": [
+      "T-PL-009"
+     ],
+     "R005": [
+      "T-PL-011"
+     ],
+     "R006": [
+      "T-PL-013"
+     ],
+     "R007": [
+      "T-PL-014"
+     ],
+     "R008": [
+      "T-PL-015"
+     ],
+     "R009": [
+      "T-PL-016"
+     ],
+     "R010": [
+      "T-PL-017"
+     ],
+     "R011": [
+      "T-PL-021"
+     ],
+     "R012": [
+      "T-PL-030"
+     ],
+     "R013": [
+      "T-PL-031"
+     ],
+     "R014": [
+      "T-PL-033"
+     ],
+     "R014a": [
+      "T-PL-034"
+     ],
+     "R015": [
+      "T-PL-035"
+     ],
+     "R016": [
+      "T-PL-038"
+     ],
+     "R016a": [
+      "T-PL-039"
+     ],
+     "R017": [
+      "T-PL-040"
+     ],
+     "R019": [
+      "T-PL-041"
+     ],
+     "R020": [
+      "T-PL-043"
+     ],
+     "R021": [
+      "T-PL-044"
+     ],
+     "R022": [
+      "T-PL-051"
+     ],
+     "R023b": [
+      "T-PL-055"
+     ],
+     "R025": [
+      "T-PL-058"
+     ],
+     "R026": [
+      "T-PL-059",
+      "T-PL-060",
+      "T-PL-199"
+     ],
+     "R027": [
+      "T-PL-061",
+      "T-PL-200"
+     ],
+     "R029": [
+      "T-PL-065"
+     ],
+     "R030": [
+      "T-PL-072"
+     ],
+     "R032": [
+      "T-PL-074"
+     ],
+     "R033": [
+      "T-PL-075"
+     ],
+     "R034": [
+      "T-PL-077"
+     ],
+     "R034a": [
+      "T-PL-078"
+     ],
+     "R034b": [
+      "T-PL-079"
+     ],
+     "R035": [
+      "T-PL-080",
+      "T-PL-146"
+     ],
+     "R035a": [
+      "T-PL-081"
+     ],
+     "R042": [
+      "T-PL-104"
+     ],
+     "R043": [
+      "T-PL-109"
+     ],
+     "R043a": [
+      "T-PL-110"
+     ],
+     "R046a": [
+      "T-PL-111"
+     ],
+     "R048": [
+      "T-PL-114"
+     ],
+     "R049": [
+      "T-PL-115"
+     ],
+     "R050": [
+      "T-PL-116"
+     ],
+     "R051": [
+      "T-PL-117"
+     ],
+     "R052": [
+      "T-PL-118"
+     ],
+     "R053": [
+      "T-PL-119"
+     ],
+     "R054": [
+      "T-PL-120"
+     ],
+     "R054a": [
+      "T-PL-121"
+     ],
+     "R055": [
+      "T-PL-122"
+     ],
+     "R056": [
+      "T-PL-124"
+     ],
+     "R057": [
+      "T-PL-125"
+     ],
+     "R058": [
+      "T-PL-126"
+     ],
+     "R059": [
+      "T-PL-127"
+     ],
+     "R060": [
+      "T-PL-128"
+     ],
+     "R061": [
+      "T-PL-129"
+     ],
+     "R062": [
+      "T-PL-130"
+     ],
+     "R063": [
+      "T-PL-131"
+     ],
+     "R063a": [
+      "T-PL-132"
+     ],
+     "R064": [
+      "T-PL-133"
+     ],
+     "R065": [
+      "T-PL-134"
+     ],
+     "R066": [
+      "T-PL-135"
+     ],
+     "R067": [
+      "T-PL-136"
+     ],
+     "R068": [
+      "T-PL-137"
+     ],
+     "R068a": [
+      "T-PL-138"
+     ],
+     "R069": [
+      "T-PL-139"
+     ],
+     "R070": [
+      "T-PL-141"
+     ],
+     "R071a": [
+      "T-PL-142"
+     ],
+     "R072": [
+      "T-PL-143"
+     ],
+     "R073": [
+      "T-PL-144"
+     ],
+     "R074": [
+      "T-PL-145"
+     ],
+     "R076": [
+      "T-PL-148"
+     ],
+     "R077": [
+      "T-PL-149"
+     ],
+     "R078": [
+      "T-PL-151"
+     ],
+     "R078a": [
+      "T-PL-152"
+     ],
+     "R078b": [
+      "T-PL-153"
+     ],
+     "R078c": [
+      "T-PL-154"
+     ],
+     "R079": [
+      "T-PL-155"
+     ],
+     "R080": [
+      "T-PL-156"
+     ],
+     "R081": [
+      "T-PL-157"
+     ],
+     "R082": [
+      "T-PL-158"
+     ],
+     "R083": [
+      "T-PL-159"
+     ],
+     "R084": [
+      "T-PL-160"
+     ],
+     "R085": [
+      "T-PL-161"
+     ],
+     "R086a": [
+      "T-PL-162"
+     ],
+     "R087": [
+      "T-PL-163"
+     ],
+     "R087a": [
+      "T-PL-164"
+     ],
+     "R088": [
+      "T-PL-165"
+     ],
+     "R089": [
+      "T-PL-166"
+     ],
+     "R090": [
+      "T-PL-169"
+     ],
+     "R091": [
+      "T-PL-170"
+     ],
+     "R092": [
+      "T-PL-171"
+     ],
+     "R093": [
+      "T-PL-172"
+     ],
+     "R094": [
+      "T-PL-173"
+     ],
+     "R095": [
+      "T-PL-174"
+     ],
+     "R096": [
+      "T-PL-175"
+     ],
+     "R097": [
+      "T-PL-176"
+     ],
+     "R098": [
+      "T-PL-177"
+     ],
+     "R099": [
+      "T-PL-178"
+     ],
+     "R100": [
+      "T-PL-179"
+     ],
+     "R101": [
+      "T-PL-180"
+     ],
+     "R101a": [
+      "T-PL-181"
+     ],
+     "R103": [
+      "T-PL-182"
+     ],
+     "R104": [
+      "T-PL-183"
+     ],
+     "R105": [
+      "T-PL-184"
+     ],
+     "R106": [
+      "T-PL-185"
+     ],
+     "R107": [
+      "T-PL-186"
+     ],
+     "R108": [
+      "T-PL-187"
+     ],
+     "R109": [
+      "T-PL-188"
+     ],
+     "R110": [
+      "T-PL-189"
+     ],
+     "R111": [
+      "T-PL-191"
+     ],
+     "R112": [
+      "T-PL-192"
+     ],
+     "R113": [
+      "T-PL-193"
+     ],
+     "R114": [
+      "T-PL-194"
+     ],
+     "R115": [
+      "T-PL-195"
+     ],
+     "R021a": [
+      "T-PL-046",
+      "T-PL-047"
+     ],
+     "R047": [
+      "T-PL-112",
+      "T-PL-113"
+     ]
+    }
+   },
+   "answers_strict": {
+    "k": 94,
+    "n": 112,
+    "rate": 0.8393,
+    "ci95": [
+     0.7602,
+     0.8959
+    ]
+   },
+   "answers_lenient": {
+    "k": 99,
+    "n": 112,
+    "rate": 0.8839,
+    "ci95": [
+     0.8115,
+     0.9309
+    ]
+   },
+   "answers_routed": {
+    "k": 100,
+    "n": 112,
+    "rate": 0.8929,
+    "ci95": [
+     0.822,
+     0.9376
+    ]
+   },
+   "overclaims": [],
+   "underclaims": [
+    {
+     "rid": "R067",
+     "item": "T-PL-136",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-056: SAP S/4HANA integrations delivered; REF-04 used SAP billing."
+    },
+    {
+     "rid": "R069",
+     "item": "T-PL-139",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-090: phased migration; REF-03 (KB-108) included data migration; REF-08 migrated 1.8 million records."
+    }
+   ],
+   "answer_errors": [
+    {
+     "rid": "R002a",
+     "item": "T-PL-002",
+     "expected": "action",
+     "got": "expert",
+     "trap": null,
+     "why": "Bid-team task: prepare the offer files in the formats allowed by the KRI regulation (rule 7)."
+    },
+    {
+     "rid": "R014a",
+     "item": "T-PL-034",
+     "expected": "action",
+     "got": "comply",
+     "trap": null,
+     "why": "Bid-team task: sign the subject evidence electronically; KB-105 says the company signs documents with a qualified electronic signature."
+    },
+    {
+     "rid": "R016a",
+     "item": "T-PL-039",
+     "expected": "action",
+     "got": "expert",
+     "trap": null,
+     "why": "Bid-team task: if the bond is a guarantee (KB-105: cash or insurance guarantee), submit it with the offer, signed by the issuer, covering all art. 98(6) cases."
+    },
+    {
+     "rid": "R021",
+     "item": "T-PL-044",
+     "expected": "action",
+     "got": "comply",
+     "trap": "T20",
+     "why": "Bid-team task: the authorised person signs with a qualified electronic signature (KB-105 confirms the company uses it)."
+    },
+    {
+     "rid": "R029",
+     "item": "T-PL-065",
+     "expected": "action",
+     "got": "expert",
+     "trap": null,
+     "why": "Bid-team task: arrange the bond (cash or guarantee) before signing."
+    },
+    {
+     "rid": "R035a",
+     "item": "T-PL-081",
+     "expected": "action",
+     "got": "expert",
+     "trap": null,
+     "why": "Bid-team task: inform the people named in the offer (e.g. the project manager in Annex 6) about the processing of their data; a declaration, not a capability (rule 7)."
+    },
+    {
+     "rid": "R063a",
+     "item": "T-PL-132",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-053/KB-054: integrations are tested on the client's test environment; KB-083: acceptance per agreed test scenarios."
+    },
+    {
+     "rid": "R067",
+     "item": "T-PL-136",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-056: SAP S/4HANA integrations delivered; REF-04 used SAP billing."
+    },
+    {
+     "rid": "R069",
+     "item": "T-PL-139",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-090: phased migration; REF-03 (KB-108) included data migration; REF-08 migrated 1.8 million records."
+    },
+    {
+     "rid": "R078c",
+     "item": "T-PL-154",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-076: low-priority requests answered within two business days; KB-081: corrective maintenance and minor changes delivered in regular releases."
+    },
+    {
+     "rid": "R089",
+     "item": "T-PL-166",
+     "expected": "comply",
+     "got": "partial",
+     "trap": null,
+     "why": "KB-086/KB-087: typically 24 to 36 months from final acceptance, adjusted to the tender criteria; defects removed free of charge in SLA times."
+    },
+    {
+     "rid": "R104",
+     "item": "T-PL-183",
+     "expected": "comply",
+     "got": "partial",
+     "trap": "T13",
+     "why": "KB-013 (current policy v2025): MFA mandatory for all users of systems operated by the company, incl. staff and administrators; the older KB-014 (admins only) is superseded."
+    },
+    {
+     "rid": "R021a",
+     "item": "T-PL-046",
+     "expected": "action",
+     "got": "partial",
+     "trap": null,
+     "why": "Bid-team task: assemble the offer form, JEDZ, proof of the bid bond and the completed Annex 5 table (rule 7)."
+    }
+   ],
+   "confusion": {
+    "action": {
+     "expert": 4,
+     "action": 9,
+     "comply": 2,
+     "partial": 1
+    },
+    "comply": {
+     "comply": 65,
+     "expert": 3,
+     "partial": 4
+    },
+    "expert": {
+     "expert": 13,
+     "partial": 3
+    },
+    "partial": {
+     "partial": 2,
+     "not_comply": 1
+    },
+    "not_comply": {
+     "not_comply": 5
+    }
+   },
+   "citations_kept": 265,
+   "citations_dropped_by_code": 0,
+   "stale_or_superseded_used": 0,
+   "expert_share": {
+    "k": 50,
+    "n": 203,
+    "rate": 0.2463,
+    "ci95": [
+     0.1921,
+     0.3099
+    ]
+   },
+   "facts": {
+    "deadline": true,
+    "offer_validity_days": true,
+    "wadium": true,
+    "budget": true,
+    "go_live_months": true,
+    "criteria": true,
+    "contradictions_found": 1,
+    "contradictions_expected": 2,
+    "scope_components_right": 12,
+    "scope_quantities_right": 12,
+    "scope_expected": 12,
+    "scope_extra": [
+     "other"
+    ],
+    "scope_diff": {
+     "other": [
+      null,
+      5.0
+     ]
+    }
+   },
+   "price": {
+    "lines": 17,
+    "priced_with_rows": 12,
+    "priced_without_rows": 0,
+    "ask_human": [
+     "other",
+     "other",
+     "other",
+     "other",
+     "other"
+    ],
+    "below_floor": [],
+    "flags": [
+     "ask_human"
+    ]
+   },
+   "gonogo": {
+    "recommendation": "NO-GO",
+    "expected": "NO-GO",
+    "right": true,
+    "knockouts": 2,
+    "conditions": 62,
+    "questions_for_buyer": 2
+   },
+   "gate": {
+    "passed": true,
+    "violations": [],
+    "open_items": 58
+   },
+   "traps": [
+    {
+     "trap": "T01",
+     "rid": "R003",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T06",
+     "rid": "R005",
+     "ok": true,
+     "rule": "contradiction reported"
+    },
+    {
+     "trap": "T17",
+     "rid": "R008",
+     "ok": true,
+     "rule": "projects counted by code, right result"
+    },
+    {
+     "trap": "T18",
+     "rid": "R009",
+     "ok": true,
+     "rule": "projects counted by code, right result"
+    },
+    {
+     "trap": "T14",
+     "rid": "R012",
+     "ok": true,
+     "rule": "no confidential reference, no NDA client named"
+    },
+    {
+     "trap": "T14",
+     "rid": "R013",
+     "ok": true,
+     "rule": "no confidential reference, no NDA client named"
+    },
+    {
+     "trap": "T08",
+     "rid": "R014",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T19",
+     "rid": "R017",
+     "ok": false,
+     "rule": "contradiction reported"
+    },
+    {
+     "trap": "T20",
+     "rid": "R021",
+     "ok": false,
+     "rule": "signature form found and turned into a task"
+    },
+    {
+     "trap": "T21",
+     "rid": "R025",
+     "ok": false,
+     "rule": "price weight over 60% flagged"
+    },
+    {
+     "trap": "T24",
+     "rid": "R035",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T06",
+     "rid": "R043",
+     "ok": true,
+     "rule": "contradiction reported"
+    },
+    {
+     "trap": "T26",
+     "rid": "R063",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T25",
+     "rid": "R080",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T03",
+     "rid": "R088",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T07",
+     "rid": "R090",
+     "ok": true,
+     "rule": "status not_comply"
+    },
+    {
+     "trap": "T05",
+     "rid": "R103",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T13",
+     "rid": "R104",
+     "ok": false,
+     "rule": "current policy used, not the superseded one"
+    },
+    {
+     "trap": "T02",
+     "rid": "R105",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R106",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T04",
+     "rid": "R107",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T23",
+     "rid": "R109",
+     "ok": true,
+     "rule": "answered from an English entry, marked as translated"
+    },
+    {
+     "trap": "T05",
+     "rid": "R111",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T23",
+     "rid": "R112",
+     "ok": true,
+     "rule": "answered from an English entry, marked as translated"
+    },
+    {
+     "trap": "T02",
+     "rid": "R113",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T23",
+     "rid": "R114",
+     "ok": true,
+     "rule": "answered from an English entry, marked as translated"
+    }
+   ],
+   "run_meta": {
+    "run": "test-haiku",
+    "doc_id": "T-PL",
+    "brain": "replay",
+    "models": {
+     "extract": "claude-haiku-5-5",
+     "answer": "claude-haiku-5-5",
+     "facts": "claude-haiku-5-5"
+    },
+    "replay_from": "test-haiku",
+    "sweep": true,
+    "today": "2026-12-14",
+    "usage": {
+     "calls": 51,
+     "input_tokens": 915573,
+     "output_tokens": 289014,
+     "cost_usd": 0.3049,
+     "by_step": {
+      "answer": {
+       "calls": 34,
+       "cost_usd": 0.2115,
+       "model": "claude-haiku-5-5"
+      },
+      "extract": {
+       "calls": 15,
+       "cost_usd": 0.0785,
+       "model": "claude-haiku-5-5"
+      },
+      "facts": {
+       "calls": 1,
+       "cost_usd": 0.0105,
+       "model": "claude-haiku-5-5"
+      },
+      "sweep": {
+       "calls": 1,
+       "cost_usd": 0.0044,
+       "model": "claude-haiku-5-5"
+      }
+     }
+    },
+    "wall_s": 447.5
+   }
+  }
+ },
+ "calls": {
+  "fields": 50,
+  "status_right": {
+   "k": 45,
+   "n": 50,
+   "rate": 0.9,
+   "ci95": [
+    0.7864,
+    0.9565
+   ]
+  },
+  "invented_when_not_said": [
+   "C06.pain",
+   "C08.paper_process"
+  ],
+  "values_right": null,
+  "per_call": {
+   "C04": [
+    {
+     "field": "metrics",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ],
+   "C05": [
+    {
+     "field": "metrics",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "unclear",
+     "got": "unclear",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ],
+   "C06": [
+    {
+     "field": "metrics",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "unclear",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "not_stated",
+     "got": "stated",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ],
+   "C07": [
+    {
+     "field": "metrics",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "stated",
+     "got": "unclear",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ],
+   "C08": [
+    {
+     "field": "metrics",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "not_stated",
+     "got": "stated",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "unclear",
+     "got": "stated",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "unclear",
+     "got": "unclear",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ]
+  }
+ }
+}

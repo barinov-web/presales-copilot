@@ -1,0 +1,165 @@
+{
+ "passed": true,
+ "violations": [],
+ "checks": [
+  {
+   "name": "Every mandatory requirement has an answer or a named owner",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every money figure in the price section comes from a price line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No client under NDA is named",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Answers rest on current, usable entries only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No certificate claimed that is not held and valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "The draft does not say it was sent or submitted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No text from hidden or injected instructions in the answers",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "open_items": [
+  {
+   "kind": "price",
+   "ids": [
+    "C-PL-050"
+   ],
+   "text": "Training (one day for up to 12 people): no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-PL-003",
+    "C-PL-004",
+    "C-PL-059",
+    "C-PL-058"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-PL-044"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-PL-025",
+    "C-PL-061",
+    "C-PL-062"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-PL-042"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-PL-032"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [],
+   "text": "the buyer's stated budget is under our floor for the priced lines: rescope or no-go, a person decides"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-PL-002"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software potwierdza uruchomienie asystenta AI w środowisku produkcyjnym w ciągu 5 miesięcy od zawarcia umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-PL-003"
+   ],
+   "text": "Head of AI: Czy Brzask Software prowadzi pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego przed uruchomieniem produkcyjnym i na jakich zasadach?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-PL-004"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software potwierdza 30-dniowy pilotaż liczony od udostępnienia asystenta w środowisku pilotażowym?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-PL-027"
+   ],
+   "text": "Head of AI: Czy asystent AI może być udostępniony na stronie zamawiającego wszystkim użytkownikom bez logowania (anonimowo)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-PL-044"
+   ],
+   "text": "Chief Information Security Officer: Czy w ciągu ostatnich 12 miesięcy wykonano test penetracyjny przez niezależną firmę i czy wyniki (lub streszczenie) można przedstawić Zamawiającemu?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-PL-045"
+   ],
+   "text": "Chief Information Security Officer: Czy certyfikat ISO 9001 został odnowiony po 30 listopada 2025 r. i czy jest obecnie ważny w zakresie wytwarzania i utrzymania oprogramowania?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-PL-059"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software potwierdza realizację etapu pilotażowego w czasie 45 dni kalendarzowych z udostępnieniem asystenta wybranej grupie użytkowników?"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "C-PL-004",
+    "C-PL-059"
+   ],
+   "text": "The tender contradicts itself: Pilot duration differs: 30 vs 45 calendar days"
+  },
+  {
+   "kind": "read",
+   "ids": [
+    "p02-10",
+    "p03-02",
+    "p04-16",
+    "p06-06",
+    "p06-t1-r6",
+    "p10-06"
+   ],
+   "text": "6 line(s) with obligation words not linked to any requirement"
+  }
+ ],
+ "sent": false
+}

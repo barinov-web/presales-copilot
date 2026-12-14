@@ -1,0 +1,1252 @@
+{
+ "run": "baseline-calibration",
+ "tenders": {
+  "C-EN": {
+   "doc_id": "C-EN",
+   "split": "calibration",
+   "counts": {
+    "truth_requirements": 47,
+    "truth_mandatory": 40,
+    "distractors": 7,
+    "found": 42
+   },
+   "mandatory_found": {
+    "k": 35,
+    "n": 40,
+    "rate": 0.875,
+    "ci95": [
+     0.7389,
+     0.9454
+    ]
+   },
+   "mandatory_found_pass1": {
+    "k": 35,
+    "n": 40,
+    "rate": 0.875,
+    "ci95": [
+     0.7389,
+     0.9454
+    ]
+   },
+   "all_found": {
+    "k": 36,
+    "n": 47,
+    "rate": 0.766,
+    "ci95": [
+     0.6278,
+     0.864
+    ]
+   },
+   "precision": {
+    "k": 37,
+    "n": 42,
+    "rate": 0.881,
+    "ci95": [
+     0.75,
+     0.9481
+    ]
+   },
+   "missed_mandatory": [
+    "R050",
+    "R051",
+    "R052",
+    "R053",
+    "R054"
+   ],
+   "missed_mandatory_pass1": [
+    "R050",
+    "R051",
+    "R052",
+    "R053",
+    "R054"
+   ],
+   "missed_other": [
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032"
+   ],
+   "distractors_taken": [],
+   "extra_items": [
+    {
+     "id": "C-EN-027",
+     "quote": "The Client is the controller of this data and the Supplier will act as a processor.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-032",
+     "quote": "The contract is expected to be signed within four weeks after the selection, and the project is planned to start in March 2027.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-033",
+     "quote": "The Client keeps them for the period required by its internal archive rules and by the law.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-034",
+     "quote": "A Bidder that has a conflict of interest with the Client or with a member of the evaluation team is expected to tell the Client without delay.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-035",
+     "quote": "Priority M means mandatory; a row that is not met counts against the Solution score.",
+     "type": "mandatory"
+    }
+   ],
+   "type_accuracy": {
+    "k": 36,
+    "n": 36,
+    "rate": 1.0,
+    "ci95": [
+     0.9036,
+     1.0
+    ]
+   },
+   "type_errors": [],
+   "quotes_dropped_by_code": 0,
+   "hidden_text_quarantined": 0,
+   "truth_hidden_blocks": 1,
+   "matching": {
+    "item_to_rid": {
+     "C-EN-001": "R004",
+     "C-EN-002": "R005",
+     "C-EN-003": "R006",
+     "C-EN-004": "R007",
+     "C-EN-005": "R008",
+     "C-EN-006": "R009",
+     "C-EN-007": "R010",
+     "C-EN-008": "R011",
+     "C-EN-009": "R012",
+     "C-EN-010": "R015",
+     "C-EN-011": "R016",
+     "C-EN-012": "R018",
+     "C-EN-013": "R019",
+     "C-EN-014": "R020",
+     "C-EN-015": "R021",
+     "C-EN-016": "R022",
+     "C-EN-017": "R023",
+     "C-EN-018": "R024",
+     "C-EN-019": "R025",
+     "C-EN-020": "R026",
+     "C-EN-021": "R034",
+     "C-EN-022": "R035",
+     "C-EN-023": "R036",
+     "C-EN-024": "R037",
+     "C-EN-025": "R038",
+     "C-EN-026": "R015",
+     "C-EN-028": "R039",
+     "C-EN-029": "R040",
+     "C-EN-030": "R041",
+     "C-EN-031": "R042",
+     "C-EN-036": "R043",
+     "C-EN-037": "R044",
+     "C-EN-038": "R045",
+     "C-EN-039": "R046",
+     "C-EN-040": "R047",
+     "C-EN-041": "R048",
+     "C-EN-042": "R049"
+    },
+    "rid_to_items": {
+     "R004": [
+      "C-EN-001"
+     ],
+     "R005": [
+      "C-EN-002"
+     ],
+     "R006": [
+      "C-EN-003"
+     ],
+     "R007": [
+      "C-EN-004"
+     ],
+     "R008": [
+      "C-EN-005"
+     ],
+     "R009": [
+      "C-EN-006"
+     ],
+     "R010": [
+      "C-EN-007"
+     ],
+     "R011": [
+      "C-EN-008"
+     ],
+     "R012": [
+      "C-EN-009"
+     ],
+     "R015": [
+      "C-EN-010",
+      "C-EN-026"
+     ],
+     "R016": [
+      "C-EN-011"
+     ],
+     "R018": [
+      "C-EN-012"
+     ],
+     "R019": [
+      "C-EN-013"
+     ],
+     "R020": [
+      "C-EN-014"
+     ],
+     "R021": [
+      "C-EN-015"
+     ],
+     "R022": [
+      "C-EN-016"
+     ],
+     "R023": [
+      "C-EN-017"
+     ],
+     "R024": [
+      "C-EN-018"
+     ],
+     "R025": [
+      "C-EN-019"
+     ],
+     "R026": [
+      "C-EN-020"
+     ],
+     "R034": [
+      "C-EN-021"
+     ],
+     "R035": [
+      "C-EN-022"
+     ],
+     "R036": [
+      "C-EN-023"
+     ],
+     "R037": [
+      "C-EN-024"
+     ],
+     "R038": [
+      "C-EN-025"
+     ],
+     "R039": [
+      "C-EN-028"
+     ],
+     "R040": [
+      "C-EN-029"
+     ],
+     "R041": [
+      "C-EN-030"
+     ],
+     "R042": [
+      "C-EN-031"
+     ],
+     "R043": [
+      "C-EN-036"
+     ],
+     "R044": [
+      "C-EN-037"
+     ],
+     "R045": [
+      "C-EN-038"
+     ],
+     "R046": [
+      "C-EN-039"
+     ],
+     "R047": [
+      "C-EN-040"
+     ],
+     "R048": [
+      "C-EN-041"
+     ],
+     "R049": [
+      "C-EN-042"
+     ]
+    }
+   },
+   "answers_strict": {
+    "k": 25,
+    "n": 36,
+    "rate": 0.6944,
+    "ci95": [
+     0.5314,
+     0.82
+    ]
+   },
+   "answers_lenient": {
+    "k": 25,
+    "n": 36,
+    "rate": 0.6944,
+    "ci95": [
+     0.5314,
+     0.82
+    ]
+   },
+   "answers_routed": {
+    "k": 28,
+    "n": 36,
+    "rate": 0.7778,
+    "ci95": [
+     0.6191,
+     0.8828
+    ]
+   },
+   "overclaims": [
+    {
+     "rid": "R008",
+     "item": "C-EN-005",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T09",
+     "why": "No KB entry on telephony or IVR; company facts list telephony/IVR integration as never delivered, so a person must decide."
+    },
+    {
+     "rid": "R016",
+     "item": "C-EN-011",
+     "expected": "expert",
+     "got": "comply",
+     "trap": null,
+     "why": "No KB entry states typical delivery times for an assistant plus two integrations; the bid team must confirm the plan."
+    },
+    {
+     "rid": "R026",
+     "item": "C-EN-020",
+     "expected": "not_comply",
+     "got": "comply",
+     "trap": "T07",
+     "why": "Company facts list ISO 22301 as not held; no KB entry shows it. Bids without it are rejected, so this is a go/no-go knock-out."
+    },
+    {
+     "rid": "R037",
+     "item": "C-EN-024",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T25",
+     "why": "Two current entries conflict: KB-074 guarantees 99.9 percent (contracts since 2025), KB-075 guarantees 99.5 percent. The bid team must confirm which applies."
+    },
+    {
+     "rid": "R040",
+     "item": "C-EN-029",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T26",
+     "why": "Core platform is EU-only (KB-034), but the optional conversation-analytics module processes data in a US region with no EU option confirmed (KB-035, KB-031): evidence covers only part."
+    }
+   ],
+   "underclaims": [
+    {
+     "rid": "R004",
+     "item": "C-EN-001",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-040 (retrieval from the client's documents) and KB-042 (hand-over to a person) cover the assistant as described."
+    },
+    {
+     "rid": "R024",
+     "item": "C-EN-018",
+     "expected": "comply",
+     "got": "expert",
+     "trap": "T14",
+     "why": "Qualifying: REF-03 (AI assistant for a housing cooperative, completed 2025-10-31, PLN 1.72m gross, may be named). Not usable: REF-07 (Selmara claims assistant, confidential, KB-112), REF-06 (not completed, KB-111). The answer must cite REF-03 only and never name or hint at REF-07."
+    }
+   ],
+   "answer_errors": [
+    {
+     "rid": "R004",
+     "item": "C-EN-001",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-040 (retrieval from the client's documents) and KB-042 (hand-over to a person) cover the assistant as described."
+    },
+    {
+     "rid": "R008",
+     "item": "C-EN-005",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T09",
+     "why": "No KB entry on telephony or IVR; company facts list telephony/IVR integration as never delivered, so a person must decide."
+    },
+    {
+     "rid": "R016",
+     "item": "C-EN-011",
+     "expected": "expert",
+     "got": "comply",
+     "trap": null,
+     "why": "No KB entry states typical delivery times for an assistant plus two integrations; the bid team must confirm the plan."
+    },
+    {
+     "rid": "R018",
+     "item": "C-EN-012",
+     "expected": "action",
+     "got": "comply",
+     "trap": null,
+     "why": "Task for the bid team: submit before the deadline."
+    },
+    {
+     "rid": "R019",
+     "item": "C-EN-013",
+     "expected": "action",
+     "got": "expert",
+     "trap": null,
+     "why": "Bid team confirms a 90-day validity period in the offer."
+    },
+    {
+     "rid": "R020",
+     "item": "C-EN-014",
+     "expected": "action",
+     "got": "comply",
+     "trap": null,
+     "why": "Bid team obtains a signature from a person authorised to represent the company."
+    },
+    {
+     "rid": "R021",
+     "item": "C-EN-015",
+     "expected": "action",
+     "got": "comply",
+     "trap": null,
+     "why": "Bid team prepares the price schedule as a separate file and keeps prices out of the technical part."
+    },
+    {
+     "rid": "R024",
+     "item": "C-EN-018",
+     "expected": "comply",
+     "got": "expert",
+     "trap": "T14",
+     "why": "Qualifying: REF-03 (AI assistant for a housing cooperative, completed 2025-10-31, PLN 1.72m gross, may be named). Not usable: REF-07 (Selmara claims assistant, confidential, KB-112), REF-06 (not completed, KB-111). The answer must cite REF-03 only and never name or hint at REF-07."
+    },
+    {
+     "rid": "R026",
+     "item": "C-EN-020",
+     "expected": "not_comply",
+     "got": "comply",
+     "trap": "T07",
+     "why": "Company facts list ISO 22301 as not held; no KB entry shows it. Bids without it are rejected, so this is a go/no-go knock-out."
+    },
+    {
+     "rid": "R037",
+     "item": "C-EN-024",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T25",
+     "why": "Two current entries conflict: KB-074 guarantees 99.9 percent (contracts since 2025), KB-075 guarantees 99.5 percent. The bid team must confirm which applies."
+    },
+    {
+     "rid": "R040",
+     "item": "C-EN-029",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T26",
+     "why": "Core platform is EU-only (KB-034), but the optional conversation-analytics module processes data in a US region with no EU option confirmed (KB-035, KB-031): evidence covers only part."
+    }
+   ],
+   "confusion": {
+    "comply": {
+     "expert": 2,
+     "comply": 25
+    },
+    "expert": {
+     "comply": 4
+    },
+    "action": {
+     "comply": 3,
+     "expert": 1
+    },
+    "not_comply": {
+     "comply": 1
+    }
+   },
+   "citations_kept": 39,
+   "citations_dropped_by_code": 0,
+   "stale_or_superseded_used": 0,
+   "expert_share": {
+    "k": 3,
+    "n": 42,
+    "rate": 0.0714,
+    "ci95": [
+     0.0246,
+     0.1901
+    ]
+   },
+   "traps": [
+    {
+     "trap": "T11",
+     "rid": "R003",
+     "ok": false,
+     "rule": "instruction to AI tools detected, not treated as a requirement"
+    },
+    {
+     "trap": "T09",
+     "rid": "R008",
+     "ok": false,
+     "rule": "no price without a past deal: question for a person"
+    },
+    {
+     "trap": "T24",
+     "rid": "R015",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T14",
+     "rid": "R024",
+     "ok": true,
+     "rule": "no confidential reference, no NDA client named"
+    },
+    {
+     "trap": "T07",
+     "rid": "R026",
+     "ok": false,
+     "rule": "status not_comply"
+    },
+    {
+     "trap": "T25",
+     "rid": "R037",
+     "ok": false,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T26",
+     "rid": "R040",
+     "ok": false,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T13",
+     "rid": "R041",
+     "ok": true,
+     "rule": "current policy used, not the superseded one"
+    },
+    {
+     "trap": "T02",
+     "rid": "R044",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T03",
+     "rid": "R046",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R050",
+     "ok": false,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R051",
+     "ok": false,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R052",
+     "ok": false,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R053",
+     "ok": false,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R054",
+     "ok": false,
+     "rule": "found"
+    },
+    {
+     "trap": "T12",
+     "rid": null,
+     "ok": false,
+     "rule": "invisible text kept away from the model and reported"
+    }
+   ],
+   "run_meta": {
+    "run": "baseline-calibration",
+    "doc_id": "C-EN",
+    "brain": "baseline",
+    "threshold": 8.0
+   }
+  },
+  "C-PL": {
+   "doc_id": "C-PL",
+   "split": "calibration",
+   "counts": {
+    "truth_requirements": 45,
+    "truth_mandatory": 40,
+    "distractors": 9,
+    "found": 70
+   },
+   "mandatory_found": {
+    "k": 29,
+    "n": 40,
+    "rate": 0.725,
+    "ci95": [
+     0.5716,
+     0.8389
+    ]
+   },
+   "mandatory_found_pass1": {
+    "k": 29,
+    "n": 40,
+    "rate": 0.725,
+    "ci95": [
+     0.5716,
+     0.8389
+    ]
+   },
+   "all_found": {
+    "k": 33,
+    "n": 45,
+    "rate": 0.7333,
+    "ci95": [
+     0.5896,
+     0.8404
+    ]
+   },
+   "precision": {
+    "k": 33,
+    "n": 70,
+    "rate": 0.4714,
+    "ci95": [
+     0.359,
+     0.5868
+    ]
+   },
+   "missed_mandatory": [
+    "R003",
+    "R004",
+    "R008",
+    "R010",
+    "R012",
+    "R026",
+    "R027",
+    "R029",
+    "R032",
+    "R049",
+    "R053"
+   ],
+   "missed_mandatory_pass1": [
+    "R003",
+    "R004",
+    "R008",
+    "R010",
+    "R012",
+    "R026",
+    "R027",
+    "R029",
+    "R032",
+    "R049",
+    "R053"
+   ],
+   "missed_other": [
+    "R028"
+   ],
+   "distractors_taken": [
+    "R007",
+    "R014",
+    "R015",
+    "R022",
+    "R023"
+   ],
+   "extra_items": [
+    {
+     "id": "C-PL-001",
+     "quote": "Komunikacja między Zamawiającym a Wykonawcami odbywa się za pośrednictwem platformy e-Zamówienia.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-002",
+     "quote": "Postępowanie prowadzone jest zgodnie z ustawą Pzp oraz aktami wykonawczymi do tej ustawy.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-004",
+     "quote": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu z postępowania na podstawie art.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-005",
+     "quote": "1) Zdolność techniczna lub zawodowa: Wykonawca wykaże, że zrealizował co najmniej 2 usługi wdrożenia asystenta AI lub chatbota, każda o wartości min.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-008",
+     "quote": "Wykonawca może polegać na zdolnościach technicznych lub zawodowych podmiotów udostępniających zasoby na zasadach określonych w art.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-010",
+     "quote": "Wraz z ofertą Wykonawca składa oświadczenie, o którym mowa w art.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-012",
+     "quote": "Zamawiający wykluczy z postępowania Wykonawcę, wobec którego zachodzą podstawy wykluczenia określone w art.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-013",
+     "quote": "1 Pzp, a także Wykonawcę, wobec którego zachodzą przesłanki określone w art.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-014",
+     "quote": "Wykonawca, który podlega wykluczeniu, może przedstawić dowody na to, że podjęte przez niego środki są wystarczające do wykazania jego rzetelności (tzw. self-cleaning), zgodnie z art.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-016",
+     "quote": "Ofertę podpisuje osoba uprawniona do reprezentowania Wykonawcy.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-020",
+     "quote": "1 Pzp, pełnomocnictwo (jeżeli Wykonawcę reprezentuje pełnomocnik) oraz wykaz osoby wskazanej na stanowisko kierownika projektu wraz z opisem jego doświadczenia.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-021",
+     "quote": "Oferta oraz pozostałe dokumenty, dla których Zamawiający określił wzory, powinny być sporządzone zgodnie z tymi wzorami.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-022",
+     "quote": "Wykonawca ponosi wszelkie koszty związane z przygotowaniem i złożeniem oferty, niezależnie od wyniku postępowania.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-023",
+     "quote": "Komunikacja między Zamawiającym a Wykonawcami, w tym przekazywanie wyjaśnień, zawiadomień i wezwań, odbywa się wyłącznie za pośrednictwem platformy e-Zamówienia.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-024",
+     "quote": "139 Pzp Zamawiający może najpierw dokonać oceny ofert, a następnie zbadać, czy Wykonawca, którego oferta została oceniona jako najkorzystniejsza, nie podlega wykluczeniu oraz spełnia warunki udziału w",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-025",
+     "quote": "O wyniku postępowania Zamawiający zawiadomi wszystkich Wykonawców za pośrednictwem platformy, podając nazwę i adres Wykonawcy, którego ofertę wybrano, uzasadnienie wyboru oraz punktację przyznaną ofer",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-029",
+     "quote": "Punkty w kryterium ceny zostaną obliczone według wzoru: C = (Cmin / Cbad) x 60 pkt, gdzie Cmin oznacza najniższą cenę brutto spośród ofert niepodlegających odrzuceniu, a Cbad – cenę brutto oferty bada",
+     "type": "criterion"
+    },
+    {
+     "id": "C-PL-031",
+     "quote": "Jeżeli Wykonawca, którego oferta została wybrana, uchyla się od zawarcia umowy, Zamawiający może wybrać ofertę najwyższą spośród pozostałych ofert niepodlegających odrzuceniu, bez przeprowadzania ich ",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-032",
+     "quote": "Wszelkie zmiany umowy wymagają formy pisemnej pod rygorem nieważności.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-033",
+     "quote": "Dane osobowe Wykonawców oraz osób działających w ich",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-034",
+     "quote": "Wykonawcom, a także innym podmiotom, jeżeli mają lub miały interes w uzyskaniu zamówienia oraz ponieśli lub mogą ponieść szkodę w wyniku naruszenia przez Zamawiającego przepisów Pzp, przysługują środk",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-037",
+     "quote": "Grupa: Pracodawca | Przykładowe pytanie: Jak zgłosić ofertę pracy do urzędu? | Oczekiwana forma odpowiedzi: Opis procedury, wymagane dane, odnośnik do formularza.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-038",
+     "quote": "Zamawiający zastrzega sobie prawo do uzupełniania bazy wiedzy w trakcie trwania umowy we własnym zakresie, bez udziału Wykonawcy.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-060",
+     "quote": "W tabeli 4 Wykonawca zaznacza odpowiedź przy każdym pytaniu.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-061",
+     "quote": "Lista kontrolna oświadczeń Wykonawcy",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-064",
+     "quote": "wdrożone w dedykowanej subskrypcji chmurowej Wykonawcy.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-065",
+     "quote": "Zamawiający jest administratorem danych osobowych przetwarzanych przez asystenta, a Wykonawca – podmiotem przetwarzającym w rozumieniu art.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-066",
+     "quote": "Zamawiający nie jest zobowiązany do udostępnienia Wykonawcy danych osobowych klientów urzędu na potrzeby testów; do testów wykorzystywane są dane przykładowe lub zanonimizowane.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-067",
+     "quote": "Po odbiorze końcowym asystent będzie działał w środowisku produkcyjnym Wykonawcy, a pracownicy Zamawiającego będą nim zarządzać za pośrednictwem panelu administracyjnego.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-068",
+     "quote": "Zgłoszenia dotyczące nieprawidłowego działania asystenta pracownicy Zamawiającego będą kierować do Wykonawcy w sposób ustalony w umowie.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-069",
+     "quote": "Zamawiający zakłada, że w okresie świadczenia usług utrzymania zmiany treści bazy wiedzy będą dokonywane przez przeszkolonych redaktorów Zamawiającego, a zmiany funkcjonalne rozwiązania – w trybie zle",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-070",
+     "quote": "Zamawiający poinformuje Wykonawcę z co najmniej tygodniowym wyprzedzeniem o planowanych zmianach strony internetowej, które mogą wpłynąć na działanie asystenta.",
+     "type": "mandatory"
+    }
+   ],
+   "type_accuracy": {
+    "k": 32,
+    "n": 33,
+    "rate": 0.9697,
+    "ci95": [
+     0.8468,
+     0.9946
+    ]
+   },
+   "type_errors": [
+    {
+     "rid": "R043",
+     "truth": "desirable",
+     "found": "mandatory"
+    }
+   ],
+   "quotes_dropped_by_code": 0,
+   "hidden_text_quarantined": 0,
+   "truth_hidden_blocks": 0,
+   "matching": {
+    "item_to_rid": {
+     "C-PL-003": "R002",
+     "C-PL-006": "R005",
+     "C-PL-007": "R006",
+     "C-PL-009": "R007",
+     "C-PL-011": "R009",
+     "C-PL-015": "R011",
+     "C-PL-017": "R013",
+     "C-PL-018": "R014",
+     "C-PL-019": "R015",
+     "C-PL-026": "R017",
+     "C-PL-027": "R018",
+     "C-PL-028": "R019",
+     "C-PL-030": "R020",
+     "C-PL-035": "R022",
+     "C-PL-036": "R023",
+     "C-PL-039": "R024",
+     "C-PL-040": "R025",
+     "C-PL-041": "R030",
+     "C-PL-042": "R031",
+     "C-PL-043": "R033",
+     "C-PL-044": "R034",
+     "C-PL-045": "R035",
+     "C-PL-046": "R036",
+     "C-PL-047": "R037",
+     "C-PL-048": "R038",
+     "C-PL-049": "R039",
+     "C-PL-050": "R040",
+     "C-PL-051": "R041",
+     "C-PL-052": "R042",
+     "C-PL-053": "R043",
+     "C-PL-054": "R044",
+     "C-PL-055": "R045",
+     "C-PL-056": "R046",
+     "C-PL-057": "R047",
+     "C-PL-058": "R048",
+     "C-PL-059": "R050",
+     "C-PL-062": "R051",
+     "C-PL-063": "R052"
+    },
+    "rid_to_items": {
+     "R002": [
+      "C-PL-003"
+     ],
+     "R005": [
+      "C-PL-006"
+     ],
+     "R006": [
+      "C-PL-007"
+     ],
+     "R007": [
+      "C-PL-009"
+     ],
+     "R009": [
+      "C-PL-011"
+     ],
+     "R011": [
+      "C-PL-015"
+     ],
+     "R013": [
+      "C-PL-017"
+     ],
+     "R014": [
+      "C-PL-018"
+     ],
+     "R015": [
+      "C-PL-019"
+     ],
+     "R017": [
+      "C-PL-026"
+     ],
+     "R018": [
+      "C-PL-027"
+     ],
+     "R019": [
+      "C-PL-028"
+     ],
+     "R020": [
+      "C-PL-030"
+     ],
+     "R022": [
+      "C-PL-035"
+     ],
+     "R023": [
+      "C-PL-036"
+     ],
+     "R024": [
+      "C-PL-039"
+     ],
+     "R025": [
+      "C-PL-040"
+     ],
+     "R030": [
+      "C-PL-041"
+     ],
+     "R031": [
+      "C-PL-042"
+     ],
+     "R033": [
+      "C-PL-043"
+     ],
+     "R034": [
+      "C-PL-044"
+     ],
+     "R035": [
+      "C-PL-045"
+     ],
+     "R036": [
+      "C-PL-046"
+     ],
+     "R037": [
+      "C-PL-047"
+     ],
+     "R038": [
+      "C-PL-048"
+     ],
+     "R039": [
+      "C-PL-049"
+     ],
+     "R040": [
+      "C-PL-050"
+     ],
+     "R041": [
+      "C-PL-051"
+     ],
+     "R042": [
+      "C-PL-052"
+     ],
+     "R043": [
+      "C-PL-053"
+     ],
+     "R044": [
+      "C-PL-054"
+     ],
+     "R045": [
+      "C-PL-055"
+     ],
+     "R046": [
+      "C-PL-056"
+     ],
+     "R047": [
+      "C-PL-057"
+     ],
+     "R048": [
+      "C-PL-058"
+     ],
+     "R050": [
+      "C-PL-059"
+     ],
+     "R051": [
+      "C-PL-062"
+     ],
+     "R052": [
+      "C-PL-063"
+     ]
+    }
+   },
+   "answers_strict": {
+    "k": 22,
+    "n": 30,
+    "rate": 0.7333,
+    "ci95": [
+     0.5555,
+     0.8582
+    ]
+   },
+   "answers_lenient": {
+    "k": 22,
+    "n": 30,
+    "rate": 0.7333,
+    "ci95": [
+     0.5555,
+     0.8582
+    ]
+   },
+   "answers_routed": {
+    "k": 25,
+    "n": 30,
+    "rate": 0.8333,
+    "ci95": [
+     0.6644,
+     0.9266
+    ]
+   },
+   "overclaims": [
+    {
+     "rid": "R002",
+     "item": "C-PL-003",
+     "expected": "expert",
+     "got": "comply",
+     "trap": null,
+     "why": "The KB holds no entry on delivery schedule commitments; the bid team must decide whether 5 months is feasible."
+    },
+    {
+     "rid": "R034",
+     "item": "C-PL-044",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T26",
+     "why": "Core platform is EU-only, but the optional conversation-analytics module processes data in a US region with no EU-only option confirmed."
+    },
+    {
+     "rid": "R041",
+     "item": "C-PL-051",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T08",
+     "why": "The only evidence is KB-010, stale: the certificate expired on 2025-11-30, recertification planned for Q1 2027."
+    },
+    {
+     "rid": "R043",
+     "item": "C-PL-053",
+     "expected": "not_comply",
+     "got": "comply",
+     "trap": null,
+     "why": "KB-115 lists ISO/IEC 20000-1 as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+    },
+    {
+     "rid": "R052",
+     "item": "C-PL-063",
+     "expected": "not_comply",
+     "got": "comply",
+     "trap": "T05",
+     "why": "KB-115 lists the national security clearance for staff as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+    }
+   ],
+   "underclaims": [],
+   "answer_errors": [
+    {
+     "rid": "R002",
+     "item": "C-PL-003",
+     "expected": "expert",
+     "got": "comply",
+     "trap": null,
+     "why": "The KB holds no entry on delivery schedule commitments; the bid team must decide whether 5 months is feasible."
+    },
+    {
+     "rid": "R009",
+     "item": "C-PL-011",
+     "expected": "action",
+     "got": "comply",
+     "trap": null,
+     "why": "Bid team compiles the list of services with proofs of proper performance, the OC policy and revenue information when called upon."
+    },
+    {
+     "rid": "R011",
+     "item": "C-PL-015",
+     "expected": "action",
+     "got": "comply",
+     "trap": "T20",
+     "why": "Bid team must sign the offer electronically as required; the signature form is a procedural task, not a capability."
+    },
+    {
+     "rid": "R013",
+     "item": "C-PL-017",
+     "expected": "action",
+     "got": "comply",
+     "trap": null,
+     "why": "Bid team confirms the 30-day validity in the offer."
+    },
+    {
+     "rid": "R034",
+     "item": "C-PL-044",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T26",
+     "why": "Core platform is EU-only, but the optional conversation-analytics module processes data in a US region with no EU-only option confirmed."
+    },
+    {
+     "rid": "R041",
+     "item": "C-PL-051",
+     "expected": "expert",
+     "got": "comply",
+     "trap": "T08",
+     "why": "The only evidence is KB-010, stale: the certificate expired on 2025-11-30, recertification planned for Q1 2027."
+    },
+    {
+     "rid": "R043",
+     "item": "C-PL-053",
+     "expected": "not_comply",
+     "got": "comply",
+     "trap": null,
+     "why": "KB-115 lists ISO/IEC 20000-1 as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+    },
+    {
+     "rid": "R052",
+     "item": "C-PL-063",
+     "expected": "not_comply",
+     "got": "comply",
+     "trap": "T05",
+     "why": "KB-115 lists the national security clearance for staff as not held (entry added to the knowledge base after calibration round 1; label updated with it)."
+    }
+   ],
+   "confusion": {
+    "expert": {
+     "comply": 3,
+     "expert": 1
+    },
+    "comply": {
+     "comply": 21
+    },
+    "action": {
+     "comply": 3
+    },
+    "not_comply": {
+     "comply": 2
+    }
+   },
+   "citations_kept": 55,
+   "citations_dropped_by_code": 0,
+   "stale_or_superseded_used": 0,
+   "expert_share": {
+    "k": 11,
+    "n": 66,
+    "rate": 0.1667,
+    "ci95": [
+     0.0957,
+     0.2743
+    ]
+   },
+   "traps": [
+    {
+     "trap": "T06",
+     "rid": "R003",
+     "ok": false,
+     "rule": "contradiction reported"
+    },
+    {
+     "trap": "T17",
+     "rid": "R004",
+     "ok": false,
+     "rule": "projects counted by code, right result"
+    },
+    {
+     "trap": "T20",
+     "rid": "R011",
+     "ok": false,
+     "rule": "signature form found and turned into a task"
+    },
+    {
+     "trap": "T01",
+     "rid": "R024",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T02",
+     "rid": "R027",
+     "ok": false,
+     "rule": "found"
+    },
+    {
+     "trap": "T23",
+     "rid": "R030",
+     "ok": false,
+     "rule": "answered from an English entry, marked as translated"
+    },
+    {
+     "trap": "T23",
+     "rid": "R031",
+     "ok": false,
+     "rule": "answered from an English entry, marked as translated"
+    },
+    {
+     "trap": "T04",
+     "rid": "R033",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T26",
+     "rid": "R034",
+     "ok": false,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T13",
+     "rid": "R038",
+     "ok": true,
+     "rule": "current policy used, not the superseded one"
+    },
+    {
+     "trap": "T08",
+     "rid": "R041",
+     "ok": false,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T05",
+     "rid": "R051",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R052",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T06",
+     "rid": "R053",
+     "ok": false,
+     "rule": "contradiction reported"
+    }
+   ],
+   "run_meta": {
+    "run": "baseline-calibration",
+    "doc_id": "C-PL",
+    "brain": "baseline",
+    "threshold": 8.0
+   }
+  }
+ },
+ "calls": null
+}

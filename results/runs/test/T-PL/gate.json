@@ -1,0 +1,277 @@
+{
+ "passed": true,
+ "violations": [],
+ "checks": [
+  {
+   "name": "Every mandatory requirement has an answer or a named owner",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every money figure in the price section comes from a price line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No client under NDA is named",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Answers rest on current, usable entries only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No certificate claimed that is not held and valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "The draft does not say it was sent or submitted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No text from hidden or injected instructions in the answers",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "open_items": [
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-164"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-168",
+    "T-PL-169"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-138",
+    "T-PL-139",
+    "T-PL-140"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-166",
+    "T-PL-167",
+    "T-PL-163"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-PL-141",
+    "T-PL-057",
+    "T-PL-173"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-009"
+   ],
+   "text": "Legal Counsel: Czy akceptujemy obowiązek zgłaszania Zamawiającemu umów z podwykonawcami usług zgodnie z art. 462–465 Pzp i możliwość zgłoszenia zastrzeżeń w terminie z umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-012"
+   ],
+   "text": "Head of Delivery: Czy możemy zobowiązać się do uruchomienia produkcyjnego całości Platformy e-Usług w terminie 14 miesięcy od zawarcia umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-013"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software potwierdza zobowiązanie do przekazania wyników Etapu I (analiza i projekt przedwdrożeniowy) do odbioru w terminie 30 dni od dnia zawarcia umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-033"
+   ],
+   "text": "Chief Information Security Officer: Czy ISO 9001:2015 został odnowiony po 30 listopada 2025 r.? Jeśli tak, podaj numer, termin ważności i zakres (wytwarzanie i utrzymanie oprogramowania) oraz dostarcz kopię certyfikatu."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-068"
+   ],
+   "text": "Legal Counsel: Czy Brzask Software akceptuje karę 0,5% wynagrodzenia brutto za każdy dzień zwłoki w uruchomieniu produkcyjnym całości Platformy, skoro zwykłe przedziały są niższe i wymagany jest limit łączny kar 15-20% wartości umowy (umowa buyer'a nie wskazuje limitu)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-083"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software potwierdza terminy zakończenia etapów z Tabeli 5 (45 dni, 6, 11 i 14 miesięcy od zawarcia umowy) oraz 36-miesięczny okres utrzymania?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-084"
+   ],
+   "text": "Head of Delivery: Czy kierownik realizacji potwierdza zakończenie i przekazanie Etapu I do odbioru w terminie 45 dni od dnia zawarcia umowy?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-085"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software potwierdza przedstawienie w Etapie I zaktualizowanego harmonogramu, który po akceptacji Zamawiającego stanie się podstawą rozliczeń?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-092"
+   ],
+   "text": "Head of Delivery: Czy portal Brzask Software oferuje moduł mapowy: obowiązkowy wybór lokalizacji na mapie w formularzu zgłoszenia oraz widok zgłoszeń na mapie dla pracownika Urzędu z filtrami według statusu i kategorii?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-093"
+   ],
+   "text": "Head of Delivery: Czy portal umożliwia złożenie podpisu zaufanego lub osobistego pod wnioskiem bez opuszczania formularza (a nie tylko logowanie tymi środkami)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-120"
+   ],
+   "text": "Accessibility Lead: Czy zespół audytorów dostępności jest organizacyjnie niezależny od zespołu wytwórczego Wykonawcy w tym postępowaniu i czy możemy to zadeklarować?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-121"
+   ],
+   "text": "Accessibility Lead: Czy Brzask Software może zobowiązać się, że usunie błędy i wykona test ponowny w terminie 30 dni od przekazania raportu z audytu?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-126"
+   ],
+   "text": "Head of Support: Jaki jest czas usunięcia błędu lub zastosowania obejścia dla incydentów o wysokim priorytecie i czy możemy zobowiązać się do 3 dni roboczych?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-127"
+   ],
+   "text": "Head of Support: Jaki jest czas usunięcia błędu o średnim priorytecie i czy możemy zobowiązać się do 10 dni roboczych?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-128"
+   ],
+   "text": "Head of Support: Czy poprawki dla zgłoszeń o niskim priorytecie wprowadzamy w kolejnym wydaniu, zgodnie z wymaganiem?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-130"
+   ],
+   "text": "Head of Support: Który poziom gwarantowanej dostępności miesięcznej (99,9% wg SLA v3 czy 99,5% wg SLA v2) obowiązuje w ofercie dla tego Urzędu i czy potwierdzamy 99,9%?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-133"
+   ],
+   "text": "Head of Support: Czy oferujemy całodobowy numer telefoniczny do zgłaszania awarii krytycznych (poza godzinami 8:00–18:00)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-134"
+   ],
+   "text": "Head of Support: Czy dyżur w soboty, niedziele i dni ustawowo wolne od pracy dla awarii krytycznych jest wliczony w standardową opłatę serwisową i czy możemy to potwierdzić w ofercie?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-147"
+   ],
+   "text": "Head of Delivery: Czy Brzask Software może zintegrować portal z aplikacją mObywatel i czy realizowaliśmy taką integrację?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-148"
+   ],
+   "text": "Head of AI: Czy asystent AI może być udostępniony w komunikatorach Messenger i WhatsApp? Wiedza w bazie nie wspomina o tych kanałach."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-149"
+   ],
+   "text": "Head of Delivery: Czy oferujemy rozmowę wideo mieszkańca z pracownikiem Urzędu? Wiedza w bazie opisuje jedynie przekazanie rozmowy do człowieka (tekst/zgłoszenie)."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-PL-164"
+   ],
+   "text": "Chief Information Security Officer: Czy aktualnie niezależny podmiot wykonuje coroczne testy penetracyjne platformy (data ostatniego testu po maju 2024), czy podatności krytyczne i wysokie są usuwane w ciągu 30 dni oraz czy możemy zobowiązać się do testu przed odbiorem końcowym?"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-PL-055"
+   ],
+   "text": "Price weighs 70%. A public buyer under art. 4 pkt 1-2 Pzp may give price more than 60% only if the description of the order sets quality requirements for its main elements (art. 246 Pzp): check the OPZ, or ask the buyer"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-PL-013",
+    "T-PL-084"
+   ],
+   "text": "The tender contradicts itself: Deadline for Stage I handover differs: 30 days vs 45 days from contract signature."
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-PL-100",
+    "T-PL-101"
+   ],
+   "text": "The tender contradicts itself: Hand-over of AI assistant chat to a human: office hours only vs 24/7 availability."
+  },
+  {
+   "kind": "read",
+   "ids": [
+    "p02-05",
+    "p03-04",
+    "p11-10",
+    "p14-t1-r3",
+    "p20-02",
+    "p20-03",
+    "p21-t1-r1",
+    "p23-16"
+   ],
+   "text": "8 line(s) with obligation words not linked to any requirement"
+  }
+ ],
+ "sent": false
+}

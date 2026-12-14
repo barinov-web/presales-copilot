@@ -1,0 +1,281 @@
+{
+ "deadline": {
+  "ids": [
+   "T-EN-041",
+   "T-EN-049"
+  ],
+  "as_written": "Deadline for submission of proposals | Date: 18 January 2027, 12:00 CET (T-EN-049: must be received through the procurement portal no later than 18 January 2027, 12:00 CET)",
+  "date": "2027-01-18 12:00 CET"
+ },
+ "offer_validity_days": {
+  "ids": [
+   "T-EN-052"
+  ],
+  "as_written": "The proposal must remain valid for 120 days from the submission deadline.",
+  "days": 120
+ },
+ "wadium": null,
+ "signature": {
+  "ids": [
+   "T-EN-050",
+   "T-EN-051"
+  ],
+  "as_written": "The proposal must be signed by an authorised representative of the Supplier and submitted as a PDF. A power of attorney is attached if the signatory is not entered in the register of the Supplier."
+ },
+ "budget": {
+  "ids": [
+   "p10-05",
+   "T-EN-081"
+  ],
+  "as_written": "The total budget for implementation and the first 24 months of service is capped at EUR 260,000 net.",
+  "amount": 260000,
+  "currency": "EUR",
+  "gross": false
+ },
+ "go_live": {
+  "ids": [
+   "T-EN-018"
+  ],
+  "as_written": "The platform must be live for all four countries within 8 weeks of contract signature.",
+  "months": 1.8,
+  "months_by": "code"
+ },
+ "criteria": [
+  {
+   "id": "T-EN-076",
+   "name": "Functional fit",
+   "weight": 35,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-077",
+   "name": "Price",
+   "weight": 30,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-078",
+   "name": "Security and compliance",
+   "weight": 20,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-079",
+   "name": "Implementation approach",
+   "weight": 15,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-080",
+   "name": "References",
+   "weight": 5,
+   "unit": "percent"
+  }
+ ],
+ "contradictions": [
+  {
+   "ids": [
+    "T-EN-076",
+    "T-EN-077",
+    "T-EN-078",
+    "T-EN-079",
+    "T-EN-080"
+   ],
+   "quotes": [
+    "1) Functional fit, weight 35%",
+    "2) Price, weight 30%",
+    "3) Security and compliance, weight 20%",
+    "4) Implementation approach, weight 15%",
+    "5) References, weight 5%"
+   ],
+   "what": "Evaluation criteria weights add up to 105%, not 100%."
+  },
+  {
+   "ids": [
+    "T-EN-126",
+    "T-EN-026",
+    "T-EN-032"
+   ],
+   "quotes": [
+    "The language model must run on infrastructure inside the Customer's own data centre (on-premise inference).",
+    "The solution should be hosted on Microsoft Azure or a comparable cloud in the European Union.",
+    "Hosting of the production environment in Poland is preferred."
+   ],
+   "what": "Hosting location conflicts: the language model must run on-premise in the Customer's data centre, while the solution should be hosted in an EU cloud (Azure or comparable), and the production environment in Poland is preferred. Also unclear how this fits with the Supplier hosting the production service (T-EN-019)."
+  }
+ ],
+ "scope": [
+  {
+   "component": "portal_platform",
+   "quantity": 1,
+   "basis": "The scope covers the delivery, hosting and maintenance of one platform for four countries.",
+   "ids": [
+    "T-EN-007"
+   ],
+   "note": "One platform covering four countries."
+  },
+  {
+   "component": "ai_assistant",
+   "quantity": 1,
+   "basis": "The Supplier must deliver one AI assistant that answers customer enquiries in chat and uses only content provided by the Customer, such as knowledge articles, FAQs and transport terms, as the source of its answers.",
+   "ids": [
+    "T-EN-008",
+    "T-EN-154"
+   ],
+   "note": "One assistant."
+  },
+  {
+   "component": "ai_language",
+   "quantity": 3,
+   "basis": "The assistant must understand and answer enquiries in four languages: English, Polish, German and Czech;",
+   "ids": [
+    "T-EN-009",
+    "T-EN-155"
+   ],
+   "note": "Three languages beyond English (Polish, German, Czech)."
+  },
+  {
+   "component": "crm_integration",
+   "quantity": 1,
+   "basis": "The platform must be integrated with the Customer's Salesforce Service Cloud so that cases are created and updated from conversations and customer records are read by the assistant and by agents.",
+   "ids": [
+    "T-EN-012",
+    "T-EN-156"
+   ],
+   "note": "One CRM system (Salesforce Service Cloud)."
+  },
+  {
+   "component": "integration",
+   "quantity": 2,
+   "basis": "The platform must also be integrated with two further systems, the Customer's transport management system (TMS) and warehouse management system (WMS), both of which provide REST APIs",
+   "ids": [
+    "T-EN-013",
+    "T-EN-157"
+   ],
+   "note": "Two external systems (TMS, WMS)."
+  },
+  {
+   "component": "telephony_ivr",
+   "quantity": 1,
+   "basis": "The platform must include an integration with our cloud contact-centre telephony platform for voice IVR hand-off, so that a caller who chooses the assistant in the IVR menu is connected to it and a transcript reaches the agent if the call is passed on.",
+   "ids": [
+    "T-EN-014",
+    "T-EN-160"
+   ],
+   "note": "One telephony integration."
+  },
+  {
+   "component": "analytics_dashboard",
+   "quantity": 1,
+   "basis": "The Supplier must deliver one reporting and analytics dashboard in which the Customer can follow the number of conversations, answer accuracy, the refusal rate, the hand-over rate and unanswered questions.",
+   "ids": [
+    "T-EN-015",
+    "T-EN-159"
+   ],
+   "note": "One dashboard."
+  },
+  {
+   "component": "sso",
+   "quantity": 1,
+   "basis": "Agents and administrators must sign in through single sign-on with Microsoft Entra ID.",
+   "ids": [
+    "T-EN-118",
+    "T-EN-158"
+   ],
+   "note": "Single sign-on with Microsoft Entra ID. MFA for all users (T-EN-121) is listed separately under other."
+  },
+  {
+   "component": "training",
+   "quantity": 6,
+   "basis": "The Supplier must deliver six training days, conducted in Polish,",
+   "ids": [
+    "T-EN-017",
+    "T-EN-161"
+   ],
+   "note": "Six training days, in Polish."
+  },
+  {
+   "component": "training",
+   "quantity": 0.5,
+   "basis": "The Supplier must run a four-hour workshop for the Customer's owners of the knowledge base content.",
+   "ids": [
+    "T-EN-130"
+   ],
+   "note": "Quantity 0.5 day estimated from four hours. Not clearly part of the 6 days in Table 6 line 8; to be confirmed."
+  },
+  {
+   "component": "hosting",
+   "quantity": 24,
+   "basis": "The Supplier must host the production service for 24 months from go-live.",
+   "ids": [
+    "T-EN-019",
+    "T-EN-162"
+   ],
+   "note": "24 months."
+  },
+  {
+   "component": "maintenance",
+   "quantity": 24,
+   "basis": "The Supplier must provide maintenance and support under a service level agreement for 24 months from go-live.",
+   "ids": [
+    "T-EN-020",
+    "T-EN-163",
+    "T-EN-022",
+    "T-EN-025"
+   ],
+   "note": "24 months. Helpdesk (Mon-Fri 08:00-18:00 CET) and weekend/public-holiday on-call are included in the standard maintenance fee (T-EN-025)."
+  },
+  {
+   "component": "accessibility_audit",
+   "quantity": 1,
+   "basis": "The customer-facing interface must conform to WCAG 2.1 level AA.",
+   "ids": [
+    "T-EN-128"
+   ],
+   "note": "Quantity not stated. Requirement is conformance to WCAG 2.1 AA; a separate audit is not explicitly requested. Best reading: 1 one-off item."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "The platform must offer a REST API with OpenAPI documentation and OAuth 2.0 authentication.",
+   "ids": [
+    "T-EN-116",
+    "T-EN-117"
+   ],
+   "note": "REST API with OpenAPI docs and OAuth 2.0, plus webhooks to external systems on events. Quantity not stated; best reading 1."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Multi-factor authentication must be enforced for all users of the platform, not only for administrators.",
+   "ids": [
+    "T-EN-121"
+   ],
+   "note": "MFA for all platform users. Quantity not stated; best reading 1."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "The platform keeps a log of conversations, hand-overs and administrative changes, which the Customer's auditors can inspect.",
+   "ids": [
+    "T-EN-106",
+    "T-EN-107"
+   ],
+   "note": "Audit logging with restricted, logged access. Quantity not stated; best reading 1."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "The Supplier's project manager sends a short written status report every week and leads a steering meeting every month with the Customer's programme manager and product owner.",
+   "ids": [
+    "T-EN-035",
+    "T-EN-039",
+    "T-EN-016",
+    "T-EN-038",
+    "T-EN-034",
+    "T-EN-036"
+   ],
+   "note": "Project management, weekly reports, monthly steering meetings, staged delivery with acceptance test plans, and hypercare. Project management and hypercare are included in the implementation price (T-EN-036, T-EN-150). Quantity not stated; best reading 1."
+  }
+ ]
+}

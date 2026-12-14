@@ -1,0 +1,42 @@
+{
+ "run": "test-haiku",
+ "doc_id": "T-PL",
+ "brain": "replay",
+ "models": {
+  "extract": "claude-haiku-5-5",
+  "answer": "claude-haiku-5-5",
+  "facts": "claude-haiku-5-5"
+ },
+ "replay_from": "test-haiku",
+ "sweep": true,
+ "today": "2026-12-14",
+ "usage": {
+  "calls": 51,
+  "input_tokens": 915573,
+  "output_tokens": 289014,
+  "cost_usd": 0.3049,
+  "by_step": {
+   "answer": {
+    "calls": 34,
+    "cost_usd": 0.2115,
+    "model": "claude-haiku-5-5"
+   },
+   "extract": {
+    "calls": 15,
+    "cost_usd": 0.0785,
+    "model": "claude-haiku-5-5"
+   },
+   "facts": {
+    "calls": 1,
+    "cost_usd": 0.0105,
+    "model": "claude-haiku-5-5"
+   },
+   "sweep": {
+    "calls": 1,
+    "cost_usd": 0.0044,
+    "model": "claude-haiku-5-5"
+   }
+  }
+ },
+ "wall_s": 447.5
+}

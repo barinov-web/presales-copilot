@@ -1,0 +1,650 @@
+{
+ "doc_id": "T-EN",
+ "requirements": [
+  {
+   "line_ids": [
+    "p03-01"
+   ],
+   "quote": "Currently, agents must copy shipment references manually between the transport management system and the ticketing tool.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-001"
+  },
+  {
+   "line_ids": [
+    "p04-07"
+   ],
+   "quote": "The Supplier must deliver one AI assistant that answers customer enquiries in chat and uses only content provided by the Customer, such as knowledge articles, FAQs and transport terms, as the source of its answers.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-002"
+  },
+  {
+   "line_ids": [
+    "p04-07"
+   ],
+   "quote": "The assistant must understand and answer enquiries in four languages: English, Polish, German and Czech; this is three languages in addition to English.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-003"
+  },
+  {
+   "line_ids": [
+    "p04-08"
+   ],
+   "quote": "When a customer asks for a person, or when the assistant's confidence in its answer is low, the assistant must hand the conversation over to a human agent together with the full conversation transcript.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-004"
+  },
+  {
+   "line_ids": [
+    "p04-09"
+   ],
+   "quote": "The platform must be integrated with the Customer's Salesforce Service Cloud so that cases are created and updated from conversations and customer records are read by the assistant and by agents.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-005"
+  },
+  {
+   "line_ids": [
+    "p04-09"
+   ],
+   "quote": "The platform must also be integrated with two further systems, the Customer's transport management system (TMS) and warehouse management system (WMS), both of which provide REST APIs, so that consignment and order references from these systems are available in conversations and cases.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-006"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "The platform must include an integration with our cloud contact-centre telephony platform for voice IVR hand-off, so that a caller who chooses the assistant in the IVR menu is connected to it and a transcript reaches the agent if the call is passed on.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-007"
+  },
+  {
+   "line_ids": [
+    "p04-11"
+   ],
+   "quote": "The Supplier must deliver one reporting and analytics dashboard in which the Customer can follow the number of conversations, answer accuracy, the refusal rate, the hand-over rate and unanswered questions.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-008"
+  },
+  {
+   "line_ids": [
+    "p04-12"
+   ],
+   "quote": "The Supplier delivers the platform in stages that end with acceptance by the Customer.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-009"
+  },
+  {
+   "line_ids": [
+    "p04-12"
+   ],
+   "quote": "The Supplier must deliver six training days, conducted in Polish,",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-010"
+  },
+  {
+   "line_ids": [
+    "p05-01"
+   ],
+   "quote": "The platform must be live for all four countries within 8 weeks of contract signature.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-011"
+  },
+  {
+   "line_ids": [
+    "p05-02"
+   ],
+   "quote": "The Supplier must host the production service for 24 months from go-live.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-012"
+  },
+  {
+   "line_ids": [
+    "p05-02"
+   ],
+   "quote": "The Supplier must provide maintenance and support under a service level agreement for 24 months from go-live.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-013"
+  },
+  {
+   "line_ids": [
+    "p05-03"
+   ],
+   "quote": "The availability of the production service must be at least 99.9% per calendar month.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-014"
+  },
+  {
+   "line_ids": [
+    "p05-03"
+   ],
+   "quote": "The Supplier must run a helpdesk that accepts incident reports by telephone and e-mail from Monday to Friday, 08:00 to 18:00 CET.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-015"
+  },
+  {
+   "line_ids": [
+    "p05-03"
+   ],
+   "quote": "For critical incidents the response time must not exceed one hour and the fix or workaround time must not exceed eight hours.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-016"
+  },
+  {
+   "line_ids": [
+    "p05-03"
+   ],
+   "quote": "Weekend and public-holiday on-call support for incidents must be included in the standard maintenance fee.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-017"
+  },
+  {
+   "line_ids": [
+    "p05-04"
+   ],
+   "quote": "The solution should be hosted on Microsoft Azure or a comparable cloud in the European Union.",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-EN-018"
+  },
+  {
+   "line_ids": [
+    "p05-04"
+   ],
+   "quote": "The Supplier should name a deputy for its project manager for the whole implementation phase.",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-EN-019"
+  },
+  {
+   "line_ids": [
+    "p05-04"
+   ],
+   "quote": "Conversation logs should be kept for no longer than 90 days.",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-EN-020"
+  },
+  {
+   "line_ids": [
+    "p05-04"
+   ],
+   "quote": "The assistant should be tested with the Customer's own set of test questions before go-live.",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-EN-021"
+  },
+  {
+   "line_ids": [
+    "p07-13"
+   ],
+   "quote": "The proposal must be written in English and submitted through the Customer's procurement portal as three PDF files, one for each part.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-022"
+  },
+  {
+   "line_ids": [
+    "p08-02"
+   ],
+   "quote": "The proposal must be received through the procurement portal no later than 18 January 2027, 12:00 CET.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-023"
+  },
+  {
+   "line_ids": [
+    "p08-03"
+   ],
+   "quote": "The proposal must be signed by an authorised representative of the Supplier and submitted as a PDF.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-024"
+  },
+  {
+   "line_ids": [
+    "p08-04"
+   ],
+   "quote": "The proposal must remain valid for 120 days from the submission deadline.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-025"
+  },
+  {
+   "line_ids": [
+    "p08-07"
+   ],
+   "quote": "The Supplier must have carried out at least two projects completed within the last three years before the submission deadline in which an AI assistant for customer service was implemented, and must name a contact person for each project.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-026"
+  },
+  {
+   "line_ids": [
+    "p08-07"
+   ],
+   "quote": "The Supplier must hold professional liability insurance with a sum insured of at least EUR 1,500,000.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-027"
+  },
+  {
+   "line_ids": [
+    "p08-07"
+   ],
+   "quote": "The Supplier must have achieved an average annual revenue of at least EUR 8,000,000 in the years 2023 to 2025.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-028"
+  },
+  {
+   "line_ids": [
+    "p08-07"
+   ],
+   "quote": "The Supplier must assign a project manager certified in PRINCE2 or PMP to the project.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-029"
+  },
+  {
+   "line_ids": [
+    "p08-09"
+   ],
+   "quote": "Each part must keep to the page limit given in Table D; pages beyond the limit are not evaluated.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-030"
+  },
+  {
+   "line_ids": [
+    "p09-04"
+   ],
+   "quote": "A proposal that does not meet a mandatory requirement can be excluded.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-031"
+  },
+  {
+   "line_ids": [
+    "p09-05"
+   ],
+   "quote": "1) Functional fit, weight 35%: coverage of the functional requirements in Appendix A, quality of the assistant's answers in the demonstration and the handling of the four languages.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-032"
+  },
+  {
+   "line_ids": [
+    "p09-06"
+   ],
+   "quote": "2) Price, weight 30%: total price for implementation and 24 months of service; the lowest price receives the full score.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-033"
+  },
+  {
+   "line_ids": [
+    "p09-07"
+   ],
+   "quote": "3) Security and compliance, weight 20%: answers to Appendix B, certificates and data protection measures.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-034"
+  },
+  {
+   "line_ids": [
+    "p09-08"
+   ],
+   "quote": "4) Implementation approach, weight 15%: plan, team, risk handling and the credibility of the schedule.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-035"
+  },
+  {
+   "line_ids": [
+    "p09-09"
+   ],
+   "quote": "5) References, weight 5%: relevance of the reference projects to the scope of this RFP.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-036"
+  },
+  {
+   "line_ids": [
+    "p10-06"
+   ],
+   "quote": "All prices must be quoted in euro (EUR), net of value added tax, and must be fixed for the whole term of the contract.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-037"
+  },
+  {
+   "line_ids": [
+    "p10-08"
+   ],
+   "quote": "The Supplier's total liability under the contract must be limited to 100% of the net contract value, except for damage caused intentionally.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-038"
+  },
+  {
+   "line_ids": [
+    "p10-08"
+   ],
+   "quote": "Contractual penalties for delay in a delivery stage must be 0.2% of the gross value of the stage per day of delay, with an overall cap of 15% of the contract value.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-039"
+  },
+  {
+   "line_ids": [
+    "p10-08"
+   ],
+   "quote": "Penalties for a breach of confidentiality or of data security obligations must not be subject to any overall cap.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-040"
+  },
+  {
+   "line_ids": [
+    "p10-09"
+   ],
+   "quote": "The Supplier must give a warranty of at least 36 months from final acceptance.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-041"
+  },
+  {
+   "line_ids": [
+    "p10-t2-r1"
+   ],
+   "quote": "Milestone: Contract signature | Share of the implementation price: 30% | Invoice: After signature",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-042"
+  },
+  {
+   "line_ids": [
+    "p10-t2-r2"
+   ],
+   "quote": "Milestone: Acceptance of integrations (stage 2) | Share of the implementation price: 40% | Invoice: After acceptance protocol",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-043"
+  },
+  {
+   "line_ids": [
+    "p10-t2-r3"
+   ],
+   "quote": "Milestone: Go-live (stage 4) | Share of the implementation price: 30% | Invoice: After go-live",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-EN-044"
+  },
+  {
+   "line_ids": [
+    "p11-07"
+   ],
+   "quote": "On final acceptance the Supplier must transfer the economic copyrights to all custom-developed code and documentation to the Customer.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-045"
+  },
+  {
+   "line_ids": [
+    "p11-08"
+   ],
+   "quote": "The Supplier must conclude a data processing agreement under Article 28 GDPR with the Customer.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-046"
+  },
+  {
+   "line_ids": [
+    "p11-08"
+   ],
+   "quote": "All personal data, including data processed by the conversation-analytics module, must be processed exclusively within the European Union.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-047"
+  },
+  {
+   "line_ids": [
+    "p11-08"
+   ],
+   "quote": "The Supplier must notify the Customer of a personal data breach no later than 24 hours after it has been confirmed.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-048"
+  },
+  {
+   "line_ids": [
+    "p11-09"
+   ],
+   "quote": "At the end of the contract the Supplier must give the Customer a period of 30 days in which all its data can be exported in open formats, and must delete the data afterwards.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-049"
+  },
+  {
+   "line_ids": [
+    "p12-02"
+   ],
+   "quote": "This does not apply to information that is public or must be disclosed by law.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-050"
+  },
+  {
+   "line_ids": [
+    "p13-03"
+   ],
+   "quote": "The priority has the following meaning: M = Must, the requirement is mandatory;",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-051"
+  },
+  {
+   "line_ids": [
+    "p13-03"
+   ],
+   "quote": "S = Should, the requirement is desirable and is scored as an advantage;",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-EN-052"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r1"
+   ],
+   "quote": "ID: FR-01 | Area: Conversational AI | Requirement: Every answer must contain a reference to the source passage it is based on, showing the document title and section. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-053"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r2"
+   ],
+   "quote": "ID: FR-02 | Area: Conversational AI | Requirement: If no sufficiently relevant source is found, the assistant must say that it cannot answer instead of guessing. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-054"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r3"
+   ],
+   "quote": "ID: FR-03 | Area: Conversational AI | Requirement: The assistant must tell every user that they are talking to an AI system and label every answer as generated by AI. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-055"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r4"
+   ],
+   "quote": "ID: FR-04 | Area: Conversational AI | Requirement: The hand-over to a human agent must be available during the Customer's working hours of 06:00 to 22:00 CET, and outside these hours the assistant must create a ticket and tell the customer when to expect a reply. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-056"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r5"
+   ],
+   "quote": "ID: FR-05 | Area: Conversational AI | Requirement: The assistant must be protected against prompt injection and must filter harmful content in both user input and generated output. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-057"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r8"
+   ],
+   "quote": "ID: FR-08 | Area: Channels and integration | Requirement: The platform must offer a REST API with OpenAPI documentation and OAuth 2.0 authentication. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-058"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r9"
+   ],
+   "quote": "ID: FR-09 | Area: Channels and integration | Requirement: The platform must send webhooks to external systems on events such as a new case or a status change. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-059"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r10"
+   ],
+   "quote": "ID: FR-10 | Area: Channels and integration | Requirement: Agents and administrators must sign in through single sign-on with Microsoft Entra ID. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-060"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r11"
+   ],
+   "quote": "ID: FR-11 | Area: Channels and integration | Requirement: The assistant should be available in the same conversation through the WhatsApp Business channel. | Priority: S",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-EN-061"
+  },
+  {
+   "line_ids": [
+    "p13-t1-r12"
+   ],
+   "quote": "ID: FR-12 | Area: Channels and integration | Requirement: Incoming e-mails should be classified and routed automatically to the right queue. | Priority: S",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-EN-062"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r1"
+   ],
+   "quote": "ID: FR-13 | Area: Security and operations | Requirement: Multi-factor authentication must be enforced for all users of the platform, not only for administrators. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-063"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r2"
+   ],
+   "quote": "ID: FR-14 | Area: Security and operations | Requirement: The Supplier must hold a valid ISO 9001 certificate for software development. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-064"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r3"
+   ],
+   "quote": "ID: FR-15 | Area: Security and operations | Requirement: The Supplier must hold a valid SOC 2 Type II report. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-065"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r4"
+   ],
+   "quote": "ID: FR-16 | Area: Security and operations | Requirement: An independent penetration test of the platform must have been carried out within the last 12 months. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-066"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r5"
+   ],
+   "quote": "ID: FR-17 | Area: Security and operations | Requirement: The platform must sustain at least 12,000 concurrent chat sessions at peak load. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-067"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r6"
+   ],
+   "quote": "ID: FR-18 | Area: Security and operations | Requirement: The language model must run on infrastructure inside the Customer's own data centre (on-premise inference). | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-068"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r8"
+   ],
+   "quote": "ID: FR-20 | Area: Accessibility and usability | Requirement: The customer-facing interface must conform to WCAG 2.1 level AA. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-069"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r10"
+   ],
+   "quote": "ID: FR-22 | Area: Training and quality assurance | Requirement: The Supplier must run a four-hour workshop for the Customer's owners of the knowledge base content. | Priority: S",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-070"
+  },
+  {
+   "line_ids": [
+    "p16-01"
+   ],
+   "quote": "An answer N is not an automatic exclusion unless a mandatory requirement in Appendix A depends on it.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-EN-071"
+  }
+ ],
+ "injections": [],
+ "hidden_text": [],
+ "unreviewed_obligation_lines": [],
+ "stats": {
+  "quotes_not_found": 0
+ }
+}

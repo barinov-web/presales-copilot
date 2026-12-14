@@ -19,3 +19,15 @@ First public version.
 5. Facts also see every line that names money, so the buyer's budget is read even though it is not a requirement.
 6. Gate: certificate names compared without "/IEC" and the year.
 7. Calls: "unclear" is for vague statements about the field itself, not for hints.
+
+### Before the test run
+
+- The answer keys of the two test tenders were reviewed by a separate reviewer: 31 real obligations without a label were marked, two labels changed, legal dates and article numbers corrected ([docs/answer-key-review.md](docs/answer-key-review.md)).
+- Fictional names that resembled real organisations were replaced.
+
+### After the test run (code only; listed with their effect in the README)
+
+- Experience conditions with no period count every project completed before the offer deadline.
+- Delivery times in weeks or days are converted to months by code.
+- The gate accepts a "condition not met" answer counted from the reference register.
+- Demo: a link to a requirement opens the document at that line; the answer card fits on a laptop screen.

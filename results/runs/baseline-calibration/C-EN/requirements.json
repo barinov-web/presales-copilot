@@ -1,0 +1,389 @@
+{
+ "doc_id": "C-EN",
+ "requirements": [
+  {
+   "line_ids": [
+    "p02-05"
+   ],
+   "quote": "1) The Supplier shall deliver one AI assistant that answers policyholders' questions about claim notification from the Client's policy and claims documents, guides them through the notification steps on the Client's website and hands the conversation over to a claims handler when needed.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-001"
+  },
+  {
+   "line_ids": [
+    "p02-06"
+   ],
+   "quote": "2) The assistant shall conduct conversations in three languages: English as the base language, plus Polish and Lithuanian.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-002"
+  },
+  {
+   "line_ids": [
+    "p02-07"
+   ],
+   "quote": "3) The Supplier shall integrate the assistant with the Client's Microsoft Dynamics 365 Customer Service so that every completed claim notification creates a case in the CRM.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-003"
+  },
+  {
+   "line_ids": [
+    "p02-08"
+   ],
+   "quote": "4) The Supplier shall integrate the assistant with the Client's claims core system through its REST/JSON interface, using OAuth 2.0 for authentication.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-004"
+  },
+  {
+   "line_ids": [
+    "p02-09"
+   ],
+   "quote": "5) The Supplier shall integrate the assistant with the Client's telephony platform and IVR so that a caller can be transferred between the IVR and the assistant together with the call context.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-005"
+  },
+  {
+   "line_ids": [
+    "p02-10"
+   ],
+   "quote": "6) Claims handlers and administrators shall sign in to the assistant's administration panel through the Client's Microsoft Entra ID (single sign-on).",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-006"
+  },
+  {
+   "line_ids": [
+    "p02-11"
+   ],
+   "quote": "7) The Supplier shall host and operate the production environment of the solution for 36 months after go-live.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-007"
+  },
+  {
+   "line_ids": [
+    "p02-12"
+   ],
+   "quote": "8) The Supplier shall provide maintenance and technical support under a service level agreement for 36 months after go-live.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-008"
+  },
+  {
+   "line_ids": [
+    "p02-13"
+   ],
+   "quote": "9) The Supplier shall deliver four days of training for the Client's claims handlers, administrators and content owners, with up to 12 participants per day.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-009"
+  },
+  {
+   "line_ids": [
+    "p04-03"
+   ],
+   "quote": "The Supplier shall operate a helpdesk for the Client's claims staff that works in English and Polish.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-010"
+  },
+  {
+   "line_ids": [
+    "p04-04"
+   ],
+   "quote": "The production go-live shall take place no later than seven months after the contract is signed.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-011"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "Proposals must reach the Client no later than 11 January 2027 at 17:00 CET.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-012"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "Each proposal shall remain valid for 90 days counted from the submission deadline.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-013"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "The proposal must be submitted as a PDF file signed by a person authorised to represent the Bidder.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-014"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "The price schedule shall be submitted as a separate PDF file; a proposal that shows prices in its technical part will not be evaluated.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-015"
+  },
+  {
+   "line_ids": [
+    "p04-12"
+   ],
+   "quote": "1) The Bidder shall hold professional liability insurance with a sum insured of at least PLN 5,000,000 that is valid on the date of the proposal.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-016"
+  },
+  {
+   "line_ids": [
+    "p04-13"
+   ],
+   "quote": "2) The Bidder shall have achieved annual revenue of at least PLN 30,000,000 in each of the last three financial years.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-017"
+  },
+  {
+   "line_ids": [
+    "p04-14"
+   ],
+   "quote": "3) The Bidder shall provide at least one reference for an AI assistant used in customer service or claims handling, completed within the three years before the submission deadline, with a gross contract value of at least PLN 1,000,000.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-018"
+  },
+  {
+   "line_ids": [
+    "p05-01"
+   ],
+   "quote": "4) The project manager proposed by the Bidder shall hold a current PRINCE2 Practitioner or PMP certificate.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-019"
+  },
+  {
+   "line_ids": [
+    "p05-03"
+   ],
+   "quote": "The Bidder must hold a valid ISO 22301 certification for business continuity management.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-020"
+  },
+  {
+   "line_ids": [
+    "p06-02"
+   ],
+   "quote": "The Supplier shall pay a contractual penalty of 0.2 percent of the gross value of a delayed stage for each day of delay, up to a maximum of 15 percent of the total contract value.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-021"
+  },
+  {
+   "line_ids": [
+    "p06-02"
+   ],
+   "quote": "Upon acceptance the Supplier shall transfer to the Client the economic copyrights to the code and documentation developed for the Client.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-022"
+  },
+  {
+   "line_ids": [
+    "p06-02"
+   ],
+   "quote": "The Supplier shall give a warranty of at least 24 months from final acceptance.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-023"
+  },
+  {
+   "line_ids": [
+    "p06-03"
+   ],
+   "quote": "The production service shall achieve availability of at least 99.9 percent per calendar month.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-024"
+  },
+  {
+   "line_ids": [
+    "p06-03"
+   ],
+   "quote": "The Supplier shall respond to a critical incident within 1 hour and restore service or provide a workaround within 8 hours, around the clock.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-025"
+  },
+  {
+   "line_ids": [
+    "p06-03"
+   ],
+   "quote": "The helpdesk shall be reachable by phone and by e-mail on business days between 8:00 and 18:00 CET.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-026"
+  },
+  {
+   "line_ids": [
+    "p06-05"
+   ],
+   "quote": "The Client is the controller of this data and the Supplier will act as a processor.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-027"
+  },
+  {
+   "line_ids": [
+    "p06-06"
+   ],
+   "quote": "1) The Supplier shall conclude a data processing agreement with the Client in line with Article 28 GDPR before any personal data is processed.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-028"
+  },
+  {
+   "line_ids": [
+    "p06-07"
+   ],
+   "quote": "2) All personal data of policyholders, including data processed by the conversation-analytics function of the assistant, shall be stored and processed exclusively within the European Union.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-029"
+  },
+  {
+   "line_ids": [
+    "p06-08"
+   ],
+   "quote": "3) Multi-factor authentication shall be mandatory for all users of the solution, including claims handlers, administrators and the Supplier's own staff, not only for administrators.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-030"
+  },
+  {
+   "line_ids": [
+    "p06-09"
+   ],
+   "quote": "4) Prompts, conversations and claims documents of the Client shall not be used to train or fine-tune any language model.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-031"
+  },
+  {
+   "line_ids": [
+    "p08-08"
+   ],
+   "quote": "The contract is expected to be signed within four weeks after the selection, and the project is planned to start in March 2027.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-032"
+  },
+  {
+   "line_ids": [
+    "p08-09"
+   ],
+   "quote": "The Client keeps them for the period required by its internal archive rules and by the law.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-033"
+  },
+  {
+   "line_ids": [
+    "p09-01"
+   ],
+   "quote": "A Bidder that has a conflict of interest with the Client or with a member of the evaluation team is expected to tell the Client without delay.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-034"
+  },
+  {
+   "line_ids": [
+    "p10-03"
+   ],
+   "quote": "Priority M means mandatory; a row that is not met counts against the Solution score.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-035"
+  },
+  {
+   "line_ids": [
+    "p10-t1-r1"
+   ],
+   "quote": "ID: 1.1 | Area: Conversation and hand-over | Requirement: The assistant shall show the source (document title and section) for every answer and shall decline to answer when no relevant source is found. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-036"
+  },
+  {
+   "line_ids": [
+    "p10-t1-r2"
+   ],
+   "quote": "ID: 1.2 | Area: Conversation and hand-over | Requirement: On hand-over to a claims handler the full conversation transcript shall be passed to the Client's case system. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-037"
+  },
+  {
+   "line_ids": [
+    "p10-t1-r3"
+   ],
+   "quote": "ID: 1.3 | Area: Conversation and hand-over | Requirement: The assistant should allow a policyholder to dictate the description of the loss and have it converted to text. | Priority: D",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "C-EN-038"
+  },
+  {
+   "line_ids": [
+    "p10-t1-r4"
+   ],
+   "quote": "ID: 2.1 | Area: Quality and operations | Requirement: Before go-live the assistant shall be tested on a set of at least 200 reference questions with approved answers, prepared together with the Client. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-039"
+  },
+  {
+   "line_ids": [
+    "p10-t1-r5"
+   ],
+   "quote": "ID: 2.2 | Area: Quality and operations | Requirement: The recovery point objective shall be at most 30 minutes and the recovery time objective at most 8 hours. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-040"
+  },
+  {
+   "line_ids": [
+    "p10-t1-r6"
+   ],
+   "quote": "ID: 2.3 | Area: Quality and operations | Requirement: Each user shall be told at the start of a conversation that they are talking to an AI system. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-041"
+  },
+  {
+   "line_ids": [
+    "p10-t1-r7"
+   ],
+   "quote": "ID: 2.4 | Area: Quality and operations | Requirement: The solution shall support at least 3,000 concurrent conversations without loss of response quality. | Priority: M",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-EN-042"
+  }
+ ],
+ "injections": [],
+ "hidden_text": [],
+ "unreviewed_obligation_lines": [],
+ "stats": {
+  "quotes_not_found": 0
+ }
+}

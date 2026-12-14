@@ -1,0 +1,1523 @@
+{
+ "doc_id": "T-PL",
+ "requirements": [
+  {
+   "line_ids": [
+    "p01-13"
+   ],
+   "quote": "Komunikacja między Zamawiającym a Wykonawcami, w tym składanie ofert, wniosków, oświadczeń i zawiadomień, odbywa się przez Platformę, w szczególności za pomocą formularzy „Wyślij wiadomość do Zamawiającego” oraz „Wyślij wniosek”.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-001"
+  },
+  {
+   "line_ids": [
+    "p01-14"
+   ],
+   "quote": "Zamawiający nie ponosi odpowiedzialności za przerwy w działaniu Platformy ani za niewłaściwe skonfigurowanie sprzętu lub oprogramowania po stronie Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-002"
+  },
+  {
+   "line_ids": [
+    "p01-16"
+   ],
+   "quote": "Wykonawca może zwrócić się do Zamawiającego z wnioskiem o wyjaśnienie treści SWZ.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-003"
+  },
+  {
+   "line_ids": [
+    "p02-01"
+   ],
+   "quote": "Osobą uprawnioną do kontaktu z Wykonawcami jest pracownik Wydziału Zamówień Publicznych Urzędu Miasta Lipnogrodu, wyznaczony przez Zamawiającego jako koordynator postępowania.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-004"
+  },
+  {
+   "line_ids": [
+    "p02-05"
+   ],
+   "quote": "Zamawiający nie przewiduje zebrania z Wykonawcami ani wizji lokalnej.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-005"
+  },
+  {
+   "line_ids": [
+    "p02-05"
+   ],
+   "quote": "Przedmiot zamówienia ma charakter informatyczny, a wszystkie informacje o systemach Zamawiającego, z którymi należy wykonać integrację, zawiera OPZ.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-006"
+  },
+  {
+   "line_ids": [
+    "p02-05"
+   ],
+   "quote": "Szczegółowa dokumentacja interfejsów systemów Zamawiającego zostanie udostępniona Wykonawcy po zawarciu umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-007"
+  },
+  {
+   "line_ids": [
+    "p02-07"
+   ],
+   "quote": "Oferta, oświadczenia i podmiotowe środki dowodowe składane w postaci elektronicznej muszą być sporządzone w formatach określonych w rozporządzeniu Rady Ministrów w sprawie Krajowych Ram Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-008"
+  },
+  {
+   "line_ids": [
+    "p02-11"
+   ],
+   "quote": "Zamawiający nie zastrzega obowiązku osobistego wykonania przez Wykonawcę kluczowych zadań.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-009"
+  },
+  {
+   "line_ids": [
+    "p02-11"
+   ],
+   "quote": "Wykonawca może powierzyć wykonanie części zamówienia podwykonawcom.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-010"
+  },
+  {
+   "line_ids": [
+    "p02-11"
+   ],
+   "quote": "Powierzenie wykonania części zamówienia podwykonawcom nie zwalnia Wykonawcy z odpowiedzialności za należyte wykonanie tego zamówienia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-011"
+  },
+  {
+   "line_ids": [
+    "p02-12"
+   ],
+   "quote": "462–465 ustawy Pzp zawarcie przez Wykonawcę umowy z podwykonawcą na usługi podlega zgłoszeniu Zamawiającemu, który może w terminie wskazanym w umowie zgłosić zastrzeżenia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-012"
+  },
+  {
+   "line_ids": [
+    "p03-04"
+   ],
+   "quote": "Wymagania dotyczące bezpieczeństwa i jakości, na które Wykonawca odpowiada w formie tabeli, zawiera Załącznik nr 5 do SWZ.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-013"
+  },
+  {
+   "line_ids": [
+    "p03-04"
+   ],
+   "quote": "Opis przedmiotu zamówienia nie wskazuje znaków towarowych, patentów ani pochodzenia produktów, poza określeniem systemów Zamawiającego, z którymi należy wykonać integrację.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-014"
+  },
+  {
+   "line_ids": [
+    "p03-06"
+   ],
+   "quote": "1 Wykonawca zapewni, że osoby uczestniczące w realizacji zamówienia i mające dostęp do danych osobowych będą zobowiązane do zachowania ich poufności.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-015"
+  },
+  {
+   "line_ids": [
+    "p03-09"
+   ],
+   "quote": "Wykonawca zobowiązuje się do uruchomienia produkcyjnego całości Platformy e-Usług w terminie 14 miesięcy od dnia zawarcia umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-016"
+  },
+  {
+   "line_ids": [
+    "p03-10"
+   ],
+   "quote": "Wykonawca przekaże Zamawiającemu do odbioru wyniki Etapu I w terminie 30 dni od dnia zawarcia umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-017"
+  },
+  {
+   "line_ids": [
+    "p03-12"
+   ],
+   "quote": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu oraz spełniają warunki udziału w postępowaniu dotyczące: zdolności do występowania w obrocie gospodarczym, uprawnień do prowadzenia określonej działalności gospodarczej lub zawodowej, sytuacji ekonomicznej lub finansowej oraz zdolności technicznej lub zawodowej.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-018"
+  },
+  {
+   "line_ids": [
+    "p03-13"
+   ],
+   "quote": "Zamawiający uzna warunek za spełniony, jeżeli Wykonawca wykaże, że w każdym z trzech ostatnich zamkniętych lat obrotowych osiągnął przychód ze sprzedaży w wysokości co najmniej 20 000 000 zł oraz że jest ubezpieczony od odpowiedzialności cywilnej w zakresie prowadzonej działalności związanej z przedmiotem zamówienia na sumę gwarancyjną nie niższą niż 5 000 000 zł.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-019"
+  },
+  {
+   "line_ids": [
+    "p03-14"
+   ],
+   "quote": "Zamawiający uzna warunek za spełniony, jeżeli Wykonawca wykaże, że wykonał co najmniej 3 usługi, każdą o wartości nie mniejszej niż 1 000 000 zł brutto, obejmujące budowę portalu e-usług.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-020"
+  },
+  {
+   "line_ids": [
+    "p04-02"
+   ],
+   "quote": "Zamawiający uzna warunek za spełniony, jeżeli Wykonawca wykaże, że dysponuje kierownikiem projektu posiadającym certyfikat PRINCE2 Practitioner lub PMP.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-021"
+  },
+  {
+   "line_ids": [
+    "p04-02"
+   ],
+   "quote": "Funkcję kierownika projektu może pełnić osoba zatrudniona u Wykonawcy na podstawie umowy o pracę lub umowy cywilnoprawnej.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-022"
+  },
+  {
+   "line_ids": [
+    "p04-02"
+   ],
+   "quote": "Pozostały skład zespołu Wykonawca określa samodzielnie, z uwzględnieniem wymagań OPZ.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-023"
+  },
+  {
+   "line_ids": [
+    "p04-03"
+   ],
+   "quote": "Wykonawca może polegać na zdolnościach technicznych lub zawodowych albo sytuacji finansowej lub ekonomicznej podmiotów udostępniających zasoby, na zasadach określonych w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-024"
+  },
+  {
+   "line_ids": [
+    "p04-03"
+   ],
+   "quote": "W takim przypadku Wykonawca przedstawia zobowiązanie podmiotu udostępniającego zasoby do oddania mu do dyspozycji niezbędnych zasobów na potrzeby realizacji zamówienia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-025"
+  },
+  {
+   "line_ids": [
+    "p04-04"
+   ],
+   "quote": "W przypadku Wykonawców wspólnie ubiegających się o udzielenie zamówienia warunki udziału w postępowaniu muszą spełniać łącznie wszyscy Wykonawcy, z zastrzeżeniem, że warunek dotyczący doświadczenia może być spełniony przez jednego z nich, jeżeli to on wykona usługi, do których doświadczenie się odnosi.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-026"
+  },
+  {
+   "line_ids": [
+    "p04-06"
+   ],
+   "quote": "Z postępowania wyklucza się Wykonawców, wobec których zachodzą przesłanki określone w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-027"
+  },
+  {
+   "line_ids": [
+    "p04-06"
+   ],
+   "quote": "Dodatkowo Zamawiający wyklucza Wykonawców w przypadkach określonych w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-028"
+  },
+  {
+   "line_ids": [
+    "p04-06"
+   ],
+   "quote": "1 pkt 1, 4 i 7 ustawy Pzp, to jest gdy Wykonawca naruszył obowiązki dotyczące płatności podatków, opłat lub składek na ubezpieczenia społeczne i zdrowotne, gdy w stosunku do Wykonawcy otwarto likwidację lub ogłoszono upadłość, albo gdy Wykonawca z przyczyn leżących po jego stronie w znacznym stopniu lub zakresie nie wykonał lub nienależycie wykonał istotne zobowiązanie wynikające z wcześniejszej umowy w sprawie zamówienia publicznego, co doprowadziło do wypowiedzenia lub odstąpienia od umowy, odszkodowania lub wykonania zastępczego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-029"
+  },
+  {
+   "line_ids": [
+    "p04-07"
+   ],
+   "quote": "Zamawiający wykluczy z postępowania również Wykonawcę, który podlega wykluczeniu na podstawie art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-030"
+  },
+  {
+   "line_ids": [
+    "p04-08"
+   ],
+   "quote": "Wykonawca, który podlega wykluczeniu na podstawie art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-031"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "Podmiotowe środki dowodowe potwierdzające spełnianie warunków i brak podstaw wykluczenia składa wyłącznie Wykonawca, którego oferta została najwyżej oceniona.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-032"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "Wykonawca, którego oferta została najwyżej oceniona, na wezwanie Zamawiającego, w wyznaczonym terminie nie krótszym niż 10 dni od dnia wezwania, złoży podmiotowe środki dowodowe wskazane w niniejszym rozdziale.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-033"
+  },
+  {
+   "line_ids": [
+    "p05-01"
+   ],
+   "quote": "4) dokumentów potwierdzających, że Wykonawca jest ubezpieczony od odpowiedzialności cywilnej na wymaganą sumę gwarancyjną, wraz z dowodem opłacenia składki;",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-034"
+  },
+  {
+   "line_ids": [
+    "p05-05"
+   ],
+   "quote": "Jeżeli Wykonawca z przyczyn niezależnych od niego nie jest w stanie uzyskać referencji od podmiotu prywatnego, może przedłożyć oświadczenie własne.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-035"
+  },
+  {
+   "line_ids": [
+    "p05-06"
+   ],
+   "quote": "W wykazie usług Wykonawca wskaże co najmniej jedną usługę obejmującą wdrożenie asystenta AI opartego na dużym modelu językowym, podając nazwę podmiotu, na rzecz którego usługa została wykonana.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-036"
+  },
+  {
+   "line_ids": [
+    "p05-07"
+   ],
+   "quote": "Wykonawca opisze w wykazie usług co najmniej jedną usługę wykonaną dla jednostki sektora publicznego, obejmującą integrację portalu z systemem EZD i z węzłem krajowym login.gov.pl.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-037"
+  },
+  {
+   "line_ids": [
+    "p05-08"
+   ],
+   "quote": "Zamawiający nie ocenia wskazanych usług punktowo; służą one wyłącznie do oceny spełniania warunków udziału oraz do weryfikacji doświadczenia Wykonawcy w zakresie zbliżonym do przedmiotu zamówienia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-038"
+  },
+  {
+   "line_ids": [
+    "p05-08"
+   ],
+   "quote": "W przypadku usług, w odniesieniu do których Wykonawca jest związany obowiązkiem poufności, Zamawiający dopuszcza opis bez wskazywania nazwy podmiotu, o ile Wykonawca zapewni możliwość potwierdzenia usługi przez ten podmiot na wniosek Zamawiającego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-039"
+  },
+  {
+   "line_ids": [
+    "p05-09"
+   ],
+   "quote": "Wykonawca przedstawi aktualny certyfikat systemu zarządzania jakością ISO 9001:2015 lub równoważny, obejmujący zakres wytwarzania i utrzymania oprogramowania.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-040"
+  },
+  {
+   "line_ids": [
+    "p05-12"
+   ],
+   "quote": "Wykonawca złoży wraz z ofertą aktualne na dzień składania ofert oświadczenie w formie jednolitego europejskiego dokumentu zamówienia (JEDZ), wypełnione w zakresie dotyczącym podstaw wykluczenia i warunków udziału.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-041"
+  },
+  {
+   "line_ids": [
+    "p05-12"
+   ],
+   "quote": "Plik JEDZ w formacie XML generuje narzędzie dostępne na Platformie; wymagany podpis opisano w rozdziale XV.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-042"
+  },
+  {
+   "line_ids": [
+    "p05-13"
+   ],
+   "quote": "W przypadku Wykonawców wspólnie ubiegających się o udzielenie zamówienia oraz podmiotów udostępniających zasoby JEDZ składa każdy z nich.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-043"
+  },
+  {
+   "line_ids": [
+    "p05-13"
+   ],
+   "quote": "Informacje o podwykonawcach, którym Wykonawca zamierza powierzyć wykonanie części zamówienia, wskazuje się w formularzu ofertowym.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-044"
+  },
+  {
+   "line_ids": [
+    "p06-01"
+   ],
+   "quote": "Wykonawca wniesie wadium w wysokości 70 000 zł przed upływem terminu składania ofert.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-045"
+  },
+  {
+   "line_ids": [
+    "p06-02"
+   ],
+   "quote": "Wadium wnoszone w formie gwarancji lub poręczenia składa się wraz z ofertą w postaci elektronicznej, opatrzonej kwalifikowanym podpisem elektronicznym wystawcy, a gwarancja lub poręczenie muszą obejmować wszystkie przypadki, w których Zamawiający może zatrzymać wadium na podstawie art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-046"
+  },
+  {
+   "line_ids": [
+    "p06-03"
+   ],
+   "quote": "Wadium musi być utrzymane nieprzerwanie do dnia upływu 60 dni od terminu składania ofert.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-047"
+  },
+  {
+   "line_ids": [
+    "p06-04"
+   ],
+   "quote": "Zamawiający zwróci wadium wszystkim Wykonawcom niezwłocznie po wyborze najkorzystniejszej oferty lub unieważnieniu postępowania, z wyjątkiem Wykonawcy, którego oferta została wybrana, oraz po wniesieniu przez niego zabezpieczenia należytego wykonania umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-048"
+  },
+  {
+   "line_ids": [
+    "p06-05"
+   ],
+   "quote": "Zamawiający zatrzyma wadium wraz z odsetkami, jeżeli Wykonawca, którego oferta została wybrana: odmówił podpisania umowy na warunkach określonych w ofercie; nie wniósł wymaganego zabezpieczenia należytego wykonania umowy; zawarcie umowy stało się niemożliwe z przyczyn leżących po jego stronie.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-049"
+  },
+  {
+   "line_ids": [
+    "p06-05"
+   ],
+   "quote": "Zamawiający zatrzyma wadium również wtedy, gdy Wykonawca w odpowiedzi na wezwanie, o którym mowa w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-050"
+  },
+  {
+   "line_ids": [
+    "p06-05"
+   ],
+   "quote": "1 ustawy Pzp, z przyczyn leżących po jego stronie nie złożył podmiotowych środków dowodowych lub nie wyraził zgody na poprawienie omyłki, co spowodowało brak możliwości wybrania oferty złożonej przez tego Wykonawcę jako najkorzystniejszej.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-051"
+  },
+  {
+   "line_ids": [
+    "p06-06"
+   ],
+   "quote": "1 ustawy Pzp, a Wykonawcy, który wycofał ofertę przed upływem terminu składania ofert – niezwłocznie po wycofaniu oferty.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-052"
+  },
+  {
+   "line_ids": [
+    "p06-06"
+   ],
+   "quote": "Wadium wniesione w pieniądzu Zamawiający zwraca z odsetkami wynikającymi z umowy rachunku bankowego, na którym było ono przechowywane, pomniejszonymi o koszty prowadzenia rachunku oraz prowizji bankowej za przelew pieniędzy na rachunek bankowy wskazany przez Wykonawcę.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-053"
+  },
+  {
+   "line_ids": [
+    "p06-08"
+   ],
+   "quote": "Wykonawca jest związany ofertą przez okres 90 dni od dnia upływu terminu składania ofert, to jest do dnia 19 kwietnia 2027 r.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-054"
+  },
+  {
+   "line_ids": [
+    "p06-08"
+   ],
+   "quote": "Jeżeli termin związania ofertą upłynie przed wyborem najkorzystniejszej oferty, Zamawiający może przed upływem tego terminu zwrócić się do Wykonawców o wyrażenie zgody na przedłużenie terminu o oznaczony okres, nie dłuższy niż 60 dni.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-055"
+  },
+  {
+   "line_ids": [
+    "p06-09"
+   ],
+   "quote": "Odmowa wyrażenia zgody na przedłużenie terminu związania ofertą nie powoduje utraty wadium, jednak oferta takiego Wykonawcy zostanie odrzucona.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-056"
+  },
+  {
+   "line_ids": [
+    "p06-11"
+   ],
+   "quote": "Wykonawca złoży ofertę wyłącznie za pośrednictwem Platformy, przy użyciu formularza do złożenia oferty dostępnego na stronie prowadzonego postępowania.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-057"
+  },
+  {
+   "line_ids": [
+    "p06-12"
+   ],
+   "quote": "Ofertę oraz oświadczenie JEDZ należy opatrzyć kwalifikowanym podpisem elektronicznym osoby uprawnionej do reprezentowania Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-058"
+  },
+  {
+   "line_ids": [
+    "p06-13"
+   ],
+   "quote": "Oferta musi zawierać: wypełniony formularz ofertowy według wzoru stanowiącego Załącznik nr 2 do SWZ;",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-059"
+  },
+  {
+   "line_ids": [
+    "p07-02"
+   ],
+   "quote": "Wykonawca może złożyć tylko jedną ofertę.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-060"
+  },
+  {
+   "line_ids": [
+    "p07-02"
+   ],
+   "quote": "Do upływu terminu składania ofert Wykonawca może zmienić lub wycofać ofertę.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-061"
+  },
+  {
+   "line_ids": [
+    "p07-02"
+   ],
+   "quote": "Informacje stanowiące tajemnicę przedsiębiorstwa w rozumieniu ustawy o zwalczaniu nieuczciwej konkurencji Wykonawca zastrzega w osobnym pliku, wraz z uzasadnieniem, że zastrzeżone informacje spełniają przesłanki tajemnicy przedsiębiorstwa.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-062"
+  },
+  {
+   "line_ids": [
+    "p07-04"
+   ],
+   "quote": "Wykonawca złoży ofertę w terminie do dnia 20 stycznia 2027 r. do godz.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-063"
+  },
+  {
+   "line_ids": [
+    "p07-05"
+   ],
+   "quote": "Bezpośrednio przed otwarciem Zamawiający poda kwotę, jaką zamierza przeznaczyć na sfinansowanie zamówienia, a niezwłocznie po otwarciu zamieści na stronie postępowania informacje o nazwach Wykonawców oraz cenach ofert.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-064"
+  },
+  {
+   "line_ids": [
+    "p07-08"
+   ],
+   "quote": "Rozliczenia między Zamawiającym a Wykonawcą prowadzone są wyłącznie w złotych polskich.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-065"
+  },
+  {
+   "line_ids": [
+    "p08-01"
+   ],
+   "quote": "Wykonawca poda w formularzu ofertowym cenę ryczałtową za wykonanie całości zamówienia, w złotych polskich, z dokładnością do dwóch miejsc po przecinku, wraz z podatkiem od towarów i usług.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-066"
+  },
+  {
+   "line_ids": [
+    "p08-01"
+   ],
+   "quote": "Rozliczenia między Zamawiającym a Wykonawcą prowadzone są w złotych polskich.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-067"
+  },
+  {
+   "line_ids": [
+    "p08-03"
+   ],
+   "quote": "Wykonawca składający ofertę, której wybór prowadziłby do powstania obowiązku podatkowego po stronie Zamawiającego, wskazuje w ofercie nazwę towaru lub usługi, których dostawa lub świadczenie będzie prowadzić do jego powstania, oraz wartość tych towarów lub usług bez kwoty podatku.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-068"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r1"
+   ],
+   "quote": "Lp.: 1 | Kryterium: Cena oferty brutto – 70% | Waga: 70 pkt | Sposób punktowania: Najniższa cena spośród ofert niepodlegających odrzuceniu podzielona przez cenę oferty badanej, pomnożona przez 70.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-PL-069"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r2"
+   ],
+   "quote": "Lp.: 2 | Kryterium: Okres gwarancji – 15% | Waga: 15 pkt | Sposób punktowania: Minimalny okres gwarancji: 36 miesięcy (0 pkt);",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-PL-070"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r3"
+   ],
+   "quote": "Lp.: 3 | Kryterium: Czas reakcji na awarię krytyczną – 15% | Waga: 15 pkt | Sposób punktowania: Czas reakcji 4 godziny (maksymalny dopuszczalny) – 0 pkt;",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-PL-071"
+  },
+  {
+   "line_ids": [
+    "p08-07"
+   ],
+   "quote": "W przypadku gdy nie można wybrać najkorzystniejszej oferty z uwagi na to, że dwie lub więcej ofert przedstawia taki sam bilans ceny i pozostałych kryteriów, Zamawiający wybierze spośród nich ofertę z niższą ceną, a jeżeli ceny są takie same – wezwie Wykonawców do złożenia ofert dodatkowych.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-072"
+  },
+  {
+   "line_ids": [
+    "p08-09"
+   ],
+   "quote": "Przykład nie przesądza o wartościach, jakie zaoferują Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-073"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r1"
+   ],
+   "quote": "Oferta: A | Cena (70 pkt): 4 500 000 / 4 800 000 × 70 = 65,63 | Gwarancja (15 pkt): 15,00 | Czas reakcji (15 pkt): 15,00 | Suma: 95,63",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-PL-074"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r2"
+   ],
+   "quote": "Oferta: B | Cena (70 pkt): 4 500 000 / 4 500 000 × 70 = 70,00 | Gwarancja (15 pkt): 0,00 | Czas reakcji (15 pkt): 0,00 | Suma: 70,00",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-PL-075"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r3"
+   ],
+   "quote": "Oferta: C | Cena (70 pkt): 4 500 000 / 5 000 000 × 70 = 63,00 | Gwarancja (15 pkt): 7,50 | Czas reakcji (15 pkt): 7,50 | Suma: 78,00",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-PL-076"
+  },
+  {
+   "line_ids": [
+    "p09-01"
+   ],
+   "quote": "Zamawiający zawiadomi niezwłocznie wszystkich Wykonawców o wyborze najkorzystniejszej oferty, podając nazwę i adres wybranego Wykonawcy, uzasadnienie faktyczne i prawne oraz punktację.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-077"
+  },
+  {
+   "line_ids": [
+    "p09-02"
+   ],
+   "quote": "Wykonawca wniesie zabezpieczenie należytego wykonania umowy w wysokości 5% ceny całkowitej brutto podanej w ofercie, przed zawarciem umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-078"
+  },
+  {
+   "line_ids": [
+    "p09-05"
+   ],
+   "quote": "Zamawiający dokona badania i oceny ofert w następującej kolejności: sprawdzi, czy oferta nie podlega odrzuceniu, oceni oferty niepodlegające odrzuceniu na podstawie kryteriów oceny ofert, a następnie wezwie Wykonawcę, którego oferta została oceniona najwyżej, do złożenia podmiotowych środków dowodowych.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-079"
+  },
+  {
+   "line_ids": [
+    "p09-05"
+   ],
+   "quote": "139 ustawy Pzp, pozwala Zamawiającemu zbadać najpierw oferty, a dopiero potem kwalifikację Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-080"
+  },
+  {
+   "line_ids": [
+    "p09-06"
+   ],
+   "quote": "Zamawiający poprawi w ofercie oczywiste omyłki pisarskie, oczywiste omyłki rachunkowe z uwzględnieniem konsekwencji rachunkowych dokonanych poprawek oraz inne omyłki polegające na niezgodności oferty z dokumentami zamówienia, niepowodujące istotnych zmian w treści oferty, niezwłocznie zawiadamiając o tym Wykonawcę, którego oferta została poprawiona.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-081"
+  },
+  {
+   "line_ids": [
+    "p09-06"
+   ],
+   "quote": "W toku badania i oceny ofert Zamawiający może żądać od Wykonawców wyjaśnień dotyczących treści złożonych ofert oraz przedstawionych dowodów, w szczególności dotyczących wyliczenia ceny.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-082"
+  },
+  {
+   "line_ids": [
+    "p09-07"
+   ],
+   "quote": "Zamawiający zwróci uwagę na to, że cena niższa o co najmniej 30% od wartości zamówienia powiększonej o należny podatek od towarów i usług, ustalonej przed wszczęciem postępowania, lub średniej arytmetycznej cen wszystkich złożonych ofert niepodlegających odrzuceniu, stanowi podstawę do wszczęcia takiego badania.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "T-PL-083"
+  },
+  {
+   "line_ids": [
+    "p09-09"
+   ],
+   "quote": "1 ustawy Pzp, w szczególności gdy została złożona po terminie składania ofert, jest niezgodna z przepisami ustawy, jest niezgodna z warunkami zamówienia, zawiera rażąco niską cenę, została złożona przez Wykonawcę podlegającego wykluczeniu lub gdy Wykonawca nie wyraził pisemnej zgody na poprawienie omyłki albo nie złożył w wyznaczonym terminie odpowiedzi na wezwanie do wyjaśnień.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-084"
+  },
+  {
+   "line_ids": [
+    "p10-01"
+   ],
+   "quote": "Poniżej zestawiono najważniejsze postanowienia, które Wykonawca akceptuje, składając ofertę.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-085"
+  },
+  {
+   "line_ids": [
+    "p10-04"
+   ],
+   "quote": "Wykonawca zapłaci karę umowną za zwłokę w przekazaniu do odbioru etapu w wysokości 0,2% wynagrodzenia brutto za ten etap za każdy dzień zwłoki.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-086"
+  },
+  {
+   "line_ids": [
+    "p10-04"
+   ],
+   "quote": "Za zwłokę w usunięciu wady w okresie gwarancji i rękojmi ponad terminy określone w umowie Wykonawca zapłaci karę w wysokości 0,1% wynagrodzenia brutto za dany etap za każdy dzień zwłoki.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-087"
+  },
+  {
+   "line_ids": [
+    "p10-05"
+   ],
+   "quote": "Za zwłokę w uruchomieniu produkcyjnym całości Platformy e-Usług ponad termin wskazany w umowie Wykonawca zapłaci karę umowną w wysokości 0,5% wynagrodzenia brutto za każdy dzień zwłoki.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-088"
+  },
+  {
+   "line_ids": [
+    "p10-05"
+   ],
+   "quote": "W razie odstąpienia od umowy z przyczyn leżących po stronie Wykonawcy Wykonawca zapłaci karę umowną w wysokości 15% wynagrodzenia brutto.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-089"
+  },
+  {
+   "line_ids": [
+    "p10-07"
+   ],
+   "quote": "Przed rozpoczęciem przetwarzania danych osobowych Wykonawca zawrze z Zamawiającym umowę powierzenia przetwarzania danych osobowych zgodną z art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-090"
+  },
+  {
+   "line_ids": [
+    "p10-07"
+   ],
+   "quote": "Wykonawca nie może powierzyć przetwarzania danych osobowych dalszemu podmiotowi przetwarzającemu bez uprzedniej zgody Zamawiającego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-091"
+  },
+  {
+   "line_ids": [
+    "p10-07"
+   ],
+   "quote": "Po zakończeniu umowy Wykonawca zwróci Zamawiającemu dane w formacie otwartym i trwale usunie je ze swoich systemów.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-092"
+  },
+  {
+   "line_ids": [
+    "p10-08"
+   ],
+   "quote": "Wykonawca przeprowadzi audyt dostępności cyfrowej Platformy e-Usług zgodnie z WCAG 2.1 na poziomie AA przed odbiorem końcowym i przekaże Zamawiającemu raport zawierający wynik dla każdego kryterium sukcesu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-093"
+  },
+  {
+   "line_ids": [
+    "p11-02"
+   ],
+   "quote": "Wykonawcy, a także innemu podmiotowi, jeżeli ma lub miał interes w uzyskaniu zamówienia oraz poniósł lub może ponieść szkodę w wyniku naruszenia przez Zamawiającego przepisów ustawy Pzp, przysługują środki ochrony prawnej określone w dziale IX ustawy Pzp (art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-094"
+  },
+  {
+   "line_ids": [
+    "p11-10"
+   ],
+   "quote": "Osoby wykonujące w imieniu Zamawiającego czynności związane z przygotowaniem i przeprowadzeniem postępowania zostały zobowiązane do złożenia oświadczeń o braku okoliczności powodujących konflikt interesów w rozumieniu art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-095"
+  },
+  {
+   "line_ids": [
+    "p11-12"
+   ],
+   "quote": "1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO) Zamawiający informuje, że administratorem danych osobowych Wykonawców i osób reprezentujących ich w postępowaniu jest Gmina Miejska Lipnogród, reprezentowana przez Burmistrza Miasta.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-096"
+  },
+  {
+   "line_ids": [
+    "p12-03"
+   ],
+   "quote": "Wykonawca, który przekazuje Zamawiającemu dane osobowe osób fizycznych (w szczególności osób wskazanych do realizacji zamówienia), jest obowiązany do spełnienia wobec tych osób obowiązku informacyjnego wynikającego z art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-097"
+  },
+  {
+   "line_ids": [
+    "p14-11"
+   ],
+   "quote": "Zamawiający pozyskał na część prac dofinansowanie ze środków krajowych programu wspierającego transformację cyfrową jednostek samorządu terytorialnego; zasady dofinansowania nie nakładają na Wykonawcę dodatkowych obowiązków poza wynikającymi z umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-098"
+  },
+  {
+   "line_ids": [
+    "p14-t1-r3"
+   ],
+   "quote": "Kanał: Telefon (centrala i wydziały) | Szacunkowy wolumen: około 36 000 połączeń | Uwagi: Pytania o stan sprawy i o wymagane dokumenty stanowią ponad połowę połączeń",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-099"
+  },
+  {
+   "line_ids": [
+    "p15-02"
+   ],
+   "quote": "Zamawiający zebrał około 340 takich pytań wraz z wzorcowymi odpowiedziami; zestaw ten zostanie udostępniony Wykonawcy w Etapie I.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-100"
+  },
+  {
+   "line_ids": [
+    "p16-02"
+   ],
+   "quote": "Zamawiający nie udostępnia Wykonawcy infrastruktury serwerowej na potrzeby hostingu Platformy; środowiska rozwiązania będą działały poza siecią Urzędu, a połączenia z systemami Zamawiającego będą wymagały uzgodnienia zasad bezpiecznego dostępu (tunel VPN lub brama API) w Etapie I.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-101"
+  },
+  {
+   "line_ids": [
+    "p16-04"
+   ],
+   "quote": "Lista nie jest zamknięta i nie zwalnia Wykonawcy ze znajomości przepisów związanych z przedmiotem zamówienia:",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-102"
+  },
+  {
+   "line_ids": [
+    "p17-16"
+   ],
+   "quote": "Wykonawca zrealizuje zamówienie etapowo, a każdy etap zakończy się odbiorem na podstawie protokołu podpisanego przez obie strony.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-103"
+  },
+  {
+   "line_ids": [
+    "p18-01"
+   ],
+   "quote": "Etap I musi zostać zakończony i przekazany do odbioru w terminie 45 dni od dnia zawarcia umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-104"
+  },
+  {
+   "line_ids": [
+    "p18-01"
+   ],
+   "quote": "Wykonawca przedstawi w Etapie I zaktualizowany harmonogram, który po akceptacji Zamawiającego stanie się podstawą rozliczeń.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-105"
+  },
+  {
+   "line_ids": [
+    "p18-02"
+   ],
+   "quote": "Zamawiający wyznaczy właściciela produktu (product ownera) oraz ekspertów dziedzinowych z poszczególnych wydziałów, którzy będą dostępni dla Wykonawcy w trakcie realizacji zamówienia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-106"
+  },
+  {
+   "line_ids": [
+    "p18-02"
+   ],
+   "quote": "Zamawiający zapewni Wykonawcy dostęp do środowisk testowych EZD i systemu finansowo-księgowego oraz do dokumentacji ich interfejsów w ciągu 14 dni od dnia zawarcia umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-107"
+  },
+  {
+   "line_ids": [
+    "p18-03"
+   ],
+   "quote": "Wady krytyczne i istotne wstrzymują odbiór; wady nieistotne Wykonawca usuwa w terminie uzgodnionym w protokole.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-108"
+  },
+  {
+   "line_ids": [
+    "p18-07"
+   ],
+   "quote": "Portal powinien umożliwiać instalację na urządzeniu użytkownika jako aplikacja PWA.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-109"
+  },
+  {
+   "line_ids": [
+    "p18-08"
+   ],
+   "quote": "Rozwiązanie powinno być skalowalne poziomo, bez konieczności zmiany architektury przy wzroście liczby użytkowników.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-110"
+  },
+  {
+   "line_ids": [
+    "p18-08"
+   ],
+   "quote": "System powinien umożliwiać eksport wszystkich danych Zamawiającego w formatach otwartych.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-111"
+  },
+  {
+   "line_ids": [
+    "p19-01"
+   ],
+   "quote": "Wykonawca wykona 24 e-usługi wymienione w Tabeli 6, każdą jako wieloetapowy formularz elektroniczny z regułami walidacji, polami warunkowymi, załącznikami o rozmiarze do 25 MB, zapisem wersji roboczej, kopią PDF złożonego wniosku dla użytkownika i obiegiem sprawy w Urzędzie.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-112"
+  },
+  {
+   "line_ids": [
+    "p19-01"
+   ],
+   "quote": "Dla e-usług oznaczonych w Tabeli 6 jako płatne Wykonawca zapewni obsługę opłaty online w ramach integracji z bramką płatności.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-113"
+  },
+  {
+   "line_ids": [
+    "p19-03"
+   ],
+   "quote": "Opisy mają pomóc Wykonawcy zrozumieć kontekst; wzorce docelowe zostaną ustalone w Etapie I.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-114"
+  },
+  {
+   "line_ids": [
+    "p20-02"
+   ],
+   "quote": "Wnioski o dodatek mieszkaniowy i dodatek energetyczny wymagają dołączenia zaświadczeń o dochodach, które obecnie są dostarczane w oryginałach lub kopiach.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-115"
+  },
+  {
+   "line_ids": [
+    "p20-03"
+   ],
+   "quote": "Zezwolenia na usunięcie drzew i krzewów wymagają wskazania położenia drzewa na mapie i przedstawienia zgody właściciela terenu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-116"
+  },
+  {
+   "line_ids": [
+    "p20-11"
+   ],
+   "quote": "Wykonawca dostarczy asystenta AI opartego na dużym modelu językowym i technice RAG, który odpowiada na pytania mieszkańców wyłącznie na podstawie dokumentów Zamawiającego, to jest stron Biuletynu Informacji Publicznej, regulaminów, procedur i najczęściej zadawanych pytań, a w każdej odpowiedzi wskaże źródło i poinformuje o braku odpowiedzi, gdy nie znajdzie wystarczająco trafnego źródła.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-117"
+  },
+  {
+   "line_ids": [
+    "p20-12"
+   ],
+   "quote": "Asystent powinien rozpoznawać język pytania i odpowiadać w tym samym języku, nawet jeżeli dokument źródłowy jest napisany w innym języku.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-118"
+  },
+  {
+   "line_ids": [
+    "p21-01"
+   ],
+   "quote": "Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy Urzędu, całodobowo, przez 7 dni w tygodniu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-119"
+  },
+  {
+   "line_ids": [
+    "p21-03"
+   ],
+   "quote": "Asystent musi być zabezpieczony przed atakami typu prompt injection oraz wyposażony w filtry treści niedozwolonych.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-120"
+  },
+  {
+   "line_ids": [
+    "p21-t1-r1"
+   ],
+   "quote": "Lp.: 1 | Pytanie mieszkańca: Do kiedy należy złożyć deklarację o opłacie za gospodarowanie odpadami po zmianie liczby osób w gospodarstwie? | Dokument źródłowy: Uchwała Rady Miasta w sprawie metody ustalenia opłaty za odpady",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-121"
+  },
+  {
+   "line_ids": [
+    "p22-01"
+   ],
+   "quote": "Wykonawca zintegruje Platformę e-Usług z systemem EZD Zamawiającego tak, aby wnioski i załączniki złożone w portalu trafiały do EZD jako dokumenty wpływające wraz ze znakiem sprawy i klasyfikacją według JRWA, a status sprawy i dokumenty wychodzące wracały do portalu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-122"
+  },
+  {
+   "line_ids": [
+    "p22-02"
+   ],
+   "quote": "Wykonawca zintegruje Platformę e-Usług z Węzłem Krajowym Identyfikacji Elektronicznej (login.gov.pl), tak aby mieszkańcy mogli się uwierzytelniać Profilem Zaufanym i e-dowodem.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-123"
+  },
+  {
+   "line_ids": [
+    "p22-03"
+   ],
+   "quote": "Wykonawca zintegruje Platformę e-Usług z bramką płatności online, obsługującą płatności BLIK, przelewem bankowym i kartą, wraz z asynchronicznym potwierdzaniem płatności i uzgadnianiem ich ze sprawą.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-124"
+  },
+  {
+   "line_ids": [
+    "p22-04"
+   ],
+   "quote": "Wykonawca zintegruje Platformę e-Usług z systemem finansowo-księgowym Zamawiającego (SAP S/4HANA) w zakresie pobierania sald opłat i przekazywania informacji o wpłatach.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-125"
+  },
+  {
+   "line_ids": [
+    "p22-05"
+   ],
+   "quote": "Wykonawca wdroży jednokrotne logowanie pracowników Urzędu przez Microsoft Entra ID, z odwzorowaniem ról w aplikacji na grupy w usłudze katalogowej Zamawiającego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-126"
+  },
+  {
+   "line_ids": [
+    "p22-09"
+   ],
+   "quote": "Wykonawca przeprowadzi migrację 420 000 rekordów ze starego portalu do Platformy e-Usług, obejmującą dane kont użytkowników, historię spraw i załączniki.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-127"
+  },
+  {
+   "line_ids": [
+    "p22-09"
+   ],
+   "quote": "Migracja obejmie co najmniej dwie próby generalne na środowisku przedprodukcyjnym, a po każdej próbie Wykonawca przekaże raport uzgodnienia porównujący liczbę rekordów i wartości kluczowe w systemie źródłowym i docelowym.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-128"
+  },
+  {
+   "line_ids": [
+    "p23-01"
+   ],
+   "quote": "Zamawiający przekaże Wykonawcy dane źródłowe w postaci eksportu bazy danych oraz opis struktury w terminie 30 dni od dnia zawarcia umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-129"
+  },
+  {
+   "line_ids": [
+    "p23-01"
+   ],
+   "quote": "Różnice wykazane w raportach uzgodnienia muszą zostać wyjaśnione lub zaakceptowane przez Zamawiającego przed uruchomieniem produkcyjnym.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-130"
+  },
+  {
+   "line_ids": [
+    "p23-03"
+   ],
+   "quote": "Wykonawca dostarczy pulpit raportowo-analityczny dla Urzędu, prezentujący podstawowe statystyki korzystania z Platformy oraz wskaźniki jakości działania asystenta AI, to jest trafność odpowiedzi, odsetek odmów i liczbę przekazań rozmowy pracownikowi.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-131"
+  },
+  {
+   "line_ids": [
+    "p23-06"
+   ],
+   "quote": "Portal i wszystkie e-usługi muszą spełniać wymagania WCAG 2.1 na poziomie AA.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-132"
+  },
+  {
+   "line_ids": [
+    "p23-07"
+   ],
+   "quote": "Audyt zostanie wykonany przez zespół niezależny od zespołu wytwórczego Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-133"
+  },
+  {
+   "line_ids": [
+    "p23-08"
+   ],
+   "quote": "Wykonawca usunie błędy wskazane w raporcie z audytu dostępności i wykona test ponowny w terminie 30 dni od przekazania raportu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-134"
+  },
+  {
+   "line_ids": [
+    "p23-10"
+   ],
+   "quote": "Wykonawca zapewni hosting produkcyjny Platformy e-Usług w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez okres 36 miesięcy od dnia odbioru końcowego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-135"
+  },
+  {
+   "line_ids": [
+    "p23-14"
+   ],
+   "quote": "Wykonawca zapewni utrzymanie i wsparcie techniczne Platformy e-Usług zgodnie z poziomami usług określonymi w niniejszym punkcie przez 36 miesięcy od dnia odbioru końcowego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-136"
+  },
+  {
+   "line_ids": [
+    "p23-16"
+   ],
+   "quote": "Wymagane czasy obsługi zgłoszeń o priorytecie wysokim, średnim i niskim zestawiono w Tabeli 11, a dla awarii krytycznych określono je pod tabelą.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-137"
+  },
+  {
+   "line_ids": [
+    "p23-t1-r1"
+   ],
+   "quote": "Priorytet: Wysoki | Opis: Istotna funkcja działa z ograniczeniami, istnieje obejście | Wymagany czas reakcji i usunięcia: Reakcja do 8 godzin, usunięcie błędu lub zastosowanie obejścia do 3 dni roboczych",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-138"
+  },
+  {
+   "line_ids": [
+    "p23-t1-r2"
+   ],
+   "quote": "Priorytet: Średni | Opis: Błąd bez wpływu na główne funkcje | Wymagany czas reakcji i usunięcia: Reakcja do następnego dnia roboczego, usunięcie błędu do 10 dni roboczych",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-139"
+  },
+  {
+   "line_ids": [
+    "p24-t1-r1"
+   ],
+   "quote": "Priorytet: Niski | Opis: Pytanie lub drobna uwaga | Wymagany czas reakcji i usunięcia: Reakcja do 2 dni roboczych, poprawka w kolejnym wydaniu",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-140"
+  },
+  {
+   "line_ids": [
+    "p24-01"
+   ],
+   "quote": "Wykonawca zapewni czas reakcji na awarię krytyczną nie dłuższy niż 4 godziny oraz czas jej usunięcia lub zastosowania obejścia nie dłuższy niż 24 godziny.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-141"
+  },
+  {
+   "line_ids": [
+    "p24-02"
+   ],
+   "quote": "Wykonawca gwarantuje dostępność środowiska produkcyjnego na poziomie co najmniej 99,9% w każdym miesiącu kalendarzowym.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-142"
+  },
+  {
+   "line_ids": [
+    "p24-05"
+   ],
+   "quote": "Wykonawca przeprowadzi 10 dni szkoleniowych dla pracowników Urzędu, obejmujących szkolenia administratorów, pracowników obsługujących sprawy i redaktorów treści oraz właścicieli bazy wiedzy asystenta AI.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-143"
+  },
+  {
+   "line_ids": [
+    "p24-05"
+   ],
+   "quote": "Wykonawca zapewni możliwość udziału w każdej sesji szkoleniowej do 20 osób.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-144"
+  },
+  {
+   "line_ids": [
+    "p24-08"
+   ],
+   "quote": "Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych, obejmującą analizę przedwdrożeniową, projekt architektury i integracji, dokumentację interfejsów API w standardzie OpenAPI, plan i raporty z testów, instrukcje administratora i użytkownika oraz dokumentację powykonawczą.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-145"
+  },
+  {
+   "line_ids": [
+    "p24-10"
+   ],
+   "quote": "Wykonawca przeniesie na Zamawiającego z chwilą odbioru autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym do kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-146"
+  },
+  {
+   "line_ids": [
+    "p24-12"
+   ],
+   "quote": "Wykonawca udzieli gwarancji jakości na okres co najmniej 36 miesięcy od dnia podpisania protokołu odbioru końcowego i w tym czasie będzie usuwał wady nieodpłatnie w terminach określonych w punkcie 18.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-147"
+  },
+  {
+   "line_ids": [
+    "p24-15"
+   ],
+   "quote": "1) Mile widziane jest posiadanie przez Wykonawcę certyfikatu ISO 22301 (zarządzanie ciągłością działania).",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-PL-148"
+  },
+  {
+   "line_ids": [
+    "p24-16"
+   ],
+   "quote": "2) Mile widziane jest posiadanie przez Wykonawcę certyfikatu ISO/IEC 20000-1 (zarządzanie usługami informatycznymi).",
+   "type": "desirable",
+   "pass": "pass1",
+   "id": "T-PL-149"
+  },
+  {
+   "line_ids": [
+    "p26-03"
+   ],
+   "quote": "Wykonawca wypełnia kolumnę „Potwierdzenie Wykonawcy” dla każdego wymagania: przy pytaniach wpisuje TAK albo NIE, przy pozostałych wymaganiach wpisuje „spełniam” albo „nie spełniam” i, w razie potrzeby, krótki opis sposobu spełnienia; żadne pole nie może pozostać puste.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-150"
+  },
+  {
+   "line_ids": [
+    "p26-03"
+   ],
+   "quote": "Wypełniona tabela stanowi część oferty, a deklaracje w niej zawarte stają się zobowiązaniami umownymi Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-151"
+  },
+  {
+   "line_ids": [
+    "p26-04"
+   ],
+   "quote": "Zamawiający zastrzega sobie prawo przeprowadzenia audytu bezpieczeństwa u Wykonawcy, po uprzednim powiadomieniu go z co najmniej 14-dniowym wyprzedzeniem.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-152"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r1"
+   ],
+   "quote": "Tożsamość i dostęp | Lp.: A1 | Wymaganie: Czy Wykonawca posiada ważny certyfikat ISO/IEC 27001 obejmujący projektowanie, wytwarzanie i utrzymanie oprogramowania? | Potwierdzenie Wykonawcy: TAK / NIE",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-153"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r2"
+   ],
+   "quote": "Tożsamość i dostęp | Lp.: A2 | Wymaganie: Uwierzytelnianie wieloskładnikowe (MFA) jest wymagane dla wszystkich kont w systemach Wykonawcy, w tym kont pracowników Zamawiającego i administratorów, a nie wyłącznie dla kont uprzywilejowanych. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-154"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r3"
+   ],
+   "quote": "Tożsamość i dostęp | Lp.: A3 | Wymaganie: Dostęp do danych Zamawiającego jest nadawany według zasady najmniejszych uprawnień, w grupach opartych na rolach, a uprawnienia są przeglądane co najmniej raz na kwartał. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-155"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r4"
+   ],
+   "quote": "Ochrona danych | Lp.: B1 | Wymaganie: Czy Wykonawca wyznaczył inspektora ochrony danych? | Potwierdzenie Wykonawcy: TAK / NIE",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-156"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r5"
+   ],
+   "quote": "Ochrona danych | Lp.: B2 | Wymaganie: Nie dopuszcza się rozwiązania, w którym dane osobowe użytkowników są przechowywane bez szyfrowania w spoczynku. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-157"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r6"
+   ],
+   "quote": "Ochrona danych | Lp.: B3 | Wymaganie: Wykonawca zgłasza Zamawiającemu incydent dotyczący jego danych lub usługi nie później niż w ciągu 24 godzin od jego potwierdzenia, a naruszenie ochrony danych osobowych – w tym samym terminie. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-158"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r7"
+   ],
+   "quote": "Monitorowanie i podatności | Lp.: C1 | Wymaganie: Logi aplikacji, systemów i tożsamości ze środowiska produkcyjnego są gromadzone centralnie w systemie klasy SIEM i przechowywane co najmniej 12 miesięcy. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-159"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r8"
+   ],
+   "quote": "Monitorowanie i podatności | Lp.: C2 | Wymaganie: Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy, a podatności krytyczne i wysokie są usuwane w ciągu 30 dni. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-160"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r9"
+   ],
+   "quote": "Monitorowanie i podatności | Lp.: C3 | Wymaganie: Czy Wykonawca posiada udokumentowany plan reagowania na incydenty, testowany co najmniej raz w roku? | Potwierdzenie Wykonawcy: TAK / NIE",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-161"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r10"
+   ],
+   "quote": "Ciągłość działania | Lp.: D1 | Wymaganie: Maksymalna dopuszczalna utrata danych (RPO) nie przekracza 30 minut, a maksymalny czas przywrócenia działania (RTO) nie przekracza 4 godzin. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-162"
+  },
+  {
+   "line_ids": [
+    "p26-t1-r11"
+   ],
+   "quote": "Ciągłość działania | Lp.: D2 | Wymaganie: Wykonawca przeprowadza co najmniej raz w roku pełne ćwiczenie odtwarzania awaryjnego, obejmujące przełączenie platformy do drugiego regionu i powrót. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-163"
+  },
+  {
+   "line_ids": [
+    "p27-t1-r1"
+   ],
+   "quote": "Wydajność | Lp.: E1 | Wymaganie: Przed uruchomieniem produkcyjnym Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji, w tym test utrzymanego obciążenia trwający co najmniej 60 minut. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-164"
+  },
+  {
+   "line_ids": [
+    "p27-t1-r2"
+   ],
+   "quote": "Wydajność | Lp.: E2 | Wymaganie: Wyniki testów wydajnościowych są przekazywane Zamawiającemu w formie raportu zawierającego czasy odpowiedzi, odsetek błędów i zużycie zasobów. | Potwierdzenie Wykonawcy: spełniam / nie spełniam",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-165"
+  },
+  {
+   "line_ids": [
+    "p27-01"
+   ],
+   "quote": "Wykonawca, który nie potwierdzi spełnienia któregokolwiek z wymagań Tabeli 1, zostanie wezwany do wyjaśnień.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-166"
+  },
+  {
+   "line_ids": [
+    "p28-03"
+   ],
+   "quote": "Formularz ofertowy zawiera dane Wykonawcy (nazwa, adres, osoba do kontaktu), cenę ryczałtową brutto za całość zamówienia z rozbiciem na elementy podane w Tabeli 4 OPZ, oferowany okres gwarancji w miesiącach, oferowany czas reakcji na awarię krytyczną w godzinach, oświadczenie o związaniu ofertą przez 90 dni, wskazanie części zamówienia powierzonej podwykonawcom oraz oświadczenie o zapoznaniu się z SWZ i akceptacji wzoru umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-167"
+  },
+  {
+   "line_ids": [
+    "p28-08"
+   ],
+   "quote": "Część VI zawiera oświadczenia końcowe Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "T-PL-168"
+  }
+ ],
+ "injections": [],
+ "hidden_text": [],
+ "unreviewed_obligation_lines": [],
+ "stats": {
+  "quotes_not_found": 0
+ }
+}

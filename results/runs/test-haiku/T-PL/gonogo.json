@@ -1,0 +1,430 @@
+{
+ "recommendation": "NO-GO",
+ "decision": "pending: a person decides",
+ "knockouts": [
+  {
+   "ids": [
+    "T-PL-149"
+   ],
+   "text": "Mandatory requirement not met: Backups must be stored only in data centres located in Poland."
+  },
+  {
+   "ids": [
+    "T-PL-158"
+   ],
+   "text": "Mandatory requirement not met: Critical failures must also be reportable by phone around the clock."
+  }
+ ],
+ "conditions": [
+  {
+   "ids": [
+    "T-PL-002"
+   ],
+   "text": "Answer needed from Legal Counsel: Electronic offer, declarations and evidence must be in the file formats set by the regulation."
+  },
+  {
+   "ids": [
+    "T-PL-004"
+   ],
+   "text": "Answer needed from Legal Counsel: Service subcontract agreements must be reported to the buyer, which may object within the contract deadline."
+  },
+  {
+   "ids": [
+    "T-PL-005"
+   ],
+   "text": "Only partly met, decide how to close the gap: The bidder must deliver the full e-services platform scope, including portal, 24 e-services, AI assistant, integrations, SSO, data migration, accessibility audit, dashboard, training and hosting."
+  },
+  {
+   "ids": [
+    "T-PL-006"
+   ],
+   "text": "Answer needed from Bid Manager: The bidder must respond in table form to the security and quality requirements in Annex 5."
+  },
+  {
+   "ids": [
+    "T-PL-009"
+   ],
+   "text": "Answer needed from Head of Delivery: The bidder must put the full platform into production within 14 months of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-010"
+   ],
+   "text": "Answer needed from Head of Delivery: The bidder must perform pre-implementation analysis and prepare the solution design with a detailed schedule."
+  },
+  {
+   "ids": [
+    "T-PL-011"
+   ],
+   "text": "Answer needed from Head of Delivery: The bidder must hand over Stage I results for acceptance within 30 days of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-018"
+   ],
+   "text": "Answer needed from Bid Manager: If relying on another entity's resources, the bidder must submit that entity's commitment to make the resources available."
+  },
+  {
+   "ids": [
+    "T-PL-019"
+   ],
+   "text": "Answer needed from Bid Manager: Joint bidders must together meet the conditions of participation; experience may be met by the member that performed the services."
+  },
+  {
+   "ids": [
+    "T-PL-023"
+   ],
+   "text": "Answer needed from Bid Manager: The bidder must provide a National Criminal Register certificate issued no earlier than 6 months before submission."
+  },
+  {
+   "ids": [
+    "T-PL-024"
+   ],
+   "text": "Answer needed from Bid Manager: The bidder must provide tax office and social insurance certificates confirming no arrears in taxes and contributions."
+  },
+  {
+   "ids": [
+    "T-PL-025"
+   ],
+   "text": "Answer needed from Bid Manager: Bidder must prove liability insurance at the required guarantee sum, with proof of premium payment."
+  },
+  {
+   "ids": [
+    "T-PL-028"
+   ],
+   "text": "Only partly met, decide how to close the gap: Bidder must submit a list of staff for the contract (Annex 6) with copies of project manager certificates."
+  },
+  {
+   "ids": [
+    "T-PL-029"
+   ],
+   "text": "Answer needed from Bid Manager: Evidence of proper performance must be references or other documents issued by the client."
+  },
+  {
+   "ids": [
+    "T-PL-032"
+   ],
+   "text": "Answer needed from Bid Manager: For confidential services the bidder may omit the client name, but must ensure the client can confirm the service on request."
+  },
+  {
+   "ids": [
+    "T-PL-033"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Bidder must provide a current ISO 9001:2015 or equivalent certificate covering software development and maintenance, with the evidence documents."
+  },
+  {
+   "ids": [
+    "T-PL-036"
+   ],
+   "text": "Answer needed from Bid Manager: Each joint bidder and each resource-sharing entity must submit its own JEDZ."
+  },
+  {
+   "ids": [
+    "T-PL-039"
+   ],
+   "text": "Answer needed from Legal Counsel: A bid bond given as guarantee or surety must be submitted with the offer, e-signed by the issuer, and cover all forfeiture cases."
+  },
+  {
+   "ids": [
+    "T-PL-045"
+   ],
+   "text": "Answer needed from Legal Counsel: If an attorney signs, a power of attorney in the same form must be attached, and a notarised copy in electronic notarised form."
+  },
+  {
+   "ids": [
+    "T-PL-046"
+   ],
+   "text": "Only partly met, decide how to close the gap: The offer must contain the completed offer form per Annex 2."
+  },
+  {
+   "ids": [
+    "T-PL-047"
+   ],
+   "text": "Answer needed from Bid Manager: List of documents (security and quality requirements, third-party commitment) cut off; lead-in is on the previous page."
+  },
+  {
+   "ids": [
+    "T-PL-053"
+   ],
+   "text": "Answer needed from Bid Manager: placeholder"
+  },
+  {
+   "ids": [
+    "T-PL-056"
+   ],
+   "text": "Only partly met, decide how to close the gap: Price must cover licences, 36-month hosting and maintenance, training, documentation and warranty."
+  },
+  {
+   "ids": [
+    "T-PL-057"
+   ],
+   "text": "Answer needed from Bid Manager: If the offer creates a buyer tax obligation, bidder must name the goods/services and their net value."
+  },
+  {
+   "ids": [
+    "T-PL-064"
+   ],
+   "text": "Answer needed from Head of Delivery: Warranty period and response time stated in the offer form become contractual obligations."
+  },
+  {
+   "ids": [
+    "T-PL-065"
+   ],
+   "text": "Answer needed from Legal Counsel: Bidder must provide a performance security of 5% of the gross price before signing the contract."
+  },
+  {
+   "ids": [
+    "T-PL-068"
+   ],
+   "text": "Answer needed from Bid Manager: If the price looks abnormally low, the bidder must give explanations and evidence of the price calculation."
+  },
+  {
+   "ids": [
+    "T-PL-070"
+   ],
+   "text": "Answer needed from Bid Manager: Bidder must issue correct invoices through KSeF (national e-invoicing system)."
+  },
+  {
+   "ids": [
+    "T-PL-074"
+   ],
+   "text": "Answer needed from Legal Counsel: Bidder pays 0.5% of gross fee per day of delay in production launch of the platform."
+  },
+  {
+   "ids": [
+    "T-PL-081"
+   ],
+   "text": "Answer needed from Legal Counsel: Bidder must give GDPR art. 14 information notice to individuals whose personal data it passes to the buyer."
+  },
+  {
+   "ids": [
+    "T-PL-096"
+   ],
+   "text": "Only partly met, decide how to close the gap: The contractor must integrate with four external systems: EZD, login.gov.pl, payment gateway, accounting system."
+  },
+  {
+   "ids": [
+    "T-PL-100"
+   ],
+   "text": "Answer needed from Head of Delivery: The contractor must deliver one reporting and analytics dashboard."
+  },
+  {
+   "ids": [
+    "T-PL-103"
+   ],
+   "text": "Answer needed from Head of Support: The contractor must provide maintenance and support under an SLA for 36 months."
+  },
+  {
+   "ids": [
+    "T-PL-105"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage II must be completed within 6 months of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-106"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage III must be completed within 11 months of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-107"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage IV, including go-live, must be completed within 14 months."
+  },
+  {
+   "ids": [
+    "T-PL-109"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage I must be completed and handed over within 45 days of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-110"
+   ],
+   "text": "Answer needed from Head of Delivery: The contractor must submit an updated schedule in Stage I, which becomes the basis for payments after approval."
+  },
+  {
+   "ids": [
+    "T-PL-118"
+   ],
+   "text": "Answer needed from Bid Manager: The system must support map-based location for city infrastructure reports and a map view with status and category filters for staff."
+  },
+  {
+   "ids": [
+    "T-PL-119"
+   ],
+   "text": "Answer needed from Head of Delivery: The portal must let residents sign applications with a trusted or personal signature without leaving the form."
+  },
+  {
+   "ids": [
+    "T-PL-127"
+   ],
+   "text": "Only partly met, decide how to close the gap: Live handover to a human must be possible 24/7, every day of the week."
+  },
+  {
+   "ids": [
+    "T-PL-131"
+   ],
+   "text": "Only partly met, decide how to close the gap: All data processed by the AI assistant, including chat analytics, must stay within the European Economic Area."
+  },
+  {
+   "ids": [
+    "T-PL-132"
+   ],
+   "text": "Only partly met, decide how to close the gap: Integrations must be built and run on test and production environments of the external systems, confirmed by acceptance test scenarios."
+  },
+  {
+   "ids": [
+    "T-PL-136"
+   ],
+   "text": "Answer needed from Head of Delivery: Contractor must integrate the platform with SAP S/4HANA to fetch fee balances and pass on payment information."
+  },
+  {
+   "ids": [
+    "T-PL-139"
+   ],
+   "text": "Answer needed from Head of Delivery: Contractor must migrate 420,000 records from the old portal (user accounts, case history, attachments) to the new platform."
+  },
+  {
+   "ids": [
+    "T-PL-146"
+   ],
+   "text": "Answer needed from Accessibility Lead: Contractor must fix accessibility audit findings and run a retest within 30 days of the report."
+  },
+  {
+   "ids": [
+    "T-PL-152"
+   ],
+   "text": "Only partly met, decide how to close the gap: High-priority tickets: reaction within 8 hours, fix or workaround within 3 working days."
+  },
+  {
+   "ids": [
+    "T-PL-153"
+   ],
+   "text": "Only partly met, decide how to close the gap: Medium-priority tickets: reaction by next working day, fix within 10 working days."
+  },
+  {
+   "ids": [
+    "T-PL-154"
+   ],
+   "text": "Only partly met, decide how to close the gap: Low-priority tickets: reaction within 2 working days, fix in the next release."
+  },
+  {
+   "ids": [
+    "T-PL-156"
+   ],
+   "text": "Answer needed from Head of Support: Contractor guarantees production availability of at least 99.9% each calendar month."
+  },
+  {
+   "ids": [
+    "T-PL-159"
+   ],
+   "text": "Answer needed from Head of Support: Critical failures must be handled on weekends and public holidays too."
+  },
+  {
+   "ids": [
+    "T-PL-161"
+   ],
+   "text": "Only partly met, decide how to close the gap: Each training session must accommodate up to 20 participants."
+  },
+  {
+   "ids": [
+    "T-PL-166"
+   ],
+   "text": "Only partly met, decide how to close the gap: Contractor must give at least 36-month quality warranty and fix defects free of charge within SLA deadlines."
+  },
+  {
+   "ids": [
+    "T-PL-183"
+   ],
+   "text": "Only partly met, decide how to close the gap: Multi-factor authentication required for all accounts in bidder systems, not only privileged ones."
+  },
+  {
+   "ids": [
+    "T-PL-189"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Independent penetration test of the platform before final acceptance and at least yearly."
+  },
+  {
+   "ids": [
+    "T-PL-190"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Critical and high vulnerabilities must be fixed within 30 days."
+  },
+  {
+   "ids": [
+    "T-PL-197"
+   ],
+   "text": "Answer needed from Bid Manager: The offer form must contain the bidder's details: name, address and contact person."
+  },
+  {
+   "ids": [
+    "T-PL-198"
+   ],
+   "text": "Answer needed from Bid Manager: Bidder must state a gross lump-sum price for the whole order, broken down by the elements in OPZ Table 4."
+  },
+  {
+   "ids": [
+    "T-PL-202"
+   ],
+   "text": "Answer needed from Bid Manager: Bidder must state which part of the order it will subcontract."
+  },
+  {
+   "ids": [
+    "T-PL-208"
+   ],
+   "text": "Answer needed from Head of Delivery: After selection, on the buyer's call, the bidder must submit the list of persons with a copy of the project manager's certificate."
+  },
+  {
+   "ids": [
+    "T-PL-209"
+   ],
+   "text": "Answer needed from Head of Delivery: The annex lists four project roles (project manager, lead architect, accessibility auditor, ML engineer); it is unclear whether each role must be staffed."
+  },
+  {
+   "ids": [
+    "T-PL-163",
+    "T-PL-164",
+    "T-PL-194",
+    "T-PL-195",
+    "T-PL-189",
+    "T-PL-190",
+    "T-PL-118",
+    "T-PL-127"
+   ],
+   "text": "5 line(s) without a comparable deal: no price, a person decides"
+  }
+ ],
+ "questions_for_buyer": [
+  {
+   "ids": [
+    "T-PL-011",
+    "T-PL-109"
+   ],
+   "text": "The tender contradicts itself: Termin przekazania wyników Etapu I do odbioru: 30 dni od zawarcia umowy (T-PL-011) czy 45 dni od zawarcia umowy (T-PL-109)."
+  },
+  {
+   "ids": [
+    "T-PL-041",
+    "T-PL-054"
+   ],
+   "text": "The tender contradicts itself: 90 dni od 20.01.2027 wypada 20.04.2027, a tender podaje 19.04.2027 (89 dni). Dokładny ostatni dzień związania ofertą jest niejasny o jeden dzień."
+  }
+ ],
+ "notes": [
+  {
+   "ids": [],
+   "text": "7 line(s) with obligation words are not linked to any requirement: read them"
+  }
+ ],
+ "inputs": {
+  "past_portal_project_months": [
+   18.8,
+   13.5,
+   19.9,
+   20.8,
+   9.4
+  ]
+ }
+}

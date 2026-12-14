@@ -1,0 +1,427 @@
+{
+ "lines": [
+  {
+   "component": "portal_platform",
+   "name": "E-service portal platform (CMS, accounts, case tracking, notifications)",
+   "unit": "platform",
+   "quantity": 1.0,
+   "basis": "Zamówienie obejmuje w szczególności: portal e-usług z kontami użytkowników, zarządzaniem treścią i śledzeniem spraw",
+   "rids": [
+    "T-PL-005",
+    "T-PL-092",
+    "T-PL-112",
+    "T-PL-113"
+   ],
+   "status": "priced",
+   "rows": [
+    62,
+    67,
+    78,
+    83
+   ],
+   "unit_prices": [
+    540280.0,
+    448136.0,
+    436900.0,
+    544100.0
+   ],
+   "price": 494200.0,
+   "floor": 349100.0,
+   "note": ""
+  },
+  {
+   "component": "e_service",
+   "name": "One e-service (online form with workflow)",
+   "unit": "e-services",
+   "quantity": 24.0,
+   "basis": "24 e-usługi wymienione w Tabeli 6 Opisu Przedmiotu Zamówienia",
+   "rids": [
+    "T-PL-005",
+    "T-PL-093",
+    "T-PL-120"
+   ],
+   "status": "priced",
+   "rows": [
+    45,
+    80
+   ],
+   "unit_prices": [
+    17586.82,
+    18925.0
+   ],
+   "price": 438100.0,
+   "floor": 287300.0,
+   "note": ""
+  },
+  {
+   "component": "ai_assistant",
+   "name": "AI assistant (retrieval from the client's documents, hand-over to a person, admin panel)",
+   "unit": "assistant",
+   "quantity": 1.0,
+   "basis": "Element zamówienia: Asystent AI oparty na dużym modelu językowym | Liczebność: 1 asystent",
+   "rids": [
+    "T-PL-094",
+    "T-PL-122"
+   ],
+   "status": "priced",
+   "rows": [
+    71,
+    75,
+    82,
+    89
+   ],
+   "unit_prices": [
+    351104.0,
+    377300.0,
+    333900.0,
+    313300.0
+   ],
+   "price": 342500.0,
+   "floor": 224300.0,
+   "note": ""
+  },
+  {
+   "component": "ai_language",
+   "name": "Additional language for the AI assistant",
+   "unit": "languages",
+   "quantity": 2.0,
+   "basis": "Element zamówienia: Wersje językowe asystenta AI: polska, angielska i ukraińska | Liczebność: 3 języki",
+   "rids": [
+    "T-PL-095",
+    "T-PL-124"
+   ],
+   "status": "priced",
+   "rows": [
+    43,
+    58,
+    59,
+    74
+   ],
+   "unit_prices": [
+    47914.88,
+    44026.67,
+    44564.0,
+    33500.0
+   ],
+   "price": 88600.0,
+   "floor": 57800.0,
+   "note": ""
+  },
+  {
+   "component": "integration",
+   "name": "Integration with an external system (document management, ERP, payments, login.gov.pl)",
+   "unit": "systems",
+   "quantity": 4.0,
+   "basis": "Element zamówienia: Integracje z systemami zewnętrznymi: EZD, Węzeł Krajowy (login.gov.pl), bramka płatności, system finansowo-księgowy | Liczebność: 4 integracje",
+   "rids": [
+    "T-PL-096",
+    "T-PL-133",
+    "T-PL-134",
+    "T-PL-135",
+    "T-PL-136"
+   ],
+   "status": "priced",
+   "rows": [
+    50,
+    52,
+    60,
+    87
+   ],
+   "unit_prices": [
+    64932.05,
+    62246.08,
+    101400.0,
+    76420.0
+   ],
+   "price": 282700.0,
+   "floor": 211800.0,
+   "note": ""
+  },
+  {
+   "component": "sso",
+   "name": "Single sign-on (Entra ID, SAML, OpenID Connect)",
+   "unit": "setup",
+   "quantity": 1.0,
+   "basis": "Element zamówienia: Jednokrotne logowanie pracowników przez Microsoft Entra ID | Liczebność: 1 wdrożenie",
+   "rids": [
+    "T-PL-097",
+    "T-PL-137"
+   ],
+   "status": "priced",
+   "rows": [
+    51,
+    55,
+    57
+   ],
+   "unit_prices": [
+    49753.6,
+    42432.0,
+    42224.0
+   ],
+   "price": 42400.0,
+   "floor": 31800.0,
+   "note": ""
+  },
+  {
+   "component": "data_migration",
+   "name": "Data migration",
+   "unit": "100k records",
+   "quantity": 4.2,
+   "basis": "Element zamówienia: Migracja danych ze starego portalu | Liczebność: 420 000 rekordów",
+   "rids": [
+    "T-PL-098",
+    "T-PL-139",
+    "T-PL-140"
+   ],
+   "status": "priced",
+   "rows": [
+    69
+   ],
+   "unit_prices": [
+    48734.4
+   ],
+   "price": 204700.0,
+   "floor": 98700.0,
+   "note": ""
+  },
+  {
+   "component": "accessibility_audit",
+   "name": "Accessibility audit and fixes (WCAG 2.1 AA)",
+   "unit": "audit",
+   "quantity": 1.0,
+   "basis": "Element zamówienia: Audyt dostępności cyfrowej wraz z poprawkami | Liczebność: 1 audyt",
+   "rids": [
+    "T-PL-080",
+    "T-PL-099",
+    "T-PL-146"
+   ],
+   "status": "priced",
+   "rows": [
+    41,
+    49,
+    88
+   ],
+   "unit_prices": [
+    32988.8,
+    32123.52,
+    31300.0
+   ],
+   "price": 32100.0,
+   "floor": 23700.0,
+   "note": ""
+  },
+  {
+   "component": "analytics_dashboard",
+   "name": "Reporting and analytics dashboard",
+   "unit": "dashboard",
+   "quantity": 1.0,
+   "basis": "Element zamówienia: Pulpit raportowo-analityczny | Liczebność: 1 pulpit",
+   "rids": [
+    "T-PL-100",
+    "T-PL-143"
+   ],
+   "status": "priced",
+   "rows": [
+    63,
+    76
+   ],
+   "unit_prices": [
+    87672.0,
+    96900.0
+   ],
+   "price": 92300.0,
+   "floor": 67600.0,
+   "note": ""
+  },
+  {
+   "component": "training",
+   "name": "Training (one day for up to 12 people)",
+   "unit": "training days",
+   "quantity": 10.0,
+   "basis": "Element zamówienia: Szkolenia | Liczebność: 10 dni szkoleniowych",
+   "rids": [
+    "T-PL-101",
+    "T-PL-160"
+   ],
+   "status": "priced",
+   "rows": [
+    72,
+    73,
+    86
+   ],
+   "unit_prices": [
+    6352.67,
+    5717.65,
+    5987.5
+   ],
+   "price": 59900.0,
+   "floor": 53900.0,
+   "note": ""
+  },
+  {
+   "component": "hosting",
+   "name": "Hosting in the EU (Azure), monitored",
+   "unit": "months",
+   "quantity": 36.0,
+   "basis": "Element zamówienia: Hosting produkcyjny | Liczebność: 36 miesięcy",
+   "rids": [
+    "T-PL-102",
+    "T-PL-148"
+   ],
+   "status": "priced",
+   "rows": [
+    54,
+    56
+   ],
+   "unit_prices": [
+    8033.76,
+    11333.03
+   ],
+   "price": 348600.0,
+   "floor": 254000.0,
+   "note": ""
+  },
+  {
+   "component": "maintenance",
+   "name": "Maintenance and support with SLA",
+   "unit": "months",
+   "quantity": 36.0,
+   "basis": "Element zamówienia: Utrzymanie i wsparcie z SLA | Liczebność: 36 miesięcy",
+   "rids": [
+    "T-PL-103",
+    "T-PL-151"
+   ],
+   "status": "priced",
+   "rows": [
+    47,
+    68,
+    77,
+    81,
+    85
+   ],
+   "unit_prices": [
+    20299.05,
+    30313.74,
+    25458.54,
+    27643.75,
+    32300.0
+   ],
+   "price": 995200.0,
+   "floor": 639400.0,
+   "note": ""
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
+   "rids": [
+    "T-PL-163",
+    "T-PL-164"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji",
+   "rids": [
+    "T-PL-194",
+    "T-PL-195"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy",
+   "rids": [
+    "T-PL-189",
+    "T-PL-190"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Zgłoszenia dotyczące infrastruktury miejskiej (awaria oświetlenia, dzikie wysypisko, uszkodzona nawierzchnia) będą wymagały wskazania lokalizacji na mapie",
+   "rids": [
+    "T-PL-118"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy Urzędu, całodobowo, przez 7 dni w tygodniu.",
+   "rids": [
+    "T-PL-127"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  }
+ ],
+ "total_net": 3421300.0,
+ "floor_net": 2299400.0,
+ "vat_rate": 0.23,
+ "total_gross": 4208200.0,
+ "budget_net_pln": 4227600.0,
+ "flags": [
+  {
+   "kind": "ask_human",
+   "text": "5 line(s) without a comparable deal: no price, a person decides",
+   "components": [
+    "other",
+    "other",
+    "other",
+    "other",
+    "other"
+   ]
+  }
+ ],
+ "assumptions": {
+  "price_date": "2027-01-15",
+  "indexation": "example: +4% per full year since the deal closed",
+  "fx": "4.25 PLN/EUR (example rate fixed for the demo (not a live NBP rate))",
+  "cost_rate": "168 PLN/h (example blended internal cost of one hour (salaries, overhead), all roles)",
+  "risk_reserve": 0.1,
+  "comparable": {
+   "max_age_months": 36,
+   "min_ratio": 0.5,
+   "max_ratio": 2.0
+  }
+ }
+}

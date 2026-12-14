@@ -1,0 +1,1393 @@
+{
+ "doc_id": "C-PL",
+ "requirements": [
+  {
+   "line_ids": [
+    "p01-15"
+   ],
+   "quote": "a także zapewnienie jego utrzymania i hostingu przez 24 miesiące od odbioru końcowego.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Contractor must provide maintenance and hosting for 24 months after final acceptance.",
+   "topic_en": "24-month maintenance hosting",
+   "keywords_en": [
+    "maintenance",
+    "hosting",
+    "24 months",
+    "support",
+    "final acceptance"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-001"
+  },
+  {
+   "line_ids": [
+    "p02-01"
+   ],
+   "quote": "Wykonawca uruchomi asystenta w środowisku produkcyjnym w terminie 5 miesięcy od dnia zawarcia umowy.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Contractor must launch the assistant in production within 5 months of contract signing.",
+   "topic_en": "production launch deadline",
+   "keywords_en": [
+    "deadline",
+    "launch",
+    "production",
+    "5 months",
+    "go-live",
+    "implementation"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-002"
+  },
+  {
+   "line_ids": [
+    "p02-02"
+   ],
+   "quote": "Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "A pilot with selected staff and clients of the Buyer must be run before production launch.",
+   "topic_en": "pilot before production",
+   "keywords_en": [
+    "pilot",
+    "testing",
+    "pre-production",
+    "users",
+    "rollout"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-003"
+  },
+  {
+   "line_ids": [
+    "p02-02"
+   ],
+   "quote": "Pilotaż trwa 30 dni kalendarzowych od dnia udostępnienia asystenta w środowisku pilotażowym.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "The pilot lasts 30 calendar days from availability in the pilot environment.",
+   "topic_en": "pilot duration",
+   "keywords_en": [
+    "pilot",
+    "30 days",
+    "duration",
+    "environment",
+    "testing"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-004"
+  },
+  {
+   "line_ids": [
+    "p02-04"
+   ],
+   "quote": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu z postępowania na podstawie art. 108 ust. 1 Pzp oraz spełniają poniższe warunki udziału w postępowaniu.",
+   "type": "formal",
+   "formal_kind": "other",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must not be subject to exclusion under art. 108(1) Pzp and must meet participation conditions.",
+   "topic_en": "no exclusion grounds",
+   "keywords_en": [
+    "exclusion",
+    "art. 108",
+    "eligibility",
+    "participation conditions",
+    "Pzp"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-005"
+  },
+  {
+   "line_ids": [
+    "p02-05"
+   ],
+   "quote": "Wykonawca wykaże, że zrealizował co najmniej 2 usługi wdrożenia asystenta AI lub chatbota, każda o wartości min. 500 000 zł brutto, w ciągu ostatnich 3 lat przed upływem terminu składania ofert.",
+   "type": "formal",
+   "formal_kind": "experience",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Show at least 2 AI assistant/chatbot deployments, each min. 500,000 PLN gross, in the last 3 years.",
+   "topic_en": "chatbot deployment experience",
+   "keywords_en": [
+    "experience",
+    "references",
+    "chatbot",
+    "AI assistant",
+    "500000 PLN",
+    "3 years",
+    "deployments"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-006"
+  },
+  {
+   "line_ids": [
+    "p02-06"
+   ],
+   "quote": "Wykonawca posiada ubezpieczenie od odpowiedzialności cywilnej w zakresie prowadzonej działalności na sumę gwarancyjną co najmniej 2 000 000 zł.",
+   "type": "formal",
+   "formal_kind": "insurance",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Contractor must hold liability insurance with a guaranteed sum of at least 2,000,000 PLN.",
+   "topic_en": "liability insurance",
+   "keywords_en": [
+    "insurance",
+    "civil liability",
+    "OC",
+    "2000000 PLN",
+    "guarantee sum"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-007"
+  },
+  {
+   "line_ids": [
+    "p02-07"
+   ],
+   "quote": "Wykonawca skieruje do realizacji zamówienia kierownika projektu posiadającego ważny certyfikat PRINCE2 Practitioner lub PMP.",
+   "type": "formal",
+   "formal_kind": "staff",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Assign a project manager with valid PRINCE2 Practitioner or PMP certificate.",
+   "topic_en": "project manager certification",
+   "keywords_en": [
+    "project manager",
+    "PRINCE2",
+    "PMP",
+    "certificate",
+    "staff",
+    "qualifications"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-008"
+  },
+  {
+   "line_ids": [
+    "p02-11"
+   ],
+   "quote": "Wraz z ofertą Wykonawca składa oświadczenie, o którym mowa w art. 125 ust. 1 Pzp, o niepodleganiu wykluczeniu oraz spełnianiu warunków udziału w postępowaniu.",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Submit with the offer the art. 125(1) Pzp statement on no exclusion and fulfilment of conditions.",
+   "topic_en": "art. 125 statement",
+   "keywords_en": [
+    "declaration",
+    "statement",
+    "art. 125",
+    "exclusion",
+    "conditions",
+    "offer attachment"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-009"
+  },
+  {
+   "line_ids": [
+    "p02-12"
+   ],
+   "quote": "Na wezwanie Zamawiającego Wykonawca złoży w terminie 5 dni podmiotowe środki dowodowe: wykaz usług wraz z dowodami należytego wykonania, dokument potwierdzający sumę gwarancyjną ubezpieczenia oraz informację o kwalifikacjach kierownika projektu.",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "On request, within 5 days submit service list with proofs, insurance proof and project manager qualifications.",
+   "topic_en": "supporting evidence on request",
+   "keywords_en": [
+    "evidence",
+    "service list",
+    "references",
+    "insurance proof",
+    "project manager",
+    "5 days",
+    "documents"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-010"
+  },
+  {
+   "line_ids": [
+    "p02-17"
+   ],
+   "quote": "Ofertę składa się wyłącznie za pośrednictwem platformy e-Zamówienia, dostępnej pod adresem ezamowienia.gov.pl.",
+   "type": "formal",
+   "formal_kind": "submission_form",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Offer must be submitted only via the e-Zamówienia platform.",
+   "topic_en": "offer submission platform",
+   "keywords_en": [
+    "submission",
+    "e-Zamowienia",
+    "platform",
+    "electronic",
+    "offer"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-011"
+  },
+  {
+   "line_ids": [
+    "p02-18"
+   ],
+   "quote": "Oferta musi być sporządzona w formie elektronicznej lub w postaci elektronicznej opatrzonej podpisem zaufanym lub podpisem osobistym.",
+   "type": "formal",
+   "formal_kind": "signature",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Offer must be electronic, with a trusted or personal signature.",
+   "topic_en": "offer form and signature",
+   "keywords_en": [
+    "electronic form",
+    "signature",
+    "trusted signature",
+    "personal signature",
+    "qualified signature"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-012"
+  },
+  {
+   "line_ids": [
+    "p02-18"
+   ],
+   "quote": "Ofertę podpisuje osoba uprawniona do reprezentowania Wykonawcy.",
+   "type": "formal",
+   "formal_kind": "signature",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Offer must be signed by a person authorised to represent the bidder.",
+   "topic_en": "authorised signatory",
+   "keywords_en": [
+    "signature",
+    "authorised person",
+    "representation",
+    "power of attorney"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-013"
+  },
+  {
+   "line_ids": [
+    "p02-19"
+   ],
+   "quote": "Termin składania ofert upływa w dniu 8 stycznia 2027 r. o godz. 10:00.",
+   "type": "formal",
+   "formal_kind": "deadline",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Offers are due by 8 January 2027, 10:00.",
+   "topic_en": "offer submission deadline",
+   "keywords_en": [
+    "deadline",
+    "8 January 2027",
+    "10:00",
+    "submission date",
+    "offer"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-014"
+  },
+  {
+   "line_ids": [
+    "p03-01"
+   ],
+   "quote": "Wykonawca jest związany ofertą przez okres 30 dni od dnia upływu terminu składania ofert.",
+   "type": "formal",
+   "formal_kind": "validity",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder is bound by its offer for 30 days after the submission deadline.",
+   "topic_en": "offer validity period",
+   "keywords_en": [
+    "offer validity",
+    "bound by offer",
+    "30 days",
+    "związanie ofertą"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-015"
+  },
+  {
+   "line_ids": [
+    "p03-05"
+   ],
+   "quote": "Ofertę stanowią: formularz ofertowy z ceną brutto i oferowanymi wartościami w kryteriach oceny, oświadczenie z art. 125 ust. 1 Pzp, pełnomocnictwo (jeżeli Wykonawcę reprezentuje pełnomocnik) oraz wykaz osoby wskazanej na stanowisko kierownika projektu wraz z opisem jego doświadczenia.",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Offer must contain the offer form, art. 125 statement, power of attorney if applicable, and project manager list with experience description.",
+   "topic_en": "offer contents documents",
+   "keywords_en": [
+    "offer form",
+    "documents",
+    "power of attorney",
+    "project manager",
+    "declaration",
+    "art. 125"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-016"
+  },
+  {
+   "line_ids": [
+    "p03-06"
+   ],
+   "quote": "Oferta oraz pozostałe dokumenty, dla których Zamawiający określił wzory, powinny być sporządzone zgodnie z tymi wzorami.",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Offer and documents should follow the buyer's templates (wording 'powinny').",
+   "topic_en": "use of document templates",
+   "keywords_en": [
+    "templates",
+    "forms",
+    "wzory",
+    "offer format",
+    "documents"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-017"
+  },
+  {
+   "line_ids": [
+    "p03-08"
+   ],
+   "quote": "Komunikacja między Zamawiającym a Wykonawcami, w tym przekazywanie wyjaśnień, zawiadomień i wezwań, odbywa się wyłącznie za pośrednictwem platformy e-Zamówienia.",
+   "type": "formal",
+   "formal_kind": "submission_form",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "All communication must go through the e-Zamówienia platform.",
+   "topic_en": "electronic communication platform",
+   "keywords_en": [
+    "e-Zamówienia",
+    "platform",
+    "communication",
+    "electronic",
+    "submission"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-018"
+  },
+  {
+   "line_ids": [
+    "p03-09"
+   ],
+   "quote": "Dokumenty sporządza się w języku polskim; dokumenty w języku obcym są składane wraz z tłumaczeniem na język polski.",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Documents must be in Polish; foreign-language documents need Polish translation.",
+   "topic_en": "document language Polish",
+   "keywords_en": [
+    "Polish language",
+    "translation",
+    "foreign documents",
+    "language"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-019"
+  },
+  {
+   "line_ids": [
+    "p03-12"
+   ],
+   "quote": "Cena oferty jest ceną ryczałtową, obejmuje wszystkie koszty wdrożenia, 24 miesięcy utrzymania i 24 miesięcy hostingu oraz jest wyrażona w złotych polskich.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Price must be a lump sum in PLN covering implementation, 24 months maintenance and 24 months hosting.",
+   "topic_en": "lump-sum price scope",
+   "keywords_en": [
+    "lump sum",
+    "price",
+    "PLN",
+    "maintenance",
+    "hosting",
+    "24 months",
+    "implementation"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-020"
+  },
+  {
+   "line_ids": [
+    "p03-19"
+   ],
+   "quote": "1) Cena oferty brutto – waga 60%.",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion_name": "Cena oferty brutto",
+   "weight": 60,
+   "summary_en": "Gross price criterion, weight 60%.",
+   "topic_en": "price criterion",
+   "keywords_en": [
+    "price",
+    "cost",
+    "gross",
+    "60%",
+    "evaluation criterion"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-021"
+  },
+  {
+   "line_ids": [
+    "p04-01"
+   ],
+   "quote": "2) Czas reakcji serwisu na zgłoszenie krytyczne – waga 20%.",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion_name": "Czas reakcji serwisu na zgłoszenie krytyczne",
+   "weight": 20,
+   "summary_en": "Critical incident service response time, weight 20% (1 h = 20 pts, 90 min = 10 pts, OPZ level = 0).",
+   "topic_en": "service response time",
+   "keywords_en": [
+    "response time",
+    "SLA",
+    "critical incident",
+    "support",
+    "20%",
+    "service"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-022"
+  },
+  {
+   "line_ids": [
+    "p04-02"
+   ],
+   "quote": "3) Doświadczenie kierownika projektu – waga 20%.",
+   "type": "criterion",
+   "formal_kind": null,
+   "criterion_name": "Doświadczenie kierownika projektu",
+   "weight": 20,
+   "summary_en": "Project manager experience (AI assistant/chatbot deployments in last 5 years), weight 20%: 2 = 10 pts, 3+ = 20 pts.",
+   "topic_en": "project manager experience",
+   "keywords_en": [
+    "project manager",
+    "experience",
+    "chatbot",
+    "AI assistant",
+    "deployments",
+    "20%"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-023"
+  },
+  {
+   "line_ids": [
+    "p04-05"
+   ],
+   "quote": "W kryterium doświadczenia kierownika projektu Zamawiający uwzględni wyłącznie wdrożenia opisane w ofercie i potwierdzone na wezwanie dowodami należytego wykonania.",
+   "type": "formal",
+   "formal_kind": "experience",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Only deployments described in the offer and confirmed with proof of proper performance on request count for scoring.",
+   "topic_en": "manager experience evidence",
+   "keywords_en": [
+    "references",
+    "proof of performance",
+    "deployments",
+    "project manager",
+    "evidence"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-024"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Contractor transfers copyrights with source code and documentation upon final acceptance.",
+   "topic_en": "copyright transfer source code",
+   "keywords_en": [
+    "copyright",
+    "IP transfer",
+    "source code",
+    "documentation",
+    "final acceptance"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-025"
+  },
+  {
+   "line_ids": [
+    "p07-05"
+   ],
+   "quote": "Obowiązują łącznie wszystkie wymagania zawarte w niniejszym Załączniku.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "All requirements in the Annex apply cumulatively.",
+   "topic_en": "all annex requirements apply",
+   "keywords_en": [
+    "requirements",
+    "cumulative",
+    "annex",
+    "compliance"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-026"
+  },
+  {
+   "line_ids": [
+    "p07-06"
+   ],
+   "quote": "Asystent będzie dostępny na stronie internetowej Zamawiającego dla wszystkich użytkowników, bez konieczności logowania.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Assistant must be available on the website to all users without login.",
+   "topic_en": "public access without login",
+   "keywords_en": [
+    "website",
+    "public",
+    "login",
+    "anonymous",
+    "availability"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-027"
+  },
+  {
+   "line_ids": [
+    "p07-07"
+   ],
+   "quote": "Asystent musi w widoczny sposób informować użytkownika, że rozmawia z systemem sztucznej inteligencji, a każda jego odpowiedź musi być oznaczona jako wygenerowana przez AI.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Assistant must disclose it is AI and label every answer as AI-generated.",
+   "topic_en": "AI disclosure labelling",
+   "keywords_en": [
+    "AI disclosure",
+    "transparency",
+    "label",
+    "generated",
+    "chatbot"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-028"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r1"
+   ],
+   "quote": "Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego (strona internetowa, regulaminy, procedury, najczęściej zadawane pytania).",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Deploy one LLM-based assistant answering only from the Client's documents.",
+   "topic_en": "LLM assistant grounded answers",
+   "keywords_en": [
+    "LLM",
+    "RAG",
+    "knowledge base",
+    "grounded",
+    "assistant",
+    "documents"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-029"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r2"
+   ],
+   "quote": "Każda odpowiedź asystenta zawiera odwołanie do źródła (tytuł dokumentu i odnośnik do fragmentu); jeżeli brak wystarczająco trafnego źródła, asystent informuje, że nie może udzielić odpowiedzi.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Every answer cites a source; if none is relevant, assistant says it cannot answer.",
+   "topic_en": "source citation, refusal",
+   "keywords_en": [
+    "citation",
+    "source",
+    "reference",
+    "fallback",
+    "no answer",
+    "hallucination"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-030"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r3"
+   ],
+   "quote": "Asystent przekazuje rozmowę pracownikowi Zamawiającego na prośbę użytkownika oraz wtedy, gdy nie potrafi udzielić odpowiedzi, wraz z pełnym zapisem dotychczasowej rozmowy.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Hand over to a human with full transcript on request or when unable to answer.",
+   "topic_en": "human handover",
+   "keywords_en": [
+    "handover",
+    "escalation",
+    "agent",
+    "transcript",
+    "live agent"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-031"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r4"
+   ],
+   "quote": "Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Voice questions (speech-to-text) are viewed favourably.",
+   "topic_en": "voice input",
+   "keywords_en": [
+    "voice",
+    "speech-to-text",
+    "STT",
+    "dictation",
+    "audio"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-032"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r5"
+   ],
+   "quote": "Asystent rozumie pytania i odpowiada w języku polskim oraz w jednym (1) dodatkowym języku, którym jest język ukraiński, automatycznie rozpoznając język pytania.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Assistant must work in Polish and Ukrainian with automatic language detection.",
+   "topic_en": "Polish and Ukrainian languages",
+   "keywords_en": [
+    "Polish",
+    "Ukrainian",
+    "multilingual",
+    "language detection",
+    "translation"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-033"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r7"
+   ],
+   "quote": "Przed uruchomieniem produkcyjnym asystent musi zostać przetestowany na zestawie co najmniej 150 pytań wzorcowych z zatwierdzonymi odpowiedziami, przygotowanym wspólnie z Zamawiającym.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Test on at least 150 reference questions before production launch.",
+   "topic_en": "pre-launch reference testing",
+   "keywords_en": [
+    "testing",
+    "150 questions",
+    "golden set",
+    "evaluation",
+    "acceptance",
+    "quality"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-034"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r8"
+   ],
+   "quote": "Wykonawca przeprowadzi przed uruchomieniem oraz po każdej większej zmianie testy odporności asystenta na próby manipulacji (prompt injection) i udokumentuje ich wyniki.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Run and document prompt-injection resistance tests before launch and after major changes.",
+   "topic_en": "prompt injection testing",
+   "keywords_en": [
+    "prompt injection",
+    "red team",
+    "robustness",
+    "security testing",
+    "documentation"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-035"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r9"
+   ],
+   "quote": "Dane Zamawiającego, treści rozmów i dokumenty nie mogą być wykorzystywane do trenowania ani dostrajania żadnych modeli.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Client data, conversations and documents must not be used to train or fine-tune any models.",
+   "topic_en": "no training on data",
+   "keywords_en": [
+    "training",
+    "fine-tuning",
+    "data use",
+    "privacy",
+    "model"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-036"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r10"
+   ],
+   "quote": "Nie dopuszcza się rozwiązania, w którym asystent nie jest pozbawiony możliwości samodzielnego podejmowania decyzji o przyznaniu lub odmowie świadczeń.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Assistant must have no ability to decide on granting or refusing benefits.",
+   "topic_en": "no autonomous benefit decisions",
+   "keywords_en": [
+    "decisions",
+    "benefits",
+    "human oversight",
+    "autonomy",
+    "guardrail"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-037"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r11"
+   ],
+   "quote": "Wszystkie dane osobowe, w tym dane przetwarzane w module analityki rozmów, muszą być przetwarzane wyłącznie na terytorium Europejskiego Obszaru Gospodarczego.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "All personal data, including analytics, must be processed only within the EEA.",
+   "topic_en": "EEA data residency",
+   "keywords_en": [
+    "EEA",
+    "data residency",
+    "GDPR",
+    "personal data",
+    "hosting",
+    "analytics"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-038"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r12"
+   ],
+   "quote": "Panel administracyjny powinien udostępniać podstawowe raporty z użycia asystenta (liczba rozmów, pytania bez odpowiedzi).",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Admin panel should provide basic usage reports; 'powinien' leaves it unclear if mandatory.",
+   "topic_en": "admin usage reports",
+   "keywords_en": [
+    "admin panel",
+    "reports",
+    "analytics",
+    "conversations",
+    "unanswered questions"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-039"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r1"
+   ],
+   "quote": "Wykonawca zintegruje asystenta z jednym (1) systemem zewnętrznym, którym jest system dziedzinowy Zamawiającego, w zakresie odczytu statusu sprawy rejestracyjnej oraz przekazywania zgłoszeń do pracownika, z wykorzystaniem interfejsu API.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Integrate via API with the Client's domain system for case status reading and ticket forwarding.",
+   "topic_en": "domain system API integration",
+   "keywords_en": [
+    "integration",
+    "API",
+    "case status",
+    "ticket",
+    "domain system"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-040"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r2"
+   ],
+   "quote": "Panel administracyjny powinien umożliwiać logowanie pracowników Zamawiającego za pośrednictwem usługi katalogowej Microsoft Entra ID.",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Admin panel should support staff login via Microsoft Entra ID; 'powinien' unclear.",
+   "topic_en": "Entra ID admin login",
+   "keywords_en": [
+    "Entra ID",
+    "SSO",
+    "Azure AD",
+    "admin panel",
+    "authentication",
+    "login"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-041"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r3"
+   ],
+   "quote": "Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Mandatory MFA for all users of systems operating the solution, not only admins.",
+   "topic_en": "mandatory MFA all users",
+   "keywords_en": [
+    "MFA",
+    "multi-factor",
+    "authentication",
+    "security",
+    "users"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-042"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r4"
+   ],
+   "quote": "Wykonawca zawrze z Zamawiającym umowę powierzenia przetwarzania danych osobowych zgodną z art. 28 RODO.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Sign a GDPR Art. 28 data processing agreement with the Client.",
+   "topic_en": "data processing agreement",
+   "keywords_en": [
+    "DPA",
+    "GDPR",
+    "art. 28",
+    "processing agreement",
+    "personal data"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-043"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r5"
+   ],
+   "quote": "Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Provide results of penetration tests by an independent firm within the last 12 months.",
+   "topic_en": "penetration test results",
+   "keywords_en": [
+    "penetration test",
+    "pentest",
+    "independent",
+    "security audit",
+    "12 months"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-044"
+  },
+  {
+   "line_ids": [
+    "p09-t1-r1"
+   ],
+   "quote": "Wykonawca posiada ważny certyfikat ISO 9001 w zakresie wytwarzania i utrzymania oprogramowania.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must hold a valid ISO 9001 certificate covering software development and maintenance.",
+   "topic_en": "ISO 9001 certificate",
+   "keywords_en": [
+    "ISO 9001",
+    "certificate",
+    "quality management",
+    "software development",
+    "maintenance"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-045"
+  },
+  {
+   "line_ids": [
+    "p09-t1-r2"
+   ],
+   "quote": "Wykonawca posiada ważny certyfikat ISO/IEC 27001 obejmujący wytwarzanie, hosting i utrzymanie oprogramowania.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must hold a valid ISO/IEC 27001 certificate covering development, hosting and maintenance.",
+   "topic_en": "ISO 27001 certificate",
+   "keywords_en": [
+    "ISO 27001",
+    "certificate",
+    "information security",
+    "hosting",
+    "maintenance"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-046"
+  },
+  {
+   "line_ids": [
+    "p09-t1-r3"
+   ],
+   "quote": "Zamawiający oceni korzystnie posiadanie przez Wykonawcę certyfikatu ISO/IEC 20000-1.",
+   "type": "desirable",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Holding ISO/IEC 20000-1 certificate will be viewed favourably.",
+   "topic_en": "ISO 20000-1 certificate",
+   "keywords_en": [
+    "ISO 20000",
+    "certificate",
+    "IT service management",
+    "favourable",
+    "preferred"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-047"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r1"
+   ],
+   "quote": "Wykonawca przeprowadzi jeden (1) audyt dostępności widżetu asystenta i panelu administracyjnego według WCAG 2.1 na poziomie AA, wraz z raportem i testem ponownym po wprowadzeniu poprawek.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must conduct one WCAG 2.1 AA accessibility audit with report and retest after fixes.",
+   "topic_en": "WCAG accessibility audit",
+   "keywords_en": [
+    "WCAG",
+    "accessibility",
+    "audit",
+    "widget",
+    "admin panel",
+    "retest",
+    "report"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-048"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r2"
+   ],
+   "quote": "Wykonawca przygotuje projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must prepare a draft accessibility statement compliant with the digital accessibility act.",
+   "topic_en": "accessibility statement draft",
+   "keywords_en": [
+    "accessibility declaration",
+    "accessibility statement",
+    "digital accessibility act",
+    "public bodies",
+    "WCAG"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-049"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r3"
+   ],
+   "quote": "Wykonawca przeprowadzi łącznie trzy (3) dni szkoleniowe, każdy dla maksymalnie 12 osób: dla administratorów (1 dzień), dla redaktorów bazy wiedzy (1 dzień) oraz dla pracowników obsługujących klientów (1 dzień).",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must deliver three training days (admins, knowledge base editors, customer service), max 12 people each.",
+   "topic_en": "user training days",
+   "keywords_en": [
+    "training",
+    "administrators",
+    "editors",
+    "knowledge base",
+    "customer service",
+    "12 participants"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-050"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r4"
+   ],
+   "quote": "Wykonawca zapewni monitorowany hosting rozwiązania w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez 24 miesiące od odbioru końcowego.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must provide monitored public-cloud hosting in EU data centres for 24 months after final acceptance.",
+   "topic_en": "EU cloud hosting",
+   "keywords_en": [
+    "hosting",
+    "public cloud",
+    "EU",
+    "data centre",
+    "monitoring",
+    "24 months",
+    "data residency"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-051"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r5"
+   ],
+   "quote": "Wykonawca zapewni utrzymanie i wsparcie techniczne rozwiązania przez 24 miesiące od odbioru końcowego, obejmujące usuwanie błędów, aktualizacje bezpieczeństwa oraz miesięczny raport z usługi.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must provide 24 months of maintenance and support incl. bug fixes, security updates, monthly report.",
+   "topic_en": "maintenance and support",
+   "keywords_en": [
+    "maintenance",
+    "support",
+    "bug fixing",
+    "security updates",
+    "monthly report",
+    "24 months"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-052"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r6"
+   ],
+   "quote": "Czas reakcji na zgłoszenie krytyczne nie może przekraczać 2 godzin, a czas usunięcia awarii lub zastosowania obejścia – 12 godzin.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Critical incident response within 2 hours and fix or workaround within 12 hours.",
+   "topic_en": "critical incident SLA",
+   "keywords_en": [
+    "SLA",
+    "response time",
+    "critical incident",
+    "workaround",
+    "2 hours",
+    "12 hours"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-053"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r7"
+   ],
+   "quote": "Wykonawca zapewni wykonywanie kopii zapasowych z punktem odtworzenia (RPO) nie dłuższym niż 1 godzina i czasem odtworzenia (RTO) nie dłuższym niż 8 godzin.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Backups must achieve RPO of at most 1 hour and RTO of at most 8 hours.",
+   "topic_en": "backup RPO RTO",
+   "keywords_en": [
+    "backup",
+    "RPO",
+    "RTO",
+    "disaster recovery",
+    "restore",
+    "1 hour",
+    "8 hours"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-054"
+  },
+  {
+   "line_ids": [
+    "p09-02"
+   ],
+   "quote": "W tabeli 4 Wykonawca zaznacza odpowiedź przy każdym pytaniu.",
+   "type": "formal",
+   "formal_kind": "documents",
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must answer every question in table 4; no answer counts as negative.",
+   "topic_en": "declarations checklist answers",
+   "keywords_en": [
+    "checklist",
+    "declarations",
+    "TAK NIE",
+    "answer",
+    "table 4"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-055"
+  },
+  {
+   "line_ids": [
+    "p09-t3-r1"
+   ],
+   "quote": "Czy Wykonawca wyznaczył inspektora ochrony danych i zgłosił jego dane organowi nadzorczemu?",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must have appointed a data protection officer and notified the supervisory authority.",
+   "topic_en": "data protection officer",
+   "keywords_en": [
+    "DPO",
+    "data protection officer",
+    "GDPR",
+    "supervisory authority",
+    "IOD"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-056"
+  },
+  {
+   "line_ids": [
+    "p09-t3-r2"
+   ],
+   "quote": "Czy Wykonawca dysponuje osobami z poświadczeniem bezpieczeństwa osobowego, które będą realizować zamówienie?",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder must have staff with personnel security clearance assigned to the contract.",
+   "topic_en": "security-cleared staff",
+   "keywords_en": [
+    "security clearance",
+    "personnel",
+    "staff",
+    "vetting",
+    "clearance certificate"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-057"
+  },
+  {
+   "line_ids": [
+    "p09-05"
+   ],
+   "quote": "Realizacja przebiega etapowo, a każdy etap kończy się protokolarnym odbiorem: etap 1 – analiza i projekt, etap 2 – wdrożenie i integracja, etap 3 – pilotaż, etap 4 – uruchomienie produkcyjne i szkolenia.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Delivery in four stages, each ending with formal acceptance protocol.",
+   "topic_en": "staged delivery acceptance",
+   "keywords_en": [
+    "stages",
+    "acceptance protocol",
+    "schedule",
+    "milestones",
+    "analysis",
+    "pilot"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-058"
+  },
+  {
+   "line_ids": [
+    "p09-06"
+   ],
+   "quote": "Etap pilotażowy trwa 45 dni kalendarzowych, w trakcie których asystent jest udostępniony wybranej grupie użytkowników.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Pilot stage lasts 45 calendar days with the assistant available to a selected user group.",
+   "topic_en": "45-day pilot",
+   "keywords_en": [
+    "pilot",
+    "45 days",
+    "schedule",
+    "user group",
+    "stage 3"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-059"
+  },
+  {
+   "line_ids": [
+    "p10-01"
+   ],
+   "quote": "Rozwiązanie nie będzie uruchamiane w centrum danych Zamawiającego.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Solution must be run in the bidder's cloud (SaaS or dedicated subscription), not in the buyer's data centre.",
+   "topic_en": "cloud deployment model",
+   "keywords_en": [
+    "SaaS",
+    "cloud subscription",
+    "deployment",
+    "hosting",
+    "off-premises"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-060"
+  },
+  {
+   "line_ids": [
+    "p10-03"
+   ],
+   "quote": "Dokumentacja projektowa i powykonawcza jest przekazywana Zamawiającemu na zakończenie każdego etapu i stanowi jeden z elementów odbioru.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Project and as-built documentation must be delivered at the end of each stage as part of acceptance.",
+   "topic_en": "stage documentation delivery",
+   "keywords_en": [
+    "documentation",
+    "as-built",
+    "acceptance",
+    "deliverables",
+    "stage"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-061"
+  },
+  {
+   "line_ids": [
+    "p10-03"
+   ],
+   "quote": "Zamawiający zastrzega, że dokumentacja ma być zrozumiała dla pracowników urzędu, którzy nie są specjalistami IT.",
+   "type": "mandatory",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Documentation must be understandable to non-IT office staff.",
+   "topic_en": "plain-language documentation",
+   "keywords_en": [
+    "documentation",
+    "non-technical",
+    "understandable",
+    "plain language",
+    "users"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-062"
+  },
+  {
+   "line_ids": [
+    "p10-05"
+   ],
+   "quote": "Zamawiający jest administratorem danych osobowych przetwarzanych przez asystenta, a Wykonawca – podmiotem przetwarzającym w rozumieniu art. 28 RODO.",
+   "type": "unclear",
+   "formal_kind": null,
+   "criterion_name": null,
+   "weight": null,
+   "summary_en": "Bidder acts as data processor under GDPR art. 28 (implies processing agreement).",
+   "topic_en": "GDPR processor role",
+   "keywords_en": [
+    "GDPR",
+    "RODO",
+    "data processor",
+    "art. 28",
+    "processing agreement"
+   ],
+   "pass": "pass1",
+   "id": "C-PL-063"
+  }
+ ],
+ "pass1_count": 63,
+ "injections": [],
+ "hidden_text": [],
+ "unreviewed_obligation_lines": [
+  {
+   "id": "p02-10",
+   "page": 2,
+   "text": "Zamawiający nie wymaga złożenia jednolitego europejskiego dokumentu zamówienia (JEDZ), ponieważ wartość zamówienia jest mniejsza niż progi unijne."
+  },
+  {
+   "id": "p03-02",
+   "page": 3,
+   "text": "Zamawiający nie wymaga wniesienia wadium."
+  },
+  {
+   "id": "p04-16",
+   "page": 4,
+   "text": "Wszelkie zmiany umowy wymagają formy pisemnej pod rygorem nieważności."
+  },
+  {
+   "id": "p06-06",
+   "page": 6,
+   "text": "Przez „asystenta” w rozumieniu OPZ należy rozumieć wirtualnego asystenta (chatbota) działającego na stronie internetowej Zamawiającego i udzielającego odpowiedzi w języku naturalnym."
+  },
+  {
+   "id": "p06-t1-r6",
+   "page": 6,
+   "text": "Grupa: Pracodawca | Przykładowe pytanie: Jak zgłosić ofertę pracy do urzędu? | Oczekiwana forma odpowiedzi: Opis procedury, wymagane dane, odnośnik do formularza."
+  },
+  {
+   "id": "p10-06",
+   "page": 10,
+   "text": "Zamawiający nie jest zobowiązany do udostępnienia Wykonawcy danych osobowych klientów urzędu na potrzeby testów; do testów wykorzystywane są dane przykładowe lub zanonimizowane."
+  }
+ ],
+ "stats": {
+  "chunks": 6,
+  "quotes_not_found": 0,
+  "dropped": [],
+  "sweep_lines": 6,
+  "sweep_added": 0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "run": "test",
+ "doc_id": "T-PL",
+ "brain": "replay",
+ "models": {
+  "extract": "claude-sonnet-5-5",
+  "answer": "claude-sonnet-5-5",
+  "facts": "claude-sonnet-5-5"
+ },
+ "replay_from": "test",
+ "sweep": true,
+ "today": "2026-12-14",
+ "usage": {
+  "calls": 47,
+  "input_tokens": 836113,
+  "output_tokens": 102447,
+  "cost_usd": 3.924,
+  "by_step": {
+   "answer": {
+    "calls": 30,
+    "cost_usd": 2.6438,
+    "model": "claude-sonnet-5-5"
+   },
+   "extract": {
+    "calls": 15,
+    "cost_usd": 1.0457,
+    "model": "claude-sonnet-5-5"
+   },
+   "facts": {
+    "calls": 1,
+    "cost_usd": 0.1494,
+    "model": "claude-sonnet-5-5"
+   },
+   "sweep": {
+    "calls": 1,
+    "cost_usd": 0.0849,
+    "model": "claude-sonnet-5-5"
+   }
+  }
+ },
+ "wall_s": 202.3
+}

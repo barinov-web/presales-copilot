@@ -1,0 +1,200 @@
+{
+ "deadline": {
+  "ids": [
+   "C-EN-014"
+  ],
+  "as_written": "Proposals must reach the Client no later than 11 January 2027 at 17:00 CET.",
+  "date": "2027-01-11 17:00 CET"
+ },
+ "offer_validity_days": {
+  "ids": [
+   "C-EN-015"
+  ],
+  "as_written": "Each proposal shall remain valid for 90 days counted from the submission deadline.",
+  "days": 90
+ },
+ "wadium": null,
+ "signature": {
+  "ids": [
+   "C-EN-016"
+  ],
+  "as_written": "The proposal must be submitted as a PDF file signed by a person authorised to represent the Bidder."
+ },
+ "budget": {
+  "ids": [
+   "p05-17"
+  ],
+  "as_written": "The Client has set a budget of EUR 480,000 net for implementation and 36 months of hosting and maintenance.",
+  "amount": 480000,
+  "currency": "EUR",
+  "gross": false
+ },
+ "go_live": {
+  "ids": [
+   "C-EN-011"
+  ],
+  "as_written": "The production go-live shall take place no later than seven months after the contract is signed.",
+  "months": 7
+ },
+ "criteria": [
+  {
+   "id": "C-EN-024",
+   "name": "Solution",
+   "weight": 40,
+   "unit": "percent"
+  },
+  {
+   "id": "C-EN-025",
+   "name": "Price",
+   "weight": 35,
+   "unit": "percent"
+  },
+  {
+   "id": "C-EN-026",
+   "name": "Security",
+   "weight": 15,
+   "unit": "percent"
+  },
+  {
+   "id": "C-EN-027",
+   "name": "References",
+   "weight": 10,
+   "unit": "percent"
+  }
+ ],
+ "contradictions": [
+  {
+   "ids": [
+    "C-EN-037",
+    "C-EN-038"
+   ],
+   "quotes": [
+    "The Supplier shall respond to a critical incident within 1 hour and restore service or provide a workaround within 8 hours, around the clock.",
+    "The helpdesk shall be reachable by phone and by e-mail on business days between 8:00 and 18:00 CET."
+   ],
+   "what": "Critical incident support is required around the clock, while the helpdesk is reachable only on business days 8:00-18:00 CET (may be different services, but hours differ)."
+  },
+  {
+   "ids": [
+    "C-EN-033",
+    "C-EN-025"
+   ],
+   "quotes": [
+    "The Supplier shall pay a contractual penalty of 0.2 percent of the gross value of a delayed stage for each day of delay, up to a maximum of 15 percent of the total contract value.",
+    "Prices are compared in euro, net of VAT, as fixed prices for the whole scope."
+   ],
+   "what": "Penalty is based on gross value while prices are requested net of VAT (basis differs)."
+  }
+ ],
+ "scope": [
+  {
+   "component": "ai_assistant",
+   "quantity": 1,
+   "basis": "The Supplier shall deliver one AI assistant that answers policyholders' questions about claim notification",
+   "ids": [
+    "C-EN-001"
+   ],
+   "note": "Includes handover to claims handler, source citation (C-EN-056), transcript passing (C-EN-057)."
+  },
+  {
+   "component": "ai_language",
+   "quantity": 2,
+   "basis": "English as the base language, plus Polish and Lithuanian.",
+   "ids": [
+    "C-EN-002"
+   ],
+   "note": "Two languages beyond English."
+  },
+  {
+   "component": "crm_integration",
+   "quantity": 1,
+   "basis": "integrate the assistant with the Client's Microsoft Dynamics 365 Customer Service so that every completed claim notification creates a case in the CRM",
+   "ids": [
+    "C-EN-003"
+   ],
+   "note": "One CRM system."
+  },
+  {
+   "component": "integration",
+   "quantity": 1,
+   "basis": "integrate the assistant with the Client's claims core system through its REST/JSON interface, using OAuth 2.0",
+   "ids": [
+    "C-EN-004"
+   ],
+   "note": "Claims core system. Telephony counted separately."
+  },
+  {
+   "component": "telephony_ivr",
+   "quantity": 1,
+   "basis": "integrate the assistant with the Client's telephony platform and IVR so that a caller can be transferred between the IVR and the assistant together with the call context",
+   "ids": [
+    "C-EN-005"
+   ],
+   "note": "Telephony/IVR priced as its own component, not counted in integration."
+  },
+  {
+   "component": "sso",
+   "quantity": 1,
+   "basis": "sign in to the assistant's administration panel through the Client's Microsoft Entra ID (single sign-on)",
+   "ids": [
+    "C-EN-006"
+   ],
+   "note": "MFA for all users also required (C-EN-042)."
+  },
+  {
+   "component": "hosting",
+   "quantity": 36,
+   "basis": "host and operate the production environment of the solution for 36 months after go-live",
+   "ids": [
+    "C-EN-007"
+   ],
+   "note": "Months."
+  },
+  {
+   "component": "maintenance",
+   "quantity": 36,
+   "basis": "provide maintenance and technical support under a service level agreement for 36 months after go-live",
+   "ids": [
+    "C-EN-008"
+   ],
+   "note": "Months; SLA 99.9% availability, incident response 1h/8h."
+  },
+  {
+   "component": "training",
+   "quantity": 4,
+   "basis": "deliver four days of training for the Client's claims handlers, administrators and content owners, with up to 12 participants per day",
+   "ids": [
+    "C-EN-009"
+   ],
+   "note": "Training days."
+  },
+  {
+   "component": "analytics_dashboard",
+   "quantity": 1,
+   "basis": "including data processed by the conversation-analytics function of the assistant, shall be stored and processed exclusively within the European Union",
+   "ids": [
+    "C-EN-041"
+   ],
+   "note": "Conversation-analytics function is referenced; quantity not stated, best reading is one."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "The Supplier shall operate a helpdesk for the Client's claims staff that works in English and Polish.",
+   "ids": [
+    "C-EN-010",
+    "C-EN-038"
+   ],
+   "note": "Helpdesk by phone and e-mail, business days 8:00-18:00 CET; duration not stated."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Before go-live the assistant shall be tested on a set of at least 200 reference questions with approved answers, prepared together with the Client.",
+   "ids": [
+    "C-EN-059"
+   ],
+   "note": "Pre-go-live testing and demonstration on Bidder test environment (C-EN-053)."
+  }
+ ]
+}

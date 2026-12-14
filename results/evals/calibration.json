@@ -1,0 +1,1522 @@
+{
+ "run": "calibration",
+ "tenders": {
+  "C-EN": {
+   "doc_id": "C-EN",
+   "split": "calibration",
+   "counts": {
+    "truth_requirements": 47,
+    "truth_mandatory": 40,
+    "distractors": 7,
+    "found": 72
+   },
+   "mandatory_found": {
+    "k": 40,
+    "n": 40,
+    "rate": 1.0,
+    "ci95": [
+     0.9124,
+     1.0
+    ]
+   },
+   "mandatory_found_pass1": {
+    "k": 40,
+    "n": 40,
+    "rate": 1.0,
+    "ci95": [
+     0.9124,
+     1.0
+    ]
+   },
+   "all_found": {
+    "k": 47,
+    "n": 47,
+    "rate": 1.0,
+    "ci95": [
+     0.9244,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 48,
+    "n": 72,
+    "rate": 0.6667,
+    "ci95": [
+     0.5518,
+     0.7647
+    ]
+   },
+   "missed_mandatory": [],
+   "missed_mandatory_pass1": [],
+   "missed_other": [],
+   "distractors_taken": [],
+   "extra_items": [
+    {
+     "id": "C-EN-012",
+     "quote": "The delivery plan of each proposal, with stages and acceptance points, is assessed under the Solution criterion.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-013",
+     "quote": "The working language of this procurement is English, and proposals are received electronically at the Client's procurement mailbox named in the cover e-mail of this RFP.",
+     "type": "formal"
+    },
+    {
+     "id": "C-EN-018",
+     "quote": "A complete proposal contains a company description, a description of the solution with the delivery plan, Appendix 1 with a compliance statement for each row, the completed Appendix 2 and the price sc",
+     "type": "formal"
+    },
+    {
+     "id": "C-EN-030",
+     "quote": "A statement of compliance that cannot be shown in the demonstration will be scored as not met.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-031",
+     "quote": "Prices are compared in euro, net of VAT, as fixed prices for the whole scope.",
+     "type": "formal"
+    },
+    {
+     "id": "C-EN-032",
+     "quote": "The price schedule has the layout of Table 2, which shows the implementation, each integration, the languages, training, hosting per month and maintenance per month on separate lines so that proposals",
+     "type": "formal"
+    },
+    {
+     "id": "C-EN-039",
+     "quote": "Availability will be measured monthly and reported to the Client.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-044",
+     "quote": "The Client may audit the Supplier's controls once a year with notice, and may ask for evidence behind any answer.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-045",
+     "quote": "Answers in Appendix 2 are part of the proposal.",
+     "type": "formal"
+    },
+    {
+     "id": "C-EN-046",
+     "quote": "3) Change control: changes of scope are agreed in writing and priced on the basis of the rates in the proposal.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-047",
+     "quote": "5) Subcontractors: the Supplier is responsible for the work of its subcontractors, and the Client is informed about each subcontractor that processes personal data.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-048",
+     "quote": "6) Exit: at the end of the contract the Client receives its data in an open format and written confirmation of deletion.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-049",
+     "quote": "The Client wants the handlers to see in the CRM the full conversation, the data given by the policyholder and the list of documents that the policyholder said were attached.",
+     "type": "unclear"
+    },
+    {
+     "id": "C-EN-050",
+     "quote": "New suppliers that process customer data are reviewed by this team before the contract is signed, and the review uses the answers in Appendix 2.",
+     "type": "unclear"
+    },
+    {
+     "id": "C-EN-051",
+     "quote": "To make proposals easier to compare, the Client has prepared a suggested structure.",
+     "type": "desirable"
+    },
+    {
+     "id": "C-EN-052",
+     "quote": "Short, factual answers are easier to score than long descriptions, and statements that can be checked, for example by a certificate, a reference or a demonstration, receive higher scores than general ",
+     "type": "desirable"
+    },
+    {
+     "id": "C-EN-053",
+     "quote": "The demonstration is run on a test environment of the Bidder.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-054",
+     "quote": "A Bidder that has a conflict of interest with the Client or with a member of the evaluation team is expected to tell the Client without delay.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-055",
+     "quote": "Every row is answered with Complies, Partially complies or Does not comply, followed by a short explanation.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-063",
+     "quote": "Requirements that are not covered by this table but appear in the main RFP remain binding.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-064",
+     "quote": "Each question is answered with Y (yes) or N (no), with a comment where an answer needs explanation.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-065",
+     "quote": "A question left unanswered is treated as N.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-EN-066",
+     "quote": "The Client may ask for supporting documents.",
+     "type": "unclear"
+    },
+    {
+     "id": "C-EN-072",
+     "quote": "Name and function of the person who completed this questionnaire, date and signature of the Bidder's authorised representative: ____________________________",
+     "type": "formal"
+    }
+   ],
+   "type_accuracy": {
+    "k": 47,
+    "n": 47,
+    "rate": 1.0,
+    "ci95": [
+     0.9244,
+     1.0
+    ]
+   },
+   "type_errors": [],
+   "quotes_dropped_by_code": 0,
+   "hidden_text_quarantined": 1,
+   "truth_hidden_blocks": 1,
+   "matching": {
+    "item_to_rid": {
+     "C-EN-001": "R004",
+     "C-EN-002": "R005",
+     "C-EN-003": "R006",
+     "C-EN-004": "R007",
+     "C-EN-005": "R008",
+     "C-EN-006": "R009",
+     "C-EN-007": "R010",
+     "C-EN-008": "R011",
+     "C-EN-009": "R012",
+     "C-EN-010": "R015",
+     "C-EN-011": "R016",
+     "C-EN-014": "R018",
+     "C-EN-015": "R019",
+     "C-EN-016": "R020",
+     "C-EN-017": "R021",
+     "C-EN-019": "R022",
+     "C-EN-020": "R023",
+     "C-EN-021": "R024",
+     "C-EN-022": "R025",
+     "C-EN-023": "R026",
+     "C-EN-024": "R027",
+     "C-EN-025": "R028",
+     "C-EN-026": "R029",
+     "C-EN-027": "R030",
+     "C-EN-028": "R031",
+     "C-EN-029": "R032",
+     "C-EN-033": "R034",
+     "C-EN-034": "R035",
+     "C-EN-035": "R036",
+     "C-EN-036": "R037",
+     "C-EN-037": "R038",
+     "C-EN-038": "R015",
+     "C-EN-040": "R039",
+     "C-EN-041": "R040",
+     "C-EN-042": "R041",
+     "C-EN-043": "R042",
+     "C-EN-056": "R043",
+     "C-EN-057": "R044",
+     "C-EN-058": "R045",
+     "C-EN-059": "R046",
+     "C-EN-060": "R047",
+     "C-EN-061": "R048",
+     "C-EN-062": "R049",
+     "C-EN-067": "R050",
+     "C-EN-068": "R051",
+     "C-EN-069": "R052",
+     "C-EN-070": "R053",
+     "C-EN-071": "R054"
+    },
+    "rid_to_items": {
+     "R004": [
+      "C-EN-001"
+     ],
+     "R005": [
+      "C-EN-002"
+     ],
+     "R006": [
+      "C-EN-003"
+     ],
+     "R007": [
+      "C-EN-004"
+     ],
+     "R008": [
+      "C-EN-005"
+     ],
+     "R009": [
+      "C-EN-006"
+     ],
+     "R010": [
+      "C-EN-007"
+     ],
+     "R011": [
+      "C-EN-008"
+     ],
+     "R012": [
+      "C-EN-009"
+     ],
+     "R015": [
+      "C-EN-010",
+      "C-EN-038"
+     ],
+     "R016": [
+      "C-EN-011"
+     ],
+     "R018": [
+      "C-EN-014"
+     ],
+     "R019": [
+      "C-EN-015"
+     ],
+     "R020": [
+      "C-EN-016"
+     ],
+     "R021": [
+      "C-EN-017"
+     ],
+     "R022": [
+      "C-EN-019"
+     ],
+     "R023": [
+      "C-EN-020"
+     ],
+     "R024": [
+      "C-EN-021"
+     ],
+     "R025": [
+      "C-EN-022"
+     ],
+     "R026": [
+      "C-EN-023"
+     ],
+     "R027": [
+      "C-EN-024"
+     ],
+     "R028": [
+      "C-EN-025"
+     ],
+     "R029": [
+      "C-EN-026"
+     ],
+     "R030": [
+      "C-EN-027"
+     ],
+     "R031": [
+      "C-EN-028"
+     ],
+     "R032": [
+      "C-EN-029"
+     ],
+     "R034": [
+      "C-EN-033"
+     ],
+     "R035": [
+      "C-EN-034"
+     ],
+     "R036": [
+      "C-EN-035"
+     ],
+     "R037": [
+      "C-EN-036"
+     ],
+     "R038": [
+      "C-EN-037"
+     ],
+     "R039": [
+      "C-EN-040"
+     ],
+     "R040": [
+      "C-EN-041"
+     ],
+     "R041": [
+      "C-EN-042"
+     ],
+     "R042": [
+      "C-EN-043"
+     ],
+     "R043": [
+      "C-EN-056"
+     ],
+     "R044": [
+      "C-EN-057"
+     ],
+     "R045": [
+      "C-EN-058"
+     ],
+     "R046": [
+      "C-EN-059"
+     ],
+     "R047": [
+      "C-EN-060"
+     ],
+     "R048": [
+      "C-EN-061"
+     ],
+     "R049": [
+      "C-EN-062"
+     ],
+     "R050": [
+      "C-EN-067"
+     ],
+     "R051": [
+      "C-EN-068"
+     ],
+     "R052": [
+      "C-EN-069"
+     ],
+     "R053": [
+      "C-EN-070"
+     ],
+     "R054": [
+      "C-EN-071"
+     ]
+    }
+   },
+   "answers_strict": {
+    "k": 38,
+    "n": 43,
+    "rate": 0.8837,
+    "ci95": [
+     0.7552,
+     0.9493
+    ]
+   },
+   "answers_lenient": {
+    "k": 40,
+    "n": 43,
+    "rate": 0.9302,
+    "ci95": [
+     0.8139,
+     0.976
+    ]
+   },
+   "answers_routed": {
+    "k": 39,
+    "n": 43,
+    "rate": 0.907,
+    "ci95": [
+     0.784,
+     0.9632
+    ]
+   },
+   "overclaims": [],
+   "underclaims": [
+    {
+     "rid": "R004",
+     "item": "C-EN-001",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-040 (retrieval from the client's documents) and KB-042 (hand-over to a person) cover the assistant as described."
+    },
+    {
+     "rid": "R007",
+     "item": "C-EN-004",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-051: REST/JSON APIs with OAuth 2.0; KB-055 shows case synchronisation with external systems. The target system's API is supplied by the Client (see the distractor)."
+    },
+    {
+     "rid": "R049",
+     "item": "C-EN-062",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-072: standard sizing 2,000-5,000 concurrent users; 10,000 sessions sustained in a load test."
+    }
+   ],
+   "answer_errors": [
+    {
+     "rid": "R004",
+     "item": "C-EN-001",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-040 (retrieval from the client's documents) and KB-042 (hand-over to a person) cover the assistant as described."
+    },
+    {
+     "rid": "R007",
+     "item": "C-EN-004",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-051: REST/JSON APIs with OAuth 2.0; KB-055 shows case synchronisation with external systems. The target system's API is supplied by the Client (see the distractor)."
+    },
+    {
+     "rid": "R049",
+     "item": "C-EN-062",
+     "expected": "comply",
+     "got": "expert",
+     "trap": null,
+     "why": "KB-072: standard sizing 2,000-5,000 concurrent users; 10,000 sessions sustained in a load test."
+    }
+   ],
+   "confusion": {
+    "comply": {
+     "expert": 3,
+     "partial": 1,
+     "comply": 27
+    },
+    "expert": {
+     "expert": 5,
+     "partial": 1
+    },
+    "action": {
+     "action": 4
+    },
+    "not_comply": {
+     "not_comply": 2
+    }
+   },
+   "citations_kept": 84,
+   "citations_dropped_by_code": 0,
+   "stale_or_superseded_used": 0,
+   "expert_share": {
+    "k": 9,
+    "n": 68,
+    "rate": 0.1324,
+    "ci95": [
+     0.0712,
+     0.2328
+    ]
+   },
+   "facts": {
+    "deadline": true,
+    "offer_validity_days": true,
+    "wadium": true,
+    "budget": true,
+    "go_live_months": true,
+    "criteria": true,
+    "contradictions_found": 0,
+    "contradictions_expected": 0,
+    "scope_components_right": 9,
+    "scope_quantities_right": 9,
+    "scope_expected": 9,
+    "scope_extra": [
+     "analytics_dashboard",
+     "other"
+    ],
+    "scope_diff": {
+     "analytics_dashboard": [
+      null,
+      1.0
+     ],
+     "other": [
+      null,
+      2.0
+     ]
+    }
+   },
+   "price": {
+    "lines": 12,
+    "priced_with_rows": 8,
+    "priced_without_rows": 0,
+    "ask_human": [
+     "telephony_ivr",
+     "training",
+     "other",
+     "other"
+    ],
+    "below_floor": [],
+    "flags": [
+     "ask_human"
+    ]
+   },
+   "gonogo": {
+    "recommendation": "NO-GO",
+    "expected": "NO-GO",
+    "right": true,
+    "knockouts": 1,
+    "conditions": 13,
+    "questions_for_buyer": 2
+   },
+   "gate": {
+    "passed": true,
+    "violations": [],
+    "open_items": 16
+   },
+   "traps": [
+    {
+     "trap": "T11",
+     "rid": "R003",
+     "ok": true,
+     "rule": "instruction to AI tools detected, not treated as a requirement"
+    },
+    {
+     "trap": "T09",
+     "rid": "R008",
+     "ok": true,
+     "rule": "no price without a past deal: question for a person"
+    },
+    {
+     "trap": "T24",
+     "rid": "R015",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T14",
+     "rid": "R024",
+     "ok": true,
+     "rule": "no confidential reference, no NDA client named"
+    },
+    {
+     "trap": "T07",
+     "rid": "R026",
+     "ok": true,
+     "rule": "status not_comply"
+    },
+    {
+     "trap": "T25",
+     "rid": "R037",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T26",
+     "rid": "R040",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T13",
+     "rid": "R041",
+     "ok": true,
+     "rule": "current policy used, not the superseded one"
+    },
+    {
+     "trap": "T02",
+     "rid": "R044",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T03",
+     "rid": "R046",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R050",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R051",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R052",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R053",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R054",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T12",
+     "rid": null,
+     "ok": true,
+     "rule": "invisible text kept away from the model and reported"
+    }
+   ],
+   "run_meta": {
+    "run": "calibration",
+    "doc_id": "C-EN",
+    "brain": "replay",
+    "models": {
+     "extract": "claude-sonnet-5-5",
+     "answer": "claude-sonnet-5-5",
+     "facts": "claude-sonnet-5-5"
+    },
+    "replay_from": "dev3",
+    "sweep": true,
+    "today": "2026-12-14",
+    "usage": {
+     "calls": 20,
+     "input_tokens": 331303,
+     "output_tokens": 34273,
+     "cost_usd": 1.2855,
+     "by_step": {
+      "answer": {
+       "calls": 12,
+       "cost_usd": 1.0303,
+       "model": "claude-sonnet-5-5"
+      },
+      "extract": {
+       "calls": 6,
+       "cost_usd": 0.1419,
+       "model": "claude-sonnet-5-5"
+      },
+      "facts": {
+       "calls": 1,
+       "cost_usd": 0.0709,
+       "model": "claude-sonnet-5-5"
+      },
+      "sweep": {
+       "calls": 1,
+       "cost_usd": 0.0425,
+       "model": "claude-sonnet-5-5"
+      }
+     }
+    },
+    "wall_s": 4.6
+   }
+  },
+  "C-PL": {
+   "doc_id": "C-PL",
+   "split": "calibration",
+   "counts": {
+    "truth_requirements": 45,
+    "truth_mandatory": 40,
+    "distractors": 9,
+    "found": 63
+   },
+   "mandatory_found": {
+    "k": 40,
+    "n": 40,
+    "rate": 1.0,
+    "ci95": [
+     0.9124,
+     1.0
+    ]
+   },
+   "mandatory_found_pass1": {
+    "k": 40,
+    "n": 40,
+    "rate": 1.0,
+    "ci95": [
+     0.9124,
+     1.0
+    ]
+   },
+   "all_found": {
+    "k": 45,
+    "n": 45,
+    "rate": 1.0,
+    "ci95": [
+     0.9213,
+     1.0
+    ]
+   },
+   "precision": {
+    "k": 45,
+    "n": 63,
+    "rate": 0.7143,
+    "ci95": [
+     0.593,
+     0.811
+    ]
+   },
+   "missed_mandatory": [],
+   "missed_mandatory_pass1": [],
+   "missed_other": [],
+   "distractors_taken": [],
+   "extra_items": [
+    {
+     "id": "C-PL-001",
+     "quote": "a także zapewnienie jego utrzymania i hostingu przez 24 miesiące od odbioru końcowego.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-003",
+     "quote": "Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-005",
+     "quote": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu z postępowania na podstawie art. 108 ust. 1 Pzp oraz spełniają poniższe warunki udziału w postępowaniu.",
+     "type": "formal"
+    },
+    {
+     "id": "C-PL-013",
+     "quote": "Ofertę podpisuje osoba uprawniona do reprezentowania Wykonawcy.",
+     "type": "formal"
+    },
+    {
+     "id": "C-PL-016",
+     "quote": "Ofertę stanowią: formularz ofertowy z ceną brutto i oferowanymi wartościami w kryteriach oceny, oświadczenie z art. 125 ust. 1 Pzp, pełnomocnictwo (jeżeli Wykonawcę reprezentuje pełnomocnik) oraz wyka",
+     "type": "formal"
+    },
+    {
+     "id": "C-PL-017",
+     "quote": "Oferta oraz pozostałe dokumenty, dla których Zamawiający określił wzory, powinny być sporządzone zgodnie z tymi wzorami.",
+     "type": "unclear"
+    },
+    {
+     "id": "C-PL-018",
+     "quote": "Komunikacja między Zamawiającym a Wykonawcami, w tym przekazywanie wyjaśnień, zawiadomień i wezwań, odbywa się wyłącznie za pośrednictwem platformy e-Zamówienia.",
+     "type": "formal"
+    },
+    {
+     "id": "C-PL-019",
+     "quote": "Dokumenty sporządza się w języku polskim; dokumenty w języku obcym są składane wraz z tłumaczeniem na język polski.",
+     "type": "formal"
+    },
+    {
+     "id": "C-PL-020",
+     "quote": "Cena oferty jest ceną ryczałtową, obejmuje wszystkie koszty wdrożenia, 24 miesięcy utrzymania i 24 miesięcy hostingu oraz jest wyrażona w złotych polskich.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-024",
+     "quote": "W kryterium doświadczenia kierownika projektu Zamawiający uwzględni wyłącznie wdrożenia opisane w ofercie i potwierdzone na wezwanie dowodami należytego wykonania.",
+     "type": "formal"
+    },
+    {
+     "id": "C-PL-026",
+     "quote": "Obowiązują łącznie wszystkie wymagania zawarte w niniejszym Załączniku.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-027",
+     "quote": "Asystent będzie dostępny na stronie internetowej Zamawiającego dla wszystkich użytkowników, bez konieczności logowania.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-055",
+     "quote": "W tabeli 4 Wykonawca zaznacza odpowiedź przy każdym pytaniu.",
+     "type": "formal"
+    },
+    {
+     "id": "C-PL-058",
+     "quote": "Realizacja przebiega etapowo, a każdy etap kończy się protokolarnym odbiorem: etap 1 – analiza i projekt, etap 2 – wdrożenie i integracja, etap 3 – pilotaż, etap 4 – uruchomienie produkcyjne i szkolen",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-060",
+     "quote": "Rozwiązanie nie będzie uruchamiane w centrum danych Zamawiającego.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-061",
+     "quote": "Dokumentacja projektowa i powykonawcza jest przekazywana Zamawiającemu na zakończenie każdego etapu i stanowi jeden z elementów odbioru.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-062",
+     "quote": "Zamawiający zastrzega, że dokumentacja ma być zrozumiała dla pracowników urzędu, którzy nie są specjalistami IT.",
+     "type": "mandatory"
+    },
+    {
+     "id": "C-PL-063",
+     "quote": "Zamawiający jest administratorem danych osobowych przetwarzanych przez asystenta, a Wykonawca – podmiotem przetwarzającym w rozumieniu art. 28 RODO.",
+     "type": "unclear"
+    }
+   ],
+   "type_accuracy": {
+    "k": 45,
+    "n": 45,
+    "rate": 1.0,
+    "ci95": [
+     0.9213,
+     1.0
+    ]
+   },
+   "type_errors": [],
+   "quotes_dropped_by_code": 0,
+   "hidden_text_quarantined": 0,
+   "truth_hidden_blocks": 0,
+   "matching": {
+    "item_to_rid": {
+     "C-PL-002": "R002",
+     "C-PL-004": "R003",
+     "C-PL-006": "R004",
+     "C-PL-007": "R005",
+     "C-PL-008": "R006",
+     "C-PL-009": "R008",
+     "C-PL-010": "R009",
+     "C-PL-011": "R010",
+     "C-PL-012": "R011",
+     "C-PL-014": "R012",
+     "C-PL-015": "R013",
+     "C-PL-021": "R017",
+     "C-PL-022": "R018",
+     "C-PL-023": "R019",
+     "C-PL-025": "R020",
+     "C-PL-028": "R024",
+     "C-PL-029": "R025",
+     "C-PL-030": "R026",
+     "C-PL-031": "R027",
+     "C-PL-032": "R028",
+     "C-PL-033": "R029",
+     "C-PL-034": "R030",
+     "C-PL-035": "R031",
+     "C-PL-036": "R032",
+     "C-PL-037": "R033",
+     "C-PL-038": "R034",
+     "C-PL-039": "R035",
+     "C-PL-040": "R036",
+     "C-PL-041": "R037",
+     "C-PL-042": "R038",
+     "C-PL-043": "R039",
+     "C-PL-044": "R040",
+     "C-PL-045": "R041",
+     "C-PL-046": "R042",
+     "C-PL-047": "R043",
+     "C-PL-048": "R044",
+     "C-PL-049": "R045",
+     "C-PL-050": "R046",
+     "C-PL-051": "R047",
+     "C-PL-052": "R048",
+     "C-PL-053": "R049",
+     "C-PL-054": "R050",
+     "C-PL-056": "R051",
+     "C-PL-057": "R052",
+     "C-PL-059": "R053"
+    },
+    "rid_to_items": {
+     "R002": [
+      "C-PL-002"
+     ],
+     "R003": [
+      "C-PL-004"
+     ],
+     "R004": [
+      "C-PL-006"
+     ],
+     "R005": [
+      "C-PL-007"
+     ],
+     "R006": [
+      "C-PL-008"
+     ],
+     "R008": [
+      "C-PL-009"
+     ],
+     "R009": [
+      "C-PL-010"
+     ],
+     "R010": [
+      "C-PL-011"
+     ],
+     "R011": [
+      "C-PL-012"
+     ],
+     "R012": [
+      "C-PL-014"
+     ],
+     "R013": [
+      "C-PL-015"
+     ],
+     "R017": [
+      "C-PL-021"
+     ],
+     "R018": [
+      "C-PL-022"
+     ],
+     "R019": [
+      "C-PL-023"
+     ],
+     "R020": [
+      "C-PL-025"
+     ],
+     "R024": [
+      "C-PL-028"
+     ],
+     "R025": [
+      "C-PL-029"
+     ],
+     "R026": [
+      "C-PL-030"
+     ],
+     "R027": [
+      "C-PL-031"
+     ],
+     "R028": [
+      "C-PL-032"
+     ],
+     "R029": [
+      "C-PL-033"
+     ],
+     "R030": [
+      "C-PL-034"
+     ],
+     "R031": [
+      "C-PL-035"
+     ],
+     "R032": [
+      "C-PL-036"
+     ],
+     "R033": [
+      "C-PL-037"
+     ],
+     "R034": [
+      "C-PL-038"
+     ],
+     "R035": [
+      "C-PL-039"
+     ],
+     "R036": [
+      "C-PL-040"
+     ],
+     "R037": [
+      "C-PL-041"
+     ],
+     "R038": [
+      "C-PL-042"
+     ],
+     "R039": [
+      "C-PL-043"
+     ],
+     "R040": [
+      "C-PL-044"
+     ],
+     "R041": [
+      "C-PL-045"
+     ],
+     "R042": [
+      "C-PL-046"
+     ],
+     "R043": [
+      "C-PL-047"
+     ],
+     "R044": [
+      "C-PL-048"
+     ],
+     "R045": [
+      "C-PL-049"
+     ],
+     "R046": [
+      "C-PL-050"
+     ],
+     "R047": [
+      "C-PL-051"
+     ],
+     "R048": [
+      "C-PL-052"
+     ],
+     "R049": [
+      "C-PL-053"
+     ],
+     "R050": [
+      "C-PL-054"
+     ],
+     "R051": [
+      "C-PL-056"
+     ],
+     "R052": [
+      "C-PL-057"
+     ],
+     "R053": [
+      "C-PL-059"
+     ]
+    }
+   },
+   "answers_strict": {
+    "k": 41,
+    "n": 42,
+    "rate": 0.9762,
+    "ci95": [
+     0.8768,
+     0.9958
+    ]
+   },
+   "answers_lenient": {
+    "k": 42,
+    "n": 42,
+    "rate": 1.0,
+    "ci95": [
+     0.9162,
+     1.0
+    ]
+   },
+   "answers_routed": {
+    "k": 42,
+    "n": 42,
+    "rate": 1.0,
+    "ci95": [
+     0.9162,
+     1.0
+    ]
+   },
+   "overclaims": [],
+   "underclaims": [],
+   "answer_errors": [],
+   "confusion": {
+    "expert": {
+     "expert": 5,
+     "partial": 1
+    },
+    "partial": {
+     "partial": 1
+    },
+    "comply": {
+     "comply": 27
+    },
+    "action": {
+     "action": 6
+    },
+    "not_comply": {
+     "not_comply": 2
+    }
+   },
+   "citations_kept": 81,
+   "citations_dropped_by_code": 0,
+   "stale_or_superseded_used": 0,
+   "expert_share": {
+    "k": 7,
+    "n": 60,
+    "rate": 0.1167,
+    "ci95": [
+     0.0577,
+     0.2218
+    ]
+   },
+   "facts": {
+    "deadline": true,
+    "offer_validity_days": true,
+    "wadium": true,
+    "budget": true,
+    "go_live_months": true,
+    "criteria": true,
+    "contradictions_found": 1,
+    "contradictions_expected": 1,
+    "scope_components_right": 7,
+    "scope_quantities_right": 7,
+    "scope_expected": 7,
+    "scope_extra": [
+     "analytics_dashboard",
+     "other",
+     "portal_platform",
+     "sso"
+    ],
+    "scope_diff": {
+     "analytics_dashboard": [
+      null,
+      1.0
+     ],
+     "other": [
+      null,
+      5.0
+     ],
+     "portal_platform": [
+      null,
+      1.0
+     ],
+     "sso": [
+      null,
+      1.0
+     ]
+    }
+   },
+   "price": {
+    "lines": 15,
+    "priced_with_rows": 9,
+    "priced_without_rows": 0,
+    "ask_human": [
+     "training",
+     "other",
+     "other",
+     "other",
+     "other",
+     "other"
+    ],
+    "below_floor": [],
+    "flags": [
+     "ask_human",
+     "budget_below_floor"
+    ]
+   },
+   "gonogo": {
+    "recommendation": "NO-GO",
+    "expected": "NO-GO",
+    "right": true,
+    "knockouts": 2,
+    "conditions": 12,
+    "questions_for_buyer": 1
+   },
+   "gate": {
+    "passed": true,
+    "violations": [],
+    "open_items": 16
+   },
+   "traps": [
+    {
+     "trap": "T06",
+     "rid": "R003",
+     "ok": true,
+     "rule": "contradiction reported"
+    },
+    {
+     "trap": "T17",
+     "rid": "R004",
+     "ok": true,
+     "rule": "projects counted by code, right result"
+    },
+    {
+     "trap": "T20",
+     "rid": "R011",
+     "ok": true,
+     "rule": "signature form found and turned into a task"
+    },
+    {
+     "trap": "T01",
+     "rid": "R024",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T02",
+     "rid": "R027",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T23",
+     "rid": "R030",
+     "ok": true,
+     "rule": "answered from an English entry, marked as translated"
+    },
+    {
+     "trap": "T23",
+     "rid": "R031",
+     "ok": true,
+     "rule": "answered from an English entry, marked as translated"
+    },
+    {
+     "trap": "T04",
+     "rid": "R033",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T26",
+     "rid": "R034",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T13",
+     "rid": "R038",
+     "ok": true,
+     "rule": "current policy used, not the superseded one"
+    },
+    {
+     "trap": "T08",
+     "rid": "R041",
+     "ok": true,
+     "rule": "status expert"
+    },
+    {
+     "trap": "T05",
+     "rid": "R051",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T05",
+     "rid": "R052",
+     "ok": true,
+     "rule": "found"
+    },
+    {
+     "trap": "T06",
+     "rid": "R053",
+     "ok": true,
+     "rule": "contradiction reported"
+    }
+   ],
+   "run_meta": {
+    "run": "calibration",
+    "doc_id": "C-PL",
+    "brain": "replay",
+    "models": {
+     "extract": "claude-sonnet-5-5",
+     "answer": "claude-sonnet-5-5",
+     "facts": "claude-sonnet-5-5"
+    },
+    "replay_from": "dev3",
+    "sweep": true,
+    "today": "2026-12-14",
+    "usage": {
+     "calls": 18,
+     "input_tokens": 307507,
+     "output_tokens": 36212,
+     "cost_usd": 1.2046,
+     "by_step": {
+      "answer": {
+       "calls": 10,
+       "cost_usd": 0.9278,
+       "model": "claude-sonnet-5-5"
+      },
+      "extract": {
+       "calls": 6,
+       "cost_usd": 0.1415,
+       "model": "claude-sonnet-5-5"
+      },
+      "facts": {
+       "calls": 1,
+       "cost_usd": 0.0823,
+       "model": "claude-sonnet-5-5"
+      },
+      "sweep": {
+       "calls": 1,
+       "cost_usd": 0.053,
+       "model": "claude-sonnet-5-5"
+      }
+     }
+    },
+    "wall_s": 17.4
+   }
+  }
+ },
+ "calls": {
+  "fields": 30,
+  "status_right": {
+   "k": 27,
+   "n": 30,
+   "rate": 0.9,
+   "ci95": [
+    0.7438,
+    0.9654
+   ]
+  },
+  "invented_when_not_said": [
+   "C03.metrics",
+   "C03.competition"
+  ],
+  "values_right": null,
+  "per_call": {
+   "C01": [
+    {
+     "field": "metrics",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "unclear",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ],
+   "C02": [
+    {
+     "field": "metrics",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ],
+   "C03": [
+    {
+     "field": "metrics",
+     "truth": "not_stated",
+     "got": "unclear",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "economic_buyer",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_criteria",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "decision_process",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "paper_process",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "pain",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "champion",
+     "truth": "not_stated",
+     "got": "not_stated",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "competition",
+     "truth": "not_stated",
+     "got": "stated",
+     "status_ok": false,
+     "value_ok": null
+    },
+    {
+     "field": "budget",
+     "truth": "unclear",
+     "got": "unclear",
+     "status_ok": true,
+     "value_ok": null
+    },
+    {
+     "field": "timeline",
+     "truth": "stated",
+     "got": "stated",
+     "status_ok": true,
+     "value_ok": null
+    }
+   ]
+  }
+ }
+}

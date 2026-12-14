@@ -1,0 +1,877 @@
+{
+ "reviewed": "2026-12-14",
+ "reviewer": "independent agent (Claude Sonnet 5.5), no access to the tool's answers",
+ "items": [
+  {
+   "doc": "T-EN",
+   "id": "T-EN-001",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Confidentiality duty on bidders not covered by the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-002",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Procedure description of the buyer."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-003",
+   "category": "part_of_keyed",
+   "rid": "R033",
+   "why": "Restates submission/language/channel rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-004",
+   "category": "part_of_keyed",
+   "rid": "R033",
+   "why": "Restates submission/language/channel rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-005",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Procedure description of the buyer."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-009",
+   "category": "part_of_keyed",
+   "rid": "R007",
+   "why": "Same Salesforce integration requirement."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-015",
+   "category": "part_of_keyed",
+   "rid": "R011",
+   "why": "Same six-training-days requirement."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-030",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Description of roles, not a bid requirement."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-033",
+   "category": "part_of_keyed",
+   "rid": "R025b",
+   "why": "Hypercare cost is part of the keyed hypercare item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-034",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Permission for the supplier, not a duty."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-037",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Procedure description of the buyer."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-038",
+   "category": "part_of_keyed",
+   "rid": "R034",
+   "why": "Deadline of the keyed submission-deadline item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-039",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer schedule for demonstrations."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-042",
+   "category": "part_of_keyed",
+   "rid": "R033",
+   "why": "Restates submission/language/channel rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-043",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Procedure description of the buyer."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-044",
+   "category": "part_of_keyed",
+   "rid": "R041a",
+   "why": "Structure of the proposal parts."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-046",
+   "category": "part_of_keyed",
+   "rid": "R033",
+   "why": "Restates submission/language/channel rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-049",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only if the signatory is not registered."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-052",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only when using a subcontractor."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-057",
+   "category": "part_of_keyed",
+   "rid": "R038",
+   "why": "Reference projects item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-059",
+   "category": "part_of_keyed",
+   "rid": "R061b",
+   "why": "Appendix A answering rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-061",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Genuine duty to provide evidence on request, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-062",
+   "category": "part_of_keyed",
+   "rid": "R035",
+   "why": "Signed proposal letter belongs to the keyed signature item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-063",
+   "category": "part_of_keyed",
+   "rid": "R061b",
+   "why": "Appendix A answering rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-064",
+   "category": "part_of_keyed",
+   "rid": "R041a",
+   "why": "Proposal content list."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-065",
+   "category": "part_of_keyed",
+   "rid": "R041",
+   "why": "Team/CVs relate to the keyed certified PM requirement."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-066",
+   "category": "part_of_keyed",
+   "rid": "R038",
+   "why": "Reference projects item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-068",
+   "category": "part_of_keyed",
+   "rid": "R041b",
+   "why": "Certificates and policies attached."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-069",
+   "category": "part_of_keyed",
+   "rid": "R037",
+   "why": "Pricing schedule is a required appendix."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-070",
+   "category": "part_of_keyed",
+   "rid": "R041c",
+   "why": "Commercial deviations item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-072",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Procedure description of the buyer."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-073",
+   "category": "part_of_keyed",
+   "rid": "R042",
+   "why": "Evaluation criterion row."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-074",
+   "category": "part_of_keyed",
+   "rid": "R043",
+   "why": "Price criterion row."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-077",
+   "category": "part_of_keyed",
+   "rid": "R046",
+   "why": "References criterion row."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-080",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Pricing duty (travel/all costs included) not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-081",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Optional items must be listed separately; not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-082",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Payment plan is a commercial term of the buyer."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-087",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Change-request duty for the supplier, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-088",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Invoicing duty on the supplier, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-089",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Invoicing duty on the supplier, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-090",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Invoicing duty on the supplier, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-091",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Invoicing duty on the supplier, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-097",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only when using a subcontractor."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-098",
+   "category": "part_of_keyed",
+   "rid": "R058",
+   "why": "Data protection terms for subcontractors."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-099",
+   "category": "part_of_keyed",
+   "rid": "R041c",
+   "why": "Commercial deviations item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-100",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Confidentiality duty on bidders not covered by the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-101",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer right."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-102",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Duty to fix security findings, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-104",
+   "category": "part_of_keyed",
+   "rid": "R061a",
+   "why": "Audit log access."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-105",
+   "category": "part_of_keyed",
+   "rid": "R021",
+   "why": "Log retention item."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-134",
+   "category": "part_of_keyed",
+   "rid": "R061b",
+   "why": "Appendix A answering rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-135",
+   "category": "part_of_keyed",
+   "rid": "R061b",
+   "why": "Appendix A answering rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-136",
+   "category": "part_of_keyed",
+   "rid": "R061b",
+   "why": "Appendix A answering rule."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-148",
+   "category": "part_of_keyed",
+   "rid": "R049",
+   "why": "Pricing form rules."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-149",
+   "category": "part_of_keyed",
+   "rid": "R049",
+   "why": "Pricing form rules."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-150",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Optional items must be listed separately; not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-151",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Pricing duty (travel/all costs included) not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-152",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Usage-based third-party prices must be included, not in the key."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-153",
+   "category": "part_of_keyed",
+   "rid": "R049",
+   "why": "Pricing form rules."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-154",
+   "category": "part_of_keyed",
+   "rid": "R049",
+   "why": "Pricing form rules."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-155",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer comparison method / label."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-156",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer comparison method / label."
+  },
+  {
+   "doc": "T-EN",
+   "id": "T-EN-157",
+   "category": "part_of_keyed",
+   "rid": "R036",
+   "why": "Validity period of the proposal."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-001",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Bidder duty (whole offer / one offer) not in the key."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-002",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Bidder duty (whole offer / one offer) not in the key."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-003",
+   "category": "part_of_keyed",
+   "rid": "R020",
+   "why": "Platform-only channel."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-004",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer procedure."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-005",
+   "category": "part_of_keyed",
+   "rid": "R020",
+   "why": "Platform-only channel."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-007",
+   "category": "part_of_keyed",
+   "rid": "R002a",
+   "why": "File format recommendation."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-008",
+   "category": "part_of_keyed",
+   "rid": "R021a",
+   "why": "Offer contents/subcontractor info in offer form."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-009",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only when subcontracting."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-010",
+   "category": "part_of_keyed",
+   "rid": "R034a",
+   "why": "Sub-processor rule."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-019",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only to consortia, third-party resources, extension, power of attorney, trade secrets or VAT case."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-020",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only to consortia, third-party resources, extension, power of attorney, trade secrets or VAT case."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-021",
+   "category": "part_of_keyed",
+   "rid": "R015",
+   "why": "JEDZ item."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-023",
+   "category": "part_of_keyed",
+   "rid": "R011",
+   "why": "Evidence on request."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-024",
+   "category": "part_of_keyed",
+   "rid": "R011",
+   "why": "Evidence on request."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-025",
+   "category": "part_of_keyed",
+   "rid": "R011",
+   "why": "Evidence on request."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-026",
+   "category": "part_of_keyed",
+   "rid": "R007",
+   "why": "Insurance evidence."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-027",
+   "category": "part_of_keyed",
+   "rid": "R006",
+   "why": "Revenue evidence."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-028",
+   "category": "part_of_keyed",
+   "rid": "R008",
+   "why": "Reference list / proof of proper performance."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-029",
+   "category": "part_of_keyed",
+   "rid": "R010",
+   "why": "Staff list and PM certificate."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-030",
+   "category": "part_of_keyed",
+   "rid": "R008",
+   "why": "Reference list / proof of proper performance."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-036",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only to consortia, third-party resources, extension, power of attorney, trade secrets or VAT case."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-037",
+   "category": "part_of_keyed",
+   "rid": "R021a",
+   "why": "Offer contents/subcontractor info in offer form."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-042",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only to consortia, third-party resources, extension, power of attorney, trade secrets or VAT case."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-045",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only to consortia, third-party resources, extension, power of attorney, trade secrets or VAT case."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-046",
+   "category": "part_of_keyed",
+   "rid": "R021a",
+   "why": "Offer contents/subcontractor info in offer form."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-047",
+   "category": "part_of_keyed",
+   "rid": "R002a",
+   "why": "File format recommendation."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-048",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Bidder duty (whole offer / one offer) not in the key."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-049",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only to consortia, third-party resources, extension, power of attorney, trade secrets or VAT case."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-053",
+   "category": "part_of_keyed",
+   "rid": "R023b",
+   "why": "Price content/binding quantities."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-054",
+   "category": "conditional_boilerplate",
+   "rid": null,
+   "why": "Applies only to consortia, third-party resources, extension, power of attorney, trade secrets or VAT case."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-059",
+   "category": "part_of_keyed",
+   "rid": "R027",
+   "why": "Reaction-time criterion row."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-060",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer procedure."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-062",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "Contract signed with qualified signatures; bidder duty not in the key."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-063",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer procedure."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-064",
+   "category": "real_obligation",
+   "rid": null,
+   "why": "KSeF invoicing and payment terms; not in the key."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-065",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer procedure."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-070",
+   "category": "part_of_keyed",
+   "rid": "R030",
+   "why": "Penalty cap complements keyed penalties."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-071",
+   "category": "part_of_keyed",
+   "rid": "R089",
+   "why": "Warranty period."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-072",
+   "category": "part_of_keyed",
+   "rid": "R042",
+   "why": "Staged acceptance."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-073",
+   "category": "part_of_keyed",
+   "rid": "R046a",
+   "why": "Defect classification."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-079",
+   "category": "part_of_keyed",
+   "rid": "R076",
+   "why": "Hosting outside the buyer network."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-080",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer procedure."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-081",
+   "category": "part_of_keyed",
+   "rid": "R023b",
+   "why": "Price content/binding quantities."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-083",
+   "category": "part_of_keyed",
+   "rid": "R004",
+   "why": "Stage schedule."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-094",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer procedure."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-106",
+   "category": "part_of_keyed",
+   "rid": "R063",
+   "why": "No third-country data transfer."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-124",
+   "category": "part_of_keyed",
+   "rid": "R101a",
+   "why": "Declarations in the table are binding."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-131",
+   "category": "part_of_keyed",
+   "rid": "R080",
+   "why": "Availability breach."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-142",
+   "category": "part_of_keyed",
+   "rid": "R026",
+   "why": "Warranty criterion."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-170",
+   "category": "buyer_or_info",
+   "rid": null,
+   "why": "Buyer procedure."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-171",
+   "category": "part_of_keyed",
+   "rid": "R021a",
+   "why": "Offer contents/subcontractor info in offer form."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-172",
+   "category": "part_of_keyed",
+   "rid": "R023b",
+   "why": "Price content/binding quantities."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-175",
+   "category": "part_of_keyed",
+   "rid": "R021a",
+   "why": "Offer contents/subcontractor info in offer form."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-176",
+   "category": "part_of_keyed",
+   "rid": "R015",
+   "why": "JEDZ item."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-177",
+   "category": "part_of_keyed",
+   "rid": "R015",
+   "why": "JEDZ item."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-178",
+   "category": "part_of_keyed",
+   "rid": "R011",
+   "why": "Evidence on request."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-179",
+   "category": "part_of_keyed",
+   "rid": "R008",
+   "why": "Reference list / proof of proper performance."
+  },
+  {
+   "doc": "T-PL",
+   "id": "T-PL-180",
+   "category": "part_of_keyed",
+   "rid": "R010",
+   "why": "Staff list and PM certificate."
+  }
+ ],
+ "counts": {
+  "T-EN": {
+   "real_obligation": 14,
+   "buyer_or_info": 12,
+   "part_of_keyed": 34,
+   "conditional_boilerplate": 3
+  },
+  "T-PL": {
+   "real_obligation": 5,
+   "part_of_keyed": 38,
+   "buyer_or_info": 7,
+   "conditional_boilerplate": 8
+  },
+  "total": {
+   "real_obligation": 19,
+   "buyer_or_info": 19,
+   "part_of_keyed": 72,
+   "conditional_boilerplate": 11
+  }
+ },
+ "summary": "Of the 121 found items that are not in the answer key, one independent reviewer (no access to the tool's answers) judged 19 to be real bidder obligations the key had missed, 72 to repeat or add detail to a keyed requirement on the same topic (for example the list of documents behind 'submit the qualification documents'), 19 to be the buyer's statements or information, and 11 to be legal rules for special cases (consortium, subcontractors, appeals). The answer key was not changed after the test.",
+ "category_notes": {
+  "part_of_keyed": "same topic as a keyed requirement; often a different sentence that adds detail, not a word-for-word repeat"
+ }
+}

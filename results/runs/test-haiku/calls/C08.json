@@ -1,0 +1,143 @@
+{
+ "call_id": "C08",
+ "model": "claude-haiku-5-5",
+ "fields": {
+  "metrics": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "Nie padła żadna mierzalna wartość docelowa; mówiono tylko o ogólnych celach, np. ułatwieniu życia starszym osobom.",
+   "dropped_quotes": []
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Rada nadzorcza spółdzielni (zatwierdza większe wydatki; zarząd nie podpisze większej umowy bez jej zgody)",
+   "quotes": [
+    {
+     "t": "04:00",
+     "text": "Tak, o każdych większych pieniądzach decyduje rada nadzorcza. Zarząd ma swoje kompetencje, ale na takie rzeczy zgoda rady jest konieczna."
+    }
+   ],
+   "why": "Rada nadzorcza jest wskazana jako organ zatwierdzający wydatki; konkretnej osoby nie wskazano.",
+   "dropped_quotes": []
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Mieszkańcy, także starsi, mają dać radę z korzystaniem z portalu; zgodność z RODO (przetwarzane są dane z rozliczeń); pokazanie na przykładzie ich własnej klatki schodowej, że portal ułatwia życie.",
+   "quotes": [
+    {
+     "t": "04:32",
+     "text": "Przede wszystkim, żeby mieszkańcy, także starsi, dali radę z tego korzystać."
+    },
+    {
+     "t": "09:26",
+     "text": "Pokazanie, że to ułatwia życie starszym osobom, a nie że to jakaś nowoczesność dla samej nowoczesności."
+    }
+   ],
+   "why": "Kryteria wymienione przez panią Kowalewską; zgodność z RODO padła w tej samej wypowiedzi, a integrację z programem do rozliczeń wskazał pan Pawlak.",
+   "dropped_quotes": []
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Zarząd przygotowuje projekt uchwały, rada nadzorcza zatwierdza. Projekt ma być pokazany na walnym w czerwcu. Rada zbiera się w styczniu. Brzask ma przysłać zarys zakresu i pytania; po spotkaniu rady wracamy do rozmowy.",
+   "quotes": [
+    {
+     "t": "03:33",
+     "text": "projekt uchwały przygotowuje zarząd, a zatwierdza rada nadzorcza."
+    },
+    {
+     "t": "14:39",
+     "text": "Tak, bardzo proszę. Rada zbiera się w styczniu."
+    }
+   ],
+   "why": "Kroki i osoby/organy są opisane, ale nie ustalono, czy walne ma coś zatwierdzać i kto dokładnie głosuje.",
+   "dropped_quotes": []
+  },
+  "paper_process": {
+   "status": "stated",
+   "value": "Uchwała: zarząd przygotowuje projekt, rada nadzorcza zatwierdza. Nie omawiano przetargu, umowy ani umowy powierzenia danych (DPA).",
+   "quotes": [
+    {
+     "t": "03:33",
+     "text": "projekt uchwały przygotowuje zarząd, a zatwierdza rada nadzorcza."
+    }
+   ],
+   "why": "Tylko etap uchwały został opisany; procedur zakupowych, umowy i ocen bezpieczeństwa nie omawiano.",
+   "dropped_quotes": []
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Mieszkańcy dzwonią w sprawie rozliczeń wody i opłat; w biurze są dwie osoby i telefon się nie zamyka. Zgłoszenia awarii na kartkach giną, brak śladu. Resetowanie haseł zabiera dużo czasu.",
+   "quotes": [
+    {
+     "t": "01:53",
+     "text": "Mieszkańcy dzwonią do administracji w sprawie rozliczeń wody i opłat, a w biurze są dwie osoby i telefon się nie zamyka."
+    },
+    {
+     "t": "10:29",
+     "text": "Resetowanie haseł to też bardzo dużo roboty."
+    }
+   ],
+   "why": "Problem opisany konkretnie, ale nie padła data ani zdarzenie, które wymusza działanie teraz; powodem jest termin uchwały i nowego roku rozliczeniowego.",
+   "dropped_quotes": []
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Halina Kowalewska (członkini zarządu) — popiera projekt i prowadzi go do walnego",
+   "quotes": [
+    {
+     "t": "06:33",
+     "text": "Ja jestem za, ale nie nazwałabym tego, że prowadzę to na barana."
+    }
+   ],
+   "why": "Pani Kowalewska mówi, że jest za i zaprosiła pana Pawlaka, ale sama zaznacza, że rada jest ostrożna; pan Pawlak wprost mówi, że nic nie decyduje.",
+   "dropped_quotes": []
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "Nie padła nazwa innego dostawcy ani rozwiązania wewnętrznego; wspomniano tylko dostawcę istniejącego programu rozliczeniowego (do integracji).",
+   "dropped_quotes": []
+  },
+  "budget": {
+   "status": "unclear",
+   "value": "Nie ustalono. Pani Kowalewska zgaduje „może dwa miliony” bez dokumentu; pan Pawlak sądzi, że kwota jest znacznie mniejsza. Waluta nie została wprost podana. Kwota 5 mln dotyczy termomodernizacji, nie portalu.",
+   "quotes": [
+    {
+     "t": "07:57",
+     "text": "Nie wiem, może dwa miliony, ale to strzelam. Nie traktujcie tego poważnie, bo ja nie mam żadnego dokumentu, który by to mówił."
+    },
+    {
+     "t": "08:18",
+     "text": "Ja bym raczej mówił o dużo mniejszej kwocie, ale ja też nie wiem."
+    }
+   ],
+   "why": "Padły tylko domysły bez dokumentu i bez waluty; w planie remontowym na portal nic nie ma, a kwotę zaproponowano ustalić po przygotowaniu zakresu.",
+   "dropped_quotes": []
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Walne w czerwcu (pokazanie projektu); rada nadzorcza zbiera się w styczniu; uruchomienie we wrześniu 2027 (przed nowym rokiem rozliczeniowym czynszów).",
+   "quotes": [
+    {
+     "t": "08:51",
+     "text": "Chcielibyśmy pokazać projekt na walnym w czerwcu, a uruchomić go we wrześniu dwa tysiące dwudziestego siódmego, żeby ruszyć z nowym rokiem rozliczeniowym czynszów."
+    },
+    {
+     "t": "14:39",
+     "text": "Tak, bardzo proszę. Rada zbiera się w styczniu."
+    }
+   ],
+   "why": "Termin walnego w czerwcu padł bez roku; rok uruchomienia (2027) podany wprost.",
+   "dropped_quotes": []
+  }
+ },
+ "usage": {
+  "input_tokens": 16126,
+  "output_tokens": 5499,
+  "cost_usd": 0.00539,
+  "latency_s": 32.848,
+  "api_s": 23.344
+ }
+}

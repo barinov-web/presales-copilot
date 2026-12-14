@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "T-EN-001",
+  "status": "comply",
+  "answer": "Yes. For Baltoria Logistics Sp. z o.o., Brzask Software integrated the transport management system with SAP S/4HANA and migrated about 1.8 million shipment and customer records from legacy systems, between 2 October 2023 and 29 November 2024. The contract value was PLN 1,260,000 gross. Rehearsal migrations and reconciliation reports preceded go-live, and the system is maintained under SLA.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-113",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Case study CS-08",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.022
+ },
+ {
+  "id": "T-EN-002",
+  "status": "comply",
+  "answer": "The assistant uses retrieval-augmented generation. The client's documents (pages, PDFs, regulations, FAQs) are ingested, split into passages and indexed in a search index dedicated to that client. For each question the system retrieves the most relevant passages, respecting the user's access rights, and passes only these to a large language model reached through an EU-hosted endpoint. The model writes the answer from the retrieved passages. The index is refreshed automatically when documents change.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-040",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 20.083
+ },
+ {
+  "id": "T-EN-003",
+  "status": "comply",
+  "answer": "The assistant and the portal interface support Polish, English, Ukrainian and German. The assistant detects the language of the question and answers in the same language, even if the source document is in another one. Evaluation question sets exist in all four languages; the largest are in Polish and English. Other languages can be added on request, with an additional evaluation phase.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-047",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §4",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 23.955
+ },
+ {
+  "id": "T-EN-004",
+  "status": "comply",
+  "answer": "Yes. The assistant offers a hand-over when the user asks for a person, when its confidence is low, after two unsuccessful attempts to answer, and for topics the client has marked as sensitive. The full conversation transcript is passed to the client's case system or helpdesk queue so the user does not have to repeat the question. Live hand-over works during the client's configured working hours; outside them the assistant creates a ticket and tells the user when to expect a reply.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-042",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §6",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 64.931
+ },
+ {
+  "id": "T-EN-005",
+  "status": "comply",
+  "answer": "Brzask Software has delivered integrations with Microsoft Dynamics 365 (Dataverse Web API) and Salesforce (REST and Bulk APIs) in projects for private-sector clients. Typical scope is synchronisation of customer records and cases between the portal or AI assistant and the CRM, creation of cases from conversations, and display of case status in the portal. Synchronisation is event-driven with a nightly reconciliation job that reports differences.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-055",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4, §6",
+    "approved": "2026-02-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 31.336
+ },
+ {
+  "id": "T-EN-006",
+  "status": "comply",
+  "answer": "Brzask Software has delivered integrations with Microsoft Dynamics 365 (Dataverse Web API) and Salesforce (REST and Bulk APIs) in projects for private-sector clients. Typical scope is synchronisation of customer records and cases between the portal or AI assistant and the CRM, creation of cases from conversations, and display of case status in the portal. Synchronisation is event-driven with a nightly reconciliation job that reports differences.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-055",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4, §6",
+    "approved": "2026-02-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 30.189
+ },
+ {
+  "id": "T-EN-007",
+  "status": "comply",
+  "answer": "Yes. The assistant offers a hand-over when the user asks for a person, when its confidence is low, after two unsuccessful attempts to answer, and for topics the client has marked as sensitive. The full conversation transcript is passed to the client's case system or helpdesk queue so the user does not have to repeat the question. Live hand-over works during the client's configured working hours; outside them the assistant creates a ticket and tells the user when to expect a reply.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-042",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §6",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 24.721
+ },
+ {
+  "id": "T-EN-008",
+  "status": "comply",
+  "answer": "Before go-live each assistant is tested on a golden set of at least 200 questions with approved answers, prepared with the client. Measured values include answer accuracy, groundedness, refusal rate and hand-over rate. After launch these metrics are tracked on a dashboard and reviewed weekly for the first three months, then monthly. Unanswered questions and negative user ratings feed a backlog of knowledge-base improvements.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-045",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Quality Assurance Procedure v2, §4",
+    "approved": "2026-08-05"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 38.614
+ },
+ {
+  "id": "T-EN-009",
+  "status": "comply",
+  "answer": "Brzask Software delivers projects in Scrum with two-week sprints, a product owner on the client's side, backlog refinement, sprint reviews with demonstrations and retrospectives. For fixed-scope public contracts the work is organised as staged delivery: the scope is divided into stages, each ending with deliverables accepted by the client. Projects are managed by a project manager certified in PRINCE2 or PMP, who reports progress, risks and budget to a steering committee every month.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-082",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6, §1",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.269
+ },
+ {
+  "id": "T-EN-010",
+  "status": "comply",
+  "answer": "Yes. The programme consists of two workshops of six hours for up to 12 people nominated by the client, who then train their colleagues. The first workshop covers the system functions and administration, the second covers teaching methods, typical user questions and the use of the training materials. Participants receive slides, step-by-step guides and a training environment with sample data, and can ask follow-up questions during the first month after the workshops.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-096",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026, §3",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.584
+ },
+ {
+  "id": "T-EN-011",
+  "status": "comply",
+  "answer": "A full disaster recovery exercise is run once a year: the core platform is failed over from Azure Poland Central to West Europe and then back. The most recent exercise took place in October 2026 and restored all services in 2 hours 40 minutes, within the 4-hour RTO; data loss was below the 15-minute RPO. Findings are tracked as actions with owners. Client-specific recovery tests can be agreed in the contract.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-021",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Disaster Recovery Test Report 2026",
+    "approved": "2026-11-18"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.841
+ },
+ {
+  "id": "T-EN-012",
+  "status": "comply",
+  "answer": "Application, operating system, identity and Azure activity logs from production are collected centrally in Microsoft Sentinel, which serves as the SIEM. Detection rules cover failed logins, privilege changes, unusual data exports and known attack patterns. Alerts are triaged by the security team on business days and by an on-call security engineer outside working hours. Logs are kept for 12 months, 90 days of them immediately searchable, and are protected against modification.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-015",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Security Monitoring Procedure v4, §2",
+    "approved": "2026-06-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.41
+ },
+ {
+  "id": "T-EN-013",
+  "status": "comply",
+  "answer": "Maintenance under SLA covers corrective maintenance (defect removal), preventive maintenance (security patches, dependency and platform updates), minor adaptive changes delivered in quarterly releases, monitoring, backup supervision and a monthly service report. New functionality is not part of the fee and is handled as a change request under the rate card or a prepaid hours package. Maintenance is provided to the client for the whole warranty and support period set in the contract.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-081",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Support Service Description v4, §1",
+    "approved": "2026-01-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.853
+ },
+ {
+  "id": "T-EN-014",
+  "status": "comply",
+  "answer": "Under the standard SLA schedule applied to contracts signed from 2025, Brzask Software guarantees availability of the production service of 99.9% per calendar month, which allows about 43 minutes of unplanned downtime. Availability is measured by external synthetic checks every minute and reported monthly to the client. Planned maintenance announced at least five business days ahead, up to four hours per month and outside business hours, is excluded from the calculation.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-074",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard SLA Schedule v3 (2025), §2.1",
+    "approved": "2026-04-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 26.822
+ },
+ {
+  "id": "T-EN-015",
+  "status": "comply",
+  "answer": "The Brzask Software helpdesk is available by phone and e-mail Monday to Friday from 8:00 to 18:00 CET, excluding Polish public holidays. A ticketing portal is available 24 hours a day, seven days a week, and critical incidents reported through it are passed to the on-call engineer. Support is provided in Polish and English. The helpdesk is staffed by employees in Poland.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-077",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Support Service Description v4, §2",
+    "approved": "2026-01-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 31.239
+ },
+ {
+  "id": "T-EN-016",
+  "status": "comply",
+  "answer": "Incidents are classified by priority. For critical incidents (service unavailable or a main function blocked) the response time is 1 hour and the fix or workaround time is 8 hours. For high-priority incidents the response time is 4 hours. For medium incidents the response is by the next business day, and for low-priority requests within two business days. Critical incidents are handled around the clock; other priorities during helpdesk hours.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-076",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard SLA Schedule v3 (2025), §3",
+    "approved": "2026-01-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 37.661
+ },
+ {
+  "id": "T-EN-017",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 42.093
+ },
+ {
+  "id": "T-EN-018",
+  "status": "comply",
+  "answer": "The Brzask Software core platform runs on Microsoft Azure. The primary region is Poland Central and the secondary region, used for disaster recovery and geo-redundant backups, is West Europe; both are in the EU. Services run as containers on Azure Kubernetes Service with managed databases, and are operated by the Brzask Software cloud operations team. Production is deployed in the client's dedicated resource groups with its own network segment.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-033",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6, §1",
+    "approved": "2026-06-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.822
+ },
+ {
+  "id": "T-EN-019",
+  "status": "comply",
+  "answer": "Brzask Software has nine project managers. Six hold the PRINCE2 Practitioner certificate and three hold the PMP certificate from the Project Management Institute. Each project is led by one named project manager, who is the client's main contact and is responsible for schedule, budget, risks and reporting. A deputy project manager from the same pool is named for continuity during holidays and absences.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-091",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Team Profile 2026, §2",
+    "approved": "2026-09-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.647
+ },
+ {
+  "id": "T-EN-020",
+  "status": "comply",
+  "answer": "No. Prompts, answers and client documents are not used to train or fine-tune any model. This is a contractual commitment with the provider of the EU-hosted language model endpoint and is repeated in Brzask Software's data processing agreement. Client documents are kept only in the client's own search index. Conversation logs are retained for a period set by the client, 90 days by default, and then deleted.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-043",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §7",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.926
+ },
+ {
+  "id": "T-EN-021",
+  "status": "comply",
+  "answer": "Before go-live each assistant is tested on a golden set of at least 200 questions with approved answers, prepared with the client. Measured values include answer accuracy, groundedness, refusal rate and hand-over rate. After launch these metrics are tracked on a dashboard and reviewed weekly for the first three months, then monthly. Unanswered questions and negative user ratings feed a backlog of knowledge-base improvements.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-045",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Quality Assurance Procedure v2, §4",
+    "approved": "2026-08-05"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 20.641
+ },
+ {
+  "id": "T-EN-022",
+  "status": "comply",
+  "answer": "The portal includes a form builder for multi-step e-forms with conditional fields, validation rules, attachments of up to 25 MB per file and automatic saving of drafts. Forms are versioned, so cases already submitted keep the version used at submission. Submitted forms are delivered to the back-office system through an API and are available to the user as a PDF copy. All form components are tested against WCAG 2.1 AA. Forms can be published in Polish, English, Ukrainian and German.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-059",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Portal Platform Description v5, §2",
+    "approved": "2026-02-25"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.865
+ },
+ {
+  "id": "T-EN-023",
+  "status": "comply",
+  "answer": "The Brzask Software helpdesk is available by phone and e-mail Monday to Friday from 8:00 to 18:00 CET, excluding Polish public holidays. A ticketing portal is available 24 hours a day, seven days a week, and critical incidents reported through it are passed to the on-call engineer. Support is provided in Polish and English. The helpdesk is staffed by employees in Poland.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-077",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Support Service Description v4, §2",
+    "approved": "2026-01-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.278
+ },
+ {
+  "id": "T-EN-024",
+  "status": "comply",
+  "answer": "The portal includes a form builder for multi-step e-forms with conditional fields, validation rules, attachments of up to 25 MB per file and automatic saving of drafts. Forms are versioned, so cases already submitted keep the version used at submission. Submitted forms are delivered to the back-office system through an API and are available to the user as a PDF copy. All form components are tested against WCAG 2.1 AA. Forms can be published in Polish, English, Ukrainian and German.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-059",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Portal Platform Description v5, §2",
+    "approved": "2026-02-25"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.615
+ },
+ {
+  "id": "T-EN-025",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 13.525
+ },
+ {
+  "id": "T-EN-026",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 21.19
+ },
+ {
+  "id": "T-EN-027",
+  "status": "comply",
+  "answer": "Brzask Software holds professional and general liability insurance (OC) with a sum insured of PLN 10,000,000. The policy is valid until 30 June 2027 and is renewed annually. It covers damage caused in connection with software development, integration, hosting and maintenance services. A copy of the policy and proof of premium payment can be supplied together with the offer.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-005",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Insurance Policy Summary 2026/27",
+    "approved": "2026-07-02"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 36.911
+ },
+ {
+  "id": "T-EN-028",
+  "status": "comply",
+  "answer": "Brzask Software reported revenue of PLN 61.4 million in 2023, PLN 68.9 million in 2024 and PLN 74.2 million in 2025. This is growth of about 12.2% in 2024 and 7.7% in 2025. Revenue comes from software delivery projects, licences of the company's own portal platform components and maintenance contracts. Figures are taken from the statutory financial statements; the statement for 2025 was approved in spring 2026.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-002",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Financial Statements FY2025, Note 3",
+    "approved": "2026-04-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 26.647
+ },
+ {
+  "id": "T-EN-029",
+  "status": "comply",
+  "answer": "Brzask Software has nine project managers. Six hold the PRINCE2 Practitioner certificate and three hold the PMP certificate from the Project Management Institute. Each project is led by one named project manager, who is the client's main contact and is responsible for schedule, budget, risks and reporting. A deputy project manager from the same pool is named for continuity during holidays and absences.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-091",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Team Profile 2026, §2",
+    "approved": "2026-09-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 19.426
+ },
+ {
+  "id": "T-EN-030",
+  "status": "comply",
+  "answer": "Each reference is tagged with a confidentiality level. Level none: the client may be named. Level anonymised only: the project may be described, for example as a Polish municipality, but the client must not be named in marketing or proposals; in a public tender it may be used as a reference where the contracting authority confirms it. Level confidential: the project must not be used in any proposal. The level is set by the contract with the client and the Bid Manager checks it before every proposal.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-104",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Reference Use Policy v2, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.445
+ },
+ {
+  "id": "T-EN-031",
+  "status": "comply",
+  "answer": "No. Brzask Software does not offer on-premise hosting of the large language model in the client's own data centre. The model is accessed through an EU-hosted endpoint; prompts and answers are not used to train it. The application layer of the solution can be deployed in a dedicated Azure subscription for the client in the Poland Central region. A requirement for on-premise model inference cannot be met and should be declared as not met.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-038",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6, §7",
+    "approved": "2026-09-10"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.905
+ },
+ {
+  "id": "T-EN-037",
+  "status": "comply",
+  "answer": "Brzask Software's usual practice is a cap on contractual liability of 100% of the net contract value. In public tenders a cap of up to 150% can be accepted with approval from Legal Counsel. In any case the cap should not exceed the sum insured under the professional liability policy, PLN 10,000,000, without separate approval. The cap does not apply to damage caused intentionally. Liability for lost profits is normally excluded.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-100",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4, §5",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.264
+ },
+ {
+  "id": "T-EN-038",
+  "status": "comply",
+  "answer": "Brzask Software's usual practice is a cap on contractual liability of 100% of the net contract value. In public tenders a cap of up to 150% can be accepted with approval from Legal Counsel. In any case the cap should not exceed the sum insured under the professional liability policy, PLN 10,000,000, without separate approval. The cap does not apply to damage caused intentionally. Liability for lost profits is normally excluded.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-100",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4, §5",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 36.244
+ },
+ {
+  "id": "T-EN-039",
+  "status": "comply",
+  "answer": "Brzask Software accepts contractual penalties (kary umowne) within these usual ranges: for delay in delivering a stage, 0.1% to 0.2% of the stage's gross value per day of delay; for delay in removing a defect beyond the SLA, 0.05% to 0.1% of the gross value of the affected stage per day; for termination for reasons attributable to Brzask Software, 10% to 15% of the contract value. Total penalties should be capped at 15% to 20% of the contract value. Uncapped penalties, penalties above 20% and penalties for delays caused by the client are not accepted.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-101",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4, §6",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 47.573
+ },
+ {
+  "id": "T-EN-040",
+  "status": "comply",
+  "answer": "Yes. When Brzask Software processes personal data on behalf of a client, it signs a data processing agreement under Article 28 GDPR. The standard template provides that data is processed only on documented instructions, that staff are bound by confidentiality, that appropriate security measures apply, that sub-processors need authorisation, that Brzask Software assists with data subject requests and breach handling, and that the client may audit. The template can be adapted to the client's own model agreement.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-025",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5, §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.068
+ },
+ {
+  "id": "T-EN-041",
+  "status": "comply",
+  "answer": "Brzask Software typically gives a warranty of 24 to 36 months from final acceptance. During the warranty, defects are removed free of charge, with response and fix times as in the SLA priorities. The warranty covers custom code, configuration and integrations delivered in the project, and includes security patches for the delivered components. Third-party products are covered by their vendors' warranty terms. In public tenders the period is adjusted to the tender's evaluation criteria.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-086",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6, §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 24.377
+ },
+ {
+  "id": "T-EN-045",
+  "status": "comply",
+  "answer": "Yes. On request Brzask Software either transfers the economic copyrights (autorskie prawa majątkowe) to the custom-developed code and documentation upon acceptance, or deposits the source code with an independent escrow agent. Escrow release conditions typically include insolvency of Brzask Software or termination of support without a successor. Reusable platform components and third-party software remain under a licence; the licence terms are described in the offer.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-088",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Licensing and IP Policy v3, §2",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 36.13
+ },
+ {
+  "id": "T-EN-046",
+  "status": "comply",
+  "answer": "Yes. When Brzask Software processes personal data on behalf of a client, it signs a data processing agreement under Article 28 GDPR. The standard template provides that data is processed only on documented instructions, that staff are bound by confidentiality, that appropriate security measures apply, that sub-processors need authorisation, that Brzask Software assists with data subject requests and breach handling, and that the client may audit. The template can be adapted to the client's own model agreement.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-025",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5, §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 25.371
+ },
+ {
+  "id": "T-EN-047",
+  "status": "comply",
+  "answer": "For the core platform, personal data is stored and processed in the EU and is not transferred outside the EEA; support access is provided from Poland. The one exception is the optional conversation-analytics module, a third-party SaaS that processes data in a US region. If a client orders it, the transfer is covered by standard contractual clauses and a transfer impact assessment, and the module is described in the data processing agreement. Clients who do not order the module have no transfers outside the EEA.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-031",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Data Transfer Register 2026, §2",
+    "approved": "2026-08-19"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 25.436
+ },
+ {
+  "id": "T-EN-048",
+  "status": "comply",
+  "answer": "Brzask Software maintains a documented incident response plan, tested through a tabletop exercise each year. Incidents are classified by severity and handled by the security team with the owner of the affected service. A client is notified without undue delay and no later than 24 hours after an incident affecting its data or service is confirmed. Personal data breaches are reported to the controller within the same 24 hours so it can meet its own 72-hour duty. A post-incident report follows within five business days.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-019",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4, §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 23.737
+ },
+ {
+  "id": "T-EN-049",
+  "status": "comply",
+  "answer": "At the end of the contract Brzask Software provides a 30-day exit period during which the client can export all its data in open formats (JSON, CSV and original documents). After the exit period, production data is deleted and the client receives a written deletion confirmation. Copies remaining in backups are overwritten automatically within a further 35 days. Where the law requires longer retention, the client's instruction on this prevails.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-028",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Data Retention and Deletion Standard v3, §4",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 34.871
+ },
+ {
+  "id": "T-EN-050",
+  "status": "comply",
+  "answer": "Brzask Software contracts with Polish public and private clients under Polish law, with Polish courts having jurisdiction; for public contracts the model contract of the contracting authority is usually accepted subject to comments on liability, penalties, intellectual property and data protection. Contracts with foreign clients can be governed by Polish law, and the company prefers the courts competent for its registered office in Wrocław. Contract language is Polish or English.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-103",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Contract Negotiation Playbook v4, §2",
+    "approved": "2026-09-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.654
+ },
+ {
+  "id": "T-EN-051",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.24
+ },
+ {
+  "id": "T-EN-052",
+  "status": "comply",
+  "answer": "No. Brzask Software does not offer on-premise hosting of the large language model in the client's own data centre. The model is accessed through an EU-hosted endpoint; prompts and answers are not used to train it. The application layer of the solution can be deployed in a dedicated Azure subscription for the client in the Poland Central region. A requirement for on-premise model inference cannot be met and should be declared as not met.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-038",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6, §7",
+    "approved": "2026-09-10"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.257
+ },
+ {
+  "id": "T-EN-053",
+  "status": "comply",
+  "answer": "Yes. Every answer includes citations: document title, section and a link to the passage used. If no sufficiently relevant source is found, the assistant says that it cannot answer instead of guessing. A groundedness check compares each answer with the retrieved passages before it is shown, and answers that are not supported are replaced with a refusal. Citations are stored in the conversation log for audit.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-041",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §3",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 26.434
+ },
+ {
+  "id": "T-EN-054",
+  "status": "comply",
+  "answer": "Yes. Every answer includes citations: document title, section and a link to the passage used. If no sufficiently relevant source is found, the assistant says that it cannot answer instead of guessing. A groundedness check compares each answer with the retrieved passages before it is shown, and answers that are not supported are replaced with a refusal. Citations are stored in the conversation log for audit.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-041",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §3",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 37.649
+ },
+ {
+  "id": "T-EN-055",
+  "status": "comply",
+  "answer": "Yes. The chat window opens with a notice that the user is talking to an AI assistant and that answers may contain errors, and every answer is labelled as generated by AI. Voice-to-text transcripts are labelled in the same way. The notice text is configurable and meets the transparency obligations for AI systems that interact with people under EU rules. A link to the privacy information is shown next to the notice.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-046",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §8",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 30.47
+ },
+ {
+  "id": "T-EN-056",
+  "status": "comply",
+  "answer": "Yes. The assistant offers a hand-over when the user asks for a person, when its confidence is low, after two unsuccessful attempts to answer, and for topics the client has marked as sensitive. The full conversation transcript is passed to the client's case system or helpdesk queue so the user does not have to repeat the question. Live hand-over works during the client's configured working hours; outside them the assistant creates a ticket and tells the user when to expect a reply.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-042",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3, §6",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 53.752
+ },
+ {
+  "id": "T-EN-057",
+  "status": "comply",
+  "answer": "User input and model output pass through content filters for hate, violence, self-harm and personal data patterns. A prompt-injection detector screens user messages, and retrieved documents are treated as untrusted data that cannot change the assistant's instructions. The assistant has no tools that change data in client systems. Before release and after every major change the AI team runs a red-team test set of adversarial prompts, and results are documented.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-044",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Safety Controls v2, §2",
+    "approved": "2026-08-05"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 45.023
+ },
+ {
+  "id": "T-EN-058",
+  "status": "comply",
+  "answer": "The platform exposes REST APIs with JSON payloads, documented in OpenAPI 3 and available in an interactive developer portal. Authentication uses OAuth 2.0 (client credentials and authorisation code flows) with scoped tokens. APIs are versioned and keep backward compatibility for at least 12 months after a new version is released. Webhooks notify external systems about events such as a new case or a status change. Rate limiting and audit logging apply to every call.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-051",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4, §1",
+    "approved": "2026-02-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 32.494
+ },
+ {
+  "id": "T-EN-059",
+  "status": "comply",
+  "answer": "The platform exposes REST APIs with JSON payloads, documented in OpenAPI 3 and available in an interactive developer portal. Authentication uses OAuth 2.0 (client credentials and authorisation code flows) with scoped tokens. APIs are versioned and keep backward compatibility for at least 12 months after a new version is released. Webhooks notify external systems about events such as a new case or a status change. Rate limiting and audit logging apply to every call.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-051",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4, §1",
+    "approved": "2026-02-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 35.144
+ },
+ {
+  "id": "T-EN-060",
+  "status": "comply",
+  "answer": "Yes. Staff and administrator accounts can sign in through Microsoft Entra ID, any SAML 2.0 identity provider or any OpenID Connect provider. Roles in the application are mapped from groups in the identity provider, and multi-factor authentication enforced there is honoured by the platform. Just-in-time user provisioning is supported, and accounts are deactivated automatically when the identity provider removes them. The same mechanisms have been configured in projects for both public and private clients.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-052",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4, §2",
+    "approved": "2026-02-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 21.696
+ },
+ {
+  "id": "T-EN-061",
+  "status": "comply",
+  "answer": "Incidents are classified by priority. For critical incidents (service unavailable or a main function blocked) the response time is 1 hour and the fix or workaround time is 8 hours. For high-priority incidents the response time is 4 hours. For medium incidents the response is by the next business day, and for low-priority requests within two business days. Critical incidents are handled around the clock; other priorities during helpdesk hours.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-076",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard SLA Schedule v3 (2025), §3",
+    "approved": "2026-01-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.08
+ },
+ {
+  "id": "T-EN-062",
+  "status": "comply",
+  "answer": "Incidents are classified by priority. For critical incidents (service unavailable or a main function blocked) the response time is 1 hour and the fix or workaround time is 8 hours. For high-priority incidents the response time is 4 hours. For medium incidents the response is by the next business day, and for low-priority requests within two business days. Critical incidents are handled around the clock; other priorities during helpdesk hours.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-076",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard SLA Schedule v3 (2025), §3",
+    "approved": "2026-01-22"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.099
+ },
+ {
+  "id": "T-EN-063",
+  "status": "comply",
+  "answer": "Under Information Security Policy v2025, multi-factor authentication is mandatory for all users of systems operated by Brzask Software, not only for administrators. This covers staff, administrator accounts and, by default, end-user accounts in client portals; clients can adjust the setting per user group. Accepted factors are TOTP apps, FIDO2 keys and push approval; SMS is allowed only as a fallback. Passwords must have at least 14 characters, are checked against lists of breached passwords and are not rotated on a fixed schedule. Accounts are locked after five failed attempts.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-013",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Information Security Policy v2025, §6.1",
+    "approved": "2026-01-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 35.899
+ },
+ {
+  "id": "T-EN-064",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 31.447
+ },
+ {
+  "id": "T-EN-065",
+  "status": "comply",
+  "answer": "Brzask Software does not hold ISO 22301, ISO/IEC 20000-1, ISO 14001 or a SOC 2 report, and its staff do not hold national security clearances (poświadczenie bezpieczeństwa). The only management-system certificate currently valid is ISO/IEC 27001:2022 (see the ISMS Certification Pack). Requirements that demand any of the certificates listed here must be declared as not met.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-115",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Certification register 2026, §3",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 22.148
+ },
+ {
+  "id": "T-EN-066",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 29.787
+ },
+ {
+  "id": "T-EN-067",
+  "status": "comply",
+  "answer": "A standard portal deployment is sized for 2,000 to 5,000 concurrent users. In the largest load test so far, in 2025 on a staging environment mirroring production, the platform sustained 10,000 concurrent sessions with the 95th percentile of page response times below 1.5 seconds and an error rate below 0.1%. For higher expected load, the autoscaling limits and database tier are raised after a separate sizing exercise.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-072",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Performance Test Report 2025, §4",
+    "approved": "2026-05-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 23.38
+ },
+ {
+  "id": "T-EN-068",
+  "status": "comply",
+  "answer": "No. Brzask Software does not offer on-premise hosting of the large language model in the client's own data centre. The model is accessed through an EU-hosted endpoint; prompts and answers are not used to train it. The application layer of the solution can be deployed in a dedicated Azure subscription for the client in the Poland Central region. A requirement for on-premise model inference cannot be met and should be declared as not met.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-038",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6, §7",
+    "approved": "2026-09-10"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 36.468
+ },
+ {
+  "id": "T-EN-069",
+  "status": "comply",
+  "answer": "Brzask Software designs and builds portals to WCAG 2.1 level AA, which is the baseline for Polish public-sector websites and for EN 301 549, and additionally tests against the new WCAG 2.2 AA criteria such as focus not obscured and minimum target size. Testing combines automated scanning in the build pipeline with manual expert review of every page template, form and key user journey, and a repeat test before acceptance.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-066",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3, §1",
+    "approved": "2026-04-21"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.331
+ },
+ {
+  "id": "T-EN-070",
+  "status": "comply",
+  "answer": "The client's content owners attend a four-hour workshop on preparing documents for the assistant, writing clear source texts, reading the quality dashboard, reviewing unanswered questions and approving answer changes. It is followed by two review sessions in the first year, each about two hours, in which the AI team analyses the assistant's results with the client. Materials are provided in Polish and English.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-099",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026, §5",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 42.041
+ },
+ {
+  "id": "T-EN-071",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.155
+ }
+]

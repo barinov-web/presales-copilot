@@ -1,0 +1,374 @@
+{
+ "lines": [
+  {
+   "component": "portal_platform",
+   "name": "E-service portal platform (CMS, accounts, case tracking, notifications)",
+   "unit": "platform",
+   "quantity": 1.0,
+   "basis": "Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego",
+   "rids": [
+    "C-PL-029",
+    "C-PL-027"
+   ],
+   "status": "priced",
+   "rows": [
+    62,
+    67,
+    78,
+    83
+   ],
+   "unit_prices": [
+    540280.0,
+    448136.0,
+    436900.0,
+    544100.0
+   ],
+   "price": 494200.0,
+   "floor": 349100.0,
+   "note": ""
+  },
+  {
+   "component": "ai_assistant",
+   "name": "AI assistant (retrieval from the client's documents, hand-over to a person, admin panel)",
+   "unit": "assistant",
+   "quantity": 1.0,
+   "basis": "Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego",
+   "rids": [
+    "C-PL-029",
+    "C-PL-030",
+    "C-PL-031"
+   ],
+   "status": "priced",
+   "rows": [
+    71,
+    75,
+    82,
+    89
+   ],
+   "unit_prices": [
+    351104.0,
+    377300.0,
+    333900.0,
+    313300.0
+   ],
+   "price": 342500.0,
+   "floor": 224300.0,
+   "note": ""
+  },
+  {
+   "component": "ai_language",
+   "name": "Additional language for the AI assistant",
+   "unit": "languages",
+   "quantity": 1.0,
+   "basis": "Asystent rozumie pytania i odpowiada w języku polskim oraz w jednym (1) dodatkowym języku, którym jest język ukraiński",
+   "rids": [
+    "C-PL-033"
+   ],
+   "status": "priced",
+   "rows": [
+    43,
+    59,
+    74
+   ],
+   "unit_prices": [
+    47914.88,
+    44564.0,
+    33500.0
+   ],
+   "price": 44600.0,
+   "floor": 27200.0,
+   "note": ""
+  },
+  {
+   "component": "integration",
+   "name": "Integration with an external system (document management, ERP, payments, login.gov.pl)",
+   "unit": "systems",
+   "quantity": 1.0,
+   "basis": "Wykonawca zintegruje asystenta z jednym (1) systemem zewnętrznym, którym jest system dziedzinowy Zamawiającego",
+   "rids": [
+    "C-PL-040"
+   ],
+   "status": "priced",
+   "rows": [
+    46,
+    52,
+    60
+   ],
+   "unit_prices": [
+    69411.68,
+    62246.08,
+    101400.0
+   ],
+   "price": 69400.0,
+   "floor": 51200.0,
+   "note": ""
+  },
+  {
+   "component": "sso",
+   "name": "Single sign-on (Entra ID, SAML, OpenID Connect)",
+   "unit": "setup",
+   "quantity": 1.0,
+   "basis": "Panel administracyjny powinien umożliwiać logowanie pracowników Zamawiającego za pośrednictwem usługi katalogowej Microsoft Entra ID.",
+   "rids": [
+    "C-PL-041"
+   ],
+   "status": "priced",
+   "rows": [
+    51,
+    55,
+    57
+   ],
+   "unit_prices": [
+    49753.6,
+    42432.0,
+    42224.0
+   ],
+   "price": 42400.0,
+   "floor": 31800.0,
+   "note": ""
+  },
+  {
+   "component": "analytics_dashboard",
+   "name": "Reporting and analytics dashboard",
+   "unit": "dashboard",
+   "quantity": 1.0,
+   "basis": "Panel administracyjny powinien udostępniać podstawowe raporty z użycia asystenta (liczba rozmów, pytania bez odpowiedzi).",
+   "rids": [
+    "C-PL-039",
+    "C-PL-038"
+   ],
+   "status": "priced",
+   "rows": [
+    63,
+    76
+   ],
+   "unit_prices": [
+    87672.0,
+    96900.0
+   ],
+   "price": 92300.0,
+   "floor": 67600.0,
+   "note": ""
+  },
+  {
+   "component": "accessibility_audit",
+   "name": "Accessibility audit and fixes (WCAG 2.1 AA)",
+   "unit": "audit",
+   "quantity": 1.0,
+   "basis": "Wykonawca przeprowadzi jeden (1) audyt dostępności widżetu asystenta i panelu administracyjnego według WCAG 2.1 na poziomie AA, wraz z raportem i testem ponownym po wprowadzeniu poprawek.",
+   "rids": [
+    "C-PL-048",
+    "C-PL-049"
+   ],
+   "status": "priced",
+   "rows": [
+    41,
+    49,
+    88
+   ],
+   "unit_prices": [
+    32988.8,
+    32123.52,
+    31300.0
+   ],
+   "price": 32100.0,
+   "floor": 23700.0,
+   "note": ""
+  },
+  {
+   "component": "training",
+   "name": "Training (one day for up to 12 people)",
+   "unit": "training days",
+   "quantity": 3.0,
+   "basis": "Wykonawca przeprowadzi łącznie trzy (3) dni szkoleniowe, każdy dla maksymalnie 12 osób",
+   "rids": [
+    "C-PL-050"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "no won deal for this component in the last 36 months with a similar size: no price is proposed; a person decides"
+  },
+  {
+   "component": "maintenance",
+   "name": "Maintenance and support with SLA",
+   "unit": "months",
+   "quantity": 24.0,
+   "basis": "Wykonawca zapewni utrzymanie i wsparcie techniczne rozwiązania przez 24 miesiące od odbioru końcowego",
+   "rids": [
+    "C-PL-052",
+    "C-PL-001",
+    "C-PL-053",
+    "C-PL-054"
+   ],
+   "status": "priced",
+   "rows": [
+    47,
+    48,
+    68,
+    77,
+    81,
+    85
+   ],
+   "unit_prices": [
+    20299.05,
+    22157.35,
+    30313.74,
+    25458.54,
+    27643.75,
+    32300.0
+   ],
+   "price": 637200.0,
+   "floor": 422800.0,
+   "note": ""
+  },
+  {
+   "component": "hosting",
+   "name": "Hosting in the EU (Azure), monitored",
+   "unit": "months",
+   "quantity": 24.0,
+   "basis": "Wykonawca zapewni monitorowany hosting rozwiązania w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez 24 miesiące od odbioru końcowego.",
+   "rids": [
+    "C-PL-051",
+    "C-PL-001",
+    "C-PL-038"
+   ],
+   "status": "priced",
+   "rows": [
+    54,
+    56,
+    70
+   ],
+   "unit_prices": [
+    8033.76,
+    11333.03,
+    8632.0
+   ],
+   "price": 207200.0,
+   "floor": 165900.0,
+   "note": ""
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego.",
+   "rids": [
+    "C-PL-003",
+    "C-PL-004",
+    "C-PL-059",
+    "C-PL-058"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy.",
+   "rids": [
+    "C-PL-044"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją.",
+   "rids": [
+    "C-PL-025",
+    "C-PL-061",
+    "C-PL-062"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów.",
+   "rids": [
+    "C-PL-042"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).",
+   "rids": [
+    "C-PL-032"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  }
+ ],
+ "total_net": 1961900.0,
+ "floor_net": 1363600.0,
+ "vat_rate": 0.23,
+ "total_gross": 2413100.0,
+ "budget_net_pln": 495900.0,
+ "flags": [
+  {
+   "kind": "ask_human",
+   "text": "6 line(s) without a comparable deal: no price, a person decides",
+   "components": [
+    "training",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other"
+   ]
+  },
+  {
+   "kind": "budget_below_floor",
+   "text": "the buyer's stated budget is under our floor for the priced lines: rescope or no-go, a person decides"
+  }
+ ],
+ "assumptions": {
+  "price_date": "2027-01-15",
+  "indexation": "example: +4% per full year since the deal closed",
+  "fx": "4.25 PLN/EUR (example rate fixed for the demo (not a live NBP rate))",
+  "cost_rate": "168 PLN/h (example blended internal cost of one hour (salaries, overhead), all roles)",
+  "risk_reserve": 0.1,
+  "comparable": {
+   "max_age_months": 36,
+   "min_ratio": 0.5,
+   "max_ratio": 2.0
+  }
+ }
+}

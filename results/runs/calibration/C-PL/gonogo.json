@@ -1,0 +1,126 @@
+{
+ "recommendation": "NO-GO",
+ "decision": "pending: a person decides",
+ "knockouts": [
+  {
+   "ids": [
+    "C-PL-057"
+   ],
+   "text": "Mandatory requirement not met: Bidder must have staff with personnel security clearance assigned to the contract."
+  },
+  {
+   "ids": [
+    "p03-12"
+   ],
+   "text": "The buyer's budget is under our price floor: rescope or do not bid"
+  }
+ ],
+ "conditions": [
+  {
+   "ids": [
+    "C-PL-002"
+   ],
+   "text": "Answer needed from Head of Delivery: Contractor must launch the assistant in production within 5 months of contract signing."
+  },
+  {
+   "ids": [
+    "C-PL-003"
+   ],
+   "text": "Answer needed from Head of AI: A pilot with selected staff and clients of the Buyer must be run before production launch."
+  },
+  {
+   "ids": [
+    "C-PL-004"
+   ],
+   "text": "Answer needed from Head of Delivery: The pilot lasts 30 calendar days from availability in the pilot environment."
+  },
+  {
+   "ids": [
+    "C-PL-006"
+   ],
+   "text": "Only partly met, experience counted by code is short: a partner's projects may close the gap: Show at least 2 AI assistant/chatbot deployments, each min. 500,000 PLN gross, in the last 3 years."
+  },
+  {
+   "ids": [
+    "C-PL-027"
+   ],
+   "text": "Answer needed from Head of AI: Assistant must be available on the website to all users without login."
+  },
+  {
+   "ids": [
+    "C-PL-038"
+   ],
+   "text": "Only partly met, decide how to close the gap: All personal data, including analytics, must be processed only within the EEA."
+  },
+  {
+   "ids": [
+    "C-PL-044"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Provide results of penetration tests by an independent firm within the last 12 months."
+  },
+  {
+   "ids": [
+    "C-PL-045"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Bidder must hold a valid ISO 9001 certificate covering software development and maintenance."
+  },
+  {
+   "ids": [
+    "C-PL-059"
+   ],
+   "text": "Answer needed from Head of Delivery: Pilot stage lasts 45 calendar days with the assistant available to a selected user group."
+  },
+  {
+   "ids": [
+    "C-PL-062"
+   ],
+   "text": "Only partly met, decide how to close the gap: Documentation must be understandable to non-IT office staff."
+  },
+  {
+   "ids": [
+    "C-PL-050",
+    "C-PL-003",
+    "C-PL-004",
+    "C-PL-059",
+    "C-PL-058",
+    "C-PL-044",
+    "C-PL-025",
+    "C-PL-061",
+    "C-PL-062",
+    "C-PL-042",
+    "C-PL-032"
+   ],
+   "text": "6 line(s) without a comparable deal: no price, a person decides"
+  },
+  {
+   "ids": [
+    "C-PL-002"
+   ],
+   "text": "Delivery time 5 months vs a median of 19 months on our past portal projects: propose a phased plan or a later date"
+  }
+ ],
+ "questions_for_buyer": [
+  {
+   "ids": [
+    "C-PL-004",
+    "C-PL-059"
+   ],
+   "text": "The tender contradicts itself: Pilot duration differs: 30 vs 45 calendar days"
+  }
+ ],
+ "notes": [
+  {
+   "ids": [],
+   "text": "6 line(s) with obligation words are not linked to any requirement: read them"
+  }
+ ],
+ "inputs": {
+  "past_portal_project_months": [
+   18.8,
+   13.5,
+   19.9,
+   20.8,
+   9.4
+  ]
+ }
+}

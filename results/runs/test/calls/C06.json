@@ -1,0 +1,142 @@
+{
+ "call_id": "C06",
+ "model": "claude-sonnet-5-5",
+ "fields": {
+  "metrics": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No measurable target (percentages, volumes, times) was named by the buyer.",
+   "dropped_quotes": []
+  },
+  "economic_buyer": {
+   "status": "unclear",
+   "value": "CFO (role, no name), only if total contract value exceeds €1M; not Hannah",
+   "quotes": [
+    {
+     "t": "08:41",
+     "text": "The CFO signs anything above a million euro, and for a project like this one that's typically where we land in the total contract value, so it goes to her."
+    },
+    {
+     "t": "09:07",
+     "text": "Total value depends on how many markets you include."
+    }
+   ],
+   "why": "Tomas says the CFO approves, but Ingrid disputes that the deal will exceed the threshold, so the approver is not confirmed.",
+   "dropped_quotes": []
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Security, EU data residency, Salesforce integration (any weak means stop); also admin-friendly without hiring a specialist, per-market kill switch",
+   "quotes": [
+    {
+     "t": "07:10",
+     "text": "For us it comes down to three things: security, EU data residency, and integration with our Salesforce."
+    },
+    {
+     "t": "07:34",
+     "text": "it should be understandable to the admins. I don't want to hire a specialist."
+    },
+    {
+     "t": "13:01",
+     "text": "can the assistant be switched off per market?"
+    }
+   ],
+   "why": "CISO named the three key criteria; IT Manager added more.",
+   "dropped_quotes": []
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Security review sign-off by CISO's team (veto), then steering committee on the business side, then commercial approval",
+   "quotes": [
+    {
+     "t": "08:02",
+     "text": "My team signs off on the security review before anything goes to the steering committee. If I say no, it doesn't get there. Then the steering committee looks at the business side, and then the commercial approval."
+    }
+   ],
+   "why": "The sequence and bodies were described by the CISO.",
+   "dropped_quotes": []
+  },
+  "paper_process": {
+   "status": "stated",
+   "value": "NDA first (for pen test report), then DPA, pen test report and certificates; full security review about 3 weeks; sandbox access after paperwork",
+   "quotes": [
+    {
+     "t": "09:55",
+     "text": "Legal needs the DPA, and I need a copy of your latest penetration test report and your certificates. Then we run our full security review, which takes about three weeks if the answers are complete."
+    },
+    {
+     "t": "10:24",
+     "text": "The pen test report is under NDA, so we'll need a signed NDA first."
+    },
+    {
+     "t": "10:40",
+     "text": "send the NDA today and I'll have it signed this week."
+    }
+   ],
+   "why": "Required documents and review steps were listed explicitly.",
+   "dropped_quotes": []
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Team is tired of manual exports; agents won't trust an assistant that lacks Salesforce order/case context",
+   "quotes": [
+    {
+     "t": "11:03",
+     "text": "my team is tired of manual exports"
+    }
+   ],
+   "why": "Only a brief, general pain was mentioned; no urgency or cost was detailed.",
+   "dropped_quotes": []
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Tomas Reyes, IT Manager",
+   "quotes": [
+    {
+     "t": "11:03",
+     "text": "I've been the one pushing this internally since the summer. I took it to Hannah first, then the architecture group."
+    }
+   ],
+   "why": "Tomas says he actively drives the project internally.",
+   "dropped_quotes": []
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No competing vendors or in-house alternative were mentioned.",
+   "dropped_quotes": []
+  },
+  "budget": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No project budget was given; the €1M figure is only the CFO approval threshold.",
+   "dropped_quotes": []
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Pilot in March (one market, one channel); full go-live end of June (corrected from 'go-live by March')",
+   "quotes": [
+    {
+     "t": "03:40",
+     "text": "I was told we need go-live by March"
+    },
+    {
+     "t": "04:05",
+     "text": "March is the pilot; full go-live is end of June."
+    }
+   ],
+   "why": "Initial March go-live was corrected by Tomas; latest value is pilot March, full go-live end of June.",
+   "dropped_quotes": []
+  }
+ },
+ "usage": {
+  "input_tokens": 14052,
+  "output_tokens": 2030,
+  "cost_usd": 0.064515,
+  "latency_s": 14.991,
+  "api_s": 13.266
+ }
+}

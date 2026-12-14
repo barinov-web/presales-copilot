@@ -1,0 +1,142 @@
+{
+ "call_id": "C06",
+ "model": "claude-haiku-5-5",
+ "fields": {
+  "metrics": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No measurable result or target was stated in the call.",
+   "dropped_quotes": []
+  },
+  "economic_buyer": {
+   "status": "unclear",
+   "value": "CFO for commercial approval, per Tomas (signs anything above €1M). Whether this deal exceeds €1M is disputed: Ingrid says total value depends on the number of markets.",
+   "quotes": [
+    {
+     "t": "08:41",
+     "text": "The CFO signs anything above a million euro, and for a project like this one that's typically where we land in the total contract value, so it goes to her."
+    },
+    {
+     "t": "09:07",
+     "text": "Hmm, I'd be careful with that. Total value depends on how many markets you include."
+    }
+   ],
+   "why": "The CFO is named as the commercial approver, but whether this deal reaches the €1M threshold is contested.",
+   "dropped_quotes": []
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Security, EU data residency, and integration with Salesforce (any weak point stops the deal); the tool must be understandable to admins (Tomas).",
+   "quotes": [
+    {
+     "t": "07:10",
+     "text": "For us it comes down to three things: security, EU data residency, and integration with our Salesforce. If any of those is weak, we stop."
+    },
+    {
+     "t": "07:34",
+     "text": "I'll add that it should be understandable to the admins. I don't want to hire a specialist."
+    }
+   ],
+   "why": "Buyer stated the three go/no-go criteria and an admin-usability requirement.",
+   "dropped_quotes": []
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Ingrid's security team signs off first (a no stops the deal), then the steering committee reviews the business side, then commercial approval (CFO, see economic buyer).",
+   "quotes": [
+    {
+     "t": "08:02",
+     "text": "My team signs off on the security review before anything goes to the steering committee. If I say no, it doesn't get there. Then the steering committee looks at the business side, and then the commercial approval."
+    }
+   ],
+   "why": "Buyer described the approval sequence and who signs at each step; no dates for the steering committee were given.",
+   "dropped_quotes": []
+  },
+  "paper_process": {
+   "status": "stated",
+   "value": "NDA first (Ingrid to sign this week), then DPA for Legal, pen-test report and certificates, then full security review (about three weeks if answers are complete). Pack to be sent; Ingrid to review by Monday.",
+   "quotes": [
+    {
+     "t": "09:55",
+     "text": "Legal needs the DPA, and I need a copy of your latest penetration test report and your certificates. Then we run our full security review, which takes about three weeks if the answers are complete."
+    },
+    {
+     "t": "10:24",
+     "text": "The pen test report is under NDA, so we'll need a signed NDA first."
+    },
+    {
+     "t": "10:40",
+     "text": "Fine, send the NDA today and I'll have it signed this week."
+    }
+   ],
+   "why": "Buyer listed the legal, security and NDA steps needed before real customer data is used.",
+   "dropped_quotes": []
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Tomas's team is tired of manual exports; agents need the assistant to read order and case history and write case notes.",
+   "quotes": [
+    {
+     "t": "11:03",
+     "text": "I'd like it to succeed, mostly because my team is tired of manual exports."
+    },
+    {
+     "t": "05:34",
+     "text": "The assistant has to read the order and case history and write back a case note, otherwise the agents don't trust it."
+    }
+   ],
+   "why": "Stated pain is manual exports; no explicit deadline was tied to that pain beyond the pilot timing.",
+   "dropped_quotes": []
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Tomas Reyes (IT Manager, Vantrell Logistics)",
+   "quotes": [
+    {
+     "t": "11:03",
+     "text": "Yes, I've been the one pushing this internally since the summer."
+    }
+   ],
+   "why": "Tomas said he has been pushing the project internally since the summer and took it to Hannah and the architecture group.",
+   "dropped_quotes": []
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No other vendors or in-house alternatives were mentioned.",
+   "dropped_quotes": []
+  },
+  "budget": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No budget amount for this project was stated; the €1M figure is the CFO approval threshold, not a budget.",
+   "dropped_quotes": []
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Pilot in March (year not stated); full go-live by end of June. Ingrid's earlier 'go-live by March' was corrected by Tomas. NDA to be signed this week; pack review by Monday.",
+   "quotes": [
+    {
+     "t": "04:05",
+     "text": "Ingrid, actually March is the pilot; full go-live is end of June."
+    },
+    {
+     "t": "04:58",
+     "text": "So pilot in March, full rollout by the end of June, we'll plan around those."
+    }
+   ],
+   "why": "Dates were corrected during the call; the year for March is not stated.",
+   "dropped_quotes": []
+  }
+ },
+ "usage": {
+  "input_tokens": 14073,
+  "output_tokens": 4641,
+  "cost_usd": 0.005135,
+  "latency_s": 20.678,
+  "api_s": 18.598
+ }
+}

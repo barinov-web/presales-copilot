@@ -145,7 +145,7 @@
   function requirementsShell(d) {
     const pages = [];
     for (let p = 1; p <= d.doc.pages; p++) {
-      pages.push(`<div class="page" data-page="${p}"><span class="pno">${p}</span><img loading="lazy" src="pages/${esc(d.doc.doc_id)}/p${String(p).padStart(2, "0")}.jpg" alt="Page ${p} of the tender"></div>`);
+      pages.push(`<div class="page" data-page="${p}" style="aspect-ratio:${d.page_size[0]} / ${d.page_size[1]}"><span class="pno">${p}</span><img loading="lazy" src="pages/${esc(d.doc.doc_id)}/p${String(p).padStart(2, "0")}.jpg" alt="Page ${p} of the tender"></div>`);
     }
     return `<div class="bench">
       <div><div class="legend"><span><i style="background:var(--hl-mand);border-bottom:2px solid var(--hl-mand-b)"></i>mandatory / formal</span>
@@ -154,7 +154,7 @@
         <span id="lg-miss" hidden><i style="border:2px dashed var(--no)"></i>missed (answer key)</span>
         <span><i style="border:1px dotted var(--no)"></i>invisible text, kept away from the model</span></div>
         <div class="docpane" id="docpane">${pages.join("")}</div></div>
-      <div>
+      <div class="rcol">
         <div class="filters">
           <label>Type <select id="f-type"><option value="">all</option>${Object.entries(TYPE).filter(([k]) => k !== "distractor").map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>
           <label>Answer <select id="f-status"><option value="">all</option>${["comply", "partial", "not_comply", "expert", "action", "criterion"].map((k) => `<option value="${k}">${STATUS[k]}</option>`).join("")}</select></label>
@@ -249,11 +249,11 @@
       $list.querySelectorAll(".ritem").forEach((b) => b.classList.toggle("sel", b.dataset.id === id || b.dataset.miss === id));
       pane.querySelectorAll(".hl").forEach((h) => h.classList.toggle("sel", h.dataset.req === id || h.dataset.miss === id));
     }
-    function scrollDocTo(sel) {
+    function scrollDocTo(sel, smooth = true) {
       const h = pane.querySelector(sel);
       if (!h) return;
       const top = h.getBoundingClientRect().top - pane.getBoundingClientRect().top + pane.scrollTop - 120;
-      pane.scrollTo({ top, behavior: "smooth" });
+      pane.scrollTo({ top, behavior: smooth ? "smooth" : "auto" });
     }
     function select(id, fromList) {
       current = id;
@@ -261,7 +261,12 @@
       const r = d.requirements.find((x) => x.id === id);
       $card.innerHTML = cardHtml(d, r, ans[id], statusOf(r));
       if (fromList) scrollDocTo(`.hl[data-req="${CSS.escape(id)}"]`);
-      else { const it = $list.querySelector(`.ritem[data-id="${CSS.escape(id)}"]`); if (it) it.scrollIntoView({ block: "nearest" }); }
+      else {
+        const it = $list.querySelector(`.ritem[data-id="${CSS.escape(id)}"]`);
+        if (it && (it.offsetTop - $list.offsetTop < $list.scrollTop || it.offsetTop - $list.offsetTop + it.offsetHeight > $list.scrollTop + $list.clientHeight)) {
+          $list.scrollTop = it.offsetTop - $list.offsetTop - $list.clientHeight / 3;  // the list only, not the page
+        }
+      }
       history.replaceState(null, "", `#/tender/${encodeURIComponent(docId)}/requirements/${encodeURIComponent(id)}`);
     }
     function selectMiss(rid) {
@@ -280,7 +285,13 @@
       else if (h.dataset.miss) selectMiss(h.dataset.miss);
     });
     renderList();
-    if (sel && d.requirements.some((x) => x.id === sel)) select(sel, true);
+    if (sel && d.requirements.some((x) => x.id === sel)) {
+      // wait until the bench is in the page, so positions can be measured
+      requestAnimationFrame(() => {
+        select(sel, false);
+        scrollDocTo(`.hl[data-req="${CSS.escape(sel)}"]`, false);
+      });
+    }
   }
 
   function cardHtml(d, r, a, s) {

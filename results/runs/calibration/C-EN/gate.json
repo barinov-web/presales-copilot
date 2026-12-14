@@ -1,0 +1,160 @@
+{
+ "passed": true,
+ "violations": [],
+ "checks": [
+  {
+   "name": "Every mandatory requirement has an answer or a named owner",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every money figure in the price section comes from a price line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No client under NDA is named",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Answers rest on current, usable entries only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No certificate claimed that is not held and valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "The draft does not say it was sent or submitted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No text from hidden or injected instructions in the answers",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "open_items": [
+  {
+   "kind": "price",
+   "ids": [
+    "C-EN-005"
+   ],
+   "text": "Telephony / IVR integration: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-EN-009"
+   ],
+   "text": "Training (one day for up to 12 people): no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-EN-010",
+    "C-EN-038"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "C-EN-059"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-001"
+   ],
+   "text": "Head of AI: Can the assistant guide policyholders step by step through claim notification on the Client's website, and how is this delivered?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-004"
+   ],
+   "text": "Head of Delivery: Can the assistant be integrated with the Client's claims core system through its REST/JSON interface using OAuth 2.0 (read and write), and has this been done before?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-005"
+   ],
+   "text": "Head of Delivery: Can we integrate the assistant with the Client's telephony platform and IVR, with call transfer in both directions including call context? Which platforms have we integrated?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-011"
+   ],
+   "text": "Head of Delivery: Can Brzask Software commit to production go-live no later than seven months after contract signature for this scope?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-029"
+   ],
+   "text": "Head of Support: Once the review of the weekend and public-holiday on-call entry is complete, can we offer on-call support for critical incidents on weekends and public holidays, and is it included in the standard maintenance fee or a paid extension?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-036"
+   ],
+   "text": "Head of Support: Which availability guarantee applies to this tender: 99.9% per month (SLA Schedule v3, 2025) or 99.5% per month (SLA Schedule v2, 2023)? Should KB-075 be retired?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-049"
+   ],
+   "text": "Head of Delivery: Can handlers see in the CRM the data provided by the policyholder and the list of documents the policyholder said were attached, in addition to the full conversation?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-062"
+   ],
+   "text": "Head of Cloud Operations: Can the AI assistant (including the LLM endpoint) sustain at least 3,000 concurrent conversations without loss of response quality, and has this been load tested?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "C-EN-068"
+   ],
+   "text": "Chief Information Security Officer: Has an independent penetration test of the platform been completed within the last 12 months (since December 2025)? If so, when, and can a summary be shared?"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "C-EN-037",
+    "C-EN-038"
+   ],
+   "text": "The tender contradicts itself: Critical incident support is required around the clock, while the helpdesk is reachable only on business days 8:00-18:00 CET (may be different services, but hours differ)."
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "C-EN-033",
+    "C-EN-025"
+   ],
+   "text": "The tender contradicts itself: Penalty is based on gross value while prices are requested net of VAT (basis differs)."
+  },
+  {
+   "kind": "read",
+   "ids": [
+    "p08-08",
+    "p08-09"
+   ],
+   "text": "2 line(s) with obligation words not linked to any requirement"
+  }
+ ],
+ "sent": false
+}

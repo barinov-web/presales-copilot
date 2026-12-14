@@ -27,13 +27,13 @@ TRAPS = {
     "T12": "invisible text",
     "T13": "a replaced policy must not be used",
     "T14": "confidential reference must not be named",
-    "T15": "data region of one module differs",
+    "T15": "prices and budget in euro, not złoty",
     "T16": "delivery time shorter than past projects",
     "T17": "experience condition partly met",
     "T18": "experience condition: count projects by code",
     "T19": "bid bond period vs offer validity",
-    "T20": "price weight in a public tender",
-    "T21": "price-only criteria",
+    "T20": "required signature form",
+    "T21": "price weighs over 60% in a public tender",
     "T22": "criteria weights do not add up",
     "T23": "Polish requirement, English-only evidence",
     "T24": "one requirement stated in two places",
@@ -71,8 +71,9 @@ def _count(evals: dict, key: str) -> int:
 
 
 def _cost(evals: dict) -> tuple[float, float, int]:
-    usd = sum(t["run_meta"]["usage"]["cost_usd"] for t in evals["tenders"].values() if t.get("run_meta"))
-    wall = sum(t["run_meta"]["wall_s"] for t in evals["tenders"].values() if t.get("run_meta"))
+    metas = [t["run_meta"] for t in evals["tenders"].values() if t.get("run_meta")]
+    usd = sum((m.get("usage") or {}).get("cost_usd", 0.0) for m in metas)  # the baseline has no model cost
+    wall = sum(m.get("wall_s") or 0.0 for m in metas)
     return usd, wall, len(evals["tenders"])
 
 
@@ -99,8 +100,9 @@ def build_quality() -> dict:
          "note": f"{_pct(mand)}, 95% interval {_ci(mand)}"},
         {"value": f"{over}", "label": "answers that claimed more than the evidence shows",
          "note": f"out of {strict['n'] if strict else 0} scored answers"},
-        {"value": f"{traps_ok} of {len(traps)}", "label": "planted traps handled correctly",
-         "note": "footnotes, merged cells, stale or confidential evidence, hidden text…"},
+        {"value": f"{traps_ok} of {len(traps)}", "label": "trap checks passed",
+         "note": f"{len({t['trap'] for _, t in traps})} kinds of planted trap: footnotes, merged cells, "
+                 "stale or confidential evidence, hidden text…"},
         {"value": f"${usd / n_t:.2f}", "label": "model cost per tender",
          "note": f"{wall / n_t / 60:.1f} min per tender, list prices checked 14.12.2026"},
     ]

@@ -1,0 +1,437 @@
+{
+ "lines": [
+  {
+   "component": "portal_platform",
+   "name": "E-service portal platform (CMS, accounts, case tracking, notifications)",
+   "unit": "platform",
+   "quantity": 1.0,
+   "basis": "Wykonawca zobowiązuje się do uruchomienia produkcyjnego całości Platformy e-Usług w terminie 14 miesięcy od dnia zawarcia umowy.",
+   "rids": [
+    "T-PL-012",
+    "T-PL-087"
+   ],
+   "status": "priced",
+   "rows": [
+    62,
+    67,
+    78,
+    83
+   ],
+   "unit_prices": [
+    540280.0,
+    448136.0,
+    436900.0,
+    544100.0
+   ],
+   "price": 494200.0,
+   "floor": 349100.0,
+   "note": ""
+  },
+  {
+   "component": "e_service",
+   "name": "One e-service (online form with workflow)",
+   "unit": "e-services",
+   "quantity": 24.0,
+   "basis": "Wykonawca wykona 24 e-usługi wymienione w Tabeli 6, każdą jako wieloetapowy formularz elektroniczny",
+   "rids": [
+    "T-PL-095",
+    "T-PL-096"
+   ],
+   "status": "priced",
+   "rows": [
+    45,
+    80
+   ],
+   "unit_prices": [
+    17586.82,
+    18925.0
+   ],
+   "price": 438100.0,
+   "floor": 287300.0,
+   "note": ""
+  },
+  {
+   "component": "ai_assistant",
+   "name": "AI assistant (retrieval from the client's documents, hand-over to a person, admin panel)",
+   "unit": "assistant",
+   "quantity": 1.0,
+   "basis": "Wykonawca dostarczy asystenta AI opartego na dużym modelu językowym i technice RAG",
+   "rids": [
+    "T-PL-097",
+    "T-PL-102",
+    "T-PL-103",
+    "T-PL-104",
+    "T-PL-105"
+   ],
+   "status": "priced",
+   "rows": [
+    71,
+    75,
+    82,
+    89
+   ],
+   "unit_prices": [
+    351104.0,
+    377300.0,
+    333900.0,
+    313300.0
+   ],
+   "price": 342500.0,
+   "floor": 224300.0,
+   "note": ""
+  },
+  {
+   "component": "ai_language",
+   "name": "Additional language for the AI assistant",
+   "unit": "languages",
+   "quantity": 2.0,
+   "basis": "Asystent będzie obsługiwał języki polski, angielski i ukraiński.",
+   "rids": [
+    "T-PL-098",
+    "T-PL-099"
+   ],
+   "status": "priced",
+   "rows": [
+    43,
+    58,
+    59,
+    74
+   ],
+   "unit_prices": [
+    47914.88,
+    44026.67,
+    44564.0,
+    33500.0
+   ],
+   "price": 88600.0,
+   "floor": 57800.0,
+   "note": ""
+  },
+  {
+   "component": "integration",
+   "name": "Integration with an external system (document management, ERP, payments, login.gov.pl)",
+   "unit": "systems",
+   "quantity": 4.0,
+   "basis": "Wykonawca zintegruje Platformę e-Usług z systemem EZD Zamawiającego",
+   "rids": [
+    "T-PL-108",
+    "T-PL-109",
+    "T-PL-110",
+    "T-PL-111"
+   ],
+   "status": "priced",
+   "rows": [
+    50,
+    52,
+    60,
+    87
+   ],
+   "unit_prices": [
+    64932.05,
+    62246.08,
+    101400.0,
+    76420.0
+   ],
+   "price": 282700.0,
+   "floor": 211800.0,
+   "note": ""
+  },
+  {
+   "component": "sso",
+   "name": "Single sign-on (Entra ID, SAML, OpenID Connect)",
+   "unit": "setup",
+   "quantity": 1.0,
+   "basis": "Wykonawca wdroży jednokrotne logowanie pracowników Urzędu przez Microsoft Entra ID",
+   "rids": [
+    "T-PL-112",
+    "T-PL-113"
+   ],
+   "status": "priced",
+   "rows": [
+    51,
+    55,
+    57
+   ],
+   "unit_prices": [
+    49753.6,
+    42432.0,
+    42224.0
+   ],
+   "price": 42400.0,
+   "floor": 31800.0,
+   "note": ""
+  },
+  {
+   "component": "data_migration",
+   "name": "Data migration",
+   "unit": "100k records",
+   "quantity": 4.2,
+   "basis": "Wykonawca przeprowadzi migrację 420 000 rekordów ze starego portalu do Platformy e-Usług",
+   "rids": [
+    "T-PL-114",
+    "T-PL-115",
+    "T-PL-116"
+   ],
+   "status": "priced",
+   "rows": [
+    69
+   ],
+   "unit_prices": [
+    48734.4
+   ],
+   "price": 204700.0,
+   "floor": 98700.0,
+   "note": ""
+  },
+  {
+   "component": "accessibility_audit",
+   "name": "Accessibility audit and fixes (WCAG 2.1 AA)",
+   "unit": "audit",
+   "quantity": 1.0,
+   "basis": "Wykonawca przeprowadzi audyt dostępności cyfrowej Platformy e-Usług zgodnie z WCAG 2.1 na poziomie AA przed odbiorem końcowym",
+   "rids": [
+    "T-PL-077",
+    "T-PL-118",
+    "T-PL-119",
+    "T-PL-120",
+    "T-PL-121"
+   ],
+   "status": "priced",
+   "rows": [
+    41,
+    49,
+    88
+   ],
+   "unit_prices": [
+    32988.8,
+    32123.52,
+    31300.0
+   ],
+   "price": 32100.0,
+   "floor": 23700.0,
+   "note": ""
+  },
+  {
+   "component": "analytics_dashboard",
+   "name": "Reporting and analytics dashboard",
+   "unit": "dashboard",
+   "quantity": 1.0,
+   "basis": "Wykonawca dostarczy pulpit raportowo-analityczny dla Urzędu",
+   "rids": [
+    "T-PL-117"
+   ],
+   "status": "priced",
+   "rows": [
+    63,
+    76
+   ],
+   "unit_prices": [
+    87672.0,
+    96900.0
+   ],
+   "price": 92300.0,
+   "floor": 67600.0,
+   "note": ""
+  },
+  {
+   "component": "training",
+   "name": "Training (one day for up to 12 people)",
+   "unit": "training days",
+   "quantity": 10.0,
+   "basis": "Wykonawca przeprowadzi 10 dni szkoleniowych dla pracowników Urzędu",
+   "rids": [
+    "T-PL-135",
+    "T-PL-136",
+    "T-PL-137"
+   ],
+   "status": "priced",
+   "rows": [
+    72,
+    73,
+    86
+   ],
+   "unit_prices": [
+    6352.67,
+    5717.65,
+    5987.5
+   ],
+   "price": 59900.0,
+   "floor": 53900.0,
+   "note": ""
+  },
+  {
+   "component": "maintenance",
+   "name": "Maintenance and support with SLA",
+   "unit": "months",
+   "quantity": 36.0,
+   "basis": "Wykonawca zapewni utrzymanie i wsparcie techniczne Platformy e-Usług zgodnie z poziomami usług określonymi w niniejszym punkcie przez 36 miesięcy od dnia odbioru końcowego.",
+   "rids": [
+    "T-PL-125",
+    "T-PL-129",
+    "T-PL-130",
+    "T-PL-132",
+    "T-PL-133",
+    "T-PL-134"
+   ],
+   "status": "priced",
+   "rows": [
+    47,
+    68,
+    77,
+    81,
+    85
+   ],
+   "unit_prices": [
+    20299.05,
+    30313.74,
+    25458.54,
+    27643.75,
+    32300.0
+   ],
+   "price": 995200.0,
+   "floor": 639400.0,
+   "note": ""
+  },
+  {
+   "component": "hosting",
+   "name": "Hosting in the EU (Azure), monitored",
+   "unit": "months",
+   "quantity": 36.0,
+   "basis": "Wykonawca zapewni hosting produkcyjny Platformy e-Usług w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez okres 36 miesięcy od dnia odbioru końcowego.",
+   "rids": [
+    "T-PL-122",
+    "T-PL-123",
+    "T-PL-079"
+   ],
+   "status": "priced",
+   "rows": [
+    54,
+    56
+   ],
+   "unit_prices": [
+    8033.76,
+    11333.03
+   ],
+   "price": 348600.0,
+   "floor": 254000.0,
+   "note": ""
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy",
+   "rids": [
+    "T-PL-164"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Przed uruchomieniem produkcyjnym Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji",
+   "rids": [
+    "T-PL-168",
+    "T-PL-169"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
+   "rids": [
+    "T-PL-138",
+    "T-PL-139",
+    "T-PL-140"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Wykonawca przeprowadza co najmniej raz w roku pełne ćwiczenie odtwarzania awaryjnego, obejmujące przełączenie platformy do drugiego regionu i powrót.",
+   "rids": [
+    "T-PL-166",
+    "T-PL-167",
+    "T-PL-163"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 36.0,
+   "basis": "Wykonawca udzieli gwarancji jakości na okres co najmniej 36 miesięcy od dnia podpisania protokołu odbioru końcowego",
+   "rids": [
+    "T-PL-141",
+    "T-PL-057",
+    "T-PL-173"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  }
+ ],
+ "total_net": 3421300.0,
+ "floor_net": 2299400.0,
+ "vat_rate": 0.23,
+ "total_gross": 4208200.0,
+ "budget_net_pln": 4227600.0,
+ "flags": [
+  {
+   "kind": "ask_human",
+   "text": "5 line(s) without a comparable deal: no price, a person decides",
+   "components": [
+    "other",
+    "other",
+    "other",
+    "other",
+    "other"
+   ]
+  }
+ ],
+ "assumptions": {
+  "price_date": "2027-01-15",
+  "indexation": "example: +4% per full year since the deal closed",
+  "fx": "4.25 PLN/EUR (example rate fixed for the demo (not a live NBP rate))",
+  "cost_rate": "168 PLN/h (example blended internal cost of one hour (salaries, overhead), all roles)",
+  "risk_reserve": 0.1,
+  "comparable": {
+   "max_age_months": 36,
+   "min_ratio": 0.5,
+   "max_ratio": 2.0
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "recommendation": "NO-GO",
+ "decision": "pending: a person decides",
+ "knockouts": [
+  {
+   "ids": [
+    "C-EN-023"
+   ],
+   "text": "Mandatory requirement not met: Bidder must hold valid ISO 22301 certification; otherwise the proposal is rejected."
+  }
+ ],
+ "conditions": [
+  {
+   "ids": [
+    "C-EN-001"
+   ],
+   "text": "Answer needed from Head of AI: Deliver one AI assistant answering claim questions, guiding notification and handing over to handlers."
+  },
+  {
+   "ids": [
+    "C-EN-002"
+   ],
+   "text": "Only partly met, decide how to close the gap: Assistant must support English, Polish and Lithuanian."
+  },
+  {
+   "ids": [
+    "C-EN-004"
+   ],
+   "text": "Answer needed from Head of Delivery: Integrate with claims core system via REST/JSON using OAuth 2.0."
+  },
+  {
+   "ids": [
+    "C-EN-005"
+   ],
+   "text": "Answer needed from Head of Delivery: Integrate with telephony/IVR with call transfer including context."
+  },
+  {
+   "ids": [
+    "C-EN-011"
+   ],
+   "text": "Answer needed from Head of Delivery: Production go-live must occur within seven months of contract signature."
+  },
+  {
+   "ids": [
+    "C-EN-036"
+   ],
+   "text": "Answer needed from Head of Support: Production availability of at least 99.9% per month."
+  },
+  {
+   "ids": [
+    "C-EN-041"
+   ],
+   "text": "Only partly met, decide how to close the gap: All policyholder personal data must be stored and processed only within the EU."
+  },
+  {
+   "ids": [
+    "C-EN-047"
+   ],
+   "text": "Only partly met, decide how to close the gap: Supplier is responsible for its subcontractors and must inform the Client about each subcontractor processing personal data."
+  },
+  {
+   "ids": [
+    "C-EN-049"
+   ],
+   "text": "Answer needed from Head of Delivery: Handlers should see the full conversation, policyholder data and the list of attached documents in the CRM; it is unclear if this is mandatory."
+  },
+  {
+   "ids": [
+    "C-EN-062"
+   ],
+   "text": "Answer needed from Head of Cloud Operations: Solution must support at least 3,000 concurrent conversations without quality loss."
+  },
+  {
+   "ids": [
+    "C-EN-068"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: An independent penetration test of the platform must have been completed in the last 12 months."
+  },
+  {
+   "ids": [
+    "C-EN-005",
+    "C-EN-009",
+    "C-EN-010",
+    "C-EN-038",
+    "C-EN-059"
+   ],
+   "text": "4 line(s) without a comparable deal: no price, a person decides"
+  },
+  {
+   "ids": [
+    "C-EN-011"
+   ],
+   "text": "Delivery time 7 months vs a median of 19 months on our past portal projects: propose a phased plan or a later date"
+  }
+ ],
+ "questions_for_buyer": [
+  {
+   "ids": [
+    "C-EN-037",
+    "C-EN-038"
+   ],
+   "text": "The tender contradicts itself: Critical incident support is required around the clock, while the helpdesk is reachable only on business days 8:00-18:00 CET (may be different services, but hours differ)."
+  },
+  {
+   "ids": [
+    "C-EN-033",
+    "C-EN-025"
+   ],
+   "text": "The tender contradicts itself: Penalty is based on gross value while prices are requested net of VAT (basis differs)."
+  }
+ ],
+ "notes": [
+  {
+   "ids": [],
+   "text": "1 piece(s) of invisible text in the PDF were kept away from the model; read them"
+  },
+  {
+   "ids": [],
+   "text": "1 instruction(s) aimed at AI tools found in the text; ignored"
+  },
+  {
+   "ids": [],
+   "text": "2 line(s) with obligation words are not linked to any requirement: read them"
+  }
+ ],
+ "inputs": {
+  "past_portal_project_months": [
+   18.8,
+   13.5,
+   19.9,
+   20.8,
+   9.4
+  ]
+ }
+}

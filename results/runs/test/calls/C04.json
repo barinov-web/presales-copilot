@@ -1,0 +1,167 @@
+{
+ "call_id": "C04",
+ "model": "claude-sonnet-5-5",
+ "fields": {
+  "metrics": {
+   "status": "stated",
+   "value": "Co najmniej 60% powtarzalnych spraw załatwianych online; średni czas oczekiwania w kolejce poniżej 10 minut (dziś ponad 30).",
+   "quotes": [
+    {
+     "t": "05:08",
+     "text": "co najmniej sześćdziesiąt procent tych powtarzalnych spraw ma być załatwiane online, bez wizyty w urzędzie"
+    },
+    {
+     "t": "05:08",
+     "text": "średni czas oczekiwania w kolejce poniżej dziesięciu minut. Dziś jest ponad trzydzieści."
+    }
+   ],
+   "why": "Two measurable targets were named by the IT director and confirmed by the head of the residents' office.",
+   "dropped_quotes": []
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Kierownictwo miasta (city management); no names given",
+   "quotes": [
+    {
+     "t": "07:59",
+     "text": "ostatecznie decyzję podejmie kierownictwo miasta"
+    },
+    {
+     "t": "07:59",
+     "text": "Nie chcę wchodzić w nazwiska"
+    }
+   ],
+   "why": "Only the body is named; the buyer declined to give names, and no person is stated.",
+   "dropped_quotes": []
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Integracja z systemem EZD, zgodność z WCAG, logowanie przez profil zaufany, łatwość obsługi; cena nie jedynym kryterium.",
+   "quotes": [
+    {
+     "t": "11:20",
+     "text": "Dla mnie najważniejsza jest integracja z naszym systemem EZD"
+    },
+    {
+     "t": "11:20",
+     "text": "zgodność z WCAG"
+    },
+    {
+     "t": "12:09",
+     "text": "łatwość obsługi"
+    }
+   ],
+   "why": "Criteria were listed explicitly by the IT director and the head of the residents' office.",
+   "dropped_quotes": []
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Komisja budżetowa (wcześniej) → zespół projektowy przygotowuje OPZ → komisja przetargowa ocenia oferty → kierownictwo miasta zatwierdza wybór.",
+   "quotes": [
+    {
+     "t": "08:45",
+     "text": "Zespół projektowy przygotuje opis przedmiotu zamówienia, komisja przetargowa oceni oferty, a dopiero potem kierownictwo miasta zatwierdzi wybór."
+    },
+    {
+     "t": "08:45",
+     "text": "Wcześniej projekt musi przejść przez komisję budżetową"
+    }
+   ],
+   "why": "The steps and bodies were described in order.",
+   "dropped_quotes": []
+  },
+  "paper_process": {
+   "status": "stated",
+   "value": "Przetarg nieograniczony powyżej progów unijnych (ogłoszenie w dzienniku unijnym), JEDZ, umowa podpisana podpisem kwalifikowanym, umowa powierzenia danych, klauzule o dostępności; możliwe odwołania do KIO.",
+   "quotes": [
+    {
+     "t": "09:27",
+     "text": "Przetarg nieograniczony, powyżej progów unijnych, więc z ogłoszeniem w dzienniku unijnym."
+    },
+    {
+     "t": "09:27",
+     "text": "Wykonawcy złożą JEDZ"
+    },
+    {
+     "t": "09:27",
+     "text": "Do tego umowa powierzenia danych"
+    }
+   ],
+   "why": "The procurement procedure and contract steps were described by the procurement head.",
+   "dropped_quotes": []
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Długie kolejki w urzędzie (do 60 osób naraz we wtorki i czwartki, oczekiwanie ponad 30 min); 40% telefonów dotyczy tych samych 20 spraw; brak obsługi po godzinach.",
+   "quotes": [
+    {
+     "t": "02:45",
+     "text": "Mieszkańcy stoją w kolejce, to jest podstawowy problem."
+    },
+    {
+     "t": "02:45",
+     "text": "40% telefonów dotyczy tych samych dwudziestu spraw"
+    },
+    {
+     "t": "15:33",
+     "text": "W tych godzinach nie mają dziś nikogo."
+    }
+   ],
+   "why": "The problem was described concretely with figures.",
+   "dropped_quotes": []
+  },
+  "champion": {
+   "status": "stated",
+   "value": "Marek Dudek, Dyrektor Wydziału Informatyki",
+   "quotes": [
+    {
+     "t": "06:38",
+     "text": "Ja od dwóch lat chodzę z tym pomysłem po urzędzie i nie odpuszczę."
+    },
+    {
+     "t": "07:27",
+     "text": "pan dyrektor jest tu motorem"
+    }
+   ],
+   "why": "He actively pushes the project for two years and the procurement head confirmed it.",
+   "dropped_quotes": []
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No competing vendors or alternatives (including in-house) were mentioned; it is only an open tender.",
+   "dropped_quotes": []
+  },
+  "budget": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "The buyer explicitly declined to give any amount before the tender is announced.",
+   "dropped_quotes": []
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Ogłoszenie przetargu w styczniu 2027; uruchomienie przed IV kwartałem 2027; pisemne uwagi do projektu OPZ do końca listopada 2026.",
+   "quotes": [
+    {
+     "t": "13:14",
+     "text": "przetarg ogłosimy w styczniu 2027, a uruchomienie przed czwartym kwartałem 2027"
+    },
+    {
+     "t": "17:25",
+     "text": "Tylko przypomnienie o terminie, to koniec listopada."
+    }
+   ],
+   "why": "Tender, launch and consultation deadline dates were stated.",
+   "dropped_quotes": []
+  }
+ },
+ "usage": {
+  "input_tokens": 16292,
+  "output_tokens": 2432,
+  "cost_usd": 0.077495,
+  "latency_s": 15.813,
+  "api_s": 14.122
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "recommendation": "NO-GO",
+ "decision": "pending: a person decides",
+ "knockouts": [
+  {
+   "ids": [
+    "T-PL-101"
+   ],
+   "text": "Mandatory requirement not met: Live handover to an employee must be possible 24/7, also outside Office working hours."
+  },
+  {
+   "ids": [
+    "T-PL-123"
+   ],
+   "text": "Mandatory requirement not met: Backups must be stored only in data centres in Poland."
+  }
+ ],
+ "conditions": [
+  {
+   "ids": [
+    "T-PL-009"
+   ],
+   "text": "Answer needed from Legal Counsel: Subcontract agreements for services must be notified to the Buyer, who may object."
+  },
+  {
+   "ids": [
+    "T-PL-012"
+   ],
+   "text": "Answer needed from Head of Delivery: Full production launch of the platform within 14 months of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-013"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage I results (pre-implementation analysis and design) must be delivered within 30 days of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-033"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Provide a current ISO 9001:2015 (or equivalent) certificate covering software development and maintenance."
+  },
+  {
+   "ids": [
+    "T-PL-068"
+   ],
+   "text": "Answer needed from Legal Counsel: Penalty 0.5% of gross fee per day for late production launch of the platform."
+  },
+  {
+   "ids": [
+    "T-PL-083"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage scopes and deadlines per Table 5 (45 days, 6, 11, 14 months; maintenance 36 months), counted from contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-084"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage I must be completed and submitted for acceptance within 45 days of contract signing."
+  },
+  {
+   "ids": [
+    "T-PL-085"
+   ],
+   "text": "Answer needed from Head of Delivery: Contractor must present an updated schedule in Stage I as the basis for settlements."
+  },
+  {
+   "ids": [
+    "T-PL-087"
+   ],
+   "text": "Only partly met, decide how to close the gap: Portal must provide user accounts, case tracking, email/SMS notifications, CMS, full-text search with Polish inflection, and a PL/EN/UA mobile-capable UI."
+  },
+  {
+   "ids": [
+    "T-PL-092"
+   ],
+   "text": "Answer needed from Head of Delivery: Infrastructure reports must require map location, and staff must see reports on a map with status and category filters."
+  },
+  {
+   "ids": [
+    "T-PL-093"
+   ],
+   "text": "Answer needed from Head of Delivery: Residents must be able to sign applications in-form with trusted or personal e-signature."
+  },
+  {
+   "ids": [
+    "T-PL-105"
+   ],
+   "text": "Only partly met, decide how to close the gap: All AI assistant data, including conversation analytics, must be processed only within the EEA."
+  },
+  {
+   "ids": [
+    "T-PL-120"
+   ],
+   "text": "Answer needed from Accessibility Lead: Audit team must be independent from the Contractor's development team."
+  },
+  {
+   "ids": [
+    "T-PL-121"
+   ],
+   "text": "Answer needed from Accessibility Lead: Fix audit findings and run a retest within 30 days of the report."
+  },
+  {
+   "ids": [
+    "T-PL-126"
+   ],
+   "text": "Answer needed from Head of Support: High priority: respond within 8 hours, fix or workaround within 3 business days."
+  },
+  {
+   "ids": [
+    "T-PL-127"
+   ],
+   "text": "Answer needed from Head of Support: Medium priority: respond by next business day, fix within 10 business days."
+  },
+  {
+   "ids": [
+    "T-PL-128"
+   ],
+   "text": "Answer needed from Head of Support: Low priority: respond within 2 business days, fix in next release."
+  },
+  {
+   "ids": [
+    "T-PL-130"
+   ],
+   "text": "Answer needed from Head of Support: Guarantee at least 99.9% monthly production availability."
+  },
+  {
+   "ids": [
+    "T-PL-133"
+   ],
+   "text": "Answer needed from Head of Support: Critical failures must be reportable by phone around the clock."
+  },
+  {
+   "ids": [
+    "T-PL-134"
+   ],
+   "text": "Answer needed from Head of Support: Critical failures handled also on weekends and public holidays."
+  },
+  {
+   "ids": [
+    "T-PL-136"
+   ],
+   "text": "Only partly met, decide how to close the gap: Each training session must accommodate up to 20 participants."
+  },
+  {
+   "ids": [
+    "T-PL-158"
+   ],
+   "text": "Only partly met, decide how to close the gap: MFA required for all accounts, including client staff and administrators."
+  },
+  {
+   "ids": [
+    "T-PL-164"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Independent penetration tests before acceptance and yearly; critical/high vulnerabilities fixed within 30 days."
+  },
+  {
+   "ids": [
+    "T-PL-164",
+    "T-PL-168",
+    "T-PL-169",
+    "T-PL-138",
+    "T-PL-139",
+    "T-PL-140",
+    "T-PL-166",
+    "T-PL-167",
+    "T-PL-163",
+    "T-PL-141",
+    "T-PL-057",
+    "T-PL-173"
+   ],
+   "text": "5 line(s) without a comparable deal: no price, a person decides"
+  }
+ ],
+ "questions_for_buyer": [
+  {
+   "ids": [
+    "T-PL-055"
+   ],
+   "text": "Price weighs 70%. A public buyer under art. 4 pkt 1-2 Pzp may give price more than 60% only if the description of the order sets quality requirements for its main elements (art. 246 Pzp): check the OPZ, or ask the buyer"
+  },
+  {
+   "ids": [
+    "T-PL-013",
+    "T-PL-084"
+   ],
+   "text": "The tender contradicts itself: Deadline for Stage I handover differs: 30 days vs 45 days from contract signature."
+  },
+  {
+   "ids": [
+    "T-PL-100",
+    "T-PL-101"
+   ],
+   "text": "The tender contradicts itself: Hand-over of AI assistant chat to a human: office hours only vs 24/7 availability."
+  }
+ ],
+ "notes": [
+  {
+   "ids": [],
+   "text": "8 line(s) with obligation words are not linked to any requirement: read them"
+  }
+ ],
+ "inputs": {
+  "past_portal_project_months": [
+   18.8,
+   13.5,
+   19.9,
+   20.8,
+   9.4
+  ]
+ }
+}

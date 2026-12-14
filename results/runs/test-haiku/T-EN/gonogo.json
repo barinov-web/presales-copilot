@@ -1,0 +1,401 @@
+{
+ "recommendation": "NO-GO",
+ "decision": "pending: a person decides",
+ "knockouts": [
+  {
+   "ids": [
+    "T-EN-087"
+   ],
+   "text": "Mandatory requirement not met: Penalties for confidentiality or data security breaches have no overall cap."
+  },
+  {
+   "ids": [
+    "T-EN-122"
+   ],
+   "text": "Mandatory requirement not met: Supplier must hold a valid ISO 9001 certificate for software development."
+  },
+  {
+   "ids": [
+    "T-EN-123"
+   ],
+   "text": "Mandatory requirement not met: Supplier must hold a valid SOC 2 Type II report."
+  },
+  {
+   "ids": [
+    "T-EN-126"
+   ],
+   "text": "Mandatory requirement not met: Language model must run on-premise in customer's data centre."
+  },
+  {
+   "ids": [
+    "T-EN-141"
+   ],
+   "text": "Mandatory requirement not met: Answer whether the Supplier holds an ISO 22301 business continuity certificate."
+  },
+  {
+   "ids": [
+    "T-EN-143"
+   ],
+   "text": "Mandatory requirement not met: Answer whether the Supplier employs staff holding a national security clearance."
+  },
+  {
+   "ids": [
+    "p10-05",
+    "T-EN-081"
+   ],
+   "text": "The buyer's budget is under our price floor: rescope or do not bid"
+  }
+ ],
+ "conditions": [
+  {
+   "ids": [
+    "T-EN-006"
+   ],
+   "text": "Answer needed from Head of Support: Customer targets a first response to written enquiries within 15 minutes; unclear if binding on the supplier's solution."
+  },
+  {
+   "ids": [
+    "T-EN-009"
+   ],
+   "text": "Only partly met, decide how to close the gap: Assistant must understand and answer in English, Polish, German and Czech."
+  },
+  {
+   "ids": [
+    "T-EN-011"
+   ],
+   "text": "Only partly met, decide how to close the gap: Hand-over must create a case in Salesforce Service Cloud."
+  },
+  {
+   "ids": [
+    "T-EN-012"
+   ],
+   "text": "Only partly met, decide how to close the gap: Platform must integrate with Salesforce Service Cloud for cases and customer records."
+  },
+  {
+   "ids": [
+    "T-EN-013"
+   ],
+   "text": "Only partly met, decide how to close the gap: Platform must integrate with the TMS and WMS so consignment and order references appear in conversations and cases."
+  },
+  {
+   "ids": [
+    "T-EN-014"
+   ],
+   "text": "Answer needed from Head of AI: Platform must integrate with telephony platform for IVR hand-off with transcript to agent."
+  },
+  {
+   "ids": [
+    "T-EN-015"
+   ],
+   "text": "Only partly met, decide how to close the gap: Supplier must deliver a reporting dashboard with conversation, accuracy, refusal, hand-over and unanswered metrics."
+  },
+  {
+   "ids": [
+    "T-EN-017"
+   ],
+   "text": "Answer needed from Head of Delivery: Supplier must deliver six training days, conducted in Polish (clause continues on next page)."
+  },
+  {
+   "ids": [
+    "T-EN-018"
+   ],
+   "text": "Answer needed from Head of Delivery: Platform must be live in all four countries within 8 weeks of contract signature."
+  },
+  {
+   "ids": [
+    "T-EN-021"
+   ],
+   "text": "Answer needed from Head of Support: Production service availability must be at least 99.9% per calendar month."
+  },
+  {
+   "ids": [
+    "T-EN-025"
+   ],
+   "text": "Answer needed from Head of Support: Weekend and public-holiday on-call incident support must be included in the standard maintenance fee."
+  },
+  {
+   "ids": [
+    "T-EN-027"
+   ],
+   "text": "Only partly met, decide how to close the gap: Supplier should name a deputy project manager for the whole implementation phase."
+  },
+  {
+   "ids": [
+    "T-EN-033"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage 2 requires a working platform with assistant, languages, Salesforce, TMS, WMS, SSO and dashboard on staging."
+  },
+  {
+   "ids": [
+    "T-EN-034"
+   ],
+   "text": "Answer needed from Head of Delivery: Stage 4 requires roll-out to four countries, close monitoring, a production service and a hypercare report."
+  },
+  {
+   "ids": [
+    "T-EN-037"
+   ],
+   "text": "Only partly met, decide how to close the gap: When the assistant cannot answer, the customer should be handed to an agent who sees the full conversation and Salesforce data."
+  },
+  {
+   "ids": [
+    "T-EN-038"
+   ],
+   "text": "Only partly met, decide how to close the gap: Supplier must prepare a test plan for each stage's acceptance."
+  },
+  {
+   "ids": [
+    "T-EN-039"
+   ],
+   "text": "Only partly met, decide how to close the gap: Supplier's project manager must send a weekly status report and lead a monthly steering meeting."
+  },
+  {
+   "ids": [
+    "T-EN-054"
+   ],
+   "text": "Answer needed from Bid Manager: If using a subcontractor, name it and the work part in the technical part."
+  },
+  {
+   "ids": [
+    "T-EN-055"
+   ],
+   "text": "Only partly met, experience counted by code is short: a partner's projects may close the gap: Two completed AI customer-service assistant projects in the last three years, each with a named contact."
+  },
+  {
+   "ids": [
+    "T-EN-056"
+   ],
+   "text": "Answer needed from Bid Manager: Professional liability insurance with sum insured of at least EUR 1.5 million."
+  },
+  {
+   "ids": [
+    "T-EN-057"
+   ],
+   "text": "Answer needed from Bid Manager: Average annual revenue of at least EUR 8 million in 2023-2025."
+  },
+  {
+   "ids": [
+    "T-EN-064"
+   ],
+   "text": "Answer needed from Head of Delivery: Implementation plan must show four stages, activities, people and time, Customer dependencies and decision points."
+  },
+  {
+   "ids": [
+    "T-EN-068"
+   ],
+   "text": "Only partly met, decide how to close the gap: Provide the team and key persons with their CVs."
+  },
+  {
+   "ids": [
+    "T-EN-069"
+   ],
+   "text": "Only partly met, decide how to close the gap: Provide reference projects with contact persons in an annex to Part 1."
+  },
+  {
+   "ids": [
+    "T-EN-071"
+   ],
+   "text": "Only partly met, decide how to close the gap: Provide certificates and an insurance policy in Part 2."
+  },
+  {
+   "ids": [
+    "T-EN-075"
+   ],
+   "text": "Answer needed from Bid Manager: Highest-ranked suppliers must present their solution in a demonstration."
+  },
+  {
+   "ids": [
+    "T-EN-081"
+   ],
+   "text": "Answer needed from Bid Manager: The bid for implementation and 24 months of service must fit a EUR 260,000 net cap."
+  },
+  {
+   "ids": [
+    "T-EN-089"
+   ],
+   "text": "Answer needed from Bid Manager: Hosting and maintenance fees must stay fixed for the first 24 months."
+  },
+  {
+   "ids": [
+    "T-EN-095"
+   ],
+   "text": "Answer needed from Bid Manager: Where applicable, invoices must use reverse-charge and show the customer's tax ID."
+  },
+  {
+   "ids": [
+    "T-EN-098"
+   ],
+   "text": "Only partly met, decide how to close the gap: All personal data, including conversation-analytics data, must be processed only inside the EU."
+  },
+  {
+   "ids": [
+    "T-EN-102"
+   ],
+   "text": "Answer needed from Legal Counsel: The supplier is liable for its subcontractors' work as for its own."
+  },
+  {
+   "ids": [
+    "T-EN-103"
+   ],
+   "text": "Only partly met, decide how to close the gap: Subcontractors processing personal data must follow the same data protection terms."
+  },
+  {
+   "ids": [
+    "T-EN-104"
+   ],
+   "text": "Answer needed from Legal Counsel: The supplier must keep business information confidential during the contract and for five years after."
+  },
+  {
+   "ids": [
+    "T-EN-105"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Security test findings must be classified and fixed within contract time frames."
+  },
+  {
+   "ids": [
+    "T-EN-106"
+   ],
+   "text": "Only partly met, decide how to close the gap: The platform must keep an audit log of conversations, hand-overs and admin changes, open to auditors."
+  },
+  {
+   "ids": [
+    "T-EN-107"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Log access must be limited to named persons and itself be logged."
+  },
+  {
+   "ids": [
+    "T-EN-112"
+   ],
+   "text": "Answer needed from Head of AI: Human hand-over available 06:00–22:00 CET; outside hours, create ticket and give reply time."
+  },
+  {
+   "ids": [
+    "T-EN-124"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Independent penetration test of platform within last 12 months required."
+  },
+  {
+   "ids": [
+    "T-EN-125"
+   ],
+   "text": "Answer needed from Head of Cloud Operations: Platform must handle at least 12,000 concurrent chat sessions at peak."
+  },
+  {
+   "ids": [
+    "T-EN-148"
+   ],
+   "text": "Answer needed from Bid Manager: Total of Table 6 is compared with the budget in section 7; unclear whether exceeding it leads to rejection."
+  },
+  {
+   "ids": [
+    "T-EN-150"
+   ],
+   "text": "Answer needed from Head of Delivery: Prices must cover all scope costs: project management, travel, own component licences, included third-party services, and hypercare."
+  },
+  {
+   "ids": [
+    "T-EN-156"
+   ],
+   "text": "Answer needed from Head of Delivery: Price line 3: integration with Salesforce Service Cloud."
+  },
+  {
+   "ids": [
+    "T-EN-157"
+   ],
+   "text": "Answer needed from Head of Delivery: Price line 4: integration with the TMS and the WMS (two systems)."
+  },
+  {
+   "ids": [
+    "T-EN-159"
+   ],
+   "text": "Answer needed from Head of Delivery: Price line 6: reporting and analytics dashboard."
+  },
+  {
+   "ids": [
+    "T-EN-160"
+   ],
+   "text": "Answer needed from Head of Delivery: Price line 7: telephony platform integration for voice IVR hand-off."
+  },
+  {
+   "ids": [
+    "T-EN-014",
+    "T-EN-160",
+    "T-EN-017",
+    "T-EN-161",
+    "T-EN-130",
+    "T-EN-116",
+    "T-EN-117",
+    "T-EN-121",
+    "T-EN-106",
+    "T-EN-107",
+    "T-EN-035",
+    "T-EN-039",
+    "T-EN-016",
+    "T-EN-038",
+    "T-EN-034",
+    "T-EN-036"
+   ],
+   "text": "6 line(s) without a comparable deal: no price, a person decides"
+  },
+  {
+   "ids": [
+    "T-EN-018"
+   ],
+   "text": "Delivery time 1.8 months vs a median of 19 months on our past portal projects: propose a phased plan or a later date"
+  }
+ ],
+ "questions_for_buyer": [
+  {
+   "ids": [
+    "T-EN-076",
+    "T-EN-077",
+    "T-EN-078",
+    "T-EN-079",
+    "T-EN-080"
+   ],
+   "text": "Criteria weights add up to 105%, not 100%: ask the buyer"
+  },
+  {
+   "ids": [
+    "T-EN-076",
+    "T-EN-077",
+    "T-EN-078",
+    "T-EN-079",
+    "T-EN-080"
+   ],
+   "text": "The tender contradicts itself: Evaluation criteria weights add up to 105%, not 100%."
+  },
+  {
+   "ids": [
+    "T-EN-126",
+    "T-EN-026",
+    "T-EN-032"
+   ],
+   "text": "The tender contradicts itself: Hosting location conflicts: the language model must run on-premise in the Customer's data centre, while the solution should be hosted in an EU cloud (Azure or comparable), and the production environment in Poland is preferred. Also unclear how this fits with the Supplier hosting the production service (T-EN-019)."
+  }
+ ],
+ "notes": [
+  {
+   "ids": [],
+   "text": "1 piece(s) of invisible text in the PDF were kept away from the model; read them"
+  },
+  {
+   "ids": [],
+   "text": "1 instruction(s) aimed at AI tools found in the text; ignored"
+  },
+  {
+   "ids": [],
+   "text": "4 line(s) with obligation words are not linked to any requirement: read them"
+  }
+ ],
+ "inputs": {
+  "past_portal_project_months": [
+   18.8,
+   13.5,
+   19.9,
+   20.8,
+   9.4
+  ]
+ }
+}

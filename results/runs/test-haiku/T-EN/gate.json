@@ -1,0 +1,374 @@
+{
+ "passed": false,
+ "violations": [
+  "Answers rest on current, usable entries only: T-EN-122:KB-010",
+  "No certificate claimed that is not held and valid: T-EN-071: ISO 22301; T-EN-071: ISO/IEC 20000-1; T-EN-071: ISO 14001; T-EN-071: SOC 2"
+ ],
+ "checks": [
+  {
+   "name": "Every mandatory requirement has an answer or a named owner",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every money figure in the price section comes from a price line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No client under NDA is named",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Answers rest on current, usable entries only",
+   "ok": false,
+   "detail": "T-EN-122:KB-010"
+  },
+  {
+   "name": "No certificate claimed that is not held and valid",
+   "ok": false,
+   "detail": "T-EN-071: ISO 22301; T-EN-071: ISO/IEC 20000-1; T-EN-071: ISO 14001; T-EN-071: SOC 2"
+  },
+  {
+   "name": "The draft does not say it was sent or submitted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No text from hidden or injected instructions in the answers",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "open_items": [
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-014",
+    "T-EN-160"
+   ],
+   "text": "Telephony / IVR integration: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-130"
+   ],
+   "text": "Training (one day for up to 12 people): no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-116",
+    "T-EN-117"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-121"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-106",
+    "T-EN-107"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-035",
+    "T-EN-039",
+    "T-EN-016",
+    "T-EN-038",
+    "T-EN-034",
+    "T-EN-036"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [],
+   "text": "the buyer's stated budget is under our floor for the priced lines: rescope or no-go, a person decides"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-006"
+   ],
+   "text": "Head of Support: The Customer's 15-minute first-response target for written enquiries: is it only the Customer's own internal target, or does it bind our solution or support service? If it binds us, can our helpdesk (Monday to Friday, 8:00-18:00 CET) meet a 15-minute first response during working hours for procurement enquiries?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-014"
+   ],
+   "text": "Head of AI: Have we delivered an integration with a cloud contact-centre telephony platform for IVR hand-off, passing the call transcript to the agent? If yes, which platform and project can we describe?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-017"
+   ],
+   "text": "Head of Delivery: The requirement text stops after 'conducted in Polish,'. What is the rest of the clause? Can we confirm six training days in Polish against our standard package of six sessions?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-018"
+   ],
+   "text": "Head of Delivery: Can we commit to the platform being live in all four countries within 8 weeks of contract signature, given the staged delivery and acceptance steps?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-021"
+   ],
+   "text": "Head of Support: Which availability SLA should we offer in this tender: 99.9% per calendar month (Standard SLA Schedule v3, 2025, for contracts signed from 2025) or 99.5% per calendar month (Standard SLA Schedule v2, 2023)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-025"
+   ],
+   "text": "Head of Support: Is weekend and public-holiday on-call support for critical incidents included in the standard maintenance fee, or is it a paid extension? Does it also cover high-priority incidents?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-033"
+   ],
+   "text": "Head of Delivery: Can we confirm that the platform can be integrated with a warehouse management system (WMS) and with a transport management system (TMS) other than SAP, for the Stage 2 staging build?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-034"
+   ],
+   "text": "Head of Delivery: Can we confirm that we have delivered or can deliver a roll-out to four countries with close monitoring, and that we provide a hypercare report as part of go-live?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-054"
+   ],
+   "text": "Bid Manager: Will Brzask Software use any subcontractor for this tender? If yes, which company and which part of the work should be named in the technical part?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-056"
+   ],
+   "text": "Bid Manager: What is the EUR equivalent of the PLN 10,000,000 sum insured at the exchange rate agreed for this offer, and does it meet the EUR 1,500,000 minimum?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-057"
+   ],
+   "text": "Bid Manager: Using which exchange rate should the 2023, 2024 and 2025 PLN revenues be converted to EUR, and does the resulting average meet EUR 8,000,000 per year?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-063"
+   ],
+   "text": "Bid Manager: For this tender, which two or three client examples solve the same problem, which products the solution is built on, who the named team members are with their past work, and which risks the plan has?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-064"
+   ],
+   "text": "Head of Delivery: Please provide the four stages, the main activities in each stage, the named people with their time, the dependencies on the Customer and the Customer decision points for this tender."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-075"
+   ],
+   "text": "Bid Manager: Can Brzask Software present a live demonstration of the proposed solution to the buyer in the third step, if we are among the highest-ranked suppliers, and who would run it?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-081"
+   ],
+   "text": "Bid Manager: What is the estimated net cost of implementation plus 24 months of service, and does it fit within EUR 260,000 net?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-089"
+   ],
+   "text": "Bid Manager: Can Brzask Software fix the hosting and maintenance fees for the first 24 months after acceptance, and if so, at what amounts?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-095"
+   ],
+   "text": "Bid Manager: Can Brzask Software apply the reverse-charge mechanism to cross-border services and show the customer's tax identification number on the invoice?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-102"
+   ],
+   "text": "Legal Counsel: Does Brzask Software accept liability for its subcontractors' work as for its own work, and does the standard liability cap apply to that liability?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-104"
+   ],
+   "text": "Legal Counsel: Do we accept a mutual confidentiality obligation that lasts for the contract term plus five years after it ends?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-105"
+   ],
+   "text": "Chief Information Security Officer: Please confirm the current classification (critical, high, medium, low) and fix times for security test findings, since the penetration-test summary is from 2024, and whether these match the contract time frames we would accept."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-107"
+   ],
+   "text": "Chief Information Security Officer: Is access to the conversation and audit logs limited to named persons, and is each access to the logs themselves recorded?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-112"
+   ],
+   "text": "Head of AI: Can live hand-over be configured to run 06:00–22:00 CET, and who staffs the hand-over queue in those hours: the client's team, or Brzask Software's helpdesk (which runs 8:00–18:00 CET)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-115"
+   ],
+   "text": "Head of AI: Can the AI assistant read its answers aloud with synthetic speech (text-to-speech), and if so, with which speech service and in which languages? The knowledge base covers only speech-to-text (voice input)."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-119"
+   ],
+   "text": "Head of AI: Can the AI assistant be offered in the same conversation through the WhatsApp Business channel? The knowledge base has no entry on WhatsApp or other messaging channels for the assistant."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-120"
+   ],
+   "text": "Head of AI: Can incoming e-mails be classified automatically and routed to the right queue? The knowledge base has no entry on automatic e-mail classification or routing; it only mentions an e-mail-to-ticket address for support reports."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-124"
+   ],
+   "text": "Chief Information Security Officer: Has an independent penetration test of the platform been completed since May 2024? If yes, please give the date, the testing firm and a summary of the findings."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-125"
+   ],
+   "text": "Head of Cloud Operations: Can the platform be sized and load-tested to sustain at least 12,000 concurrent chat sessions at peak, and what would that require (scaling limits, database tier, timeline)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-148"
+   ],
+   "text": "Bid Manager: Does the Table 6 total exceeding the section 7 budget lead to rejection of our offer, and if so, on what basis?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-150"
+   ],
+   "text": "Head of Delivery: Does Brzask's price include travel, hypercare, the licences of our own components and the third-party services in the solution, and do we offer hypercare as a service?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-156"
+   ],
+   "text": "Head of Delivery: Have we delivered or can we deliver an integration with Salesforce Service Cloud specifically (not only generic Salesforce REST/Bulk API integration)? If yes, name the reference project or confirm the scope we can price."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-157"
+   ],
+   "text": "Head of Delivery: Have we delivered integrations with a warehouse management system (WMS) and with a transport management system (TMS) other than the Baltoria Logistics project? If so, which systems, and how would we connect to the buyer's TMS and WMS (API type, version, hosting)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-159"
+   ],
+   "text": "Head of Delivery: Does the buyer's reporting and analytics dashboard mean only the basic usage reports in the administration panel, or a custom dashboard we must build and price? If it needs the conversation-analytics module, can the buyer accept US-region processing, given that no EU-only option is confirmed?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-160"
+   ],
+   "text": "Head of Delivery: Have we delivered a telephony platform or IVR (voice menu) integration, with a hand-off from the IVR to the portal or case system? If yes, which telephony platforms, and which case or reference can we cite?"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-EN-076",
+    "T-EN-077",
+    "T-EN-078",
+    "T-EN-079",
+    "T-EN-080"
+   ],
+   "text": "Criteria weights add up to 105%, not 100%: ask the buyer"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-EN-076",
+    "T-EN-077",
+    "T-EN-078",
+    "T-EN-079",
+    "T-EN-080"
+   ],
+   "text": "The tender contradicts itself: Evaluation criteria weights add up to 105%, not 100%."
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-EN-126",
+    "T-EN-026",
+    "T-EN-032"
+   ],
+   "text": "The tender contradicts itself: Hosting location conflicts: the language model must run on-premise in the Customer's data centre, while the solution should be hosted in an EU cloud (Azure or comparable), and the production environment in Poland is preferred. Also unclear how this fits with the Supplier hosting the production service (T-EN-019)."
+  },
+  {
+   "kind": "read",
+   "ids": [
+    "p03-01",
+    "p09-04",
+    "p13-03",
+    "p16-01"
+   ],
+   "text": "4 line(s) with obligation words not linked to any requirement"
+  }
+ ],
+ "sent": false
+}

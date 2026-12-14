@@ -1,0 +1,422 @@
+{
+ "lines": [
+  {
+   "component": "portal_platform",
+   "name": "E-service portal platform (CMS, accounts, case tracking, notifications)",
+   "unit": "platform",
+   "quantity": 1.0,
+   "basis": "The scope covers the delivery, hosting and maintenance of one platform for four countries.",
+   "rids": [
+    "T-EN-007"
+   ],
+   "status": "priced",
+   "rows": [
+    62,
+    67,
+    78,
+    83
+   ],
+   "unit_prices": [
+    540280.0,
+    448136.0,
+    436900.0,
+    544100.0
+   ],
+   "price": 494200.0,
+   "floor": 349100.0,
+   "note": ""
+  },
+  {
+   "component": "ai_assistant",
+   "name": "AI assistant (retrieval from the client's documents, hand-over to a person, admin panel)",
+   "unit": "assistant",
+   "quantity": 1.0,
+   "basis": "The Supplier must deliver one AI assistant that answers customer enquiries in chat and uses only content provided by the Customer, such as knowledge articles, FAQs and transport terms, as the source of its answers.",
+   "rids": [
+    "T-EN-008",
+    "T-EN-154"
+   ],
+   "status": "priced",
+   "rows": [
+    71,
+    75,
+    82,
+    89
+   ],
+   "unit_prices": [
+    351104.0,
+    377300.0,
+    333900.0,
+    313300.0
+   ],
+   "price": 342500.0,
+   "floor": 224300.0,
+   "note": ""
+  },
+  {
+   "component": "ai_language",
+   "name": "Additional language for the AI assistant",
+   "unit": "languages",
+   "quantity": 3.0,
+   "basis": "The assistant must understand and answer enquiries in four languages: English, Polish, German and Czech;",
+   "rids": [
+    "T-EN-009",
+    "T-EN-155"
+   ],
+   "status": "priced",
+   "rows": [
+    58,
+    59
+   ],
+   "unit_prices": [
+    44026.67,
+    44564.0
+   ],
+   "price": 132900.0,
+   "floor": 87200.0,
+   "note": ""
+  },
+  {
+   "component": "crm_integration",
+   "name": "CRM integration (Salesforce, Dynamics 365)",
+   "unit": "systems",
+   "quantity": 1.0,
+   "basis": "The platform must be integrated with the Customer's Salesforce Service Cloud so that cases are created and updated from conversations and customer records are read by the assistant and by agents.",
+   "rids": [
+    "T-EN-012",
+    "T-EN-156"
+   ],
+   "status": "priced",
+   "rows": [
+    42,
+    65,
+    66
+   ],
+   "unit_prices": [
+    133577.6,
+    150124.0,
+    131937.0
+   ],
+   "price": 133600.0,
+   "floor": 76800.0,
+   "note": ""
+  },
+  {
+   "component": "integration",
+   "name": "Integration with an external system (document management, ERP, payments, login.gov.pl)",
+   "unit": "systems",
+   "quantity": 2.0,
+   "basis": "The platform must also be integrated with two further systems, the Customer's transport management system (TMS) and warehouse management system (WMS), both of which provide REST APIs",
+   "rids": [
+    "T-EN-013",
+    "T-EN-157"
+   ],
+   "status": "priced",
+   "rows": [
+    46,
+    50,
+    52,
+    60
+   ],
+   "unit_prices": [
+    69411.68,
+    64932.05,
+    62246.08,
+    101400.0
+   ],
+   "price": 134300.0,
+   "floor": 105900.0,
+   "note": ""
+  },
+  {
+   "component": "telephony_ivr",
+   "name": "Telephony / IVR integration",
+   "unit": "integration",
+   "quantity": 1.0,
+   "basis": "The platform must include an integration with our cloud contact-centre telephony platform for voice IVR hand-off, so that a caller who chooses the assistant in the IVR menu is connected to it and a transcript reaches the agent if the call is passed on.",
+   "rids": [
+    "T-EN-014",
+    "T-EN-160"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "no won deal for this component in the last 36 months with a similar size: no price is proposed; a person decides"
+  },
+  {
+   "component": "analytics_dashboard",
+   "name": "Reporting and analytics dashboard",
+   "unit": "dashboard",
+   "quantity": 1.0,
+   "basis": "The Supplier must deliver one reporting and analytics dashboard in which the Customer can follow the number of conversations, answer accuracy, the refusal rate, the hand-over rate and unanswered questions.",
+   "rids": [
+    "T-EN-015",
+    "T-EN-159"
+   ],
+   "status": "priced",
+   "rows": [
+    63,
+    76
+   ],
+   "unit_prices": [
+    87672.0,
+    96900.0
+   ],
+   "price": 92300.0,
+   "floor": 67600.0,
+   "note": ""
+  },
+  {
+   "component": "sso",
+   "name": "Single sign-on (Entra ID, SAML, OpenID Connect)",
+   "unit": "setup",
+   "quantity": 1.0,
+   "basis": "Agents and administrators must sign in through single sign-on with Microsoft Entra ID.",
+   "rids": [
+    "T-EN-118",
+    "T-EN-158"
+   ],
+   "status": "priced",
+   "rows": [
+    51,
+    55,
+    57
+   ],
+   "unit_prices": [
+    49753.6,
+    42432.0,
+    42224.0
+   ],
+   "price": 42400.0,
+   "floor": 31800.0,
+   "note": ""
+  },
+  {
+   "component": "training",
+   "name": "Training (one day for up to 12 people)",
+   "unit": "training days",
+   "quantity": 6.0,
+   "basis": "The Supplier must deliver six training days, conducted in Polish,",
+   "rids": [
+    "T-EN-017",
+    "T-EN-161"
+   ],
+   "status": "priced",
+   "rows": [
+    72
+   ],
+   "unit_prices": [
+    6352.67
+   ],
+   "price": 38100.0,
+   "floor": 36000.0,
+   "note": ""
+  },
+  {
+   "component": "training",
+   "name": "Training (one day for up to 12 people)",
+   "unit": "training days",
+   "quantity": 0.5,
+   "basis": "The Supplier must run a four-hour workshop for the Customer's owners of the knowledge base content.",
+   "rids": [
+    "T-EN-130"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "no won deal for this component in the last 36 months with a similar size: no price is proposed; a person decides"
+  },
+  {
+   "component": "hosting",
+   "name": "Hosting in the EU (Azure), monitored",
+   "unit": "months",
+   "quantity": 24.0,
+   "basis": "The Supplier must host the production service for 24 months from go-live.",
+   "rids": [
+    "T-EN-019",
+    "T-EN-162"
+   ],
+   "status": "priced",
+   "rows": [
+    54,
+    56,
+    70
+   ],
+   "unit_prices": [
+    8033.76,
+    11333.03,
+    8632.0
+   ],
+   "price": 207200.0,
+   "floor": 165900.0,
+   "note": ""
+  },
+  {
+   "component": "maintenance",
+   "name": "Maintenance and support with SLA",
+   "unit": "months",
+   "quantity": 24.0,
+   "basis": "The Supplier must provide maintenance and support under a service level agreement for 24 months from go-live.",
+   "rids": [
+    "T-EN-020",
+    "T-EN-163",
+    "T-EN-022",
+    "T-EN-025"
+   ],
+   "status": "priced",
+   "rows": [
+    47,
+    48,
+    68,
+    77,
+    81,
+    85
+   ],
+   "unit_prices": [
+    20299.05,
+    22157.35,
+    30313.74,
+    25458.54,
+    27643.75,
+    32300.0
+   ],
+   "price": 637200.0,
+   "floor": 422800.0,
+   "note": ""
+  },
+  {
+   "component": "accessibility_audit",
+   "name": "Accessibility audit and fixes (WCAG 2.1 AA)",
+   "unit": "audit",
+   "quantity": 1.0,
+   "basis": "The customer-facing interface must conform to WCAG 2.1 level AA.",
+   "rids": [
+    "T-EN-128"
+   ],
+   "status": "priced",
+   "rows": [
+    41,
+    49,
+    88
+   ],
+   "unit_prices": [
+    32988.8,
+    32123.52,
+    31300.0
+   ],
+   "price": 32100.0,
+   "floor": 23700.0,
+   "note": ""
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "The platform must offer a REST API with OpenAPI documentation and OAuth 2.0 authentication.",
+   "rids": [
+    "T-EN-116",
+    "T-EN-117"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Multi-factor authentication must be enforced for all users of the platform, not only for administrators.",
+   "rids": [
+    "T-EN-121"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "The platform keeps a log of conversations, hand-overs and administrative changes, which the Customer's auditors can inspect.",
+   "rids": [
+    "T-EN-106",
+    "T-EN-107"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "The Supplier's project manager sends a short written status report every week and leads a steering meeting every month with the Customer's programme manager and product owner.",
+   "rids": [
+    "T-EN-035",
+    "T-EN-039",
+    "T-EN-016",
+    "T-EN-038",
+    "T-EN-034",
+    "T-EN-036"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  }
+ ],
+ "total_net": 2286800.0,
+ "floor_net": 1591100.0,
+ "vat_rate": 0.23,
+ "total_gross": 2812800.0,
+ "budget_net_pln": 1105000.0,
+ "flags": [
+  {
+   "kind": "ask_human",
+   "text": "6 line(s) without a comparable deal: no price, a person decides",
+   "components": [
+    "telephony_ivr",
+    "training",
+    "other",
+    "other",
+    "other",
+    "other"
+   ]
+  },
+  {
+   "kind": "budget_below_floor",
+   "text": "the buyer's stated budget is under our floor for the priced lines: rescope or no-go, a person decides"
+  }
+ ],
+ "assumptions": {
+  "price_date": "2027-01-15",
+  "indexation": "example: +4% per full year since the deal closed",
+  "fx": "4.25 PLN/EUR (example rate fixed for the demo (not a live NBP rate))",
+  "cost_rate": "168 PLN/h (example blended internal cost of one hour (salaries, overhead), all roles)",
+  "risk_reserve": 0.1,
+  "comparable": {
+   "max_age_months": 36,
+   "min_ratio": 0.5,
+   "max_ratio": 2.0
+  }
+ }
+}

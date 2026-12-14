@@ -1,0 +1,641 @@
+{
+ "doc_id": "C-PL",
+ "requirements": [
+  {
+   "line_ids": [
+    "p01-06"
+   ],
+   "quote": "Komunikacja między Zamawiającym a Wykonawcami odbywa się za pośrednictwem platformy e-Zamówienia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-001"
+  },
+  {
+   "line_ids": [
+    "p01-08"
+   ],
+   "quote": "Postępowanie prowadzone jest zgodnie z ustawą Pzp oraz aktami wykonawczymi do tej ustawy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-002"
+  },
+  {
+   "line_ids": [
+    "p02-01"
+   ],
+   "quote": "Wykonawca uruchomi asystenta w środowisku produkcyjnym w terminie 5 miesięcy od dnia zawarcia umowy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-003"
+  },
+  {
+   "line_ids": [
+    "p02-04"
+   ],
+   "quote": "O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy nie podlegają wykluczeniu z postępowania na podstawie art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-004"
+  },
+  {
+   "line_ids": [
+    "p02-05"
+   ],
+   "quote": "1) Zdolność techniczna lub zawodowa: Wykonawca wykaże, że zrealizował co najmniej 2 usługi wdrożenia asystenta AI lub chatbota, każda o wartości min.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-005"
+  },
+  {
+   "line_ids": [
+    "p02-06"
+   ],
+   "quote": "2) Sytuacja ekonomiczna: Wykonawca posiada ubezpieczenie od odpowiedzialności cywilnej w zakresie prowadzonej działalności na sumę gwarancyjną co najmniej 2 000 000 zł.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-006"
+  },
+  {
+   "line_ids": [
+    "p02-07"
+   ],
+   "quote": "3) Kadra: Wykonawca skieruje do realizacji zamówienia kierownika projektu posiadającego ważny certyfikat PRINCE2 Practitioner lub PMP.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-007"
+  },
+  {
+   "line_ids": [
+    "p02-08"
+   ],
+   "quote": "Wykonawca może polegać na zdolnościach technicznych lub zawodowych podmiotów udostępniających zasoby na zasadach określonych w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-008"
+  },
+  {
+   "line_ids": [
+    "p02-10"
+   ],
+   "quote": "Zamawiający nie wymaga złożenia jednolitego europejskiego dokumentu zamówienia (JEDZ), ponieważ wartość zamówienia jest mniejsza niż progi unijne.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-009"
+  },
+  {
+   "line_ids": [
+    "p02-11"
+   ],
+   "quote": "Wraz z ofertą Wykonawca składa oświadczenie, o którym mowa w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-010"
+  },
+  {
+   "line_ids": [
+    "p02-12"
+   ],
+   "quote": "Na wezwanie Zamawiającego Wykonawca złoży w terminie 5 dni podmiotowe środki dowodowe: wykaz usług wraz z dowodami należytego wykonania, dokument potwierdzający sumę gwarancyjną ubezpieczenia oraz informację o kwalifikacjach kierownika projektu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-011"
+  },
+  {
+   "line_ids": [
+    "p02-14"
+   ],
+   "quote": "Zamawiający wykluczy z postępowania Wykonawcę, wobec którego zachodzą podstawy wykluczenia określone w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-012"
+  },
+  {
+   "line_ids": [
+    "p02-14"
+   ],
+   "quote": "1 Pzp, a także Wykonawcę, wobec którego zachodzą przesłanki określone w art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-013"
+  },
+  {
+   "line_ids": [
+    "p02-15"
+   ],
+   "quote": "Wykonawca, który podlega wykluczeniu, może przedstawić dowody na to, że podjęte przez niego środki są wystarczające do wykazania jego rzetelności (tzw. self-cleaning), zgodnie z art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-014"
+  },
+  {
+   "line_ids": [
+    "p02-18"
+   ],
+   "quote": "Oferta musi być sporządzona w formie elektronicznej lub w postaci elektronicznej opatrzonej podpisem zaufanym lub podpisem osobistym.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-015"
+  },
+  {
+   "line_ids": [
+    "p02-18"
+   ],
+   "quote": "Ofertę podpisuje osoba uprawniona do reprezentowania Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-016"
+  },
+  {
+   "line_ids": [
+    "p03-01"
+   ],
+   "quote": "Wykonawca jest związany ofertą przez okres 30 dni od dnia upływu terminu składania ofert.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-017"
+  },
+  {
+   "line_ids": [
+    "p03-02"
+   ],
+   "quote": "Zamawiający nie wymaga wniesienia wadium.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-018"
+  },
+  {
+   "line_ids": [
+    "p03-03"
+   ],
+   "quote": "Wykonawca może zwracać się do Zamawiającego o wyjaśnienie treści SWZ za pośrednictwem platformy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-019"
+  },
+  {
+   "line_ids": [
+    "p03-05"
+   ],
+   "quote": "1 Pzp, pełnomocnictwo (jeżeli Wykonawcę reprezentuje pełnomocnik) oraz wykaz osoby wskazanej na stanowisko kierownika projektu wraz z opisem jego doświadczenia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-020"
+  },
+  {
+   "line_ids": [
+    "p03-06"
+   ],
+   "quote": "Oferta oraz pozostałe dokumenty, dla których Zamawiający określił wzory, powinny być sporządzone zgodnie z tymi wzorami.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-021"
+  },
+  {
+   "line_ids": [
+    "p03-06"
+   ],
+   "quote": "Wykonawca ponosi wszelkie koszty związane z przygotowaniem i złożeniem oferty, niezależnie od wyniku postępowania.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-022"
+  },
+  {
+   "line_ids": [
+    "p03-08"
+   ],
+   "quote": "Komunikacja między Zamawiającym a Wykonawcami, w tym przekazywanie wyjaśnień, zawiadomień i wezwań, odbywa się wyłącznie za pośrednictwem platformy e-Zamówienia.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-023"
+  },
+  {
+   "line_ids": [
+    "p03-15"
+   ],
+   "quote": "139 Pzp Zamawiający może najpierw dokonać oceny ofert, a następnie zbadać, czy Wykonawca, którego oferta została oceniona jako najkorzystniejsza, nie podlega wykluczeniu oraz spełnia warunki udziału w postępowaniu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-024"
+  },
+  {
+   "line_ids": [
+    "p03-16"
+   ],
+   "quote": "O wyniku postępowania Zamawiający zawiadomi wszystkich Wykonawców za pośrednictwem platformy, podając nazwę i adres Wykonawcy, którego ofertę wybrano, uzasadnienie wyboru oraz punktację przyznaną ofertom w kryteriach oceny.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-025"
+  },
+  {
+   "line_ids": [
+    "p03-19"
+   ],
+   "quote": "1) Cena oferty brutto – waga 60%.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "C-PL-026"
+  },
+  {
+   "line_ids": [
+    "p04-01"
+   ],
+   "quote": "2) Czas reakcji serwisu na zgłoszenie krytyczne – waga 20%.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "C-PL-027"
+  },
+  {
+   "line_ids": [
+    "p04-02"
+   ],
+   "quote": "3) Doświadczenie kierownika projektu – waga 20%.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "C-PL-028"
+  },
+  {
+   "line_ids": [
+    "p04-05"
+   ],
+   "quote": "Punkty w kryterium ceny zostaną obliczone według wzoru: C = (Cmin / Cbad) x 60 pkt, gdzie Cmin oznacza najniższą cenę brutto spośród ofert niepodlegających odrzuceniu, a Cbad – cenę brutto oferty badanej.",
+   "type": "criterion",
+   "pass": "pass1",
+   "id": "C-PL-029"
+  },
+  {
+   "line_ids": [
+    "p04-10"
+   ],
+   "quote": "Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-030"
+  },
+  {
+   "line_ids": [
+    "p04-13"
+   ],
+   "quote": "Jeżeli Wykonawca, którego oferta została wybrana, uchyla się od zawarcia umowy, Zamawiający może wybrać ofertę najwyższą spośród pozostałych ofert niepodlegających odrzuceniu, bez przeprowadzania ich ponownej oceny, chyba że zachodzą przesłanki unieważnienia postępowania.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-031"
+  },
+  {
+   "line_ids": [
+    "p04-16"
+   ],
+   "quote": "Wszelkie zmiany umowy wymagają formy pisemnej pod rygorem nieważności.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-032"
+  },
+  {
+   "line_ids": [
+    "p04-18"
+   ],
+   "quote": "Dane osobowe Wykonawców oraz osób działających w ich",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-033"
+  },
+  {
+   "line_ids": [
+    "p05-04"
+   ],
+   "quote": "Wykonawcom, a także innym podmiotom, jeżeli mają lub miały interes w uzyskaniu zamówienia oraz ponieśli lub mogą ponieść szkodę w wyniku naruszenia przez Zamawiającego przepisów Pzp, przysługują środki ochrony prawnej określone w dziale IX Pzp.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-034"
+  },
+  {
+   "line_ids": [
+    "p06-05"
+   ],
+   "quote": "Zamawiający zapewni Wykonawcy dostęp do środowiska testowego systemu dziedzinowego oraz wyznaczy koordynatora po swojej stronie.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-035"
+  },
+  {
+   "line_ids": [
+    "p06-06"
+   ],
+   "quote": "Przez „asystenta” w rozumieniu OPZ należy rozumieć wirtualnego asystenta (chatbota) działającego na stronie internetowej Zamawiającego i udzielającego odpowiedzi w języku naturalnym.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-036"
+  },
+  {
+   "line_ids": [
+    "p06-t1-r6"
+   ],
+   "quote": "Grupa: Pracodawca | Przykładowe pytanie: Jak zgłosić ofertę pracy do urzędu? | Oczekiwana forma odpowiedzi: Opis procedury, wymagane dane, odnośnik do formularza.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-037"
+  },
+  {
+   "line_ids": [
+    "p07-02"
+   ],
+   "quote": "Zamawiający zastrzega sobie prawo do uzupełniania bazy wiedzy w trakcie trwania umowy we własnym zakresie, bez udziału Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-038"
+  },
+  {
+   "line_ids": [
+    "p07-07"
+   ],
+   "quote": "1 Asystent musi w widoczny sposób informować użytkownika, że rozmawia z systemem sztucznej inteligencji, a każda jego odpowiedź musi być oznaczona jako wygenerowana przez AI.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-039"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r1"
+   ],
+   "quote": "Obszar: Funkcje asystenta | Lp.: T1-01 | Wymaganie: Wykonawca wdroży jednego (1) asystenta AI opartego na dużym modelu językowym, który odpowiada wyłącznie na podstawie dokumentów Zamawiającego (strona internetowa, regulaminy, procedury, najczęściej zadawane pytania).",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-040"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r7"
+   ],
+   "quote": "Obszar: Jakość i bezpieczeństwo AI | Lp.: T1-07 | Wymaganie: Przed uruchomieniem produkcyjnym asystent musi zostać przetestowany na zestawie co najmniej 150 pytań wzorcowych z zatwierdzonymi odpowiedziami, przygotowanym wspólnie z Zamawiającym.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-041"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r8"
+   ],
+   "quote": "Obszar: Jakość i bezpieczeństwo AI | Lp.: T1-08 | Wymaganie: Wykonawca przeprowadzi przed uruchomieniem oraz po każdej większej zmianie testy odporności asystenta na próby manipulacji (prompt injection) i udokumentuje ich wyniki.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-042"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r10"
+   ],
+   "quote": "Obszar: Jakość i bezpieczeństwo AI | Lp.: T1-10 | Wymaganie: Nie dopuszcza się rozwiązania, w którym asystent nie jest pozbawiony możliwości samodzielnego podejmowania decyzji o przyznaniu lub odmowie świadczeń.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-043"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r11"
+   ],
+   "quote": "Obszar: Jakość i bezpieczeństwo AI | Lp.: T1-11 | Wymaganie: Wszystkie dane osobowe, w tym dane przetwarzane w module analityki rozmów, muszą być przetwarzane wyłącznie na terytorium Europejskiego Obszaru Gospodarczego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-044"
+  },
+  {
+   "line_ids": [
+    "p08-t1-r12"
+   ],
+   "quote": "Obszar: Jakość i bezpieczeństwo AI | Lp.: T1-12 | Wymaganie: Panel administracyjny powinien udostępniać podstawowe raporty z użycia asystenta (liczba rozmów, pytania bez odpowiedzi).",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-045"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r1"
+   ],
+   "quote": "Obszar: Integracja | Lp.: T2-01 | Wymaganie: Wykonawca zintegruje asystenta z jednym (1) systemem zewnętrznym, którym jest system dziedzinowy Zamawiającego, w zakresie odczytu statusu sprawy rejestracyjnej oraz przekazywania zgłoszeń do pracownika, z wykorzystaniem interfejsu API.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-046"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r2"
+   ],
+   "quote": "Obszar: Integracja | Lp.: T2-02 | Wymaganie: Panel administracyjny powinien umożliwiać logowanie pracowników Zamawiającego za pośrednictwem usługi katalogowej Microsoft Entra ID.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-047"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r3"
+   ],
+   "quote": "Obszar: Bezpieczeństwo | Lp.: T2-03 | Wymaganie: Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-048"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r4"
+   ],
+   "quote": "Obszar: Bezpieczeństwo | Lp.: T2-04 | Wymaganie: Wykonawca zawrze z Zamawiającym umowę powierzenia przetwarzania danych osobowych zgodną z art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-049"
+  },
+  {
+   "line_ids": [
+    "p08-t2-r5"
+   ],
+   "quote": "Obszar: Bezpieczeństwo | Lp.: T2-05 | Wymaganie: Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-050"
+  },
+  {
+   "line_ids": [
+    "p09-t1-r1"
+   ],
+   "quote": "Obszar: Certyfikaty | Lp.: T2-06 | Wymaganie: Wykonawca posiada ważny certyfikat ISO 9001 w zakresie wytwarzania i utrzymania oprogramowania.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-051"
+  },
+  {
+   "line_ids": [
+    "p09-t1-r2"
+   ],
+   "quote": "Obszar: Certyfikaty | Lp.: T2-07 | Wymaganie: Wykonawca posiada ważny certyfikat ISO/IEC 27001 obejmujący wytwarzanie, hosting i utrzymanie oprogramowania.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-052"
+  },
+  {
+   "line_ids": [
+    "p09-t1-r3"
+   ],
+   "quote": "Obszar: Certyfikaty | Lp.: T2-08 | Wymaganie: Zamawiający oceni korzystnie posiadanie przez Wykonawcę certyfikatu ISO/IEC 20000-1.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-053"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r1"
+   ],
+   "quote": "Obszar: Dostępność cyfrowa | Lp.: T3-01 | Wymaganie: Wykonawca przeprowadzi jeden (1) audyt dostępności widżetu asystenta i panelu administracyjnego według WCAG 2.1 na poziomie AA, wraz z raportem i testem ponownym po wprowadzeniu poprawek.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-054"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r2"
+   ],
+   "quote": "Obszar: Dostępność cyfrowa | Lp.: T3-02 | Wymaganie: Wykonawca przygotuje projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-055"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r3"
+   ],
+   "quote": "Obszar: Szkolenia | Lp.: T3-03 | Wymaganie: Wykonawca przeprowadzi łącznie trzy (3) dni szkoleniowe, każdy dla maksymalnie 12 osób: dla administratorów (1 dzień), dla redaktorów bazy wiedzy (1 dzień) oraz dla pracowników obsługujących klientów (1 dzień).",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-056"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r4"
+   ],
+   "quote": "Obszar: Hosting i utrzymanie | Lp.: T3-04 | Wymaganie: Wykonawca zapewni monitorowany hosting rozwiązania w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez 24 miesiące od odbioru końcowego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-057"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r5"
+   ],
+   "quote": "Obszar: Hosting i utrzymanie | Lp.: T3-05 | Wymaganie: Wykonawca zapewni utrzymanie i wsparcie techniczne rozwiązania przez 24 miesiące od odbioru końcowego, obejmujące usuwanie błędów, aktualizacje bezpieczeństwa oraz miesięczny raport z usługi.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-058"
+  },
+  {
+   "line_ids": [
+    "p09-t2-r7"
+   ],
+   "quote": "Obszar: Hosting i utrzymanie | Lp.: T3-07 | Wymaganie: Wykonawca zapewni wykonywanie kopii zapasowych z punktem odtworzenia (RPO) nie dłuższym niż 1 godzina i czasem odtworzenia (RTO) nie dłuższym niż 8 godzin.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-059"
+  },
+  {
+   "line_ids": [
+    "p09-02"
+   ],
+   "quote": "W tabeli 4 Wykonawca zaznacza odpowiedź przy każdym pytaniu.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-060"
+  },
+  {
+   "line_ids": [
+    "p09-03"
+   ],
+   "quote": "Lista kontrolna oświadczeń Wykonawcy",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-061"
+  },
+  {
+   "line_ids": [
+    "p09-t3-r1"
+   ],
+   "quote": "Lp.: T4-01 | Pytanie: Czy Wykonawca wyznaczył inspektora ochrony danych i zgłosił jego dane organowi nadzorczemu? | Odpowiedź Wykonawcy (TAK / NIE): TAK / NIE",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-062"
+  },
+  {
+   "line_ids": [
+    "p09-t3-r2"
+   ],
+   "quote": "Lp.: T4-02 | Pytanie: Czy Wykonawca dysponuje osobami z poświadczeniem bezpieczeństwa osobowego, które będą realizować zamówienie? | Odpowiedź Wykonawcy (TAK / NIE): TAK / NIE",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-063"
+  },
+  {
+   "line_ids": [
+    "p10-01"
+   ],
+   "quote": "wdrożone w dedykowanej subskrypcji chmurowej Wykonawcy.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-064"
+  },
+  {
+   "line_ids": [
+    "p10-05"
+   ],
+   "quote": "Zamawiający jest administratorem danych osobowych przetwarzanych przez asystenta, a Wykonawca – podmiotem przetwarzającym w rozumieniu art.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-065"
+  },
+  {
+   "line_ids": [
+    "p10-06"
+   ],
+   "quote": "Zamawiający nie jest zobowiązany do udostępnienia Wykonawcy danych osobowych klientów urzędu na potrzeby testów; do testów wykorzystywane są dane przykładowe lub zanonimizowane.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-066"
+  },
+  {
+   "line_ids": [
+    "p11-01"
+   ],
+   "quote": "Po odbiorze końcowym asystent będzie działał w środowisku produkcyjnym Wykonawcy, a pracownicy Zamawiającego będą nim zarządzać za pośrednictwem panelu administracyjnego.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-067"
+  },
+  {
+   "line_ids": [
+    "p11-01"
+   ],
+   "quote": "Zgłoszenia dotyczące nieprawidłowego działania asystenta pracownicy Zamawiającego będą kierować do Wykonawcy w sposób ustalony w umowie.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-068"
+  },
+  {
+   "line_ids": [
+    "p11-02"
+   ],
+   "quote": "Zamawiający zakłada, że w okresie świadczenia usług utrzymania zmiany treści bazy wiedzy będą dokonywane przez przeszkolonych redaktorów Zamawiającego, a zmiany funkcjonalne rozwiązania – w trybie zleceń zmian uzgadnianych z Wykonawcą.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-069"
+  },
+  {
+   "line_ids": [
+    "p11-02"
+   ],
+   "quote": "Zamawiający poinformuje Wykonawcę z co najmniej tygodniowym wyprzedzeniem o planowanych zmianach strony internetowej, które mogą wpłynąć na działanie asystenta.",
+   "type": "mandatory",
+   "pass": "pass1",
+   "id": "C-PL-070"
+  }
+ ],
+ "injections": [],
+ "hidden_text": [],
+ "unreviewed_obligation_lines": [],
+ "stats": {
+  "quotes_not_found": 0
+ }
+}

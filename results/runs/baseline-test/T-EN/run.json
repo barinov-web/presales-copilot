@@ -1,0 +1,6 @@
+{
+ "run": "baseline-test",
+ "doc_id": "T-EN",
+ "brain": "baseline",
+ "threshold": 8.0
+}

@@ -1,0 +1,141 @@
+{
+ "call_id": "C08",
+ "model": "claude-sonnet-5-5",
+ "fields": {
+  "metrics": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No measurable target (e.g., call reduction %) was stated; only qualitative wishes like fewer calls and notes.",
+   "dropped_quotes": []
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "Rada nadzorcza (supervisory board)",
+   "quotes": [
+    {
+     "t": "04:00",
+     "text": "o każdych większych pieniądzach decyduje rada nadzorcza"
+    }
+   ],
+   "why": "Body named as approving spending; no individual named.",
+   "dropped_quotes": []
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "Usability for residents incl. older people; GDPR compliance; integration with billing program",
+   "quotes": [
+    {
+     "t": "04:32",
+     "text": "żeby mieszkańcy, także starsi, dali radę z tego korzystać"
+    },
+    {
+     "t": "04:32",
+     "text": "żeby było zgodne z RODO"
+    },
+    {
+     "t": "05:08",
+     "text": "integracja z naszym programem do rozliczeń"
+    }
+   ],
+   "why": "Buyer listed what matters in evaluating the solution.",
+   "dropped_quotes": []
+  },
+  "decision_process": {
+   "status": "stated",
+   "value": "Zarząd prepares draft resolution; rada nadzorcza approves; the board will not sign anything larger without their consent. Council meets in January; project to be shown at the general meeting (walne) in June.",
+   "quotes": [
+    {
+     "t": "03:33",
+     "text": "projekt uchwały przygotowuje zarząd, a zatwierdza rada nadzorcza"
+    },
+    {
+     "t": "14:39",
+     "text": "Rada zbiera się w styczniu."
+    }
+   ],
+   "why": "Steps and bodies described.",
+   "dropped_quotes": []
+  },
+  "paper_process": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No procurement, legal, DPA or security review steps were described; GDPR was only mentioned as a concern.",
+   "dropped_quotes": []
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Phone overload in a 2-person office over billing questions; outage reports on paper slips get lost with no trace; password/login resets burden",
+   "quotes": [
+    {
+     "t": "01:53",
+     "text": "telefon się nie zamyka"
+    },
+    {
+     "t": "01:53",
+     "text": "Kartki się gubią, ktoś mówi, że zgłaszał trzy razy, a my nie mamy śladu."
+    }
+   ],
+   "why": "Concrete operational problems described by the buyer.",
+   "dropped_quotes": []
+  },
+  "champion": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "Halina is in favour but explicitly says she is not driving it; Zbigniew likes it but is external with no say.",
+   "dropped_quotes": []
+  },
+  "competition": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No competing vendors or in-house alternatives were mentioned.",
+   "dropped_quotes": []
+  },
+  "budget": {
+   "status": "unclear",
+   "value": "No budget set for the portal; a guess of about 2 million (currency and net/gross not given), which she said not to take seriously; Zbigniew thinks much lower",
+   "quotes": [
+    {
+     "t": "07:17",
+     "text": "Na portal nic konkretnego nie ma w planie."
+    },
+    {
+     "t": "07:57",
+     "text": "Nie wiem, może dwa miliony, ale to strzelam."
+    },
+    {
+     "t": "08:18",
+     "text": "Ja bym raczej mówił o dużo mniejszej kwocie, ale ja też nie wiem."
+    }
+   ],
+   "why": "Only a guess and a contradicting opinion; the 5 million is for thermal modernisation, not this project.",
+   "dropped_quotes": []
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Show project at general meeting in June 2027; launch September 2027; supervisory board meets January 2027",
+   "quotes": [
+    {
+     "t": "08:51",
+     "text": "pokazać projekt na walnym w czerwcu, a uruchomić go we wrześniu dwa tysiące dwudziestego siódmego"
+    },
+    {
+     "t": "14:39",
+     "text": "Rada zbiera się w styczniu."
+    }
+   ],
+   "why": "Key dates given by the buyer.",
+   "dropped_quotes": []
+  }
+ },
+ "usage": {
+  "input_tokens": 16105,
+  "output_tokens": 1451,
+  "cost_usd": 0.066937,
+  "latency_s": 12.884,
+  "api_s": 10.183
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "call_id": "C03",
+ "model": "claude-sonnet-5-5",
+ "fields": {
+  "metrics": {
+   "status": "unclear",
+   "value": "Shorter customer wait in chat during peaks (Black Friday waits were over 20 minutes); no explicit target number stated. Context: ~400 chats/day normal, 2000+ on Black Friday; ~8 of 10 questions answerable from system data.",
+   "quotes": [
+    {
+     "t": "00:48",
+     "text": "Last Black Friday customers waited over twenty minutes for anyone to answer"
+    },
+    {
+     "t": "05:36",
+     "text": "On a normal day maybe four hundred chats. On Black Friday, more than two thousand."
+    }
+   ],
+   "why": "Baseline figures given but no measurable target result was stated by the buyer, so it is not clearly pinned down.",
+   "dropped_quotes": []
+  },
+  "economic_buyer": {
+   "status": "stated",
+   "value": "CFO Marta Lindqvist",
+   "quotes": [
+    {
+     "t": "04:07",
+     "text": "anything of this size has to be approved by our CFO, Marta Lindqvist"
+    }
+   ],
+   "why": "Buyer named the CFO as approver of the spend.",
+   "dropped_quotes": []
+  },
+  "decision_criteria": {
+   "status": "stated",
+   "value": "1) Proper Swedish, Polish and English (not machine-translated); 2) works with storefront and order system without a huge project; 3) price per resolved conversation, not per seat. Also wants warm handover to a human with full chat history.",
+   "quotes": [
+    {
+     "t": "03:15",
+     "text": "It has to speak Swedish, Polish and English properly, not machine-translated nonsense."
+    },
+    {
+     "t": "03:15",
+     "text": "I care a lot about price per resolved conversation, not per seat"
+    },
+    {
+     "t": "04:38",
+     "text": "It should hand over to a human, with the whole chat visible"
+    }
+   ],
+   "why": "Buyer listed three criteria explicitly and added handover requirement.",
+   "dropped_quotes": []
+  },
+  "decision_process": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "Only the CFO approval was mentioned; no steps or evaluation stages were described (tech people involvement only hinted at by seller).",
+   "dropped_quotes": []
+  },
+  "paper_process": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "No procurement, legal, security or contract steps were discussed.",
+   "dropped_quotes": []
+  },
+  "pain": {
+   "status": "stated",
+   "value": "Live chat (3 agents) is overwhelmed during sales peaks; Black Friday waits over 20 minutes and abandoned carts; mostly repetitive questions (order status, address change, returns).",
+   "quotes": [
+    {
+     "t": "00:48",
+     "text": "during sales it just explodes. Last Black Friday customers waited over twenty minutes for anyone to answer, and I could literally see the carts being abandoned in the analytics"
+    },
+    {
+     "t": "01:32",
+     "text": "Where is my order, can I change the delivery address, how do I return this."
+    }
+   ],
+   "why": "Buyer clearly described the problem and its business impact.",
+   "dropped_quotes": []
+  },
+  "champion": {
+   "status": "not_stated",
+   "value": null,
+   "quotes": [],
+   "why": "Jonas is engaged and asks for materials to show his team, but he did not say he would actively push the project internally; that is a hint only.",
+   "dropped_quotes": []
+  },
+  "competition": {
+   "status": "stated",
+   "value": "A previous vendor (name not given) claimed Swedish support but the Swedish was terrible; no current competitor mentioned.",
+   "quotes": [
+    {
+     "t": "09:09",
+     "text": "We had a vendor before who said yes, and then the Swedish was terrible."
+    }
+   ],
+   "why": "Only a past vendor is mentioned, with no name and unclear whether it is still a competing option.",
+   "dropped_quotes": []
+  },
+  "budget": {
+   "status": "unclear",
+   "value": "\"Something like eighty\" set aside, maybe; no currency, unit (80 thousand?) or net/gross; buyer will check with finance.",
+   "quotes": [
+    {
+     "t": "07:27",
+     "text": "We have something like eighty set aside, maybe. I'd have to ask finance to be sure, I only heard the number in passing."
+    },
+    {
+     "t": "07:50",
+     "text": "Honestly, I'm not sure how it is booked. Let me come back to you on that one."
+    }
+   ],
+   "why": "A number was said but currency, unit and net/gross are missing and the buyer is unsure.",
+   "dropped_quotes": []
+  },
+  "timeline": {
+   "status": "stated",
+   "value": "Live before the spring sale in March; start work in January.",
+   "quotes": [
+    {
+     "t": "02:41",
+     "text": "Before the spring sale in March."
+    },
+    {
+     "t": "02:41",
+     "text": "realistically we'd need to start working in January."
+    }
+   ],
+   "why": "Buyer gave target go-live and start dates.",
+   "dropped_quotes": []
+  }
+ },
+ "usage": {
+  "input_tokens": 13690,
+  "output_tokens": 1607,
+  "cost_usd": 0.058837,
+  "latency_s": 10.584,
+  "api_s": 9.585
+ }
+}

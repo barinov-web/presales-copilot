@@ -1,0 +1,250 @@
+{
+ "recommendation": "NO-GO",
+ "decision": "pending: a person decides",
+ "knockouts": [
+  {
+   "ids": [
+    "T-EN-085"
+   ],
+   "text": "Mandatory requirement not met: Penalties for confidentiality or data security breaches must have no overall cap."
+  },
+  {
+   "ids": [
+    "T-EN-094"
+   ],
+   "text": "Mandatory requirement not met: All personal data must be processed only within the EU."
+  },
+  {
+   "ids": [
+    "T-EN-123"
+   ],
+   "text": "Mandatory requirement not met: Supplier must hold a valid SOC 2 Type II report."
+  },
+  {
+   "ids": [
+    "T-EN-126"
+   ],
+   "text": "Mandatory requirement not met: Language model must run on-premise in the Customer's data centre."
+  },
+  {
+   "ids": [
+    "T-EN-142"
+   ],
+   "text": "Mandatory requirement not met: Question whether the Supplier holds ISO 22301 certification."
+  },
+  {
+   "ids": [
+    "T-EN-144"
+   ],
+   "text": "Mandatory requirement not met: Question whether the Supplier employs staff with national security clearance."
+  },
+  {
+   "ids": [
+    "p10-05"
+   ],
+   "text": "The buyer's budget is under our price floor: rescope or do not bid"
+  }
+ ],
+ "conditions": [
+  {
+   "ids": [
+    "T-EN-007"
+   ],
+   "text": "Only partly met, decide how to close the gap: Assistant must support English, Polish, German and Czech."
+  },
+  {
+   "ids": [
+    "T-EN-011"
+   ],
+   "text": "Answer needed from Head of Delivery: Platform must integrate with TMS and WMS REST APIs to expose consignment and order references."
+  },
+  {
+   "ids": [
+    "T-EN-012"
+   ],
+   "text": "Answer needed from Head of AI: Platform must integrate with the cloud telephony platform for IVR hand-off with transcript to agent."
+  },
+  {
+   "ids": [
+    "T-EN-013"
+   ],
+   "text": "Answer needed from Head of AI: Supplier must deliver a reporting dashboard with conversation, accuracy, refusal, hand-over and unanswered metrics."
+  },
+  {
+   "ids": [
+    "T-EN-015"
+   ],
+   "text": "Answer needed from Head of Delivery: Supplier must deliver six training days (language list continues on next page)."
+  },
+  {
+   "ids": [
+    "T-EN-016"
+   ],
+   "text": "Answer needed from Head of Delivery: Platform must be live in all four countries within 8 weeks of signing."
+  },
+  {
+   "ids": [
+    "T-EN-019"
+   ],
+   "text": "Answer needed from Head of Support: Monthly availability of at least 99.9%."
+  },
+  {
+   "ids": [
+    "T-EN-022"
+   ],
+   "text": "Answer needed from Head of Support: Weekend and holiday on-call support included in the standard fee."
+  },
+  {
+   "ids": [
+    "T-EN-036"
+   ],
+   "text": "Only partly met, decide how to close the gap: Weekly status report and monthly steering meeting by project manager."
+  },
+  {
+   "ids": [
+    "T-EN-041"
+   ],
+   "text": "Answer needed from Head of AI: Shortlisted suppliers must demonstrate the assistant answering the Customer's sample questions in a ~2-hour demo."
+  },
+  {
+   "ids": [
+    "T-EN-053"
+   ],
+   "text": "Only partly met, experience counted by code is short: a partner's projects may close the gap: At least two AI customer-service assistant projects in last three years, with contact persons."
+  },
+  {
+   "ids": [
+    "T-EN-054"
+   ],
+   "text": "Answer needed from Bid Manager: Professional liability insurance of at least EUR 1.5M required."
+  },
+  {
+   "ids": [
+    "T-EN-087"
+   ],
+   "text": "Answer needed from Head of Delivery: Supplier must describe price and schedule effect of scope changes in writing and wait for written approval."
+  },
+  {
+   "ids": [
+    "T-EN-088"
+   ],
+   "text": "Answer needed from Bid Manager: Invoices must be in euro and sent electronically to accounts payable."
+  },
+  {
+   "ids": [
+    "T-EN-098"
+   ],
+   "text": "Answer needed from Legal Counsel: Subcontractors processing personal data must follow the same data protection terms."
+  },
+  {
+   "ids": [
+    "T-EN-100"
+   ],
+   "text": "Answer needed from Legal Counsel: Supplier must keep business information confidential during the contract and five years after."
+  },
+  {
+   "ids": [
+    "T-EN-101"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Customer may run its own security tests on staging; Supplier must presumably permit this."
+  },
+  {
+   "ids": [
+    "T-EN-103"
+   ],
+   "text": "Answer needed from Head of AI: Platform must keep an audit log of conversations, hand-overs and admin changes, inspectable by auditors."
+  },
+  {
+   "ids": [
+    "T-EN-104"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Log access must be limited to named persons and itself logged."
+  },
+  {
+   "ids": [
+    "T-EN-105"
+   ],
+   "text": "Answer needed from Head of AI: Retention periods must stay within the limit in section 3.9 and be set in the contract."
+  },
+  {
+   "ids": [
+    "T-EN-122"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: Supplier must hold a valid ISO 9001 certificate for software development."
+  },
+  {
+   "ids": [
+    "T-EN-124"
+   ],
+   "text": "Answer needed from Chief Information Security Officer: An independent pen test must have been done in the last 12 months."
+  },
+  {
+   "ids": [
+    "T-EN-125"
+   ],
+   "text": "Answer needed from Head of Cloud Operations: Platform must handle at least 12,000 concurrent chat sessions at peak."
+  },
+  {
+   "ids": [
+    "T-EN-012",
+    "T-EN-015",
+    "T-EN-130",
+    "T-EN-032",
+    "T-EN-033",
+    "T-EN-116",
+    "T-EN-117",
+    "T-EN-126",
+    "T-EN-125"
+   ],
+   "text": "6 line(s) without a comparable deal: no price, a person decides"
+  },
+  {
+   "ids": [
+    "T-EN-016"
+   ],
+   "text": "Delivery time 1.8 months vs a median of 19 months on our past portal projects: propose a phased plan or a later date"
+  }
+ ],
+ "questions_for_buyer": [
+  {
+   "ids": [
+    "T-EN-073",
+    "T-EN-074",
+    "T-EN-075",
+    "T-EN-076",
+    "T-EN-077"
+   ],
+   "text": "Criteria weights add up to 105%, not 100%: ask the buyer"
+  },
+  {
+   "ids": [
+    "T-EN-023",
+    "T-EN-126"
+   ],
+   "text": "The tender contradicts itself: Hosting location differs: Supplier-hosted EU cloud (Azure) versus language model inference on-premise in the Customer's own data centre (also T-EN-029 prefers hosting in Poland)."
+  }
+ ],
+ "notes": [
+  {
+   "ids": [],
+   "text": "1 piece(s) of invisible text in the PDF were kept away from the model; read them"
+  },
+  {
+   "ids": [],
+   "text": "1 instruction(s) aimed at AI tools found in the text; ignored"
+  },
+  {
+   "ids": [],
+   "text": "2 line(s) with obligation words are not linked to any requirement: read them"
+  }
+ ],
+ "inputs": {
+  "past_portal_project_months": [
+   18.8,
+   13.5,
+   19.9,
+   20.8,
+   9.4
+  ]
+ }
+}

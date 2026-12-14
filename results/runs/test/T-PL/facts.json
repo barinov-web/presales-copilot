@@ -1,0 +1,283 @@
+{
+ "deadline": {
+  "ids": [
+   "T-PL-050"
+  ],
+  "as_written": "w terminie do dnia 20 stycznia 2027 r. do godz. 10:00",
+  "date": "2027-01-20 10:00"
+ },
+ "offer_validity_days": {
+  "ids": [
+   "T-PL-041"
+  ],
+  "as_written": "przez okres 90 dni od dnia upływu terminu składania ofert, to jest do dnia 19 kwietnia 2027 r.",
+  "days": 90
+ },
+ "wadium": {
+  "ids": [
+   "T-PL-038",
+   "p05-15",
+   "T-PL-039",
+   "T-PL-040"
+  ],
+  "as_written": "70 000 zł, wniesione przed upływem terminu składania ofert; w pieniądzu, gwarancjach bankowych lub ubezpieczeniowych albo poręczeniach (art. 97 ust. 7 Pzp); gwarancja/poręczenie w postaci elektronicznej z kwalifikowanym podpisem wystawcy, składana wraz z ofertą; wadium musi być utrzymane nieprzerwanie do dnia upływu 60 dni od terminu składania ofert",
+  "amount": 70000,
+  "currency": "PLN"
+ },
+ "signature": {
+  "ids": [
+   "T-PL-043",
+   "T-PL-044",
+   "T-PL-045"
+  ],
+  "as_written": "Oferta wyłącznie za pośrednictwem Platformy, w postaci elektronicznej; ofertę oraz JEDZ należy opatrzyć kwalifikowanym podpisem elektronicznym osoby uprawnionej do reprezentowania Wykonawcy; pełnomocnictwo w tej samej formie"
+ },
+ "budget": {
+  "ids": [
+   "p08-02"
+  ],
+  "as_written": "Zamawiający informuje, że na sfinansowanie zamówienia zamierza przeznaczyć kwotę 5 200 000,00 zł brutto.",
+  "amount": 5200000,
+  "currency": "PLN",
+  "gross": true
+ },
+ "go_live": {
+  "ids": [
+   "T-PL-012"
+  ],
+  "as_written": "uruchomienia produkcyjnego całości Platformy e-Usług w terminie 14 miesięcy od dnia zawarcia umowy",
+  "months": 14
+ },
+ "criteria": [
+  {
+   "id": "T-PL-055",
+   "name": "Cena oferty brutto",
+   "weight": 70,
+   "unit": "percent"
+  },
+  {
+   "id": "T-PL-056",
+   "name": "Okres gwarancji",
+   "weight": 15,
+   "unit": "percent"
+  },
+  {
+   "id": "T-PL-058",
+   "name": "Czas reakcji na awarię krytyczną",
+   "weight": 15,
+   "unit": "percent"
+  }
+ ],
+ "contradictions": [
+  {
+   "ids": [
+    "T-PL-013",
+    "T-PL-084"
+   ],
+   "quotes": [
+    "Wykonawca przekaże Zamawiającemu do odbioru wyniki Etapu I w terminie 30 dni od dnia zawarcia umowy.",
+    "Etap I musi zostać zakończony i przekazany do odbioru w terminie 45 dni od dnia zawarcia umowy."
+   ],
+   "what": "Deadline for Stage I handover differs: 30 days vs 45 days from contract signature."
+  },
+  {
+   "ids": [
+    "T-PL-100",
+    "T-PL-101"
+   ],
+   "quotes": [
+    "Asystent przekaże rozmowę pracownikowi Urzędu w godzinach pracy Urzędu, gdy użytkownik o to poprosi lub gdy asystent nie potrafi odpowiedzieć",
+    "Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy Urzędu, całodobowo, przez 7 dni w tygodniu."
+   ],
+   "what": "Hand-over of AI assistant chat to a human: office hours only vs 24/7 availability."
+  }
+ ],
+ "scope": [
+  {
+   "component": "portal_platform",
+   "quantity": 1,
+   "basis": "Wykonawca zobowiązuje się do uruchomienia produkcyjnego całości Platformy e-Usług w terminie 14 miesięcy od dnia zawarcia umowy.",
+   "ids": [
+    "T-PL-012",
+    "T-PL-087"
+   ],
+   "note": "Portal with user account, case tracking, e-mail/SMS notifications, CMS, full-text search, PL/EN/UA interface, REST API and webhooks, map-based reports. PWA is only 'powinien' (T-PL-088); no native mobile app asked."
+  },
+  {
+   "component": "e_service",
+   "quantity": 24,
+   "basis": "Wykonawca wykona 24 e-usługi wymienione w Tabeli 6, każdą jako wieloetapowy formularz elektroniczny",
+   "ids": [
+    "T-PL-095",
+    "T-PL-096"
+   ],
+   "note": "Some are paid services requiring online payment handling. Table 6 not fully visible; the line list shows number 22 as the last one seen, count 24 taken from T-PL-095."
+  },
+  {
+   "component": "ai_assistant",
+   "quantity": 1,
+   "basis": "Wykonawca dostarczy asystenta AI opartego na dużym modelu językowym i technice RAG",
+   "ids": [
+    "T-PL-097",
+    "T-PL-102",
+    "T-PL-103",
+    "T-PL-104",
+    "T-PL-105"
+   ],
+   "note": "RAG over the buyer's documents, EEA-only processing, no training on data, prompt-injection protection."
+  },
+  {
+   "component": "ai_language",
+   "quantity": 2,
+   "basis": "Asystent będzie obsługiwał języki polski, angielski i ukraiński.",
+   "ids": [
+    "T-PL-098",
+    "T-PL-099"
+   ],
+   "note": "3 languages, so 2 beyond the first. German is only desirable (T-PL-154), not counted."
+  },
+  {
+   "component": "integration",
+   "quantity": 4,
+   "basis": "Wykonawca zintegruje Platformę e-Usług z systemem EZD Zamawiającego",
+   "ids": [
+    "T-PL-108",
+    "T-PL-109",
+    "T-PL-110",
+    "T-PL-111"
+   ],
+   "note": "4 external systems: EZD, login.gov.pl (Węzeł Krajowy), payment gateway (BLIK/transfer/card), SAP S/4HANA. No CRM requested. Entra ID is counted under sso."
+  },
+  {
+   "component": "sso",
+   "quantity": 1,
+   "basis": "Wykonawca wdroży jednokrotne logowanie pracowników Urzędu przez Microsoft Entra ID",
+   "ids": [
+    "T-PL-112",
+    "T-PL-113"
+   ],
+   "note": "Role mapping to directory groups and automatic deactivation of accounts."
+  },
+  {
+   "component": "data_migration",
+   "quantity": 4.2,
+   "basis": "Wykonawca przeprowadzi migrację 420 000 rekordów ze starego portalu do Platformy e-Usług",
+   "ids": [
+    "T-PL-114",
+    "T-PL-115",
+    "T-PL-116"
+   ],
+   "note": "420 000 records = 4.2 hundred-thousands; at least two rehearsals with reconciliation reports."
+  },
+  {
+   "component": "accessibility_audit",
+   "quantity": 1,
+   "basis": "Wykonawca przeprowadzi audyt dostępności cyfrowej Platformy e-Usług zgodnie z WCAG 2.1 na poziomie AA przed odbiorem końcowym",
+   "ids": [
+    "T-PL-077",
+    "T-PL-118",
+    "T-PL-119",
+    "T-PL-120",
+    "T-PL-121"
+   ],
+   "note": "Team of at least 2 certified auditors, independent from the development team; re-test within 30 days of report."
+  },
+  {
+   "component": "analytics_dashboard",
+   "quantity": 1,
+   "basis": "Wykonawca dostarczy pulpit raportowo-analityczny dla Urzędu",
+   "ids": [
+    "T-PL-117"
+   ],
+   "note": "Platform usage statistics and AI assistant quality metrics."
+  },
+  {
+   "component": "training",
+   "quantity": 10,
+   "basis": "Wykonawca przeprowadzi 10 dni szkoleniowych dla pracowników Urzędu",
+   "ids": [
+    "T-PL-135",
+    "T-PL-136",
+    "T-PL-137"
+   ],
+   "note": "Up to 20 people per session, in Polish, on site or remote."
+  },
+  {
+   "component": "maintenance",
+   "quantity": 36,
+   "basis": "Wykonawca zapewni utrzymanie i wsparcie techniczne Platformy e-Usług zgodnie z poziomami usług określonymi w niniejszym punkcie przez 36 miesięcy od dnia odbioru końcowego.",
+   "ids": [
+    "T-PL-125",
+    "T-PL-129",
+    "T-PL-130",
+    "T-PL-132",
+    "T-PL-133",
+    "T-PL-134"
+   ],
+   "note": "SLA: critical reaction max 4h, fix/workaround 24h, 99.9% availability, 24/7 ticketing and phone for critical faults."
+  },
+  {
+   "component": "hosting",
+   "quantity": 36,
+   "basis": "Wykonawca zapewni hosting produkcyjny Platformy e-Usług w chmurze publicznej, w centrach danych zlokalizowanych w Unii Europejskiej, przez okres 36 miesięcy od dnia odbioru końcowego.",
+   "ids": [
+    "T-PL-122",
+    "T-PL-123",
+    "T-PL-079"
+   ],
+   "note": "Public cloud in EU; backups only in Poland; buyer provides no server infrastructure; VPN/API gateway to buyer systems."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy",
+   "ids": [
+    "T-PL-164"
+   ],
+   "note": "Annual independent penetration tests; quantity not stated (recurring over 36 months)."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Przed uruchomieniem produkcyjnym Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji",
+   "ids": [
+    "T-PL-168",
+    "T-PL-169"
+   ],
+   "note": "Load/performance tests with report; sustained load test at least 60 minutes."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
+   "ids": [
+    "T-PL-138",
+    "T-PL-139",
+    "T-PL-140"
+   ],
+   "note": "Full documentation updated each stage, plus transfer of copyright including source code."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Wykonawca przeprowadza co najmniej raz w roku pełne ćwiczenie odtwarzania awaryjnego, obejmujące przełączenie platformy do drugiego regionu i powrót.",
+   "ids": [
+    "T-PL-166",
+    "T-PL-167",
+    "T-PL-163"
+   ],
+   "note": "DR with RPO 30 min / RTO 4h, second region, SIEM logging 12 months, MFA for all accounts; quantity not stated. Also 24/7 live human handover for the AI assistant (T-PL-101) may need staffing."
+  },
+  {
+   "component": "other",
+   "quantity": 36,
+   "basis": "Wykonawca udzieli gwarancji jakości na okres co najmniej 36 miesięcy od dnia podpisania protokołu odbioru końcowego",
+   "ids": [
+    "T-PL-141",
+    "T-PL-057",
+    "T-PL-173"
+   ],
+   "note": "Warranty min 36 months (months); scored criterion, longer warranty gets more points."
+  }
+ ]
+}

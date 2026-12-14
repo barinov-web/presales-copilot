@@ -1,0 +1,250 @@
+{
+ "deadline": {
+  "ids": [
+   "T-EN-038",
+   "T-EN-047"
+  ],
+  "as_written": "18 January 2027, 12:00 CET",
+  "date": "2027-01-18 12:00 CET"
+ },
+ "offer_validity_days": {
+  "ids": [
+   "T-EN-050"
+  ],
+  "as_written": "The proposal must remain valid for 120 days from the submission deadline.",
+  "days": 120
+ },
+ "wadium": null,
+ "signature": {
+  "ids": [
+   "T-EN-048",
+   "T-EN-045",
+   "T-EN-049"
+  ],
+  "as_written": "The proposal must be signed by an authorised representative of the Supplier and submitted as a PDF (three PDF files via the procurement portal; power of attorney attached if the signatory is not entered in the register of the Supplier)."
+ },
+ "budget": {
+  "ids": [
+   "p10-05"
+  ],
+  "as_written": "The total budget for implementation and the first 24 months of service is capped at EUR 260,000 net.",
+  "amount": 260000,
+  "currency": "EUR",
+  "gross": false
+ },
+ "go_live": {
+  "ids": [
+   "T-EN-016"
+  ],
+  "as_written": "The platform must be live for all four countries within 8 weeks of contract signature.",
+  "months": 1.8,
+  "months_by": "code"
+ },
+ "criteria": [
+  {
+   "id": "T-EN-073",
+   "name": "Functional fit",
+   "weight": 35,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-074",
+   "name": "Price",
+   "weight": 30,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-075",
+   "name": "Security and compliance",
+   "weight": 20,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-076",
+   "name": "Implementation approach",
+   "weight": 15,
+   "unit": "percent"
+  },
+  {
+   "id": "T-EN-077",
+   "name": "References",
+   "weight": 5,
+   "unit": "percent"
+  }
+ ],
+ "contradictions": [
+  {
+   "ids": [
+    "T-EN-023",
+    "T-EN-126"
+   ],
+   "quotes": [
+    "The solution should be hosted on Microsoft Azure or a comparable cloud in the European Union.",
+    "The language model must run on infrastructure inside the Customer's own data centre (on-premise inference)."
+   ],
+   "what": "Hosting location differs: Supplier-hosted EU cloud (Azure) versus language model inference on-premise in the Customer's own data centre (also T-EN-029 prefers hosting in Poland)."
+  }
+ ],
+ "scope": [
+  {
+   "component": "portal_platform",
+   "quantity": 1,
+   "basis": "The platform must be live for all four countries within 8 weeks of contract signature.",
+   "ids": [
+    "T-EN-016",
+    "T-EN-014"
+   ],
+   "note": "Core chat/AI platform delivered in stages with acceptance."
+  },
+  {
+   "component": "ai_assistant",
+   "quantity": 1,
+   "basis": "The Supplier must deliver one AI assistant that answers customer enquiries in chat and uses only content provided by the Customer",
+   "ids": [
+    "T-EN-006"
+   ],
+   "note": "Includes human hand-over with transcript, source references, AI labelling, prompt-injection protection and content filtering (T-EN-008, 107-113)."
+  },
+  {
+   "component": "ai_language",
+   "quantity": 3,
+   "basis": "this is three languages in addition to English",
+   "ids": [
+    "T-EN-007"
+   ],
+   "note": "Polish, German, Czech beyond English."
+  },
+  {
+   "component": "crm_integration",
+   "quantity": 1,
+   "basis": "The platform must be integrated with the Customer's Salesforce Service Cloud",
+   "ids": [
+    "T-EN-010",
+    "T-EN-009"
+   ],
+   "note": "Cases created/updated, customer records read."
+  },
+  {
+   "component": "integration",
+   "quantity": 2,
+   "basis": "integrated with two further systems, the Customer's transport management system (TMS) and warehouse management system (WMS), both of which provide REST APIs",
+   "ids": [
+    "T-EN-011"
+   ],
+   "note": "TMS and WMS."
+  },
+  {
+   "component": "telephony_ivr",
+   "quantity": 1,
+   "basis": "The platform must include an integration with our cloud contact-centre telephony platform for voice IVR hand-off",
+   "ids": [
+    "T-EN-012"
+   ],
+   "note": "With transcript to the agent."
+  },
+  {
+   "component": "analytics_dashboard",
+   "quantity": 1,
+   "basis": "The Supplier must deliver one reporting and analytics dashboard",
+   "ids": [
+    "T-EN-013"
+   ],
+   "note": ""
+  },
+  {
+   "component": "sso",
+   "quantity": 1,
+   "basis": "Agents and administrators must sign in through single sign-on with Microsoft Entra ID.",
+   "ids": [
+    "T-EN-118"
+   ],
+   "note": ""
+  },
+  {
+   "component": "training",
+   "quantity": 6,
+   "basis": "The Supplier must deliver six training days, conducted in Polish,",
+   "ids": [
+    "T-EN-015"
+   ],
+   "note": "Six days stated."
+  },
+  {
+   "component": "training",
+   "quantity": 0.5,
+   "basis": "The Supplier must run a four-hour workshop for the Customer's owners of the knowledge base content.",
+   "ids": [
+    "T-EN-130"
+   ],
+   "note": "Four hours read as 0.5 day; may be part of the six days - unclear."
+  },
+  {
+   "component": "hosting",
+   "quantity": 24,
+   "basis": "The Supplier must host the production service for 24 months from go-live.",
+   "ids": [
+    "T-EN-017"
+   ],
+   "note": "Availability 99.9% per month."
+  },
+  {
+   "component": "maintenance",
+   "quantity": 24,
+   "basis": "The Supplier must provide maintenance and support under a service level agreement for 24 months from go-live.",
+   "ids": [
+    "T-EN-018",
+    "T-EN-020",
+    "T-EN-021",
+    "T-EN-022"
+   ],
+   "note": "Helpdesk Mon-Fri 08-18 CET, critical 1h response/8h fix, weekend and holiday on-call included in fee."
+  },
+  {
+   "component": "accessibility_audit",
+   "quantity": 1,
+   "basis": "The customer-facing interface must conform to WCAG 2.1 level AA.",
+   "ids": [
+    "T-EN-128"
+   ],
+   "note": "Audit not explicitly requested; conformance needs verification, quantity not stated."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "For eight weeks after go-live the Customer expects intensified monitoring of the assistant, weekly reviews of answer quality with the product owner and a short list of improvements.",
+   "ids": [
+    "T-EN-032",
+    "T-EN-033"
+   ],
+   "note": "Hypercare, included in implementation price."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "The platform must offer a REST API with OpenAPI documentation and OAuth 2.0 authentication.",
+   "ids": [
+    "T-EN-116",
+    "T-EN-117"
+   ],
+   "note": "REST API plus webhooks to external systems."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "The language model must run on infrastructure inside the Customer's own data centre (on-premise inference).",
+   "ids": [
+    "T-EN-126"
+   ],
+   "note": "On-premise inference; conflicts with cloud hosting; cost driver."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "The platform must sustain at least 12,000 concurrent chat sessions at peak load.",
+   "ids": [
+    "T-EN-125"
+   ],
+   "note": "Load requirement; also MFA for all users (T-EN-121), pen test (T-EN-124), project management and weekly/monthly reporting (T-EN-030, 036)."
+  }
+ ]
+}

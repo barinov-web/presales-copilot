@@ -1,0 +1,42 @@
+{
+ "run": "calibration",
+ "doc_id": "C-EN",
+ "brain": "replay",
+ "models": {
+  "extract": "claude-sonnet-5-5",
+  "answer": "claude-sonnet-5-5",
+  "facts": "claude-sonnet-5-5"
+ },
+ "replay_from": "dev3",
+ "sweep": true,
+ "today": "2026-12-14",
+ "usage": {
+  "calls": 20,
+  "input_tokens": 331303,
+  "output_tokens": 34273,
+  "cost_usd": 1.2855,
+  "by_step": {
+   "answer": {
+    "calls": 12,
+    "cost_usd": 1.0303,
+    "model": "claude-sonnet-5-5"
+   },
+   "extract": {
+    "calls": 6,
+    "cost_usd": 0.1419,
+    "model": "claude-sonnet-5-5"
+   },
+   "facts": {
+    "calls": 1,
+    "cost_usd": 0.0709,
+    "model": "claude-sonnet-5-5"
+   },
+   "sweep": {
+    "calls": 1,
+    "cost_usd": 0.0425,
+    "model": "claude-sonnet-5-5"
+   }
+  }
+ },
+ "wall_s": 4.6
+}

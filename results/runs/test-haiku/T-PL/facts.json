@@ -1,0 +1,274 @@
+{
+ "deadline": {
+  "as_written": "Wykonawca złoży ofertę w terminie do dnia 20 stycznia 2027 r. do godz. 10:00",
+  "date": "2027-01-20 10:00",
+  "ids": [
+   "T-PL-051"
+  ]
+ },
+ "offer_validity_days": {
+  "as_written": "Wykonawca jest związany ofertą przez okres 90 dni od dnia upływu terminu składania ofert, to jest do dnia 19 kwietnia 2027 r.",
+  "days": 90,
+  "ids": [
+   "T-PL-041"
+  ]
+ },
+ "wadium": {
+  "ids": [
+   "T-PL-038",
+   "T-PL-039",
+   "T-PL-040",
+   "p05-15",
+   "p06-01"
+  ],
+  "as_written": "Wykonawca wniesie wadium w wysokości 70 000 zł przed upływem terminu składania ofert. Forma: w pieniądzu, gwarancje bankowe lub ubezpieczeniowe, poręczenia podmiotów z art. 6b ust. 5 pkt 2 ustawy o PARP; gwarancja lub poręczenie składane w postaci elektronicznej z kwalifikowanym podpisem wystawcy i obejmujące wszystkie przypadki zatrzymania wadium z art. 98 ust. 6 Pzp. Wadium musi być utrzymane nieprzerwanie do dnia upływu 60 dni od terminu składania ofert.",
+  "amount": 70000,
+  "currency": "PLN"
+ },
+ "signature": {
+  "ids": [
+   "T-PL-044",
+   "T-PL-045"
+  ],
+  "as_written": "Ofertę oraz oświadczenie JEDZ należy opatrzyć kwalifikowanym podpisem elektronicznym osoby uprawnionej do reprezentowania Wykonawcy. W przypadku podpisania przez pełnomocnika do oferty dołącza się pełnomocnictwo w tej samej formie"
+ },
+ "budget": {
+  "ids": [
+   "p08-02"
+  ],
+  "as_written": "Zamawiający informuje, że na sfinansowanie zamówienia zamierza przeznaczyć kwotę 5 200 000,00 zł brutto.",
+  "amount": 5200000,
+  "currency": "PLN",
+  "gross": true
+ },
+ "go_live": {
+  "ids": [
+   "T-PL-009",
+   "T-PL-107"
+  ],
+  "as_written": "Wykonawca zobowiązuje się do uruchomienia produkcyjnego całości Platformy e-Usług w terminie 14 miesięcy od dnia zawarcia umowy.",
+  "months": 14
+ },
+ "criteria": [
+  {
+   "id": "T-PL-058",
+   "name": "Cena oferty brutto",
+   "weight": 70,
+   "unit": "points"
+  },
+  {
+   "id": "T-PL-059",
+   "name": "Okres gwarancji",
+   "weight": 15,
+   "unit": "points"
+  },
+  {
+   "id": "T-PL-061",
+   "name": "Czas reakcji na awarię krytyczną",
+   "weight": 15,
+   "unit": "points"
+  }
+ ],
+ "contradictions": [
+  {
+   "ids": [
+    "T-PL-011",
+    "T-PL-109"
+   ],
+   "quotes": [
+    "Wykonawca przekaże Zamawiającemu do odbioru wyniki Etapu I w terminie 30 dni od dnia zawarcia umowy.",
+    "Etap I musi zostać zakończony i przekazany do odbioru w terminie 45 dni od dnia zawarcia umowy."
+   ],
+   "what": "Termin przekazania wyników Etapu I do odbioru: 30 dni od zawarcia umowy (T-PL-011) czy 45 dni od zawarcia umowy (T-PL-109)."
+  },
+  {
+   "ids": [
+    "T-PL-041",
+    "T-PL-054"
+   ],
+   "quotes": [
+    "Wykonawca jest związany ofertą przez okres 90 dni od dnia upływu terminu składania ofert, to jest do dnia 19 kwietnia 2027 r.",
+    "Zdarzenie: Upływ terminu związania ofertą | Termin: 19 kwietnia 2027 r."
+   ],
+   "what": "90 dni od 20.01.2027 wypada 20.04.2027, a tender podaje 19.04.2027 (89 dni). Dokładny ostatni dzień związania ofertą jest niejasny o jeden dzień."
+  }
+ ],
+ "scope": [
+  {
+   "component": "portal_platform",
+   "quantity": 1,
+   "basis": "Zamówienie obejmuje w szczególności: portal e-usług z kontami użytkowników, zarządzaniem treścią i śledzeniem spraw",
+   "ids": [
+    "T-PL-005",
+    "T-PL-092",
+    "T-PL-112",
+    "T-PL-113"
+   ],
+   "note": "1 platforma; konta, CMS, śledzenie spraw, powiadomienia."
+  },
+  {
+   "component": "e_service",
+   "quantity": 24,
+   "basis": "24 e-usługi wymienione w Tabeli 6 Opisu Przedmiotu Zamówienia",
+   "ids": [
+    "T-PL-005",
+    "T-PL-093",
+    "T-PL-120"
+   ],
+   "note": "24 e-usługi (12 + 12 w etapach II i III)."
+  },
+  {
+   "component": "ai_assistant",
+   "quantity": 1,
+   "basis": "Element zamówienia: Asystent AI oparty na dużym modelu językowym | Liczebność: 1 asystent",
+   "ids": [
+    "T-PL-094",
+    "T-PL-122"
+   ],
+   "note": "1 asystent AI oparty na LLM i RAG."
+  },
+  {
+   "component": "ai_language",
+   "quantity": 2,
+   "basis": "Element zamówienia: Wersje językowe asystenta AI: polska, angielska i ukraińska | Liczebność: 3 języki",
+   "ids": [
+    "T-PL-095",
+    "T-PL-124"
+   ],
+   "note": "3 języki, minus pierwszy (polski) = 2 dodatkowe (angielski, ukraiński)."
+  },
+  {
+   "component": "integration",
+   "quantity": 4,
+   "basis": "Element zamówienia: Integracje z systemami zewnętrznymi: EZD, Węzeł Krajowy (login.gov.pl), bramka płatności, system finansowo-księgowy | Liczebność: 4 integracje",
+   "ids": [
+    "T-PL-096",
+    "T-PL-133",
+    "T-PL-134",
+    "T-PL-135",
+    "T-PL-136"
+   ],
+   "note": "EZD, login.gov.pl, bramka płatności, SAP S/4HANA (system finansowo-księgowy). CRM nie występuje w tekście."
+  },
+  {
+   "component": "sso",
+   "quantity": 1,
+   "basis": "Element zamówienia: Jednokrotne logowanie pracowników przez Microsoft Entra ID | Liczebność: 1 wdrożenie",
+   "ids": [
+    "T-PL-097",
+    "T-PL-137"
+   ],
+   "note": "1 wdrożenie SSO przez Microsoft Entra ID."
+  },
+  {
+   "component": "data_migration",
+   "quantity": 4.2,
+   "basis": "Element zamówienia: Migracja danych ze starego portalu | Liczebność: 420 000 rekordów",
+   "ids": [
+    "T-PL-098",
+    "T-PL-139",
+    "T-PL-140"
+   ],
+   "note": "420 000 rekordów = 4,2 (setki tysięcy); co najmniej 2 próby generalne."
+  },
+  {
+   "component": "accessibility_audit",
+   "quantity": 1,
+   "basis": "Element zamówienia: Audyt dostępności cyfrowej wraz z poprawkami | Liczebność: 1 audyt",
+   "ids": [
+    "T-PL-080",
+    "T-PL-099",
+    "T-PL-146"
+   ],
+   "note": "Audyt WCAG 2.1 AA, poprawki i test ponowny."
+  },
+  {
+   "component": "analytics_dashboard",
+   "quantity": 1,
+   "basis": "Element zamówienia: Pulpit raportowo-analityczny | Liczebność: 1 pulpit",
+   "ids": [
+    "T-PL-100",
+    "T-PL-143"
+   ],
+   "note": "1 pulpit."
+  },
+  {
+   "component": "training",
+   "quantity": 10,
+   "basis": "Element zamówienia: Szkolenia | Liczebność: 10 dni szkoleniowych",
+   "ids": [
+    "T-PL-101",
+    "T-PL-160"
+   ],
+   "note": "10 dni szkoleniowych, do 20 osób na sesję."
+  },
+  {
+   "component": "hosting",
+   "quantity": 36,
+   "basis": "Element zamówienia: Hosting produkcyjny | Liczebność: 36 miesięcy",
+   "ids": [
+    "T-PL-102",
+    "T-PL-148"
+   ],
+   "note": "36 miesięcy od odbioru końcowego."
+  },
+  {
+   "component": "maintenance",
+   "quantity": 36,
+   "basis": "Element zamówienia: Utrzymanie i wsparcie z SLA | Liczebność: 36 miesięcy",
+   "ids": [
+    "T-PL-103",
+    "T-PL-151"
+   ],
+   "note": "36 miesięcy od odbioru końcowego, z SLA."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
+   "ids": [
+    "T-PL-163",
+    "T-PL-164"
+   ],
+   "note": "Dokumentacja (analiza, architektura, OpenAPI, testy, instrukcje, dokumentacja powykonawcza). Ilość nie podana."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji",
+   "ids": [
+    "T-PL-194",
+    "T-PL-195"
+   ],
+   "note": "Testy obciążeniowe i wydajnościowe z raportem; ilość nie podana."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy",
+   "ids": [
+    "T-PL-189",
+    "T-PL-190"
+   ],
+   "note": "Testy penetracyjne przez niezależny podmiot; częstotliwość po odbiorze: co najmniej raz w roku. Ilość nie podana."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Zgłoszenia dotyczące infrastruktury miejskiej (awaria oświetlenia, dzikie wysypisko, uszkodzona nawierzchnia) będą wymagały wskazania lokalizacji na mapie",
+   "ids": [
+    "T-PL-118"
+   ],
+   "note": "Zgłoszenia z mapą i filtrami; prawdopodobnie część portalu, ale nie ma osobnej pozycji w cenniku."
+  },
+  {
+   "component": "other",
+   "quantity": 1,
+   "basis": "Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy Urzędu, całodobowo, przez 7 dni w tygodniu.",
+   "ids": [
+    "T-PL-127"
+   ],
+   "note": "Obsługa na żywo 24/7 przy przekazaniu rozmowy; ilość nie podana, nie ma pozycji w cenniku."
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "lines": [
+  {
+   "component": "ai_assistant",
+   "name": "AI assistant (retrieval from the client's documents, hand-over to a person, admin panel)",
+   "unit": "assistant",
+   "quantity": 1.0,
+   "basis": "The Supplier shall deliver one AI assistant that answers policyholders' questions about claim notification",
+   "rids": [
+    "C-EN-001"
+   ],
+   "status": "priced",
+   "rows": [
+    71,
+    75,
+    82,
+    89
+   ],
+   "unit_prices": [
+    351104.0,
+    377300.0,
+    333900.0,
+    313300.0
+   ],
+   "price": 342500.0,
+   "floor": 224300.0,
+   "note": ""
+  },
+  {
+   "component": "ai_language",
+   "name": "Additional language for the AI assistant",
+   "unit": "languages",
+   "quantity": 2.0,
+   "basis": "English as the base language, plus Polish and Lithuanian.",
+   "rids": [
+    "C-EN-002"
+   ],
+   "status": "priced",
+   "rows": [
+    43,
+    58,
+    59,
+    74
+   ],
+   "unit_prices": [
+    47914.88,
+    44026.67,
+    44564.0,
+    33500.0
+   ],
+   "price": 88600.0,
+   "floor": 57800.0,
+   "note": ""
+  },
+  {
+   "component": "crm_integration",
+   "name": "CRM integration (Salesforce, Dynamics 365)",
+   "unit": "systems",
+   "quantity": 1.0,
+   "basis": "integrate the assistant with the Client's Microsoft Dynamics 365 Customer Service so that every completed claim notification creates a case in the CRM",
+   "rids": [
+    "C-EN-003"
+   ],
+   "status": "priced",
+   "rows": [
+    42,
+    65,
+    66
+   ],
+   "unit_prices": [
+    133577.6,
+    150124.0,
+    131937.0
+   ],
+   "price": 133600.0,
+   "floor": 76800.0,
+   "note": ""
+  },
+  {
+   "component": "integration",
+   "name": "Integration with an external system (document management, ERP, payments, login.gov.pl)",
+   "unit": "systems",
+   "quantity": 1.0,
+   "basis": "integrate the assistant with the Client's claims core system through its REST/JSON interface, using OAuth 2.0",
+   "rids": [
+    "C-EN-004"
+   ],
+   "status": "priced",
+   "rows": [
+    46,
+    52,
+    60
+   ],
+   "unit_prices": [
+    69411.68,
+    62246.08,
+    101400.0
+   ],
+   "price": 69400.0,
+   "floor": 51200.0,
+   "note": ""
+  },
+  {
+   "component": "telephony_ivr",
+   "name": "Telephony / IVR integration",
+   "unit": "integration",
+   "quantity": 1.0,
+   "basis": "integrate the assistant with the Client's telephony platform and IVR so that a caller can be transferred between the IVR and the assistant together with the call context",
+   "rids": [
+    "C-EN-005"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "no won deal for this component in the last 36 months with a similar size: no price is proposed; a person decides"
+  },
+  {
+   "component": "sso",
+   "name": "Single sign-on (Entra ID, SAML, OpenID Connect)",
+   "unit": "setup",
+   "quantity": 1.0,
+   "basis": "sign in to the assistant's administration panel through the Client's Microsoft Entra ID (single sign-on)",
+   "rids": [
+    "C-EN-006"
+   ],
+   "status": "priced",
+   "rows": [
+    51,
+    55,
+    57
+   ],
+   "unit_prices": [
+    49753.6,
+    42432.0,
+    42224.0
+   ],
+   "price": 42400.0,
+   "floor": 31800.0,
+   "note": ""
+  },
+  {
+   "component": "hosting",
+   "name": "Hosting in the EU (Azure), monitored",
+   "unit": "months",
+   "quantity": 36.0,
+   "basis": "host and operate the production environment of the solution for 36 months after go-live",
+   "rids": [
+    "C-EN-007"
+   ],
+   "status": "priced",
+   "rows": [
+    54,
+    56
+   ],
+   "unit_prices": [
+    8033.76,
+    11333.03
+   ],
+   "price": 348600.0,
+   "floor": 254000.0,
+   "note": ""
+  },
+  {
+   "component": "maintenance",
+   "name": "Maintenance and support with SLA",
+   "unit": "months",
+   "quantity": 36.0,
+   "basis": "provide maintenance and technical support under a service level agreement for 36 months after go-live",
+   "rids": [
+    "C-EN-008"
+   ],
+   "status": "priced",
+   "rows": [
+    47,
+    68,
+    77,
+    81,
+    85
+   ],
+   "unit_prices": [
+    20299.05,
+    30313.74,
+    25458.54,
+    27643.75,
+    32300.0
+   ],
+   "price": 995200.0,
+   "floor": 639400.0,
+   "note": ""
+  },
+  {
+   "component": "training",
+   "name": "Training (one day for up to 12 people)",
+   "unit": "training days",
+   "quantity": 4.0,
+   "basis": "deliver four days of training for the Client's claims handlers, administrators and content owners, with up to 12 participants per day",
+   "rids": [
+    "C-EN-009"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "no won deal for this component in the last 36 months with a similar size: no price is proposed; a person decides"
+  },
+  {
+   "component": "analytics_dashboard",
+   "name": "Reporting and analytics dashboard",
+   "unit": "dashboard",
+   "quantity": 1.0,
+   "basis": "including data processed by the conversation-analytics function of the assistant, shall be stored and processed exclusively within the European Union",
+   "rids": [
+    "C-EN-041"
+   ],
+   "status": "priced",
+   "rows": [
+    63,
+    76
+   ],
+   "unit_prices": [
+    87672.0,
+    96900.0
+   ],
+   "price": 92300.0,
+   "floor": 67600.0,
+   "note": ""
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "The Supplier shall operate a helpdesk for the Client's claims staff that works in English and Polish.",
+   "rids": [
+    "C-EN-010",
+    "C-EN-038"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  },
+  {
+   "component": "other",
+   "name": "other",
+   "unit": "",
+   "quantity": 1.0,
+   "basis": "Before go-live the assistant shall be tested on a set of at least 200 reference questions with approved answers, prepared together with the Client.",
+   "rids": [
+    "C-EN-059"
+   ],
+   "status": "ask_human",
+   "rows": [],
+   "unit_prices": [],
+   "price": null,
+   "floor": null,
+   "note": "not a component in the price list: a person must scope and price it"
+  }
+ ],
+ "total_net": 2112600.0,
+ "floor_net": 1402900.0,
+ "vat_rate": 0.23,
+ "total_gross": 2598500.0,
+ "budget_net_pln": 2040000.0,
+ "flags": [
+  {
+   "kind": "ask_human",
+   "text": "4 line(s) without a comparable deal: no price, a person decides",
+   "components": [
+    "telephony_ivr",
+    "training",
+    "other",
+    "other"
+   ]
+  }
+ ],
+ "assumptions": {
+  "price_date": "2027-01-15",
+  "indexation": "example: +4% per full year since the deal closed",
+  "fx": "4.25 PLN/EUR (example rate fixed for the demo (not a live NBP rate))",
+  "cost_rate": "168 PLN/h (example blended internal cost of one hour (salaries, overhead), all roles)",
+  "risk_reserve": 0.1,
+  "comparable": {
+   "max_age_months": 36,
+   "min_ratio": 0.5,
+   "max_ratio": 2.0
+  }
+ }
+}

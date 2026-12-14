@@ -1,0 +1,281 @@
+{
+ "passed": true,
+ "violations": [],
+ "checks": [
+  {
+   "name": "Every mandatory requirement has an answer or a named owner",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every money figure in the price section comes from a price line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No client under NDA is named",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Answers rest on current, usable entries only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No certificate claimed that is not held and valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "The draft does not say it was sent or submitted",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "No text from hidden or injected instructions in the answers",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "open_items": [
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-012"
+   ],
+   "text": "Telephony / IVR integration: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-130"
+   ],
+   "text": "Training (one day for up to 12 people): no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-032",
+    "T-EN-033"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-116",
+    "T-EN-117"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-126"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [
+    "T-EN-125"
+   ],
+   "text": "other: no comparable deal, a person sets the price"
+  },
+  {
+   "kind": "price",
+   "ids": [],
+   "text": "the buyer's stated budget is under our floor for the priced lines: rescope or no-go, a person decides"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-011"
+   ],
+   "text": "Head of Delivery: Can Brzask Software integrate with the Customer's TMS and WMS REST APIs so that consignment and order references are available in assistant conversations and Salesforce cases? What is the scope and approach?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-012"
+   ],
+   "text": "Head of AI: Does Brzask Software offer an integration with the Customer's cloud contact-centre telephony platform for voice IVR hand-off, including passing a transcript to the agent when the call is transferred? Which platform is supported?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-013"
+   ],
+   "text": "Head of AI: Does the delivered dashboard, which the Customer can use, show the number of conversations together with accuracy, refusal rate, hand-over rate and unanswered questions in one view? Is it part of the core platform (EU) and not the optional US-hosted analytics module?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-015"
+   ],
+   "text": "Head of Delivery: What are the other languages in the continuation of the requirement, and can we deliver the six training days in them? Should the offer define six days, or six sessions?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-016"
+   ],
+   "text": "Head of Delivery: Can Brzask Software commit to go-live in all four countries within 8 weeks of contract signature? The entries state no such timeline."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-019"
+   ],
+   "text": "Head of Support: Which availability guarantee applies to this tender: 99.9% (SLA Schedule v3) or 99.5% (Schedule v2)? Can we confirm 99.9% per calendar month?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-022"
+   ],
+   "text": "Head of Support: Is weekend and public-holiday on-call support included in the standard maintenance fee?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-041"
+   ],
+   "text": "Head of AI: Can we run a roughly two-hour live demonstration of the AI assistant answering the Customer's sample questions on 3-5 February 2027, and what demo environment and team will we use?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-054"
+   ],
+   "text": "Bid Manager: Please confirm that the PLN 10,000,000 sum insured meets the EUR 1,500,000 minimum at the buyer's reference exchange rate."
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-087"
+   ],
+   "text": "Head of Delivery: Can Brzask Software confirm that every change request is described in writing with its price and schedule effect, and starts only after the Customer's written approval?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-088"
+   ],
+   "text": "Bid Manager: Can Brzask Software issue invoices in euro and send them electronically to the Customer's accounts payable address?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-098"
+   ],
+   "text": "Legal Counsel: Can Brzask Software commit that all subprocessors processing personal data are bound by the same data protection terms as the buyer's section (flow-down in subprocessor contracts)?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-100"
+   ],
+   "text": "Legal Counsel: Can Brzask Software accept mutual confidentiality of business information during the contract and for five years after its end?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-101"
+   ],
+   "text": "Chief Information Security Officer: Does Brzask Software allow the Customer to run its own security tests on the staging environment after notice, and what notice period and rules apply?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-103"
+   ],
+   "text": "Head of AI: Does the platform keep an audit log covering conversations, hand-overs and administrative changes made by the Customer's administrators, and can the Customer's auditors inspect it? In what form?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-104"
+   ],
+   "text": "Chief Information Security Officer: Is access to conversation logs and the audit log restricted to named persons, and is each access to the logs recorded?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-105"
+   ],
+   "text": "Head of AI: Can retention periods for conversation logs and transcripts, configuration data and the administrative audit log be set in the contract within the maximum limit given in section 3.9?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-115"
+   ],
+   "text": "Head of AI: Does the AI assistant offer text-to-speech (reading answers aloud with synthetic speech)? If so, in which languages and with which speech service?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-119"
+   ],
+   "text": "Head of AI: Can the AI assistant be offered through the WhatsApp Business channel within the same conversation as the web chat? If so, what are the conditions?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-120"
+   ],
+   "text": "Head of AI: Does the platform classify incoming e-mails automatically and route them to the right queue? If yes, how, and in which product or module?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-122"
+   ],
+   "text": "Chief Information Security Officer: Has the ISO 9001 certificate been renewed after 30 November 2025? If so, what are the new issue and validity dates?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-124"
+   ],
+   "text": "Chief Information Security Officer: Has an independent penetration test been completed in the last 12 months? If so, when, and can a summary be shared?"
+  },
+  {
+   "kind": "expert",
+   "ids": [
+    "T-EN-125"
+   ],
+   "text": "Head of Cloud Operations: Can the platform sustain 12,000 concurrent chat sessions at peak? Has it been tested at that level, or would a sizing exercise and load test be committed to?"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-EN-073",
+    "T-EN-074",
+    "T-EN-075",
+    "T-EN-076",
+    "T-EN-077"
+   ],
+   "text": "Criteria weights add up to 105%, not 100%: ask the buyer"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-EN-023",
+    "T-EN-126"
+   ],
+   "text": "The tender contradicts itself: Hosting location differs: Supplier-hosted EU cloud (Azure) versus language model inference on-premise in the Customer's own data centre (also T-EN-029 prefers hosting in Poland)."
+  },
+  {
+   "kind": "read",
+   "ids": [
+    "p03-01",
+    "p13-03"
+   ],
+   "text": "2 line(s) with obligation words not linked to any requirement"
+  }
+ ],
+ "sent": false
+}

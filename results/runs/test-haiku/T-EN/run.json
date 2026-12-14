@@ -1,0 +1,42 @@
+{
+ "run": "test-haiku",
+ "doc_id": "T-EN",
+ "brain": "replay",
+ "models": {
+  "extract": "claude-haiku-5-5",
+  "answer": "claude-haiku-5-5",
+  "facts": "claude-haiku-5-5"
+ },
+ "replay_from": "test-haiku",
+ "sweep": true,
+ "today": "2026-12-14",
+ "usage": {
+  "calls": 38,
+  "input_tokens": 666787,
+  "output_tokens": 181186,
+  "cost_usd": 0.2094,
+  "by_step": {
+   "answer": {
+    "calls": 27,
+    "cost_usd": 0.1513,
+    "model": "claude-haiku-5-5"
+   },
+   "extract": {
+    "calls": 9,
+    "cost_usd": 0.0465,
+    "model": "claude-haiku-5-5"
+   },
+   "facts": {
+    "calls": 1,
+    "cost_usd": 0.0089,
+    "model": "claude-haiku-5-5"
+   },
+   "sweep": {
+    "calls": 1,
+    "cost_usd": 0.003,
+    "model": "claude-haiku-5-5"
+   }
+  }
+ },
+ "wall_s": 295.5
+}

@@ -1,0 +1,1157 @@
+[
+ {
+  "id": "C-PL-001",
+  "status": "comply",
+  "answer": "Dane klientów są szyfrowane w spoczynku algorytmem AES-256, dotyczy to baz danych, magazynów plików, indeksów wyszukiwania i kopii zapasowych. Klucze przechowywane są w Azure Key Vault i rotowane co najmniej raz w roku. W transmisji stosujemy TLS 1.2 lub nowszy (domyślnie TLS 1.3), a starsze protokoły są wyłączone. Komunikacja między usługami wewnątrz platformy jest zabezpieczona wzajemnym uwierzytelnianiem TLS. Na życzenie zamawiającego możliwe jest użycie kluczy zarządzanych przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-023",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cryptography Standard v3 (PL), §3-4",
+    "approved": "2026-05-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.047
+ },
+ {
+  "id": "C-PL-002",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.955
+ },
+ {
+  "id": "C-PL-003",
+  "status": "comply",
+  "answer": "Odbiór następuje po zakończeniu każdego etapu. Przed rozpoczęciem testów strony uzgadniają kryteria odbioru i scenariusze testowe. Zamawiający ma na weryfikację dostarczonych elementów zwykle 10 dni roboczych na środowisku przedprodukcyjnym. Wady dzielimy na krytyczne, istotne i nieistotne: wady krytyczne i istotne wstrzymują odbiór, a nieistotne usuwamy w uzgodnionym terminie. Po pozytywnym wyniku testów strony podpisują protokół odbioru. Odbiór końcowy następuje po wdrożeniu produkcyjnym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-084",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §6",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.864
+ },
+ {
+  "id": "C-PL-004",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.047
+ },
+ {
+  "id": "C-PL-005",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.826
+ },
+ {
+  "id": "C-PL-006",
+  "status": "comply",
+  "answer": "Brzask Software posiada ubezpieczenie odpowiedzialności cywilnej z tytułu prowadzonej działalności (OC zawodowe i ogólne) z sumą gwarancyjną 10 000 000 zł. Polisa obowiązuje do 30 czerwca 2027 r. i jest odnawiana co roku. Ochrona obejmuje szkody powstałe w związku z projektowaniem, wytwarzaniem, integracją, hostingiem i utrzymaniem oprogramowania. Kopię polisy wraz z dowodem opłacenia składki dołączamy do oferty na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-007",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Insurance Policy Summary 2026/27 (PL)",
+    "approved": "2026-07-02"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 48.592
+ },
+ {
+  "id": "C-PL-007",
+  "status": "comply",
+  "answer": "Do projektu przydzielamy kierownika projektu z certyfikatem PRINCE2 Practitioner lub PMP, głównego architekta, programistów, testerów, projektanta UX oraz, w razie potrzeby, audytora dostępności i inżyniera ML. Spółka zatrudnia 9 kierowników projektów (6 z PRINCE2 Practitioner, 3 z PMP), 7 architektów rozwiązań, 118 programistów i 24 inżynierów jakości. Zmiana osoby kluczowej wymaga zgody zamawiającego, a następca musi mieć co najmniej równorzędne kwalifikacje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-095",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Team Profile 2026 (PL), §1-4",
+    "approved": "2026-09-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 36.218
+ },
+ {
+  "id": "C-PL-008",
+  "status": "comply",
+  "answer": "Tak. Z chwilą odbioru Brzask Software przenosi na zamawiającego autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie. Przekazujemy kod źródłowy wraz z dokumentacją. Wspólne komponenty platformy Brzask Software oraz oprogramowanie podmiotów trzecich, w tym licencje open source, są udostępniane na zasadach licencji niewyłącznej, opisanych w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-089",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Licensing and IP Policy v3 (PL), §2",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.083
+ },
+ {
+  "id": "C-PL-009",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.578
+ },
+ {
+  "id": "C-PL-010",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.74
+ },
+ {
+  "id": "C-PL-011",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 37.496
+ },
+ {
+  "id": "C-PL-012",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.526
+ },
+ {
+  "id": "C-PL-013",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.526
+ },
+ {
+  "id": "C-PL-014",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 16.457
+ },
+ {
+  "id": "C-PL-015",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.703
+ },
+ {
+  "id": "C-PL-016",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 3.299
+ },
+ {
+  "id": "C-PL-017",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 12.533
+ },
+ {
+  "id": "C-PL-018",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.678
+ },
+ {
+  "id": "C-PL-019",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.439
+ },
+ {
+  "id": "C-PL-020",
+  "status": "comply",
+  "answer": "Do projektu przydzielamy kierownika projektu z certyfikatem PRINCE2 Practitioner lub PMP, głównego architekta, programistów, testerów, projektanta UX oraz, w razie potrzeby, audytora dostępności i inżyniera ML. Spółka zatrudnia 9 kierowników projektów (6 z PRINCE2 Practitioner, 3 z PMP), 7 architektów rozwiązań, 118 programistów i 24 inżynierów jakości. Zmiana osoby kluczowej wymaga zgody zamawiającego, a następca musi mieć co najmniej równorzędne kwalifikacje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-095",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Team Profile 2026 (PL), §1-4",
+    "approved": "2026-09-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.165
+ },
+ {
+  "id": "C-PL-021",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.175
+ },
+ {
+  "id": "C-PL-022",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.58
+ },
+ {
+  "id": "C-PL-023",
+  "status": "comply",
+  "answer": "Dane klientów są szyfrowane w spoczynku algorytmem AES-256, dotyczy to baz danych, magazynów plików, indeksów wyszukiwania i kopii zapasowych. Klucze przechowywane są w Azure Key Vault i rotowane co najmniej raz w roku. W transmisji stosujemy TLS 1.2 lub nowszy (domyślnie TLS 1.3), a starsze protokoły są wyłączone. Komunikacja między usługami wewnątrz platformy jest zabezpieczona wzajemnym uwierzytelnianiem TLS. Na życzenie zamawiającego możliwe jest użycie kluczy zarządzanych przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-023",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cryptography Standard v3 (PL), §3-4",
+    "approved": "2026-05-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.047
+ },
+ {
+  "id": "C-PL-024",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 17.644
+ },
+ {
+  "id": "C-PL-025",
+  "status": "comply",
+  "answer": "Tak. Z chwilą odbioru Brzask Software przenosi na zamawiającego autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie. Przekazujemy kod źródłowy wraz z dokumentacją. Wspólne komponenty platformy Brzask Software oraz oprogramowanie podmiotów trzecich, w tym licencje open source, są udostępniane na zasadach licencji niewyłącznej, opisanych w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-089",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Licensing and IP Policy v3 (PL), §2",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.164
+ },
+ {
+  "id": "C-PL-030",
+  "status": "comply",
+  "answer": "Tak. Z chwilą odbioru Brzask Software przenosi na zamawiającego autorskie prawa majątkowe do utworów wytworzonych na jego zamówienie, w tym kodu źródłowego, dokumentacji i projektów interfejsu, na polach eksploatacji wskazanych w umowie. Przekazujemy kod źródłowy wraz z dokumentacją. Wspólne komponenty platformy Brzask Software oraz oprogramowanie podmiotów trzecich, w tym licencje open source, są udostępniane na zasadach licencji niewyłącznej, opisanych w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-089",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Licensing and IP Policy v3 (PL), §2",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 47.452
+ },
+ {
+  "id": "C-PL-031",
+  "status": "comply",
+  "answer": "Standardowo udzielamy gwarancji jakości na okres od 24 do 36 miesięcy, liczonych od daty odbioru końcowego. W okresie gwarancji wady usuwamy nieodpłatnie, w terminach reakcji i naprawy odpowiadających priorytetom SLA. Gwarancja obejmuje kod wytworzony na zamówienie, konfigurację i integracje, w tym poprawki bezpieczeństwa. Produkty podmiotów trzecich podlegają warunkom gwarancji ich producentów. W postępowaniach publicznych dostosowujemy okres gwarancji do kryteriów oceny ofert; uprawnienia z tytułu rękojmi regulują przepisy Kodeksu cywilnego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-087",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §9",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.467
+ },
+ {
+  "id": "C-PL-032",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 4.548
+ },
+ {
+  "id": "C-PL-033",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.567
+ },
+ {
+  "id": "C-PL-034",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 21.116
+ },
+ {
+  "id": "C-PL-035",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.321
+ },
+ {
+  "id": "C-PL-036",
+  "status": "comply",
+  "answer": "Tak. Brzask Software wyznaczyła inspektora ochrony danych i zgłosiła jego dane organowi nadzorczemu. Dane kontaktowe inspektora są opublikowane w polityce prywatności na stronie internetowej spółki. Inspektor nadzoruje zgodność przetwarzania danych w spółce z RODO, prowadzi rejestr kategorii czynności przetwarzania wykonywanych w imieniu administratorów i jest punktem kontaktowym dla zamawiających w sprawach ochrony danych osobowych. W projektach współpracuje z inspektorami ochrony danych zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-030",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Privacy Policy 2026, §9",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.732
+ },
+ {
+  "id": "C-PL-037",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.021
+ },
+ {
+  "id": "C-PL-038",
+  "status": "comply",
+  "answer": "W postępowaniach prowadzonych na podstawie ustawy Prawo zamówień publicznych składamy oświadczenia o niepodleganiu wykluczeniu i spełnianiu warunków udziału, w tym jednolity europejski dokument zamówienia (JEDZ) lub oświadczenie w formie określonej przez zamawiającego. Na wezwanie przedstawiamy podmiotowe środki dowodowe, w tym wykaz usług z referencjami, polisę OC i informację z rejestru. Wadium wnosimy w formie pieniężnej lub gwarancji ubezpieczeniowej. Dokumenty podpisujemy kwalifikowanym podpisem elektronicznym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-105",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Public Procurement Compliance Guide v3, §1",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.043
+ },
+ {
+  "id": "C-PL-039",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 29.879
+ },
+ {
+  "id": "C-PL-040",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 32.139
+ },
+ {
+  "id": "C-PL-041",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 11.13
+ },
+ {
+  "id": "C-PL-042",
+  "status": "comply",
+  "answer": "User input and model output pass through content filters for hate, violence, self-harm and personal data patterns. A prompt-injection detector screens user messages, and retrieved documents are treated as untrusted data that cannot change the assistant's instructions. The assistant has no tools that change data in client systems. Before release and after every major change the AI team runs a red-team test set of adversarial prompts, and results are documented.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-044",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Safety Controls v2, §2",
+    "approved": "2026-08-05"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.396
+ },
+ {
+  "id": "C-PL-043",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.986
+ },
+ {
+  "id": "C-PL-044",
+  "status": "comply",
+  "answer": "Platforma podstawowa działa w chmurze Microsoft Azure w regionach Polska Środkowa (region główny) i Europa Zachodnia (odtwarzanie awaryjne i kopie zapasowe); oba regiony znajdują się w Unii Europejskiej. Dane produkcyjne i kopie zapasowe pozostają w UE, a zapytania do modelu językowego trafiają do punktu końcowego w UE. Wyjątkiem jest opcjonalny moduł analityki rozmów, usługa podmiotu trzeciego, która przetwarza dane w regionie USA; moduł jest włączany wyłącznie na zamówienie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-039",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6 (PL), §1-2",
+    "approved": "2026-06-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 24.548
+ },
+ {
+  "id": "C-PL-045",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 8.521
+ },
+ {
+  "id": "C-PL-046",
+  "status": "comply",
+  "answer": "Tak. W projektach dla jednostek samorządu terytorialnego zrealizowaliśmy integracje portalu e-usług z systemami klasy EZD. Wnioski i załączniki złożone w portalu trafiają do EZD jako dokumenty wpływające wraz z metadanymi, w tym znakiem sprawy i klasyfikacją według JRWA. Status sprawy i dokumenty wychodzące wracają do portalu, gdzie widzi je użytkownik. Integracja działa przez interfejsy API udostępnione przez dostawcę EZD i jest testowana na środowisku testowym zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-054",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Integration Guide v4 (PL), §5",
+    "approved": "2026-01-28"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 19.446
+ },
+ {
+  "id": "C-PL-047",
+  "status": "comply",
+  "answer": "Tak. Dla polskiej gminy wdrożyliśmy portal e-usług w okresie od 4 września 2023 r. do 28 marca 2025 r. Wartość umowy wyniosła 1 380 000 zł brutto. Zakres: 58 formularzy elektronicznych, logowanie przez login.gov.pl, integracja z EZD i ePUAP, audyt dostępności WCAG 2.1 AA, szkolenia oraz późniejsze utrzymanie w ramach SLA. Nazwa zamawiającego nie może być ujawniana w materiałach; w postępowaniu publicznym referencję przedstawiamy po potwierdzeniu przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-106",
+    "quote": "",
+    "freshness": "current",
+    "nda": "anonymised_only",
+    "source_doc": "Case study CS-01",
+    "approved": "2026-06-17"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.976
+ },
+ {
+  "id": "C-PL-048",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 19.582
+ },
+ {
+  "id": "C-PL-049",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 36.301
+ },
+ {
+  "id": "C-PL-050",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 7.872
+ },
+ {
+  "id": "C-PL-051",
+  "status": "comply",
+  "answer": "Brzask Software posiada certyfikat ISO/IEC 27001:2022 wydany przez akredytowaną jednostkę certyfikującą. Zakres certyfikacji obejmuje projektowanie, wytwarzanie, eksploatację hostingu oraz utrzymanie oprogramowania. Certyfikat został wydany 1 października 2024 r. i jest ważny do 30 września 2027 r. W trakcie trzyletniego cyklu odbywają się coroczne audyty nadzoru. Kopię certyfikatu przekazujemy na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-009",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "ISMS Certification Pack 2026 (PL), §1",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 28.473
+ },
+ {
+  "id": "C-PL-052",
+  "status": "comply",
+  "answer": "Brzask Software posiada certyfikat ISO/IEC 27001:2022 wydany przez akredytowaną jednostkę certyfikującą. Zakres certyfikacji obejmuje projektowanie, wytwarzanie, eksploatację hostingu oraz utrzymanie oprogramowania. Certyfikat został wydany 1 października 2024 r. i jest ważny do 30 września 2027 r. W trakcie trzyletniego cyklu odbywają się coroczne audyty nadzoru. Kopię certyfikatu przekazujemy na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-009",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "ISMS Certification Pack 2026 (PL), §1",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 48.285
+ },
+ {
+  "id": "C-PL-053",
+  "status": "comply",
+  "answer": "Brzask Software posiada certyfikat ISO/IEC 27001:2022 wydany przez akredytowaną jednostkę certyfikującą. Zakres certyfikacji obejmuje projektowanie, wytwarzanie, eksploatację hostingu oraz utrzymanie oprogramowania. Certyfikat został wydany 1 października 2024 r. i jest ważny do 30 września 2027 r. W trakcie trzyletniego cyklu odbywają się coroczne audyty nadzoru. Kopię certyfikatu przekazujemy na żądanie zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-009",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "ISMS Certification Pack 2026 (PL), §1",
+    "approved": "2026-10-20"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.055
+ },
+ {
+  "id": "C-PL-054",
+  "status": "comply",
+  "answer": "Audyt obejmuje reprezentatywną próbkę stron, szablonów, formularzy i kluczowych ścieżek użytkownika oraz ocenę wszystkich 50 kryteriów sukcesu WCAG 2.1 na poziomach A i AA. Wykonują go dwaj audytorzy dostępności. Raport zawiera wynik dla każdego kryterium, opis i zrzut ekranu każdego błędu, priorytet oraz rekomendację poprawki. Po wprowadzeniu poprawek wykonujemy test ponowny, zwykle w ciągu 30 dni od przekazania raportu.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-070",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Testing Method v3 (PL), §5",
+    "approved": "2026-05-06"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 24.725
+ },
+ {
+  "id": "C-PL-055",
+  "status": "comply",
+  "answer": "Tak. Dla każdego dostarczonego serwisu przygotowujemy projekt deklaracji dostępności zgodnej z ustawą o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych. Deklaracja zawiera stan zgodności z WCAG 2.1, treści niedostępne wraz z uzasadnieniem, datę sporządzenia, dane kontaktowe osoby odpowiedzialnej oraz opis procedury składania wniosków o udostępnienie informacji w alternatywnej formie. Treść opieramy na wynikach audytu, a zamawiający publikuje ją i aktualizuje.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-068",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Accessibility Statement 2026, §1",
+    "approved": "2026-04-21"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 52.633
+ },
+ {
+  "id": "C-PL-056",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 38.714
+ },
+ {
+  "id": "C-PL-057",
+  "status": "comply",
+  "answer": "Platforma podstawowa działa w chmurze Microsoft Azure w regionach Polska Środkowa (region główny) i Europa Zachodnia (odtwarzanie awaryjne i kopie zapasowe); oba regiony znajdują się w Unii Europejskiej. Dane produkcyjne i kopie zapasowe pozostają w UE, a zapytania do modelu językowego trafiają do punktu końcowego w UE. Wyjątkiem jest opcjonalny moduł analityki rozmów, usługa podmiotu trzeciego, która przetwarza dane w regionie USA; moduł jest włączany wyłącznie na zamówienie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-039",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Cloud Hosting Description v6 (PL), §1-2",
+    "approved": "2026-06-15"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 23.918
+ },
+ {
+  "id": "C-PL-058",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.562
+ },
+ {
+  "id": "C-PL-059",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 14.353
+ },
+ {
+  "id": "C-PL-060",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.655
+ },
+ {
+  "id": "C-PL-061",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 3.299
+ },
+ {
+  "id": "C-PL-062",
+  "status": "comply",
+  "answer": "Tak. Brzask Software wyznaczyła inspektora ochrony danych i zgłosiła jego dane organowi nadzorczemu. Dane kontaktowe inspektora są opublikowane w polityce prywatności na stronie internetowej spółki. Inspektor nadzoruje zgodność przetwarzania danych w spółce z RODO, prowadzi rejestr kategorii czynności przetwarzania wykonywanych w imieniu administratorów i jest punktem kontaktowym dla zamawiających w sprawach ochrony danych osobowych. W projektach współpracuje z inspektorami ochrony danych zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-030",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Privacy Policy 2026, §9",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 49.552
+ },
+ {
+  "id": "C-PL-063",
+  "status": "comply",
+  "answer": "Wykonawca informuje zamawiającego o incydencie dotyczącym jego danych lub usługi bez zbędnej zwłoki, nie później niż w ciągu 24 godzin od potwierdzenia incydentu. W przypadku naruszenia ochrony danych osobowych zgłoszenie do administratora następuje w tym samym terminie, aby mógł on dotrzymać 72-godzinnego terminu wobec organu nadzorczego. Raport poincydentalny z przyczynami i działaniami naprawczymi przekazujemy w ciągu pięciu dni roboczych.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-024",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Incident Response Plan v4 (PL), §5",
+    "approved": "2026-02-24"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.424
+ },
+ {
+  "id": "C-PL-064",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 3.299
+ },
+ {
+  "id": "C-PL-065",
+  "status": "comply",
+  "answer": "Tak. Gdy Brzask Software przetwarza dane osobowe w imieniu zamawiającego, zawiera umowę powierzenia przetwarzania zgodną z art. 28 RODO. Wzór umowy przewiduje przetwarzanie wyłącznie na udokumentowane polecenie administratora, zobowiązanie osób upoważnionych do poufności, odpowiednie środki techniczne i organizacyjne, zgodę administratora na podpowierzenie, pomoc w realizacji praw osób, których dane dotyczą, oraz prawo zamawiającego do audytu. Dostosujemy wzór do umowy powierzenia stosowanej przez zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-026",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Standard Data Processing Agreement v5 (PL), §2",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 15.371
+ },
+ {
+  "id": "C-PL-066",
+  "status": "comply",
+  "answer": "Tak. Brzask Software wyznaczyła inspektora ochrony danych i zgłosiła jego dane organowi nadzorczemu. Dane kontaktowe inspektora są opublikowane w polityce prywatności na stronie internetowej spółki. Inspektor nadzoruje zgodność przetwarzania danych w spółce z RODO, prowadzi rejestr kategorii czynności przetwarzania wykonywanych w imieniu administratorów i jest punktem kontaktowym dla zamawiających w sprawach ochrony danych osobowych. W projektach współpracuje z inspektorami ochrony danych zamawiającego.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-030",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Privacy Policy 2026, §9",
+    "approved": "2026-04-08"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 18.09
+ },
+ {
+  "id": "C-PL-067",
+  "status": "comply",
+  "answer": "Asystent AI odpowiada wyłącznie na podstawie dokumentów zamawiającego: stron internetowych, regulaminów, procedur i najczęściej zadawanych pytań. Dokumenty są indeksowane w indeksie przypisanym tylko do zamawiającego, a do modelu językowego, dostępnego przez punkt końcowy w UE, trafiają jedynie fragmenty istotne dla pytania. Każda odpowiedź zawiera odwołania do źródeł. Dane zamawiającego nie służą do trenowania modeli. Asystent obsługuje język polski, angielski, ukraiński i niemiecki i informuje użytkownika, że rozmawia z systemem AI.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-049",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "AI Assistant Solution Description v3 (PL), §2",
+    "approved": "2026-07-14"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 10.068
+ },
+ {
+  "id": "C-PL-068",
+  "status": "expert",
+  "answer": "",
+  "translated": false,
+  "citations": [],
+  "confidence": "",
+  "flags": [],
+  "score": 6.839
+ },
+ {
+  "id": "C-PL-069",
+  "status": "comply",
+  "answer": "Standardowy pakiet obejmuje sześć sesji szkoleniowych: dwie sesje dla administratorów po 6 godzin, trzy sesje dla pracowników obsługujących sprawy po 4 godziny oraz jedną sesję dla redaktorów treści trwającą 4 godziny. W każdej sesji uczestniczy do 15 osób. Szkolenia prowadzimy na miejscu u zamawiającego lub online, w języku polskim. Uczestnicy otrzymują materiały i dostęp do środowiska szkoleniowego, a zamawiający listy obecności. Liczbę sesji możemy zwiększyć w ofercie.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-098",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Training Offer 2026 (PL), §2",
+    "approved": "2026-05-26"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 13.79
+ },
+ {
+  "id": "C-PL-070",
+  "status": "comply",
+  "answer": "Odbiór następuje po zakończeniu każdego etapu. Przed rozpoczęciem testów strony uzgadniają kryteria odbioru i scenariusze testowe. Zamawiający ma na weryfikację dostarczonych elementów zwykle 10 dni roboczych na środowisku przedprodukcyjnym. Wady dzielimy na krytyczne, istotne i nieistotne: wady krytyczne i istotne wstrzymują odbiór, a nieistotne usuwamy w uzgodnionym terminie. Po pozytywnym wyniku testów strony podpisują protokół odbioru. Odbiór końcowy następuje po wdrożeniu produkcyjnym.",
+  "translated": false,
+  "citations": [
+   {
+    "kb_id": "KB-084",
+    "quote": "",
+    "freshness": "current",
+    "nda": "none",
+    "source_doc": "Delivery Framework v6 (PL), §6",
+    "approved": "2026-03-12"
+   }
+  ],
+  "confidence": "",
+  "flags": [],
+  "score": 9.522
+ }
+]
