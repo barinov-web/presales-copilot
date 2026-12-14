@@ -1,4 +1,5 @@
 [
  "After the test run, an experience condition with no time limit (\"at least one such service\") was counted with a zero-year window, so two Polish reference questions were answered 'not met'. Code now counts any project completed before the offer deadline. Without this fix the Polish test tender would score 105/114 strict instead of 107/114.",
- "After the test run, a delivery time written in weeks (\"within 8 weeks of signature\") was left without a number, so the unrealistic-deadline warning did not fire. Code now converts weeks and days to months. Without this fix 48 of 53 traps would be handled instead of 49."
+ "After the test run, a delivery time written in weeks (\"within 8 weeks of signature\") was left without a number, so the unrealistic-deadline warning did not fire. Code now converts weeks and days to months. Without this fix 48 of 53 traps would be handled instead of 49.",
+ "After the test run, the draft gate treated a 'condition not met' answer counted from the reference register as an answer without evidence, because no project qualified and so nothing was cited. Such answers are now exempt from that one check; without this the Polish test draft would have been blocked."
 ]
