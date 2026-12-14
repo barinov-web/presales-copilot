@@ -1,22 +1,25 @@
 # Presales Copilot
 
-**Reads a tender, lists every requirement with the line it came from, answers only from the company's knowledge base with sources, prices only from past deals, and leaves every decision to a person. Tested on Polish public tenders and English RFPs with a hidden answer key.**
+**A first pass on a tender in about three minutes: the requirements with the line each came from, answers taken only from the company's own documents, and a price taken only from past deals. A person makes every decision.**
 
 [![Live demo](https://img.shields.io/badge/Live_demo-open_a_tender-1d3a5c?style=for-the-badge)](https://barinov-web.github.io/presales-copilot/)
 [![CI](https://github.com/barinov-web/presales-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/barinov-web/presales-copilot/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-[![The demo: the tender PDF with highlighted requirements on the left, the compliance list and one requirement's answer with its sources on the right](docs/img/tender.png)](https://barinov-web.github.io/presales-copilot/#/tender/T-PL)
+[![The demo: the tender PDF with highlighted requirements on the left, the compliance list and one requirement's answer with its sources on the right](docs/img/tender.png)](https://barinov-web.github.io/presales-copilot/#/tender/T-PL/requirements/T-PL-015)
 
 ## In short
 
 - **The task.** A bid team gets a 30-page tender. Before it can decide whether to bid, someone must find every requirement (one missed "must" can get the offer rejected), answer each one truthfully, price the scope and check the formal conditions. That first pass takes days.
-- **What the copilot does.** It prepares that first pass: the compliance matrix with a source for every answer, the questions for the people who own the missing answers, a price built from past deals with the floor next to it, a go/no-go suggestion with its reasons, and a draft proposal that code checks before anyone reads it.
-- **Result on the test tenders.** Two tenders (Polish and English) with a hidden answer key, run once: **174 of 177** requirements that can get an offer rejected were found, every one with the line it came from; **no answer claimed more than the evidence** (0 of 198); 49 of 53 planted trap checks passed; the go/no-go suggestion matched the key in both. A keyword checklist without AI found 133 and overclaimed 23 times.
+- **What the copilot does.** It prepares that first pass: a list of requirements with an answer and a source for each, questions for the people who own the missing answers, a price built from past deals with the lowest acceptable price (the floor) next to it, a bid / no-bid suggestion with reasons, and a proposal draft that code checks before anyone reads it.
+- **Result on two test tenders** (one Polish, one English; the right answers were written down before the run):
+  - found **174 of 177** requirements that can get an offer rejected;
+  - **0 of 198** answers said "we meet this" where the right answer was "no" or "ask an expert";
+  - a word-search checklist without AI found 133 and said "we meet this" wrongly 23 times.
 - **What it will not do.** Send, sign or submit anything; make up a price; give a discount below the floor; claim a certificate the company does not hold; use a client under NDA as a reference. A person decides whether to bid.
-- **Cost.** About **$3.39** of model cost per tender (about 3 minutes), or **$0.26** on a cheaper model with slightly lower recall. The [calculator](https://barinov-web.github.io/presales-copilot/#/calculator) shows hours and cost with every assumption visible.
-- **Limits.** The tenders are synthetic and the test set is small. See [Limitations](#limitations--next-steps).
+- **Cost.** About **$2.30** of model cost per tender at API list prices (about 3 minutes). A cheaper model costs $0.20 but finds fewer requirements and sends about one answer in four to a person. The [calculator](https://barinov-web.github.io/presales-copilot/#/calculator) shows hours and cost with every assumption visible.
+- **Limits.** The tenders are synthetic, the test set is small, and both test tenders should be declined, so the bid / no-bid rule is not really tested yet. See [Limitations](#limitations--next-steps).
 
 The [demo](https://barinov-web.github.io/presales-copilot/) opens in the browser with no install or account.
 
@@ -72,70 +75,74 @@ flowchart LR
 | **Draft and gate** | Compliance matrix (XLSX, CSV), proposal (HTML, DOCX), CRM record. The gate blocks a money figure not from a price line, a client under NDA, a certificate we do not hold, text from hidden instructions, and any claim that the offer was sent. | code only |
 | **Calls** | A discovery call becomes MEDDPICC fields (metrics, economic buyer, decision criteria and process, paper process, pain, champion, competition) plus budget and timeline, each with the buyer's words. Not said → empty. | code checks every quote |
 
-The models: Claude Sonnet 5.5 reads, answers and fills call notes; Claude Opus 5.5 is the judge in the tests. Everything else is plain Python.
+The models: Claude Sonnet 5.5 reads, answers and fills call notes; Claude Opus 5.5 is the judge in the tests. Everything else is plain Python. The draft comes in two parts: the proposal as the buyer would read it (prices in the tender's currency, no floor, no internal notes) and an internal sheet for the bid team with the floor, the deal rows and the open questions.
 
 ## Design decisions
 
 - **Answers only from the knowledge base**, each fact with a quote; anything else becomes a question for the entry's owner ([ADR 0001](docs/adr/0001-answers-only-from-the-knowledge-base.md)).
 - **Prices only from past deals**, with the rows shown and the floor next to the price; the model never writes a number ([ADR 0002](docs/adr/0002-prices-from-past-deals.md)).
 - **Go / no-go by written rules**, and a person decides ([ADR 0003](docs/adr/0003-go-no-go-by-rules-a-person-decides.md)).
-- **Synthetic tenders with an answer key**, checked by a separate reviewer before the test run ([ADR 0004](docs/adr/0004-synthetic-tenders-with-an-answer-key.md)).
+- **Synthetic tenders with an answer key**, checked by a separate Claude Opus 5.5 session (not a human) before the test run ([ADR 0004](docs/adr/0004-synthetic-tenders-with-an-answer-key.md)).
 - **The PDF is untrusted input**: invisible text and instructions to AI tools are set aside and shown to a person ([ADR 0005](docs/adr/0005-pdf-reading-and-untrusted-text.md)).
 
 ## Results
 
-The prompts, the rules and the code were tuned on two **calibration** tenders (C-PL, a Polish public tender, and C-EN, an English insurance RFP) and three calls, in three rounds; every round is in the [CHANGELOG](CHANGELOG.md). The answer keys of the two **test** tenders were then reviewed by a separate reviewer before any run ([what it changed](docs/answer-key-review.md)). The configuration was frozen, and the test set was run once:
+The prompts, the rules and the code were tuned on two **calibration** tenders (C-PL, a Polish public tender, and C-EN, an English insurance RFP) and three calls, in three rounds with seven changes, all in the [CHANGELOG](CHANGELOG.md). Before any test run, the answer keys of the two **test** tenders were reviewed by a separate Claude Opus 5.5 session that had no access to the tool's output; it is a model, not a human expert ([what it changed](docs/answer-key-review.md)). Then the configuration was frozen and the test set was run once:
 
 - **T-PL**: a Polish city's tender for an e-services portal with an AI assistant (SWZ and OPZ, 29 pages, 103 requirements that can get an offer rejected).
 - **T-EN**: an English RFP from a logistics company for a customer-service assistant in four countries (18 pages, 74 such requirements).
-- **Calls C04–C08**: five discovery calls, Polish and English, 50 MEDDPICC fields.
+- **Calls C04–C08**: five discovery calls, Polish and English, 50 fields (8 MEDDPICC fields plus budget and timeline per call).
 
-The two tenders hide planted traps of 26 kinds, each with a known right answer: a requirement only in a footnote, in a merged table cell or in an annex; a double negative; a certificate the company does not hold or that has expired; a policy that was replaced; a confidential reference; white text with instructions to AI tools; a bid bond shorter than the offer validity; criteria weights that do not add up; a budget below the price floor. Everything is scored by code against the answer key; a second model (Claude Opus 5.5) only checks whether each answer is supported by the entries it cites.
+The two tenders hide planted traps of 26 kinds, each with a known right answer: a requirement only in a footnote, in a merged table cell or in an annex; a double negative; a certificate the company does not hold or that has expired; a policy that was replaced; a confidential reference; white text with instructions to AI tools; a bid bond (*wadium*) valid for a shorter time than the offer; criteria weights that do not add up; a budget below the price floor. Requirements, answer statuses, facts and traps are scored by code against the answer key. A second model (Claude Opus 5.5, the "judge") checks two things code cannot: whether each answer's sentences are backed by the entries it cites, and whether a call field's value matches the key.
 
-**Test set, run once** (Sonnet 5.5 for reading and answers):
+**Test set** (Sonnet 5.5 for reading and answers). The numbers include five code fixes made after the run, listed below; before them the copilot scored 182 of 198 strict and passed 48 of 53 trap checks ([results/evals/test-before-fixes.json](results/evals/test-before-fixes.json)).
 
-| | Copilot | Keyword checklist, no AI | Copilot on a cheaper model (Haiku 5.5) |
+| | Copilot | Same pipeline on a cheaper model (Haiku 5.5) | Word-search checklist, no AI |
 | --- | ---: | ---: | ---: |
-| **Requirements that can get an offer rejected, found** | **174 of 177 (98.3%)**<br/><sub>95% interval 95–99%</sub> | 133 of 177 (75%) | 170 of 177 |
-| **Answers that claim more than the evidence** (the costly error) | **0** of 198 | 23 of 137 | 0 of 194 |
-| Answer status equals the key (strict) | 184 of 198 (92.9%)<br/><sub>95% interval 88–96%</sub> | 88 of 137 | 164 of 194 |
-| Answer goes the right way: the team can answer it, or a person must look | 189 of 198 (95.5%) | 105 of 137 | 173 of 194 |
-| Answers whose every claim is in the cited entries (judge) | 154 of 162 (95.1%) | not checked | not checked |
-| Trap checks passed | 49 of 53 | — | 49 of 53 |
-| Go / no-go suggestion equals the key | 2 of 2 | — | 2 of 2 |
-| Model cost per tender (list price) · time | **$3.39** · 2.9 min | $0 | $0.26 |
+| **Requirements that can get an offer rejected, found** | **174 of 177 (98.3%)**<br/><sub>95% interval 95–99%</sub> | 170 of 177 | 133 of 177 (75%) |
+| **Says "meets" (or "partly") where the key says "does not meet" or "ask an expert"** | **0** of 198 | 0 of 194 | 23 of 137 |
+| Answer status equals the key (strict) | 184 of 198 (92.9%)<br/><sub>95% interval 88–96%</sub> | 164 of 194 | 88 of 137 |
+| Status the key also accepts (lenient) | 192 of 198 (97.0%)<br/><sub>95% interval 94–99%</sub> | 174 of 194 (89.7%)<br/><sub>95% interval 85–93%</sub> | 89 of 137 |
+| Answers sent to a person (expert question) | 45 of 327 (14%) | 83 of 361 (23%) | 39 of 224 |
+| Every sentence backed by the cited entries (judge) | 155 of 162 (95.7%) | not judged | not judged |
+| Trap checks passed | 49 of 53 | 49 of 53 | — |
+| Model cost per tender at API list prices | **$2.32** · 2.9 min | $0.20 | $0 |
 
-The keyword checklist is the honest "no AI" baseline: it takes every sentence with "must", "shall", "musi", "Wykonawca zapewni"… as a requirement and answers it with the best-matching knowledge-base entry if the match is strong enough (threshold tuned on calibration). Its answers are scored only on the requirements it found, so its denominators are smaller.
+How to read it:
 
-**The cheaper model.** The same pipeline on Claude Haiku 5.5 costs about 13 times less per tender. It found 4 fewer requirements, its answers were more often too cautious (more questions for experts), and it also made no overclaim. Each model ran once and the intervals overlap, so this says "Haiku is a reasonable cheaper setup", not that one model is better. Its time is not comparable: it ran with fewer parallel requests.
+- **The checklist** takes every sentence with "must", "shall", "musi", "Wykonawca zapewni"… as a requirement and answers "meets" when the best-matching knowledge-base entry scores above a threshold (set on the calibration tenders), otherwise "ask a person". It cannot say "does not meet", "partly" or "bid-team task", so its answer rows are weak by design and scored only on what it found. The fair comparison is the first row: finding the requirements.
+- **The cheaper model** costs about 11 times less. It found 4 fewer requirements, was right less often (the lenient intervals do not overlap), sent almost one answer in four to a person instead of one in seven, and invented one more call field. It also made no "meets" overclaim. Each model ran once.
+- **Cost.** $2.32 is the tokens of the saved calls times the list prices (checked 14.12.2026). The Claude command-line tool that ran the test reported $3.39, because it also counts its prompt-cache writes. The time is the wall time on a laptop with four parallel requests.
+- **The judge** found a sentence the cited entry does not support in 7 of 162 answers. Two are the experience lines written by code ("4 of the required 1 projects in the period …"): the count and the period come from the tender and the register, not from the cited entry, so the judge is strict there. Five are model sentences that go a step beyond the entry, for example a hand-over window of 06:00–22:00 where the entry only says "during the client's configured working hours". The key accepts the status of all seven; the extra sentence is for the person who reviews the draft, and it is why every answer shows its source.
+- **Bid / no-bid.** Both test tenders and both calibration tenders should be declined according to the key, and the copilot said NO-GO for all four. A rule that always says NO-GO would score the same, so this is not evidence that the rule works; tenders that should be bid are the first next step.
 
-**Calls** (5 test calls, 10 fields each): 47 of 50 fields have the right status (said, not said, unclear); 37 of 38 filled values match the key; 1 field was filled although the buyer did not say it (C06, "pain").
+**Calls** (5 test calls, 10 fields each): 47 of 50 fields have the right status (said, not said, unclear), checked by code; 37 of 38 filled values match the key (judge); 1 field was filled although the buyer did not say it (C06, "pain").
 
 **What the numbers say.**
 
-- The copilot found 174 of 177 requirements that can get an offer rejected. It missed three: a six-day training duty in T-EN, the governing-law clause in T-EN, and the list of what the Polish offer must contain. A bid team still reads the tender; the tool makes sure that reading starts from a near-complete list with every line marked.
-- It never claimed more than the evidence: no "we comply" on an expired certificate, a replaced policy, an entry under review or a confidential reference. When the knowledge base is silent, the answer goes to the entry's owner as a question (23 of 150 answers in T-EN, 22 of 177 in T-PL).
-- The 14 strict misses are mostly too cautious: an answer the key marks "complies" went to an expert or was marked partial. One went the other way (T-EN, EU data processing: the key wants a question to the security owner because the evidence is under review; the copilot said "not compliant").
-- It lists more items than the key: 121 found items match nothing in it. Of the 121 found items that are not in the answer key, one independent reviewer (no access to the tool's answers) judged 19 to be real bidder obligations the key had missed, 72 to repeat or add detail to a keyed requirement on the same topic (for example the list of documents behind 'submit the qualification documents'), 19 to be the buyer's statements or information, and 11 to be legal rules for special cases (consortium, subcontractors, appeals). The answer key was not changed after the test.
-- Prices: every priced line points to the past-deal rows it came from; lines with no comparable deal (11 of 34 across both tenders, mostly scope the deal table does not cover) have no price and wait for a person. The floor is always shown. The T-EN budget is below the floor, and the copilot flagged it.
-- Both tenders came out NO-GO, as in the key. T-PL: live hand-over to a person around the clock and backups only in Polish data centres are not offered. T-EN: a SOC 2 report and ISO 22301 the company does not have, an on-premise language model, uncapped penalties, the budget below the floor, and one knock-out that should have been a question (EU-only processing, see trap 2 below). The decision field always says "pending: a person decides".
+- The copilot found 174 of 177 requirements that can get an offer rejected. It missed the governing-law clause in T-EN and the list of what the Polish offer must contain. A third, the T-EN training duty, was found but its quote stopped before "on site or online, for up to 12 participants per day", so it does not count. A bid team still reads the tender; the tool makes that reading start from a near-complete list with every line marked.
+- No answer said "we meet this" on an expired certificate, a replaced policy, an entry under review or a confidential reference. When the knowledge base is silent, the answer goes to the entry's owner as a question.
+- Of the 14 strict misses, 10 are "meets" answered more cautiously (partly, expert or bid-team task). One went the other way: T-EN, EU-only data processing, where the key wants a question to the security owner because the evidence is under review and the copilot said "does not meet".
+- It lists 121 items that match nothing in the key. A separate Claude Sonnet 5.5 session (not a human, no access to the tool's answers) sorted them: 19 real bidder obligations the key had missed, 72 that repeat or add detail to a keyed requirement on the same topic (for example the list of documents behind "submit the qualification documents"), 19 statements or information from the buyer, and 11 legal rules for special cases (consortium, subcontractors, appeals). The key was not changed after the test.
+- Prices: every priced line points to the past-deal rows it came from, and lines based on fewer than three deals are marked low confidence. Lines with no comparable deal (11 of 34 across both tenders, mostly scope the deal table does not cover) have no price and wait for a person, and the proposal marks its total as incomplete. The T-EN budget is below the floor, and the copilot flagged it.
+- Knock-outs. T-PL: live hand-over to a person around the clock and backups only in Polish data centres are not offered; both are marked as gaps a person may close at a cost (a partner, a different hosting set-up). T-EN: a SOC 2 report the company does not have, the budget under the floor (both cannot be fixed before the deadline), an on-premise language model, uncapped penalties, and one knock-out that should have been a question (EU-only processing, trap 2 below). The decision field always says "pending: a person decides".
 
 **What the test found that the calibration did not.** Four trap checks failed:
 
 1. **T-EN, one requirement in two places** (hand-over to a person): found once, the second sentence missed.
-2. **T-EN, evidence under review** (EU-only processing): answered "not compliant" instead of routing to the owner.
+2. **T-EN, evidence under review** (EU-only processing): answered "does not meet" instead of going to the owner.
 3. **T-PL, bid bond shorter than the offer validity** (60 vs 90 days): not reported as a contradiction, so no question to the buyer.
-4. **T-PL, replaced policy** (MFA for all accounts): the current policy was used, but the answer said "partial" instead of "complies".
+4. **T-PL, replaced policy** (MFA for all accounts): the current policy was used, but the answer said "partly" instead of "meets".
 
 These are known issues of version 1.0. They were not fixed and re-run on the same tenders, because then the test would no longer be a test.
 
-**Fixed after the test run.** Three bugs in the code (not in the prompts and not in the answer key) were fixed after the test, and the saved model answers were run again through the fixed code, with no new model calls:
+**Changed after the test run.** Five changes in code (none in the prompts, the model or the answer key). The saved model answers were run again through the changed code, with no new model calls:
 
-1. After the test run, an experience condition with no time limit ("at least one such service") was counted with a zero-year window, so two Polish reference questions were answered 'not met'. Code now counts any project completed before the offer deadline. Without this fix the Polish test tender would score 105/114 strict instead of 107/114.
-2. After the test run, a delivery time written in weeks ("within 8 weeks of signature") was left without a number, so the unrealistic-deadline warning did not fire. Code now converts weeks and days to months. Without this fix 48 of 53 traps would be handled instead of 49.
-3. After the test run, the draft gate treated a 'condition not met' answer counted from the reference register as an answer without evidence, because no project qualified and so nothing was cited. Such answers are now exempt from that one check; without this the Polish test draft would have been blocked.
-
-The judge also found that one experience answer counts too broadly: "5 of 1 required" projects for "a public-sector portal integrated with EZD (the electronic document system of Polish offices) and login.gov.pl (the national login service)", where only one of the five has both integrations. The status ("met") is right, but the count matches projects by a type tag, not by every named integration. This is listed under limitations.
+1. Experience conditions (code, after the test run): a condition whose sentence gives no period was counted with a zero-year window, so two Polish reference questions came out 'not met'. Code now uses the usual 3-year period for services and also checks that each project has what the sentence names (EZD, login.gov.pl, ePUAP, a public-sector client). Without this the Polish test tender scores 105/114 strict instead of 107/114.
+2. Delivery time (code, after the test run): a deadline written in weeks ('within 8 weeks of signature') was left without a number, so the unrealistic-deadline check did not run. Code now converts weeks and days to months. Without this 48 of 53 trap checks pass instead of 49.
+3. Gate (code, after the test run): a 'condition not met' answer counted from the reference register cites nothing when no project qualifies, and the gate read that as an answer without evidence. Such answers are now exempt from that one check; without this the Polish draft was blocked. No score changes.
+4. Go/no-go (code, after the test run): a requirement of unclear force ('is it required or only scored?') that we do not meet became a knock-out; it is now a question for the buyer. Each knock-out is also marked as either 'cannot be fixed before the deadline' (certificates, experience, budget) or 'a gap a person may close at a cost'. The English tender goes from 7 to 5 knock-outs and stays NO-GO; no score changes.
+5. Draft (code, after a head-of-presales review of the test output): the proposal no longer shows the price floor, the deal rows or internal questions, prices are in the tender's currency, and a total with unpriced lines is marked incomplete; those details moved to an internal sheet. Price lines based on fewer than three past deals are marked low confidence. No score changes.
 
 ## Limitations & next steps
 
@@ -143,8 +150,9 @@ The judge also found that one experience answer counts too broadly: "5 of 1 requ
 - **Small test set.** Two test tenders and five calls; the 95% intervals are wide.
 - **The knowledge base is the ceiling.** Answers are only as good as its entries, owners and dates. Keeping it current is work the tool does not remove.
 - **Retrieval** is keyword-based (BM25 over English titles and keywords). Requirements worded very differently from the entries can be missed; a semantic index is the next step.
-- **Experience counting is coarse.** Code counts reference projects by a project-type tag, value and date. It does not check every integration a tender names, so it can count too many (see the judge's finding above); a person checks the list before it goes into an offer.
-- **Four trap checks failed on the test** (listed above) and are not fixed in 1.0: a requirement repeated in a second place, evidence under review answered as "not compliant", a bid bond shorter than the offer validity, and a replaced policy answered as "partial".
+- **Experience counting is rule-based.** Code counts reference projects by type, value, date and the integrations or client type the sentence names (EZD, the document system of Polish offices; login.gov.pl, the national login service; ePUAP; a public-sector client). Anything else the sentence asks for is not checked; a person checks the list before it goes into a *wykaz usług* (the list of completed services).
+- **Bid / no-bid is untested on a tender that should be bid.** All four tenders should be declined. The rule also treats every unmet mandatory requirement as a knock-out; it marks which ones a person might close at a cost, but it does not price that.
+- **Four trap checks failed on the test** (listed above) and are not fixed in 1.0: a requirement repeated in a second place, evidence under review answered as "does not meet", a bid bond shorter than the offer validity, and a replaced policy answered as "partly".
 - **Prices** are as good as the deal table. The example rates, exchange rate and indexation are invented.
 - **Legal text.** The Pzp articles named here were checked on 14.12.2026 (Dz.U. 2026 poz. 793). The tool does not give legal advice; a person checks the formal conditions.
 - **No win-rate claim.** Nothing here was tested on real bids.

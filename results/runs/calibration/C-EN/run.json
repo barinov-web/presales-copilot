@@ -7,7 +7,7 @@
   "answer": "claude-sonnet-5-5",
   "facts": "claude-sonnet-5-5"
  },
- "replay_from": "dev3",
+ "replay_from": "calibration",
  "sweep": true,
  "today": "2026-12-14",
  "usage": {

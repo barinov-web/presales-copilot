@@ -574,19 +574,19 @@
      "trap": "T07",
      "rid": "R026",
      "ok": true,
-     "rule": "status not_comply"
+     "rule": "answered 'does not meet'"
     },
     {
      "trap": "T25",
      "rid": "R037",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T26",
      "rid": "R040",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T13",
@@ -652,7 +652,7 @@
      "answer": "claude-sonnet-5-5",
      "facts": "claude-sonnet-5-5"
     },
-    "replay_from": "dev3",
+    "replay_from": "calibration",
     "sweep": true,
     "today": "2026-12-14",
     "usage": {
@@ -1207,7 +1207,7 @@
      "trap": "T26",
      "rid": "R034",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T13",
@@ -1219,7 +1219,7 @@
      "trap": "T08",
      "rid": "R041",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T05",
@@ -1249,7 +1249,7 @@
      "answer": "claude-sonnet-5-5",
      "facts": "claude-sonnet-5-5"
     },
-    "replay_from": "dev3",
+    "replay_from": "calibration",
     "sweep": true,
     "today": "2026-12-14",
     "usage": {

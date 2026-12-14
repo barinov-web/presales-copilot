@@ -27,8 +27,8 @@ tests/          offline unit tests
 | Facts | `bid.py` | Sonnet 5.5 | sees the requirements plus every line that names money or a budget |
 | Price | `pricing.py` | no | median of comparable won deals × quantity, floor from hours, flags (no comparable deal, below floor, budget below floor, abnormally low price risk) |
 | Go/no-go | `bid.py` | no | knock-outs, conditions, questions for the buyer, notes; decision always "pending: a person decides" |
-| Draft | `draft.py` | no | compliance matrix (CSV, XLSX), proposal (HTML, DOCX), CRM record (amount empty while a price line is open, `sent: false`) |
-| Gate | `gate.py` | no | every money figure in the price section comes from a price line; no NDA client named; answers rest on current, usable entries; no certificate claimed that is not held; the draft does not say it was sent; no hidden or injected text in the answers |
+| Draft | `draft.py` | no | compliance matrix with sources (CSV, XLSX); the proposal as the buyer would read it (HTML, DOCX: answers, price in the tender's currency with unpriced lines and an incomplete total marked, no floor, no internal notes); an internal sheet for the bid team (floor, deal rows, open questions, assumptions); CRM record (amount empty while a price line is open, `sent: false`) |
+| Gate | `gate.py` | no | every money figure in the price sections of the proposal and the internal sheet comes from a price line; no NDA client named; answers rest on current, usable entries; no certificate claimed that is not held; the draft does not say it was sent; no hidden or injected text in the answers |
 | Calls | `calls.py` | Sonnet 5.5 | every quote checked against the turn with its timestamp; a field whose quotes are not there becomes `not_verified` |
 
 All model calls ask for JSON that matches a schema. A model call is recorded with its key, model, prompt hash and output in `model_calls.jsonl`.
@@ -59,7 +59,7 @@ presales baseline --run my-baseline --split test
 | Calibration | C-PL (Polish public, 11 pages), C-EN (English private, 11 pages) | C01–C03 | prompts and rules were tuned on these |
 | Test | T-PL (Polish public, 29 pages), T-EN (English private, 18 pages) | C04–C08 | run once, after the rules were frozen |
 
-An independent reviewer (a separate model session with no access to any output) checked the test answer key against the knowledge base and the answer policy before the test run; its changes are listed in `docs/answer-key-review.md`.
+A separate Claude Opus 5.5 session (a model, not a human; no access to any output) checked the test answer key against the knowledge base and the answer policy before the test run; its changes are listed in `docs/answer-key-review.md`.
 
 **Matching.** A found requirement matches a true one when the longest common run of characters covers at least 60% of the true text and at least 30% of the found quote. A true requirement split into two items counts as found when the pieces together cover at least 60% of it (the extraction prompt allows splitting a sentence with two obligations).
 
@@ -68,7 +68,7 @@ An independent reviewer (a separate model session with no access to any output) 
 - *lenient*: the status is the main answer or one the key also accepts (for example "ask a person" where "does not meet" is the main answer);
 - *routed*: the answer goes the right way — something the bid team can answer itself (meets, does not meet, partly, a bid-team task) versus something a person must look at.
 
-Overclaims (we say "meets" where the key says otherwise) are listed separately; they are the expensive error.
+Overclaims are listed separately; they are the expensive error. Exact rule (`evals.py`): the answer says "meets" where the key says "does not meet", "ask an expert" or "partly", or it says "partly" where the key says "does not meet". An answer the key also accepts is never an overclaim. Separately, the judge (Claude Opus 5.5) marks an answer "unsupported" when any sentence in it is not backed by the entries it cites; that is a different measure and is reported on its own.
 
 **Judge.** Opus 5.5 reads each answer next to the entries it cites and says whether every claim is supported (a faithfulness check that does not need the key). For calls it compares each filled field with the key's value.
 

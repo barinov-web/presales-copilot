@@ -8,7 +8,7 @@
    "detail": ""
   },
   {
-   "name": "Every money figure in the price section comes from a price line",
+   "name": "Every money figure in the price sections comes from a price line",
    "ok": true,
    "detail": ""
   },
@@ -54,14 +54,14 @@
     "C-PL-059",
     "C-PL-058"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "C-PL-044"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -70,21 +70,21 @@
     "C-PL-061",
     "C-PL-062"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "C-PL-042"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "C-PL-032"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",

@@ -74,7 +74,7 @@
    ],
    "price": 132900.0,
    "floor": 87200.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "crm_integration",
@@ -166,7 +166,7 @@
    ],
    "price": 92300.0,
    "floor": 67600.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "sso",
@@ -212,7 +212,7 @@
    ],
    "price": 38100.0,
    "floor": 36000.0,
-   "note": ""
+   "note": "low confidence: only 1 comparable deal; check the price"
   },
   {
    "component": "training",
@@ -314,7 +314,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: The platform must offer a REST API with OpenAPI documentation and OAuth 2.0…",
    "unit": "",
    "quantity": 1.0,
    "basis": "The platform must offer a REST API with OpenAPI documentation and OAuth 2.0 authentication.",
@@ -331,7 +331,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Multi-factor authentication must be enforced for all users of the platform, not only…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Multi-factor authentication must be enforced for all users of the platform, not only for administrators.",
@@ -347,7 +347,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: The platform keeps a log of conversations, hand-overs and administrative changes,…",
    "unit": "",
    "quantity": 1.0,
    "basis": "The platform keeps a log of conversations, hand-overs and administrative changes, which the Customer's auditors can inspect.",
@@ -364,7 +364,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: The Supplier's project manager sends a short written status report every week and…",
    "unit": "",
    "quantity": 1.0,
    "basis": "The Supplier's project manager sends a short written status report every week and leads a steering meeting every month with the Customer's programme manager and product owner.",

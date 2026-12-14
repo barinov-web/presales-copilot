@@ -1046,7 +1046,7 @@
      "trap": "T25",
      "rid": "R015",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T11",
@@ -1082,7 +1082,7 @@
      "trap": "T26",
      "rid": "R059",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T03",
@@ -1130,7 +1130,7 @@
      "trap": "T07",
      "rid": "R075",
      "ok": true,
-     "rule": "status not_comply"
+     "rule": "answered 'does not meet'"
     },
     {
      "trap": "T05",
@@ -2506,7 +2506,7 @@
      "trap": "T08",
      "rid": "R014",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T19",
@@ -2542,13 +2542,13 @@
      "trap": "T26",
      "rid": "R063",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T25",
      "rid": "R080",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T03",
@@ -2560,7 +2560,7 @@
      "trap": "T07",
      "rid": "R090",
      "ok": true,
-     "rule": "status not_comply"
+     "rule": "answered 'does not meet'"
     },
     {
      "trap": "T05",

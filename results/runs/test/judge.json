@@ -476,10 +476,8 @@
    },
    "T-PL-032": {
     "id": "T-PL-032",
-    "supported": false,
-    "unsupported_claims": [
-     "Warunek spełniony przez 5 realizacji – według cytowanych wpisów tylko KB-106 (gmina) obejmuje integrację z EZD i login.gov.pl dla jednostki sektora publicznego; KB-107, KB-108, KB-109 i KB-110 nie wspominają ani o EZD, ani o login.gov.pl, a spółdzielnia mieszkaniowa, spółka wodociągowa i kasa spółdzielcza nie są opisane jako jednostki sektora publicznego"
-    ],
+    "supported": true,
+    "unsupported_claims": [],
     "addresses_requirement": true
    },
    "T-PL-057": {

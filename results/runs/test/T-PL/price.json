@@ -48,7 +48,7 @@
    ],
    "price": 438100.0,
    "floor": 287300.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "ai_assistant",
@@ -181,7 +181,7 @@
    ],
    "price": 204700.0,
    "floor": 98700.0,
-   "note": ""
+   "note": "low confidence: only 1 comparable deal; check the price"
   },
   {
    "component": "accessibility_audit",
@@ -231,7 +231,7 @@
    ],
    "price": 92300.0,
    "floor": 67600.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "training",
@@ -314,11 +314,11 @@
    ],
    "price": 348600.0,
    "floor": 254000.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy",
@@ -334,7 +334,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Przed uruchomieniem produkcyjnym Wykonawca przeprowadza testy obciążeniowe i…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Przed uruchomieniem produkcyjnym Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji",
@@ -351,7 +351,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
    "unit": "",
    "quantity": 1.0,
    "basis": "Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
@@ -369,7 +369,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Wykonawca przeprowadza co najmniej raz w roku pełne ćwiczenie odtwarzania awaryjnego,…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Wykonawca przeprowadza co najmniej raz w roku pełne ćwiczenie odtwarzania awaryjnego, obejmujące przełączenie platformy do drugiego regionu i powrót.",
@@ -387,7 +387,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Wykonawca udzieli gwarancji jakości na okres co najmniej 36 miesięcy od dnia…",
    "unit": "",
    "quantity": 36.0,
    "basis": "Wykonawca udzieli gwarancji jakości na okres co najmniej 36 miesięcy od dnia podpisania protokołu odbioru końcowego",

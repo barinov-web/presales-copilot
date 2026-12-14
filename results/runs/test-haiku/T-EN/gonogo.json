@@ -6,43 +6,50 @@
    "ids": [
     "T-EN-087"
    ],
-   "text": "Mandatory requirement not met: Penalties for confidentiality or data security breaches have no overall cap."
+   "hard": false,
+   "text": "Mandatory requirement not met: Penalties for confidentiality or data security breaches have no overall cap. — may be closable (extra scope or cost, a partner, or negotiation); a person decides"
   },
   {
    "ids": [
     "T-EN-122"
    ],
-   "text": "Mandatory requirement not met: Supplier must hold a valid ISO 9001 certificate for software development."
+   "hard": true,
+   "text": "Mandatory requirement not met: Supplier must hold a valid ISO 9001 certificate for software development. — cannot be fixed before the deadline"
   },
   {
    "ids": [
     "T-EN-123"
    ],
-   "text": "Mandatory requirement not met: Supplier must hold a valid SOC 2 Type II report."
+   "hard": true,
+   "text": "Mandatory requirement not met: Supplier must hold a valid SOC 2 Type II report. — cannot be fixed before the deadline"
   },
   {
    "ids": [
     "T-EN-126"
    ],
-   "text": "Mandatory requirement not met: Language model must run on-premise in customer's data centre."
+   "hard": false,
+   "text": "Mandatory requirement not met: Language model must run on-premise in customer's data centre. — may be closable (extra scope or cost, a partner, or negotiation); a person decides"
   },
   {
    "ids": [
     "T-EN-141"
    ],
-   "text": "Mandatory requirement not met: Answer whether the Supplier holds an ISO 22301 business continuity certificate."
+   "hard": true,
+   "text": "Mandatory requirement not met: Answer whether the Supplier holds an ISO 22301 business continuity certificate. — cannot be fixed before the deadline"
   },
   {
    "ids": [
     "T-EN-143"
    ],
-   "text": "Mandatory requirement not met: Answer whether the Supplier employs staff holding a national security clearance."
+   "hard": true,
+   "text": "Mandatory requirement not met: Answer whether the Supplier employs staff holding a national security clearance. — cannot be fixed before the deadline"
   },
   {
    "ids": [
     "p10-05",
     "T-EN-081"
    ],
+   "hard": true,
    "text": "The buyer's budget is under our price floor: rescope or do not bid"
   }
  ],
@@ -378,7 +385,7 @@
  "notes": [
   {
    "ids": [],
-   "text": "1 piece(s) of invisible text in the PDF were kept away from the model; read them"
+   "text": "Invisible text in the PDF (1 block(s)) was kept away from the model; read it"
   },
   {
    "ids": [],

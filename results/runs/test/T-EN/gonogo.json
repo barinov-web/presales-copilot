@@ -6,42 +6,35 @@
    "ids": [
     "T-EN-085"
    ],
-   "text": "Mandatory requirement not met: Penalties for confidentiality or data security breaches must have no overall cap."
+   "hard": false,
+   "text": "Mandatory requirement not met: Penalties for confidentiality or data security breaches must have no overall cap. — may be closable (extra scope or cost, a partner, or negotiation); a person decides"
   },
   {
    "ids": [
     "T-EN-094"
    ],
-   "text": "Mandatory requirement not met: All personal data must be processed only within the EU."
+   "hard": false,
+   "text": "Mandatory requirement not met: All personal data must be processed only within the EU. — may be closable (extra scope or cost, a partner, or negotiation); a person decides"
   },
   {
    "ids": [
     "T-EN-123"
    ],
-   "text": "Mandatory requirement not met: Supplier must hold a valid SOC 2 Type II report."
+   "hard": true,
+   "text": "Mandatory requirement not met: Supplier must hold a valid SOC 2 Type II report. — cannot be fixed before the deadline"
   },
   {
    "ids": [
     "T-EN-126"
    ],
-   "text": "Mandatory requirement not met: Language model must run on-premise in the Customer's data centre."
-  },
-  {
-   "ids": [
-    "T-EN-142"
-   ],
-   "text": "Mandatory requirement not met: Question whether the Supplier holds ISO 22301 certification."
-  },
-  {
-   "ids": [
-    "T-EN-144"
-   ],
-   "text": "Mandatory requirement not met: Question whether the Supplier employs staff with national security clearance."
+   "hard": false,
+   "text": "Mandatory requirement not met: Language model must run on-premise in the Customer's data centre. — may be closable (extra scope or cost, a partner, or negotiation); a person decides"
   },
   {
    "ids": [
     "p10-05"
    ],
+   "hard": true,
    "text": "The buyer's budget is under our price floor: rescope or do not bid"
   }
  ],
@@ -208,6 +201,18 @@
  "questions_for_buyer": [
   {
    "ids": [
+    "T-EN-142"
+   ],
+   "text": "We do not meet this; is it required or only scored? Question whether the Supplier holds ISO 22301 certification."
+  },
+  {
+   "ids": [
+    "T-EN-144"
+   ],
+   "text": "We do not meet this; is it required or only scored? Question whether the Supplier employs staff with national security clearance."
+  },
+  {
+   "ids": [
     "T-EN-073",
     "T-EN-074",
     "T-EN-075",
@@ -227,7 +232,7 @@
  "notes": [
   {
    "ids": [],
-   "text": "1 piece(s) of invisible text in the PDF were kept away from the model; read them"
+   "text": "Invisible text in the PDF (1 block(s)) was kept away from the model; read it"
   },
   {
    "ids": [],

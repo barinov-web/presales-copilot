@@ -6,7 +6,8 @@
    "ids": [
     "C-EN-023"
    ],
-   "text": "Mandatory requirement not met: Bidder must hold valid ISO 22301 certification; otherwise the proposal is rejected."
+   "hard": true,
+   "text": "Mandatory requirement not met: Bidder must hold valid ISO 22301 certification; otherwise the proposal is rejected. — cannot be fixed before the deadline"
   }
  ],
  "conditions": [
@@ -112,7 +113,7 @@
  "notes": [
   {
    "ids": [],
-   "text": "1 piece(s) of invisible text in the PDF were kept away from the model; read them"
+   "text": "Invisible text in the PDF (1 block(s)) was kept away from the model; read it"
   },
   {
    "ids": [],

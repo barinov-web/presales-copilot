@@ -8,7 +8,7 @@
    "detail": ""
   },
   {
-   "name": "Every money figure in the price section comes from a price line",
+   "name": "Every money figure in the price sections comes from a price line",
    "ok": true,
    "detail": ""
   },
@@ -59,14 +59,14 @@
     "C-EN-010",
     "C-EN-038"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: The Supplier shall operate a helpdesk for the Client's claims staff that works in…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "C-EN-059"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Before go-live the assistant shall be tested on a set of at least 200 reference…: no comparable deal, a person sets the price"
   },
   {
    "kind": "expert",

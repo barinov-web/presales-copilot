@@ -6,13 +6,15 @@
    "ids": [
     "T-PL-149"
    ],
-   "text": "Mandatory requirement not met: Backups must be stored only in data centres located in Poland."
+   "hard": false,
+   "text": "Mandatory requirement not met: Backups must be stored only in data centres located in Poland. — may be closable (extra scope or cost, a partner, or negotiation); a person decides"
   },
   {
    "ids": [
     "T-PL-158"
    ],
-   "text": "Mandatory requirement not met: Critical failures must also be reportable by phone around the clock."
+   "hard": false,
+   "text": "Mandatory requirement not met: Critical failures must also be reportable by phone around the clock. — may be closable (extra scope or cost, a partner, or negotiation); a person decides"
   }
  ],
  "conditions": [

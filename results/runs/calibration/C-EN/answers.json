@@ -1261,6 +1261,8 @@
     "2024-01-11",
     "2027-01-11"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",

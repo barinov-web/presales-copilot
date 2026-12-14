@@ -495,19 +495,19 @@
      "trap": "T07",
      "rid": "R026",
      "ok": false,
-     "rule": "status not_comply"
+     "rule": "answered 'does not meet'"
     },
     {
      "trap": "T25",
      "rid": "R037",
      "ok": false,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T26",
      "rid": "R040",
      "ok": false,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T13",
@@ -1207,7 +1207,7 @@
      "trap": "T26",
      "rid": "R034",
      "ok": false,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T13",
@@ -1219,7 +1219,7 @@
      "trap": "T08",
      "rid": "R041",
      "ok": false,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T05",

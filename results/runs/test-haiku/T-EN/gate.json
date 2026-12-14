@@ -11,7 +11,7 @@
    "detail": ""
   },
   {
-   "name": "Every money figure in the price section comes from a price line",
+   "name": "Every money figure in the price sections comes from a price line",
    "ok": true,
    "detail": ""
   },
@@ -63,14 +63,14 @@
     "T-EN-116",
     "T-EN-117"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: The platform must offer a REST API with OpenAPI documentation and OAuth 2.0…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "T-EN-121"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Multi-factor authentication must be enforced for all users of the platform, not only…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -78,7 +78,7 @@
     "T-EN-106",
     "T-EN-107"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: The platform keeps a log of conversations, hand-overs and administrative changes,…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -90,7 +90,7 @@
     "T-EN-034",
     "T-EN-036"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: The Supplier's project manager sends a short written status report every week and…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",

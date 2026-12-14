@@ -7,7 +7,7 @@ Real tenders and bid libraries are confidential, and with a real tender nobody k
 
 ## Decision
 - Tenders are written as structured sources and rendered to PDF by code. Every requirement is marked in the source, so the answer key (type, expected answer, accepted alternatives, the trap it tests) is known exactly. Traps cover what goes wrong in real bids: a requirement only in a footnote or an annex table, merged table cells, double negatives, contradictions between documents, invisible text and instructions aimed at AI tools, stale or confidential evidence, a budget under the floor.
-- Two tenders (one Polish public, one English private) and three calls are for calibration: prompts and rules were tuned on them. Two other tenders and five calls are the test set, run once after the rules were frozen. An independent reviewer checked the test answer key before the test run.
+- Two tenders (one Polish public, one English private) and three calls are for calibration: prompts and rules were tuned on them. Two other tenders and five calls are the test set, run once after the rules were frozen. A separate Claude Opus 5.5 session (not a human) checked the test answer key before the test run.
 - Every number is reported with its count and a 95% Wilson interval. Changes to the scoring made after seeing results are listed in the README.
 
 ## Consequences

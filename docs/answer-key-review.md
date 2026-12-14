@@ -1,6 +1,6 @@
 # Answer-key review of the test tenders T-PL and T-EN (2026-12-14)
 
-An independent reviewer (a separate Claude Opus 5.5 session with no access to any model output) checked the answer keys of the two test tenders against the knowledge base and the answer policy in `src/presales/prompts/answer.md`, before the test run. Below is its change log as written; the files it changed are `data/source/rfps/T-PL.json` and `T-EN.json`. After it, three more edits were made to T-PL: the renamed fictional names (see CHANGELOG) and the clarification-request deadlines in chapter IV set to the standard 14 / 6 days.
+A separate Claude Opus 5.5 session (a model, not a human expert; no access to any model output) checked the answer keys of the two test tenders against the knowledge base and the answer policy in `src/presales/prompts/answer.md`, before the test run. Below is its change log as written; the files it changed are `data/source/rfps/T-PL.json` and `T-EN.json`. After it, three more edits were made to T-PL: the renamed fictional names (see CHANGELOG) and the clarification-request deadlines in chapter IV set to the standard 14 / 6 days.
 
 Edited only `data/source/rfps/T-PL.json` and `data/source/rfps/T-EN.json` (JSON valid, indent 1, same style).
 Every rid is marked in the text and every marker has a record. Kb ids, statuses, reasons, formal kinds and pricing components were checked by script.

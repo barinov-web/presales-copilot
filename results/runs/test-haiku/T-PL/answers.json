@@ -901,6 +901,8 @@
     "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",
@@ -1123,6 +1125,8 @@
     "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",
@@ -1921,6 +1925,8 @@
     "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",
@@ -2212,7 +2218,7 @@
   "id": "T-PL-030",
   "status": "comply",
   "reason": "none",
-  "answer": "Warunek spełniony: 1 z wymaganych 1 realizacji zakończonych przed 2027-01-20 (policzone z rejestru referencji). Portal e-usług dla mieszkańców z asystentem AI odpowiadającym na pytania z regulaminów i uchwał spółdzielni (1 720 000 zł brutto, zakończone 2025-10-31).",
+  "answer": "Warunek spełniony: 1 z wymaganych 1 zakończonych realizacji w okresie 2024-01-20–2027-01-20 (okres 3 lat przyjęty domyślnie dla usług) (policzone z rejestru referencji). Portal e-usług dla mieszkańców z asystentem AI odpowiadającym na pytania z regulaminów i uchwał spółdzielni (1 720 000 zł brutto, zakończone 2025-10-31).",
   "translated": false,
   "citations": [
    {
@@ -2236,9 +2242,11 @@
     "cutoff_date": "2027-01-20"
    },
    "period": [
-    "1900-01-01",
+    "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": true,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",
@@ -2265,7 +2273,8 @@
      "summary_pl": "Portal e-usług dla pasażerów i aplikacja mobilna dla regionalnego organizatora transportu",
      "qualifies": false,
      "why_not": [
-      "scope"
+      "scope",
+      "outside the period"
      ]
     },
     {
@@ -12865,6 +12874,8 @@
     "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",

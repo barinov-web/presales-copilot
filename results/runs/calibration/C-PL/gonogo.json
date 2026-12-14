@@ -6,12 +6,14 @@
    "ids": [
     "C-PL-057"
    ],
-   "text": "Mandatory requirement not met: Bidder must have staff with personnel security clearance assigned to the contract."
+   "hard": true,
+   "text": "Mandatory requirement not met: Bidder must have staff with personnel security clearance assigned to the contract. — cannot be fixed before the deadline"
   },
   {
    "ids": [
     "p03-12"
    ],
+   "hard": true,
    "text": "The buyer's budget is under our price floor: rescope or do not bid"
   }
  ],

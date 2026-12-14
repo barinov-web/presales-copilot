@@ -160,7 +160,7 @@
    ],
    "price": 348600.0,
    "floor": 254000.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "maintenance",
@@ -226,11 +226,11 @@
    ],
    "price": 92300.0,
    "floor": 67600.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: The Supplier shall operate a helpdesk for the Client's claims staff that works in…",
    "unit": "",
    "quantity": 1.0,
    "basis": "The Supplier shall operate a helpdesk for the Client's claims staff that works in English and Polish.",
@@ -247,7 +247,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Before go-live the assistant shall be tested on a set of at least 200 reference…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Before go-live the assistant shall be tested on a set of at least 200 reference questions with approved answers, prepared together with the Client.",

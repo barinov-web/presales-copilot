@@ -870,7 +870,7 @@
    "conditional_boilerplate": 11
   }
  },
- "summary": "Of the 121 found items that are not in the answer key, one independent reviewer (no access to the tool's answers) judged 19 to be real bidder obligations the key had missed, 72 to repeat or add detail to a keyed requirement on the same topic (for example the list of documents behind 'submit the qualification documents'), 19 to be the buyer's statements or information, and 11 to be legal rules for special cases (consortium, subcontractors, appeals). The answer key was not changed after the test.",
+ "summary": "Of the 121 found items that are not in the answer key, a separate Claude Sonnet 5.5 session (a model, not a human; no access to the tool's answers) judged 19 to be real bidder obligations the key had missed, 72 to repeat or add detail to a keyed requirement on the same topic (for example the list of documents behind 'submit the qualification documents'), 19 to be the buyer's statements or information, and 11 to be legal rules for special cases (consortium, subcontractors, appeals). The answer key was not changed after the test.",
  "category_notes": {
   "part_of_keyed": "same topic as a keyed requirement; often a different sentence that adds detail, not a word-for-word repeat"
  }

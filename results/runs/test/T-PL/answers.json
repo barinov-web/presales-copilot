@@ -860,6 +860,8 @@
     "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",
@@ -1074,6 +1076,8 @@
     "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",
@@ -2043,7 +2047,7 @@
   "id": "T-PL-031",
   "status": "comply",
   "reason": "none",
-  "answer": "Warunek spełniony: 1 z wymaganych 1 realizacji zakończonych przed 2027-01-20 (policzone z rejestru referencji). Portal e-usług dla mieszkańców z asystentem AI odpowiadającym na pytania z regulaminów i uchwał spółdzielni (1 720 000 zł brutto, zakończone 2025-10-31).",
+  "answer": "Warunek spełniony: 1 z wymaganych 1 zakończonych realizacji w okresie 2024-01-20–2027-01-20 (okres 3 lat przyjęty domyślnie dla usług) (policzone z rejestru referencji). Portal e-usług dla mieszkańców z asystentem AI odpowiadającym na pytania z regulaminów i uchwał spółdzielni (1 720 000 zł brutto, zakończone 2025-10-31).",
   "translated": false,
   "citations": [
    {
@@ -2067,9 +2071,11 @@
     "cutoff_date": "2027-01-20"
    },
    "period": [
-    "1900-01-01",
+    "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": true,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",
@@ -2096,7 +2102,8 @@
      "summary_pl": "Portal e-usług dla pasażerów i aplikacja mobilna dla regionalnego organizatora transportu",
      "qualifies": false,
      "why_not": [
-      "scope"
+      "scope",
+      "outside the period"
      ]
     },
     {
@@ -2247,7 +2254,7 @@
   "id": "T-PL-032",
   "status": "comply",
   "reason": "none",
-  "answer": "Warunek spełniony: 5 z wymaganych 1 realizacji zakończonych przed 2027-01-20 (policzone z rejestru referencji). Portal e-usług dla polskiej gminy z integracją login.gov.pl, ePUAP i EZD, audytem dostępności i szkoleniami (1 380 000 zł brutto, zakończone 2025-03-28); Portal e-usług dla pasażerów i aplikacja mobilna dla regionalnego organizatora transportu (2 150 000 zł brutto, zakończone 2023-06-16); Portal e-usług dla mieszkańców z asystentem AI odpowiadającym na pytania z regulaminów i uchwał spółdzielni (1 720 000 zł brutto, zakończone 2025-10-31); Portal klienta i aplikacja mobilna dla przedsiębiorstwa wodociągowego, zintegrowane z systemem rozliczeń SAP (1 950 000 zł brutto, zakończone 2026-02-27); Portal e-usług dla członków kasy spółdzielczej (950 000 zł brutto, zakończone 2025-06-13).",
+  "answer": "Warunek spełniony: 1 z wymaganych 1 zakończonych realizacji w okresie 2024-01-20–2027-01-20 (okres 3 lat przyjęty domyślnie dla usług) (policzone z rejestru referencji). Portal e-usług dla polskiej gminy z integracją login.gov.pl, ePUAP i EZD, audytem dostępności i szkoleniami (1 380 000 zł brutto, zakończone 2025-03-28).",
   "translated": false,
   "citations": [
    {
@@ -2257,38 +2264,6 @@
     "source_doc": "Reference register (counted by code)",
     "approved": null,
     "nda": "anonymised_only"
-   },
-   {
-    "kb_id": "KB-107",
-    "quote": "",
-    "freshness": "current",
-    "source_doc": "Reference register (counted by code)",
-    "approved": null,
-    "nda": "none"
-   },
-   {
-    "kb_id": "KB-108",
-    "quote": "",
-    "freshness": "current",
-    "source_doc": "Reference register (counted by code)",
-    "approved": null,
-    "nda": "none"
-   },
-   {
-    "kb_id": "KB-109",
-    "quote": "",
-    "freshness": "current",
-    "source_doc": "Reference register (counted by code)",
-    "approved": null,
-    "nda": "none"
-   },
-   {
-    "kb_id": "KB-110",
-    "quote": "",
-    "freshness": "current",
-    "source_doc": "Reference register (counted by code)",
-    "approved": null,
-    "nda": "none"
    }
   ],
   "confidence": "high",
@@ -2303,8 +2278,14 @@
     "cutoff_date": "2027-01-20"
    },
    "period": [
-    "1900-01-01",
+    "2024-01-20",
     "2027-01-20"
+   ],
+   "period_default": true,
+   "features": [
+    "EZD",
+    "login.gov.pl",
+    "public sector"
    ],
    "projects": [
     {
@@ -2328,8 +2309,11 @@
      "nda": "none",
      "summary_en": "Passenger e-services portal and mobile app for a regional transport authority, completed June 2023",
      "summary_pl": "Portal e-usług dla pasażerów i aplikacja mobilna dla regionalnego organizatora transportu",
-     "qualifies": true,
-     "why_not": []
+     "qualifies": false,
+     "why_not": [
+      "lacks EZD, login.gov.pl",
+      "outside the period"
+     ]
     },
     {
      "ref_id": "REF-03",
@@ -2340,8 +2324,10 @@
      "nda": "none",
      "summary_en": "Resident e-services portal with an AI assistant answering questions from cooperative rules and resolutions",
      "summary_pl": "Portal e-usług dla mieszkańców z asystentem AI odpowiadającym na pytania z regulaminów i uchwał spółdzielni",
-     "qualifies": true,
-     "why_not": []
+     "qualifies": false,
+     "why_not": [
+      "lacks EZD, login.gov.pl, public sector"
+     ]
     },
     {
      "ref_id": "REF-04",
@@ -2352,8 +2338,10 @@
      "nda": "none",
      "summary_en": "Customer portal and mobile app for a water utility, integrated with the SAP billing system",
      "summary_pl": "Portal klienta i aplikacja mobilna dla przedsiębiorstwa wodociągowego, zintegrowane z systemem rozliczeń SAP",
-     "qualifies": true,
-     "why_not": []
+     "qualifies": false,
+     "why_not": [
+      "lacks EZD, login.gov.pl"
+     ]
     },
     {
      "ref_id": "REF-05",
@@ -2364,8 +2352,10 @@
      "nda": "none",
      "summary_en": "Member e-services portal for a credit union, value just under PLN 1 million gross",
      "summary_pl": "Portal e-usług dla członków kasy spółdzielczej",
-     "qualifies": true,
-     "why_not": []
+     "qualifies": false,
+     "why_not": [
+      "lacks EZD, login.gov.pl, public sector"
+     ]
     },
     {
      "ref_id": "REF-06",
@@ -2378,6 +2368,7 @@
      "summary_pl": "W toku: portal franczyzowy i klienta z integracją Salesforce i aplikacją mobilną",
      "qualifies": false,
      "why_not": [
+      "lacks EZD, login.gov.pl, public sector",
       "not completed"
      ]
     },
@@ -2392,7 +2383,8 @@
      "summary_pl": "Poufne: automatyzacja obsługi szkód z asystentem AI (nie do użycia w ofertach)",
      "qualifies": false,
      "why_not": [
-      "scope"
+      "scope",
+      "lacks EZD, login.gov.pl, public sector"
      ]
     },
     {
@@ -2406,7 +2398,8 @@
      "summary_pl": "Integracja z SAP S/4HANA i migracja ok. 1,8 mln rekordów dla firmy logistycznej",
      "qualifies": false,
      "why_not": [
-      "scope"
+      "scope",
+      "lacks EZD, login.gov.pl, public sector"
      ]
     },
     {
@@ -2420,21 +2413,18 @@
      "summary_pl": "Audyt WCAG 2.1 AA, wsparcie poprawek i szkolenie redaktorów dla regionalnego przedsiębiorstwa ciepłowniczego",
      "qualifies": false,
      "why_not": [
-      "scope"
+      "scope",
+      "lacks EZD, login.gov.pl"
      ]
     }
    ],
    "qualifying": [
-    "REF-01",
-    "REF-02",
-    "REF-03",
-    "REF-04",
-    "REF-05"
+    "REF-01"
    ],
    "met": true
   },
   "flags": [
-   "reference count done by code: 5 of 1 required"
+   "reference count done by code: 1 of 1 required"
   ],
   "model_status": "comply",
   "candidates": [
@@ -11364,6 +11354,8 @@
     "2024-01-20",
     "2027-01-20"
    ],
+   "period_default": false,
+   "features": [],
    "projects": [
     {
      "ref_id": "REF-01",

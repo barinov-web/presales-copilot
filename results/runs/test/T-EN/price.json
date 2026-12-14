@@ -73,7 +73,7 @@
    ],
    "price": 132900.0,
    "floor": 87200.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "crm_integration",
@@ -162,7 +162,7 @@
    ],
    "price": 92300.0,
    "floor": 67600.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "sso",
@@ -206,7 +206,7 @@
    ],
    "price": 38100.0,
    "floor": 36000.0,
-   "note": ""
+   "note": "low confidence: only 1 comparable deal; check the price"
   },
   {
    "component": "training",
@@ -307,7 +307,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: For eight weeks after go-live the Customer expects intensified monitoring of the…",
    "unit": "",
    "quantity": 1.0,
    "basis": "For eight weeks after go-live the Customer expects intensified monitoring of the assistant, weekly reviews of answer quality with the product owner and a short list of improvements.",
@@ -324,7 +324,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: The platform must offer a REST API with OpenAPI documentation and OAuth 2.0…",
    "unit": "",
    "quantity": 1.0,
    "basis": "The platform must offer a REST API with OpenAPI documentation and OAuth 2.0 authentication.",
@@ -341,7 +341,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: The language model must run on infrastructure inside the Customer's own data centre…",
    "unit": "",
    "quantity": 1.0,
    "basis": "The language model must run on infrastructure inside the Customer's own data centre (on-premise inference).",
@@ -357,7 +357,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: The platform must sustain at least 12,000 concurrent chat sessions at peak load.",
    "unit": "",
    "quantity": 1.0,
    "basis": "The platform must sustain at least 12,000 concurrent chat sessions at peak load.",

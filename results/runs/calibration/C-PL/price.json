@@ -148,7 +148,7 @@
    ],
    "price": 92300.0,
    "floor": 67600.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "accessibility_audit",
@@ -252,7 +252,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Przed uruchomieniem produkcyjnym przeprowadzany jest pilotaż asystenta z udziałem wybranych pracowników i klientów Zamawiającego.",
@@ -271,7 +271,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Wykonawca przedstawi wyniki testów penetracyjnych platformy, wykonanych przez niezależną firmę w ciągu ostatnich 12 miesięcy.",
@@ -287,7 +287,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Z chwilą odbioru końcowego Wykonawca przeniesie na Zamawiającego autorskie prawa majątkowe do utworów wytworzonych na zamówienie Zamawiającego, wraz z kodem źródłowym i dokumentacją.",
@@ -305,7 +305,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Wykonawca zapewni obowiązkowe uwierzytelnianie wieloskładnikowe (MFA) dla wszystkich użytkowników systemów obsługujących rozwiązanie, a nie tylko dla administratorów.",
@@ -321,7 +321,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).",
    "unit": "",
    "quantity": 1.0,
    "basis": "Zamawiający oceni korzystnie możliwość zadawania pytań głosem (zamiana mowy na tekst).",

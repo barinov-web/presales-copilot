@@ -1021,14 +1021,14 @@
     "recommendation": "NO-GO",
     "expected": "NO-GO",
     "right": true,
-    "knockouts": 7,
+    "knockouts": 5,
     "conditions": 25,
-    "questions_for_buyer": 2
+    "questions_for_buyer": 4
    },
    "gate": {
     "passed": true,
     "violations": [],
-    "open_items": 33
+    "open_items": 35
    },
    "traps": [
     {
@@ -1053,7 +1053,7 @@
      "trap": "T25",
      "rid": "R015",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T11",
@@ -1089,7 +1089,7 @@
      "trap": "T26",
      "rid": "R059",
      "ok": false,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T03",
@@ -1137,7 +1137,7 @@
      "trap": "T07",
      "rid": "R075",
      "ok": true,
-     "rule": "status not_comply"
+     "rule": "answered 'does not meet'"
     },
     {
      "trap": "T05",
@@ -2152,7 +2152,7 @@
      "not_comply": 5
     }
    },
-   "citations_kept": 225,
+   "citations_kept": 221,
    "citations_dropped_by_code": 0,
    "stale_or_superseded_used": 0,
    "expert_share": {
@@ -2165,12 +2165,12 @@
     ]
    },
    "faithful": {
-    "k": 91,
+    "k": 92,
     "n": 96,
-    "rate": 0.9479,
+    "rate": 0.9583,
     "ci95": [
-     0.8838,
-     0.9776
+     0.8977,
+     0.9837
     ]
    },
    "on_topic": {
@@ -2187,12 +2187,6 @@
      "id": "T-PL-010",
      "claims": [
       "Podmioty przetwarzające są 'wykazane w rejestrze' – KB-027 tylko wymienia obecnych podprocesorów i nie wspomina o rejestrze"
-     ]
-    },
-    {
-     "id": "T-PL-032",
-     "claims": [
-      "Warunek spełniony przez 5 realizacji – według cytowanych wpisów tylko KB-106 (gmina) obejmuje integrację z EZD i login.gov.pl dla jednostki sektora publicznego; KB-107, KB-108, KB-109 i KB-110 nie wspominają ani o EZD, ani o login.gov.pl, a spółdzielnia mieszkaniowa, spółka wodociągowa i kasa spółdzielcza nie są opisane jako jednostki sektora publicznego"
      ]
     },
     {
@@ -2307,7 +2301,7 @@
      "trap": "T08",
      "rid": "R014",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T19",
@@ -2343,13 +2337,13 @@
      "trap": "T26",
      "rid": "R063",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T25",
      "rid": "R080",
      "ok": true,
-     "rule": "status expert"
+     "rule": "sent to a person, not answered"
     },
     {
      "trap": "T03",
@@ -2361,7 +2355,7 @@
      "trap": "T07",
      "rid": "R090",
      "ok": true,
-     "rule": "status not_comply"
+     "rule": "answered 'does not meet'"
     },
     {
      "trap": "T05",

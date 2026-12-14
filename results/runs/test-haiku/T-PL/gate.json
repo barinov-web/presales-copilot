@@ -8,7 +8,7 @@
    "detail": ""
   },
   {
-   "name": "Every money figure in the price section comes from a price line",
+   "name": "Every money figure in the price sections comes from a price line",
    "ok": true,
    "detail": ""
   },
@@ -45,7 +45,7 @@
     "T-PL-163",
     "T-PL-164"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -53,7 +53,7 @@
     "T-PL-194",
     "T-PL-195"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -61,21 +61,21 @@
     "T-PL-189",
     "T-PL-190"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "T-PL-118"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Zgłoszenia dotyczące infrastruktury miejskiej (awaria oświetlenia, dzikie wysypisko,…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "T-PL-127"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy…: no comparable deal, a person sets the price"
   },
   {
    "kind": "expert",

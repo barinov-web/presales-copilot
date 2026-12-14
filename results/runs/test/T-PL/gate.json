@@ -8,7 +8,7 @@
    "detail": ""
   },
   {
-   "name": "Every money figure in the price section comes from a price line",
+   "name": "Every money figure in the price sections comes from a price line",
    "ok": true,
    "detail": ""
   },
@@ -44,7 +44,7 @@
    "ids": [
     "T-PL-164"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -52,7 +52,7 @@
     "T-PL-168",
     "T-PL-169"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Przed uruchomieniem produkcyjnym Wykonawca przeprowadza testy obciążeniowe i…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -61,7 +61,7 @@
     "T-PL-139",
     "T-PL-140"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -70,7 +70,7 @@
     "T-PL-167",
     "T-PL-163"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Wykonawca przeprowadza co najmniej raz w roku pełne ćwiczenie odtwarzania awaryjnego,…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -79,7 +79,7 @@
     "T-PL-057",
     "T-PL-173"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: Wykonawca udzieli gwarancji jakości na okres co najmniej 36 miesięcy od dnia…: no comparable deal, a person sets the price"
   },
   {
    "kind": "expert",

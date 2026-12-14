@@ -8,7 +8,7 @@
    "detail": ""
   },
   {
-   "name": "Every money figure in the price section comes from a price line",
+   "name": "Every money figure in the price sections comes from a price line",
    "ok": true,
    "detail": ""
   },
@@ -59,7 +59,7 @@
     "T-EN-032",
     "T-EN-033"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: For eight weeks after go-live the Customer expects intensified monitoring of the…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -67,21 +67,21 @@
     "T-EN-116",
     "T-EN-117"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: The platform must offer a REST API with OpenAPI documentation and OAuth 2.0…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "T-EN-126"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: The language model must run on infrastructure inside the Customer's own data centre…: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
    "ids": [
     "T-EN-125"
    ],
-   "text": "other: no comparable deal, a person sets the price"
+   "text": "Not in the price list: The platform must sustain at least 12,000 concurrent chat sessions at peak load.: no comparable deal, a person sets the price"
   },
   {
    "kind": "price",
@@ -248,6 +248,20 @@
     "T-EN-125"
    ],
    "text": "Head of Cloud Operations: Can the platform sustain 12,000 concurrent chat sessions at peak? Has it been tested at that level, or would a sizing exercise and load test be committed to?"
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-EN-142"
+   ],
+   "text": "We do not meet this; is it required or only scored? Question whether the Supplier holds ISO 22301 certification."
+  },
+  {
+   "kind": "buyer",
+   "ids": [
+    "T-EN-144"
+   ],
+   "text": "We do not meet this; is it required or only scored? Question whether the Supplier employs staff with national security clearance."
   },
   {
    "kind": "buyer",

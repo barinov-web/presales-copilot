@@ -22,12 +22,15 @@ First public version.
 
 ### Before the test run
 
-- The answer keys of the two test tenders were reviewed by a separate reviewer: 31 real obligations without a label were marked, two labels changed, legal dates and article numbers corrected ([docs/answer-key-review.md](docs/answer-key-review.md)).
+- The answer keys of the two test tenders were reviewed by a separate Claude Opus 5.5 session (a model, not a human): 31 real obligations without a label were marked, two labels changed, legal dates and article numbers corrected ([docs/answer-key-review.md](docs/answer-key-review.md)).
 - Fictional names that resembled real organisations were replaced.
 
 ### After the test run (code only; listed with their effect in the README)
 
-- Experience conditions with no period count every project completed before the offer deadline.
+- Experience conditions with no period use the usual 3-year period for services and check every integration or client type the sentence names.
 - Delivery times in weeks or days are converted to months by code.
 - The gate accepts a "condition not met" answer counted from the reference register.
-- Demo: a link to a requirement opens the document at that line; the answer card fits on a laptop screen.
+- Go/no-go: an unmet requirement of unclear force becomes a question for the buyer; knock-outs are marked "cannot be fixed before the deadline" or "may be closable at a cost".
+- Draft: a buyer-facing proposal (tender currency, no floor or internal notes, incomplete totals marked) and a separate internal sheet; price lines on fewer than three deals marked low confidence.
+- Quality report: cost at API list prices next to the CLI-reported cost; the judge's unsupported sentences listed; the baseline and the overclaim rule described exactly; results before the post-test fixes kept in `results/evals/test-before-fixes.json`.
+- Demo: a link to a requirement opens the document at that line; the tender page opens with a requirement selected; the answer card fits on a laptop screen.

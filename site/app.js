@@ -81,10 +81,10 @@
     $app.innerHTML = `
       <section class="hero">
         <div>
-          <h1>From a 40-page tender to a checked bid draft. A person still decides.</h1>
-          <p class="lede">The copilot reads a tender, lists every requirement with the line it came from, answers only from the company's knowledge base with a quote for each fact, prices only from past deals and shows the price floor. What it cannot back up goes to a named person. Nothing is sent, signed or discounted by the tool.</p>
+          <h1>From a tender PDF to a checked bid draft. A person still decides.</h1>
+          <p class="lede">The copilot reads a tender, lists the requirements with the line each came from, answers only from the company's knowledge base with a quote for each fact, prices only from past deals and shows the price floor. What it cannot back up goes to a named person. Nothing is sent, signed or discounted by the tool.</p>
           <div class="btns"><a class="btn" href="#/tender/T-PL">Open the Polish public tender</a><a class="btn ghost" href="#/tender/T-EN">Open the English RFP</a><a class="btn ghost" href="#/quality">How it was tested</a></div>
-          <p class="small muted">Tested on synthetic tenders written with a hidden answer key: every requirement, every trap and the right answer are known in advance, so the numbers below are counted, not estimated.</p>
+          <p class="small muted">Tested on synthetic tenders written with a hidden answer key: the requirements, the traps and the right answers were written down before the run, so the numbers below are counted, not estimated.</p>
         </div>
         <div class="grid g2">${kpis}</div>
       </section>
@@ -120,7 +120,7 @@
     const failed = gate.checks.filter((c) => !c.ok).length;
     const alarm = `<div class="alarm ${failed ? "red" : ""}">
         <span>Suggestion ${gng(g.recommendation)}</span><span class="muted">Decision: <b>pending — a person decides</b></span>
-        <span>Requirements found <b>${d.requirements.length}</b></span><span>Need a person <b>${needPerson}</b></span>
+        <span>Requirements found <b>${d.requirements.length}</b></span><span>Expert, partly or not met <b>${needPerson}</b></span>
         <span>Gate ${failed ? `<b>${failed} check(s) failed</b>` : "<b>all checks passed</b>"}</span>
         <span>Open decisions <b>${gate.open_items.length}</b></span></div>`;
     const head = `<div class="thead"><div><div class="sub">${esc(d.doc.kind === "public" ? "Polish public tender (SWZ, Pzp)" : "Private RFP")} · ${esc(d.doc.reference_no)} · ${esc(d.doc.date)} · ${d.doc.pages} pages</div>
@@ -291,6 +291,10 @@
         select(sel, false);
         scrollDocTo(`.hl[data-req="${CSS.escape(sel)}"]`, false);
       });
+    } else {
+      // no requirement in the link: open the first answered one with a source, so the card is never empty
+      const first = d.requirements.find((x) => (ans[x.id]?.citations || []).length) || d.requirements[0];
+      if (first) requestAnimationFrame(() => { select(first.id, false); scrollDocTo(`.hl[data-req="${CSS.escape(first.id)}"]`, false); });
     }
   }
 
@@ -415,8 +419,8 @@
       <div>
         <div class="card"><h2 style="margin-top:0">Gate: checks before anyone reads the draft</h2>${checks}</div>
         <h2>Open decisions for a person</h2>${open ? `<ul class="list small">${open}</ul>` : `<p class="muted small">None.</p>`}
-        <h2>Draft files</h2><p class="small muted">Prepared for review, not sent. The CRM record stays "open" with no amount while a price line is open.</p>
-        <div class="btns">${dl("proposal.html", "Proposal (HTML)")}${dl("proposal.docx", "Proposal (DOCX)")}${dl("matrix.xlsx", "Compliance matrix (XLSX)")}${dl("matrix.csv", "Matrix (CSV)")}${dl("crm.json", "CRM record (JSON)")}</div>
+        <h2>Draft files</h2><p class="small muted">Prepared for review, not sent. The proposal is what the buyer would read: prices in the tender's currency, no floor, no internal notes. The internal sheet keeps the floor, the deal rows and the open questions. The CRM record has no amount while a price line is open.</p>
+        <div class="btns">${dl("proposal.html", "Proposal (HTML)")}${dl("review.html", "Internal sheet (HTML)")}${dl("proposal.docx", "Proposal (DOCX)")}${dl("matrix.xlsx", "Compliance matrix (XLSX)")}${dl("matrix.csv", "Matrix (CSV)")}${dl("crm.json", "CRM record (JSON)")}</div>
       </div></div>`;
   }
 

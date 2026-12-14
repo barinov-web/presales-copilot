@@ -51,7 +51,7 @@
    ],
    "price": 438100.0,
    "floor": 287300.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "ai_assistant",
@@ -182,7 +182,7 @@
    ],
    "price": 204700.0,
    "floor": 98700.0,
-   "note": ""
+   "note": "low confidence: only 1 comparable deal; check the price"
   },
   {
    "component": "accessibility_audit",
@@ -231,7 +231,7 @@
    ],
    "price": 92300.0,
    "floor": 67600.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "training",
@@ -279,7 +279,7 @@
    ],
    "price": 348600.0,
    "floor": 254000.0,
-   "note": ""
+   "note": "low confidence: only 2 comparable deals; check the price"
   },
   {
    "component": "maintenance",
@@ -312,7 +312,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
    "unit": "",
    "quantity": 1.0,
    "basis": "Wykonawca przekaże dokumentację w języku polskim w formatach edytowalnych",
@@ -329,7 +329,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Wykonawca przeprowadza testy obciążeniowe i wydajnościowe na środowisku odpowiadającym produkcji",
@@ -346,7 +346,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Przed odbiorem końcowym, a następnie co najmniej raz w roku, niezależny podmiot wykonuje testy penetracyjne platformy",
@@ -363,7 +363,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Zgłoszenia dotyczące infrastruktury miejskiej (awaria oświetlenia, dzikie wysypisko,…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Zgłoszenia dotyczące infrastruktury miejskiej (awaria oświetlenia, dzikie wysypisko, uszkodzona nawierzchnia) będą wymagały wskazania lokalizacji na mapie",
@@ -379,7 +379,7 @@
   },
   {
    "component": "other",
-   "name": "other",
+   "name": "Not in the price list: Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy…",
    "unit": "",
    "quantity": 1.0,
    "basis": "Przekazanie rozmowy pracownikowi na żywo musi być możliwe także poza godzinami pracy Urzędu, całodobowo, przez 7 dni w tygodniu.",

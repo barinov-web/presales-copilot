@@ -1,0 +1,42 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><title>RFP: Claims Intake Assistant (AI) and CRM Integration</title>
+<style>body{font:14px/1.5 system-ui,sans-serif;max-width:980px;margin:2rem auto;padding:0 1rem}table{border-collapse:collapse;width:100%;font-size:12.5px}td,th{border:1px solid #bbb;padding:4px 6px;vertical-align:top;text-align:left}.banner{background:#f9d7d3;padding:.6rem;border:1px solid #d98b82}</style>
+<p class='banner'><b>INTERNAL SHEET for the bid team — not for the buyer</b></p>
+<h1>RFP: Claims Intake Assistant (AI) and CRM Integration</h1><p>Ambrel Insurance · AMB-RFP-26-031</p>
+<h2>Go / no-go suggestion</h2><p><b>NO-GO</b> · pending: a person decides</p>
+<h2>Summary</h2><ul>
+<li>bid-team task: 22</li>
+<li>complies: 32</li>
+<li>needs an expert: 9</li>
+<li>does not comply: 2</li>
+<li>partly: 3</li>
+</ul><section id='price'><h2>Price</h2><table><tr><th>Item</th><th>Quantity</th><th>Net price (PLN)</th><th>Floor (PLN)</th><th>Rows in deals.csv</th><th></th></tr>
+<tr><td>AI assistant (retrieval from the client&#x27;s documents, hand-over to a person, admin panel)</td><td>1 assistant</td><td>342 500</td><td>224 300</td><td>71, 75, 82, 89</td><td></td></tr>
+<tr><td>Additional language for the AI assistant</td><td>2 languages</td><td>88 600</td><td>57 800</td><td>43, 58, 59, 74</td><td></td></tr>
+<tr><td>CRM integration (Salesforce, Dynamics 365)</td><td>1 systems</td><td>133 600</td><td>76 800</td><td>42, 65, 66</td><td></td></tr>
+<tr><td>Integration with an external system (document management, ERP, payments, login.gov.pl)</td><td>1 systems</td><td>69 400</td><td>51 200</td><td>46, 52, 60</td><td></td></tr>
+<tr><td>Telephony / IVR integration</td><td>1 integration</td><td>—</td><td>—</td><td>—</td><td>no comparable deal — a person sets the price</td></tr>
+<tr><td>Single sign-on (Entra ID, SAML, OpenID Connect)</td><td>1 setup</td><td>42 400</td><td>31 800</td><td>51, 55, 57</td><td></td></tr>
+<tr><td>Hosting in the EU (Azure), monitored</td><td>36 months</td><td>348 600</td><td>254 000</td><td>54, 56</td><td></td></tr>
+<tr><td>Maintenance and support with SLA</td><td>36 months</td><td>995 200</td><td>639 400</td><td>47, 68, 77, 81, 85</td><td></td></tr>
+<tr><td>Training (one day for up to 12 people)</td><td>4 training days</td><td>—</td><td>—</td><td>—</td><td>no comparable deal — a person sets the price</td></tr>
+<tr><td>Reporting and analytics dashboard</td><td>1 dashboard</td><td>92 300</td><td>67 600</td><td>63, 76</td><td></td></tr>
+<tr><td>Not in the price list: The Supplier shall operate a helpdesk for the Client&#x27;s claims staff that works in…</td><td>1 </td><td>—</td><td>—</td><td>—</td><td>no comparable deal — a person sets the price</td></tr>
+<tr><td>Not in the price list: Before go-live the assistant shall be tested on a set of at least 200 reference…</td><td>1 </td><td>—</td><td>—</td><td>—</td><td>no comparable deal — a person sets the price</td></tr>
+<tr><th>Total net</th><td></td><th>2 112 600</th><th>1 402 900</th><td></td><td></td></tr>
+<tr><th>Buyer's budget</th><td></td><th>2 040 000</th><td></td><td></td><td></td></tr>
+</table>
+<p>⚠ 4 line(s) without a comparable deal: no price, a person decides</p>
+</section><h2>Open questions</h2><ul>
+<li>C-EN-001 → Head of AI: Can the assistant guide policyholders step by step through claim notification on the Client&#x27;s website, and how is this delivered?</li>
+<li>C-EN-004 → Head of Delivery: Can the assistant be integrated with the Client&#x27;s claims core system through its REST/JSON interface using OAuth 2.0 (read and write), and has this been done before?</li>
+<li>C-EN-005 → Head of Delivery: Can we integrate the assistant with the Client&#x27;s telephony platform and IVR, with call transfer in both directions including call context? Which platforms have we integrated?</li>
+<li>C-EN-011 → Head of Delivery: Can Brzask Software commit to production go-live no later than seven months after contract signature for this scope?</li>
+<li>C-EN-029 → Head of Support: Once the review of the weekend and public-holiday on-call entry is complete, can we offer on-call support for critical incidents on weekends and public holidays, and is it included in the standard maintenance fee or a paid extension?</li>
+<li>C-EN-036 → Head of Support: Which availability guarantee applies to this tender: 99.9% per month (SLA Schedule v3, 2025) or 99.5% per month (SLA Schedule v2, 2023)? Should KB-075 be retired?</li>
+<li>C-EN-049 → Head of Delivery: Can handlers see in the CRM the data provided by the policyholder and the list of documents the policyholder said were attached, in addition to the full conversation?</li>
+<li>C-EN-062 → Head of Cloud Operations: Can the AI assistant (including the LLM endpoint) sustain at least 3,000 concurrent conversations without loss of response quality, and has this been load tested?</li>
+<li>C-EN-068 → Chief Information Security Officer: Has an independent penetration test of the platform been completed within the last 12 months (since December 2025)? If so, when, and can a summary be shared?</li>
+</ul><h2>Questions for the buyer</h2><ul>
+<li>C-EN-037, C-EN-038: The tender contradicts itself: Critical incident support is required around the clock, while the helpdesk is reachable only on business days 8:00-18:00 CET (may be different services, but hours differ).</li>
+<li>C-EN-033, C-EN-025: The tender contradicts itself: Penalty is based on gross value while prices are requested net of VAT (basis differs).</li>
+</ul><h2>Assumptions</h2><ul><li>example: +4% per full year since the deal closed</li><li>4.25 PLN/EUR (example rate fixed for the demo (not a live NBP rate))</li><li>168 PLN/h (example blended internal cost of one hour (salaries, overhead), all roles); reserve 10%</li></ul></html>
